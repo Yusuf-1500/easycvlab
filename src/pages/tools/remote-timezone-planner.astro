@@ -1,0 +1,473 @@
+---
+import ToolLayout from '../../layouts/ToolLayout.astro';
+
+const schema = {
+  '@context': 'https://schema.org',
+  '@type': 'SoftwareApplication',
+  name: 'Remote Interview Timezone Overlap Planner',
+  applicationCategory: 'ProductivityApplication',
+  operatingSystem: 'Any (Web Browser)',
+  offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
+  url: 'https://easycvlab.com/tools/remote-timezone-planner',
+  description: 'DST-accurate interview time-slot overlap finder across 2 or 3 global IANA timezones with one-click copyable scheduling proposal messages.',
+};
+
+const nextSteps = [
+  {
+    title: 'STAR Builder & Pace Timer',
+    desc: 'Rehearse your key behavioral stories once the call is on the calendar.',
+    href: '/tools/star-interview-builder',
+  },
+  {
+    title: 'Interview Cheat Sheet (Print)',
+    desc: 'Draft your 1-page reference sheet so key metrics stay right beside your screen.',
+    href: '/tools/interview-cheat-sheet',
+  },
+  {
+    title: 'Email Signature & QR vCard',
+    desc: 'Pair your scheduling reply with a clean Gmail or Outlook signature.',
+    href: '/tools/email-signature-vcard',
+  },
+];
+---
+
+<ToolLayout
+  title="Remote Interview Timezone Overlap Planner (DST-Accurate)"
+  description="Find fair overlapping interview slots across up to 3 global timezones (auto-handles Daylight Saving Time). Click up to 3 times to copy a polite scheduling email."
+  heading="Remote Interview Timezone Overlap Planner"
+  summary="Scheduling across continents causes accidental 3 AM mistakes during Daylight Saving switches. Select your date, work-hour window, and timezones to click-pick up to 3 fair call slots."
+  breadcrumbLabel="Remote Timezone Planner"
+  privacyNote="100% local Intl timezone math - handles Daylight Saving shifts automatically"
+  nextSteps={nextSteps}
+  schema={schema}
+>
+  <div slot="workspace" class="space-y-6">
+    <div class="grid gap-4 rounded-2xl border border-slate-200 bg-white p-6 shadow-xs md:grid-cols-2 lg:grid-cols-3">
+      <div>
+        <label for="tz-me" class="block text-xs font-bold uppercase tracking-wider text-blue-700">Your Timezone</label>
+        <select id="tz-me" class="mt-1.5 w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm font-semibold"></select>
+      </div>
+      <div>
+        <label for="tz-them" class="block text-xs font-bold uppercase tracking-wider text-emerald-700">Interviewer / Company</label>
+        <select id="tz-them" class="mt-1.5 w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm font-semibold"></select>
+      </div>
+      <div>
+        <label for="tz-third" class="block text-xs font-bold uppercase tracking-wider text-slate-600">3rd Panelist (Optional)</label>
+        <select id="tz-third" class="mt-1.5 w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm"></select>
+      </div>
+
+      <div>
+        <label for="tz-date" class="block text-xs font-bold text-slate-700">Target Interview Date</label>
+        <input id="tz-date" type="date" class="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2 text-sm" />
+      </div>
+      <div>
+        <label for="tz-dur" class="block text-xs font-bold text-slate-700">Call Duration</label>
+        <select id="tz-dur" class="mt-1 w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm">
+          <option value="30">30 minutes</option>
+          <option value="45" selected>45 minutes</option>
+          <option value="60">60 minutes</option>
+          <option value="90">90 minutes</option>
+        </select>
+      </div>
+      <div class="grid grid-cols-2 gap-3">
+        <div>
+          <label for="tz-start" class="block text-xs font-bold text-slate-700">Work Start</label>
+          <select id="tz-start" class="mt-1 w-full rounded-lg border border-slate-300 bg-white px-2.5 py-2 text-sm">
+            <option value="7">07:00</option>
+            <option value="8">08:00</option>
+            <option value="9" selected>09:00</option>
+            <option value="10">10:00</option>
+          </select>
+        </div>
+        <div>
+          <label for="tz-end" class="block text-xs font-bold text-slate-700">Work End</label>
+          <select id="tz-end" class="mt-1 w-full rounded-lg border border-slate-300 bg-white px-2.5 py-2 text-sm">
+            <option value="17">17:00</option>
+            <option value="18" selected>18:00</option>
+            <option value="19">19:00</option>
+            <option value="20">20:00</option>
+            <option value="21">21:00</option>
+          </select>
+        </div>
+      </div>
+    </div>
+
+    <div class="grid gap-4 sm:grid-cols-3">
+      <div class="rounded-xl border border-emerald-200 bg-emerald-50/60 p-4 shadow-xs">
+        <p class="text-[11px] font-bold uppercase tracking-wider text-emerald-700">Full Overlap Slots</p>
+        <p id="tz-stat-full" class="mt-1 text-2xl font-extrabold text-emerald-900">0</p>
+        <p class="text-xs text-slate-600">Inside work hours for everyone</p>
+      </div>
+      <div class="rounded-xl border border-amber-200 bg-amber-50/60 p-4 shadow-xs">
+        <p class="text-[11px] font-bold uppercase tracking-wider text-amber-700">Stretch Slots (1h buffer)</p>
+        <p id="tz-stat-stretch" class="mt-1 text-2xl font-extrabold text-amber-900">0</p>
+        <p class="text-xs text-slate-600">Slightly early/late for one side</p>
+      </div>
+      <div class="rounded-xl border border-slate-200 bg-white p-4 shadow-xs">
+        <p class="text-[11px] font-bold uppercase tracking-wider text-slate-500">Selected Proposal Slots</p>
+        <p id="tz-stat-picked" class="mt-1 text-2xl font-extrabold text-blue-700">0 / 3</p>
+        <p class="text-xs text-slate-500">Click any rows below to select</p>
+      </div>
+    </div>
+
+    <div class="grid gap-6 lg:grid-cols-12">
+      <div class="overflow-x-auto rounded-2xl border border-slate-200 bg-white shadow-xs lg:col-span-8">
+        <table class="w-full min-w-[560px] text-left text-xs">
+          <thead class="border-b border-slate-200 bg-slate-50 uppercase tracking-wider text-slate-600">
+            <tr>
+              <th class="px-4 py-3 font-bold">Select</th>
+              <th id="tz-th-me" class="px-4 py-3 font-bold text-blue-700">You</th>
+              <th id="tz-th-them" class="px-4 py-3 font-bold text-emerald-700">Interviewer</th>
+              <th id="tz-th-third" class="hidden px-4 py-3 font-bold text-slate-600">Panelist 3</th>
+              <th class="px-4 py-3 font-bold">Fit</th>
+            </tr>
+          </thead>
+          <tbody id="tz-rows" class="divide-y divide-slate-100"></tbody>
+        </table>
+      </div>
+
+      <div class="flex flex-col rounded-2xl border border-slate-200 bg-white p-5 shadow-xs lg:col-span-4">
+        <div class="flex items-center justify-between gap-2 border-b border-slate-100 pb-3">
+          <h2 class="text-sm font-bold text-slate-900">Ready-to-Send Reply</h2>
+          <div class="flex gap-2">
+            <button id="tz-clear-picks" type="button" class="cursor-pointer rounded border border-slate-200 px-2 py-1 text-[11px] font-semibold text-slate-600 hover:bg-slate-50">
+              Clear
+            </button>
+            <button id="tz-copy-btn" type="button" class="cursor-pointer rounded-lg bg-blue-600 px-3 py-1.5 text-xs font-bold text-white hover:bg-blue-700 transition">
+              Copy
+            </button>
+          </div>
+        </div>
+        <pre id="tz-proposal" class="mt-4 flex-1 whitespace-pre-wrap rounded-xl border border-slate-200 bg-slate-50 p-3.5 font-sans text-xs leading-relaxed text-slate-800"></pre>
+        <p class="mt-3 text-[11px] text-slate-500">
+          Always include timezone abbreviations (EST, CET, GMT+5) so calendar invites align without manual math.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <div slot="guide" class="space-y-8">
+    <section>
+      <h2 class="text-2xl font-bold text-slate-900">Why Manual "Hour Offset" Math Causes Missed Calls</h2>
+      <p class="mt-2">
+        Regions shift Daylight Saving Time on different Sundays: the United States and Canada change in early March and early November, Europe shifts in late March and late October, while countries like Uzbekistan, Japan, India, Singapore, and the UAE stay fixed year-round. This planner uses your browser's native <strong>IANA Intl timezone database</strong> for the exact date picked, automatically catching those 1-hour shifts.
+      </p>
+    </section>
+
+    <section>
+      <h2 class="text-2xl font-bold text-slate-900">Remote Interview Scheduling Etiquette</h2>
+      <ul class="mt-3 list-disc space-y-2 pl-5">
+        <li><strong>Offer 3 concrete slots:</strong> Giving 3 options spanning two different hours cuts back-and-forth emails down to one reply.</li>
+        <li><strong>Confirm the day of week:</strong> Late-evening APAC calls can be the morning of the same date in Europe or the afternoon of the previous day in North America.</li>
+        <li><strong>Include a direct confirmation check:</strong> Always invite the recruiter to send a calendar invite (Google Calendar / Teams / Zoom) so both sides see auto-converted times.</li>
+      </ul>
+    </section>
+  </div>
+
+  <script>
+    const ZONES: Array<{ id: string; label: string }> = [
+      { id: 'UTC', label: 'UTC (Coordinated Universal)' },
+      { id: 'America/New_York', label: 'New York / Toronto (ET)' },
+      { id: 'America/Chicago', label: 'Chicago / Austin (CT)' },
+      { id: 'America/Denver', label: 'Denver (MT)' },
+      { id: 'America/Los_Angeles', label: 'San Francisco / Seattle (PT)' },
+      { id: 'America/Sao_Paulo', label: 'Sao Paulo (BRT)' },
+      { id: 'Europe/London', label: 'London / Dublin (GMT/BST)' },
+      { id: 'Europe/Berlin', label: 'Berlin / Amsterdam / Paris / Zurich (CET)' },
+      { id: 'Europe/Helsinki', label: 'Helsinki / Athens / Kyiv (EET)' },
+      { id: 'Europe/Istanbul', label: 'Istanbul (TRT, UTC+3)' },
+      { id: 'Asia/Dubai', label: 'Dubai / Abu Dhabi (GST, UTC+4)' },
+      { id: 'Asia/Tashkent', label: 'Tashkent (UZT, UTC+5)' },
+      { id: 'Asia/Kolkata', label: 'India / Bengaluru (IST, UTC+5:30)' },
+      { id: 'Asia/Singapore', label: 'Singapore / KL (SGT, UTC+8)' },
+      { id: 'Asia/Tokyo', label: 'Tokyo / Seoul (JST/KST, UTC+9)' },
+      { id: 'Australia/Sydney', label: 'Sydney / Melbourne (AEST/AEDT)' },
+      { id: 'Pacific/Auckland', label: 'Auckland (NZST/NZDT)' },
+    ];
+
+    let detectedTz = 'UTC';
+    try {
+      detectedTz = Intl.DateTimeFormat().resolvedOptions().timeZone || 'UTC';
+    } catch {
+      detectedTz = 'UTC';
+    }
+
+    const allZones = ZONES.some((z) => z.id === detectedTz)
+      ? ZONES
+      : [{ id: detectedTz, label: `${detectedTz} (Local)` }, ...ZONES];
+
+    const meEl = document.getElementById('tz-me') as HTMLSelectElement;
+    const themEl = document.getElementById('tz-them') as HTMLSelectElement;
+    const thirdEl = document.getElementById('tz-third') as HTMLSelectElement;
+    const dateEl = document.getElementById('tz-date') as HTMLInputElement;
+    const durEl = document.getElementById('tz-dur') as HTMLSelectElement;
+    const startEl = document.getElementById('tz-start') as HTMLSelectElement;
+    const endEl = document.getElementById('tz-end') as HTMLSelectElement;
+
+    const thMe = document.getElementById('tz-th-me') as HTMLTableCellElement;
+    const thThem = document.getElementById('tz-th-them') as HTMLTableCellElement;
+    const thThird = document.getElementById('tz-th-third') as HTMLTableCellElement;
+    const rowsEl = document.getElementById('tz-rows') as HTMLTableSectionElement;
+
+    const statFull = document.getElementById('tz-stat-full') as HTMLParagraphElement;
+    const statStretch = document.getElementById('tz-stat-stretch') as HTMLParagraphElement;
+    const statPicked = document.getElementById('tz-stat-picked') as HTMLParagraphElement;
+    const proposalEl = document.getElementById('tz-proposal') as HTMLPreElement;
+    const clearPicksBtn = document.getElementById('tz-clear-picks') as HTMLButtonElement;
+    const copyBtn = document.getElementById('tz-copy-btn') as HTMLButtonElement;
+
+    const populateSelect = (sel: HTMLSelectElement, allowNone: boolean, defaultVal: string) => {
+      sel.replaceChildren();
+      if (allowNone) {
+        const none = document.createElement('option');
+        none.value = '';
+        none.textContent = 'None (2 timezones only)';
+        sel.appendChild(none);
+      }
+      allZones.forEach((z) => {
+        const opt = document.createElement('option');
+        opt.value = z.id;
+        opt.textContent = z.label;
+        sel.appendChild(opt);
+      });
+      sel.value = defaultVal;
+    };
+
+    populateSelect(meEl, false, detectedTz);
+    populateSelect(themEl, false, detectedTz === 'Europe/Berlin' ? 'America/New_York' : 'Europe/Berlin');
+    populateSelect(thirdEl, true, '');
+
+    const pad = (n: number) => String(n).padStart(2, '0');
+    const nextBiz = new Date();
+    nextBiz.setDate(nextBiz.getDate() + 2);
+    while (nextBiz.getDay() === 0 || nextBiz.getDay() === 6) {
+      nextBiz.setDate(nextBiz.getDate() + 1);
+    }
+    dateEl.value = `${nextBiz.getFullYear()}-${pad(nextBiz.getMonth() + 1)}-${pad(nextBiz.getDate())}`;
+
+    const shortCity = (tz: string) => {
+      const part = tz.split('/').pop() ?? tz;
+      return part.replace(/_/g, ' ');
+    };
+
+    const getParts = (ts: number, tz: string) => {
+      const parts = new Intl.DateTimeFormat('en-CA', {
+        timeZone: tz,
+        year: 'numeric',
+        month: '2-digit',
+        day: '2-digit',
+        hour: '2-digit',
+        minute: '2-digit',
+        hourCycle: 'h23',
+      }).formatToParts(new Date(ts));
+      const map: Record<string, string> = {};
+      parts.forEach((p) => { map[p.type] = p.value; });
+      const hour = Number(map.hour) === 24 ? 0 : Number(map.hour);
+      const minute = Number(map.minute);
+      return {
+        dateStr: `${map.year}-${map.month}-${map.day}`,
+        hour,
+        minute,
+        hourDec: hour + minute / 60,
+      };
+    };
+
+    const fmtCell = (ts: number, tz: string, refDate: string) => {
+      const p = getParts(ts, tz);
+      const timeStr = new Intl.DateTimeFormat('en-US', {
+        timeZone: tz,
+        hour: '2-digit',
+        minute: '2-digit',
+        hourCycle: 'h23',
+      }).format(new Date(ts));
+      const tag = p.dateStr > refDate ? ' (+1d)' : p.dateStr < refDate ? ' (-1d)' : '';
+      return `${timeStr}${tag}`;
+    };
+
+    const fmtFullSlot = (ts: number, tz: string) =>
+      new Intl.DateTimeFormat('en-US', {
+        timeZone: tz,
+        weekday: 'short',
+        month: 'short',
+        day: 'numeric',
+        hour: 'numeric',
+        minute: '2-digit',
+        timeZoneName: 'short',
+      }).format(new Date(ts));
+
+    let pickedTimestamps: number[] = [];
+
+    const classify = (hDec: number, durHrs: number, ws: number, we: number): 'full' | 'stretch' | 'off' => {
+      if (hDec >= ws && hDec + durHrs <= we) return 'full';
+      if (hDec >= ws - 1 && hDec + durHrs <= we + 1) return 'stretch';
+      return 'off';
+    };
+
+    const renderProposal = () => {
+      const meTz = meEl.value;
+      const themTz = themEl.value;
+      const thirdTz = thirdEl.value;
+      const dur = Number(durEl.value) || 45;
+
+      statPicked.textContent = `${pickedTimestamps.length} / 3`;
+
+      if (pickedTimestamps.length === 0) {
+        proposalEl.textContent = 'Click up to 3 overlapping time slots in the table to build a copy-ready interview scheduling reply.';
+        return;
+      }
+
+      const sorted = [...pickedTimestamps].sort((a, b) => a - b);
+      const lines = sorted.map((ts, idx) => {
+        const parts = [`${shortCity(meTz)}: ${fmtFullSlot(ts, meTz)}`, `${shortCity(themTz)}: ${fmtFullSlot(ts, themTz)}`];
+        if (thirdTz) parts.push(`${shortCity(thirdTz)}: ${fmtFullSlot(ts, thirdTz)}`);
+        return `${idx + 1}. ${parts.join('  |  ')}`;
+      });
+
+      proposalEl.textContent = [
+        `Thank you for reaching out! Would any of these ${dur}-minute windows work for our interview?`,
+        '',
+        ...lines,
+        '',
+        'If one suits your team, please feel free to send a calendar invite. I am also happy to suggest another day if needed.',
+      ].join('\n');
+    };
+
+    const render = () => {
+      if (!dateEl.value) return;
+      const [y, m, d] = dateEl.value.split('-').map(Number);
+      const meTz = meEl.value;
+      const themTz = themEl.value;
+      const thirdTz = thirdEl.value;
+      const durHrs = (Number(durEl.value) || 45) / 60;
+      const ws = Number(startEl.value) || 9;
+      const we = Math.max(ws + 2, Number(endEl.value) || 18);
+
+      thMe.textContent = `You (${shortCity(meTz)})`;
+      thThem.textContent = shortCity(themTz);
+      thThird.classList.toggle('hidden', !thirdTz);
+      if (thirdTz) thThird.textContent = shortCity(thirdTz);
+
+      const anchor = Date.UTC(y, (m || 1) - 1, d || 1, 0, 0, 0) - 14 * 3600000;
+      const slots: number[] = [];
+      for (let i = 0; i <= 108; i++) {
+        const ts = anchor + i * 1800000;
+        const p = getParts(ts, meTz);
+        if (p.dateStr === dateEl.value && p.minute === 0) {
+          slots.push(ts);
+        }
+      }
+
+      const validSet = new Set(slots);
+      pickedTimestamps = pickedTimestamps.filter((t) => validSet.has(t));
+
+      let fullCount = 0;
+      let stretchCount = 0;
+      rowsEl.replaceChildren();
+
+      slots.forEach((ts) => {
+        const pMe = getParts(ts, meTz);
+        const pThem = getParts(ts, themTz);
+        const sMe = classify(pMe.hourDec, durHrs, ws, we);
+        const sThem = classify(pThem.hourDec, durHrs, ws, we);
+        const sThird = thirdTz ? classify(getParts(ts, thirdTz).hourDec, durHrs, ws, we) : 'full';
+
+        let overall: 'full' | 'stretch' | 'off' = 'full';
+        if (sMe === 'off' || sThem === 'off' || sThird === 'off') overall = 'off';
+        else if (sMe === 'stretch' || sThem === 'stretch' || sThird === 'stretch') overall = 'stretch';
+
+        if (overall === 'full') fullCount++;
+        else if (overall === 'stretch') stretchCount++;
+
+        const isPicked = pickedTimestamps.includes(ts);
+        const tr = document.createElement('tr');
+        tr.className = `cursor-pointer transition ${
+          isPicked
+            ? 'bg-blue-50 ring-1 ring-inset ring-blue-300'
+            : overall === 'full'
+            ? 'bg-emerald-50/40 hover:bg-emerald-50'
+            : overall === 'stretch'
+            ? 'bg-amber-50/30 hover:bg-amber-50/70'
+            : 'hover:bg-slate-50 opacity-70'
+        }`;
+
+        tr.addEventListener('click', () => {
+          if (pickedTimestamps.includes(ts)) {
+            pickedTimestamps = pickedTimestamps.filter((t) => t !== ts);
+          } else if (pickedTimestamps.length < 3) {
+            pickedTimestamps.push(ts);
+          } else {
+            pickedTimestamps.shift();
+            pickedTimestamps.push(ts);
+          }
+          render();
+        });
+
+        const tdPick = document.createElement('td');
+        tdPick.className = 'px-4 py-2.5';
+        const cb = document.createElement('input');
+        cb.type = 'checkbox';
+        cb.checked = isPicked;
+        cb.tabIndex = -1;
+        cb.className = 'pointer-events-none h-4 w-4 rounded border-slate-300 text-blue-600';
+        tdPick.appendChild(cb);
+
+        const tdMe = document.createElement('td');
+        tdMe.className = 'px-4 py-2.5 font-bold text-slate-900';
+        tdMe.textContent = fmtCell(ts, meTz, dateEl.value);
+
+        const tdThem = document.createElement('td');
+        tdThem.className = 'px-4 py-2.5 font-semibold text-slate-800';
+        tdThem.textContent = fmtCell(ts, themTz, dateEl.value);
+
+        tr.appendChild(tdPick);
+        tr.appendChild(tdMe);
+        tr.appendChild(tdThem);
+
+        if (thirdTz) {
+          const tdThird = document.createElement('td');
+          tdThird.className = 'px-4 py-2.5 font-medium text-slate-700';
+          tdThird.textContent = fmtCell(ts, thirdTz, dateEl.value);
+          tr.appendChild(tdThird);
+        }
+
+        const tdFit = document.createElement('td');
+        tdFit.className = 'px-4 py-2.5';
+        const badge = document.createElement('span');
+        badge.className = `rounded px-2 py-0.5 text-[10px] font-bold ${
+          overall === 'full'
+            ? 'bg-emerald-100 text-emerald-800'
+            : overall === 'stretch'
+            ? 'bg-amber-100 text-amber-800'
+            : 'bg-slate-100 text-slate-500'
+        }`;
+        badge.textContent = overall === 'full' ? 'Great' : overall === 'stretch' ? 'Stretch' : 'Off Hours';
+        tdFit.appendChild(badge);
+        tr.appendChild(tdFit);
+
+        rowsEl.appendChild(tr);
+      });
+
+      statFull.textContent = String(fullCount);
+      statStretch.textContent = String(stretchCount);
+      renderProposal();
+    };
+
+    [meEl, themEl, thirdEl, dateEl, durEl, startEl, endEl].forEach((el) => {
+      el.addEventListener('change', render);
+      el.addEventListener('input', render);
+    });
+
+    clearPicksBtn.addEventListener('click', () => {
+      pickedTimestamps = [];
+      render();
+    });
+
+    copyBtn.addEventListener('click', () => {
+      navigator.clipboard?.writeText(proposalEl.textContent ?? '');
+      copyBtn.textContent = 'Copied!';
+      setTimeout(() => { copyBtn.textContent = 'Copy'; }, 1200);
+    });
+
+    render();
+  </script>
+</ToolLayout>

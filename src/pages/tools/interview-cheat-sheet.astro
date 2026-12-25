@@ -1,0 +1,382 @@
+---
+import ToolLayout from '../../layouts/ToolLayout.astro';
+
+const schema = {
+  '@context': 'https://schema.org',
+  '@type': 'SoftwareApplication',
+  name: 'Printable 1-Page Interview Cheat Sheet Builder',
+  applicationCategory: 'ProductivityApplication',
+  operatingSystem: 'Any (Web Browser)',
+  offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
+  url: 'https://easycvlab.com/tools/interview-cheat-sheet',
+  description: 'Build a clean 1-page printable interview prep sheet with pitch, company notes, 3 STAR story cues, salary targets, and thoughtful questions. Auto-saves in localStorage.',
+};
+
+const nextSteps = [
+  {
+    title: 'STAR Builder & Pace Timer',
+    desc: 'Refine and time each story cue before printing your prep sheet.',
+    href: '/tools/star-interview-builder',
+  },
+  {
+    title: 'Job Offer Comparator',
+    desc: 'Check real hourly pay and commute costs ahead of compensation talks.',
+    href: '/tools/job-offer-comparator',
+  },
+  {
+    title: 'Kanban Application Tracker',
+    desc: 'Keep notes and follow-up dates synced on your private local board.',
+    href: '/tools/job-application-tracker',
+  },
+];
+---
+
+<ToolLayout
+  title="Printable 1-Page Interview Cheat Sheet Builder (PDF Ready)"
+  description="Fill in your pitch, company research, 3 STAR story cues, salary target, and interviewer questions to print or save a spotless 1-page interview prep sheet. Auto-saves locally."
+  heading="Printable 1-Page Interview Cheat Sheet"
+  summary="Put everything you need for an interview onto a single clean desk sheet—zero tab switching during video calls. Click Print / Save as PDF to output only the formatted sheet."
+  breadcrumbLabel="Interview Cheat Sheet"
+  privacyNote="Auto-saves locally (localStorage) - prints clean with zero header/footer clutter"
+  nextSteps={nextSteps}
+  schema={schema}
+>
+  <style is:global>
+    @media print {
+      @page {
+        margin: 10mm;
+      }
+      main > section:first-of-type,
+      main > section:nth-of-type(2) > article,
+      .ic-hide-print {
+        display: none !important;
+      }
+      main > section:nth-of-type(2) {
+        padding: 0 !important;
+        max-width: 100% !important;
+      }
+      .ic-grid {
+        display: block !important;
+      }
+      #ic-print-area {
+        border: 1px solid #cbd5e1 !important;
+        box-shadow: none !important;
+        border-radius: 8px !important;
+        padding: 16px 20px !important;
+        width: 100% !important;
+        max-width: 100% !important;
+        background: #ffffff !important;
+      }
+    }
+  </style>
+
+  <div slot="workspace" class="ic-grid grid gap-8 lg:grid-cols-12">
+    <form class="ic-hide-print space-y-4 rounded-2xl border border-slate-200 bg-white p-6 shadow-xs lg:col-span-5">
+      <div class="flex flex-wrap items-center justify-between gap-2">
+        <h2 class="text-sm font-bold text-slate-900">Edit Your Prep Sheet</h2>
+        <div class="flex gap-2">
+          <button id="ic-sample-btn" type="button" class="cursor-pointer rounded border border-slate-200 px-2.5 py-1 text-[11px] font-semibold text-slate-700 hover:bg-slate-50">
+            Load Sample
+          </button>
+          <button id="ic-clear-btn" type="button" class="cursor-pointer rounded border border-rose-200 px-2.5 py-1 text-[11px] font-semibold text-rose-700 hover:bg-rose-50">
+            Clear
+          </button>
+        </div>
+      </div>
+
+      <div class="grid gap-3 sm:grid-cols-2">
+        <div>
+          <label for="ic-company" class="block text-xs font-bold text-slate-700">Company</label>
+          <input id="ic-company" type="text" class="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2 text-sm" />
+        </div>
+        <div>
+          <label for="ic-role" class="block text-xs font-bold text-slate-700">Role Title</label>
+          <input id="ic-role" type="text" class="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2 text-sm" />
+        </div>
+      </div>
+
+      <div class="grid gap-3 sm:grid-cols-2">
+        <div>
+          <label for="ic-when" class="block text-xs font-bold text-slate-700">Date &amp; Time</label>
+          <input id="ic-when" type="text" placeholder="Tue 14:00 CET (45 min)" class="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2 text-sm" />
+        </div>
+        <div>
+          <label for="ic-who" class="block text-xs font-bold text-slate-700">Interviewer(s)</label>
+          <input id="ic-who" type="text" placeholder="Elena (Hiring Mgr)" class="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2 text-sm" />
+        </div>
+      </div>
+
+      <div>
+        <label for="ic-pitch" class="block text-xs font-bold text-slate-700">30-Second Intro (&quot;Tell me about yourself&quot;)</label>
+        <textarea id="ic-pitch" rows="2" class="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2 text-sm"></textarea>
+      </div>
+
+      <div>
+        <label for="ic-research" class="block text-xs font-bold text-slate-700">Company Notes / Why This Role</label>
+        <textarea id="ic-research" rows="2" class="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2 text-sm"></textarea>
+      </div>
+
+      <div class="space-y-2 border-t border-slate-100 pt-3">
+        <p class="text-xs font-bold uppercase tracking-wider text-slate-500">3 Go-To STAR Story Cues (Title + Metric)</p>
+        <input id="ic-s1" type="text" placeholder="Story 1: Deadline / Delivery..." class="w-full rounded-lg border border-slate-300 px-3 py-2 text-xs" />
+        <input id="ic-s2" type="text" placeholder="Story 2: Conflict / Stakeholder..." class="w-full rounded-lg border border-slate-300 px-3 py-2 text-xs" />
+        <input id="ic-s3" type="text" placeholder="Story 3: Process Fix / Ownership..." class="w-full rounded-lg border border-slate-300 px-3 py-2 text-xs" />
+      </div>
+
+      <div class="grid gap-3 sm:grid-cols-2">
+        <div>
+          <label for="ic-comp" class="block text-xs font-bold text-slate-700">Target Salary Range</label>
+          <input id="ic-comp" type="text" placeholder="EUR 58k - 66k" class="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2 text-xs" />
+        </div>
+        <div>
+          <label for="ic-notice" class="block text-xs font-bold text-slate-700">Notice / Start Date</label>
+          <input id="ic-notice" type="text" placeholder="4 weeks notice" class="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2 text-xs" />
+        </div>
+      </div>
+
+      <div>
+        <label for="ic-questions" class="block text-xs font-bold text-slate-700">Questions to Ask Them (1 per line)</label>
+        <textarea id="ic-questions" rows="4" class="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2 text-xs"></textarea>
+        <div class="mt-2 flex flex-wrap gap-1.5">
+          <button type="button" data-q="What does success look like in the first 90 days?" class="ic-q-chip cursor-pointer rounded bg-blue-50 px-2 py-1 text-[10px] font-semibold text-blue-700 hover:bg-blue-100">+ 90-day success</button>
+          <button type="button" data-q="How does the team handle competing priorities or crunch weeks?" class="ic-q-chip cursor-pointer rounded bg-blue-50 px-2 py-1 text-[10px] font-semibold text-blue-700 hover:bg-blue-100">+ Workload</button>
+          <button type="button" data-q="What is the biggest bottleneck this role will help remove first?" class="ic-q-chip cursor-pointer rounded bg-blue-50 px-2 py-1 text-[10px] font-semibold text-blue-700 hover:bg-blue-100">+ Bottleneck</button>
+          <button type="button" data-q="What are the remaining interview stages and target start timeline?" class="ic-q-chip cursor-pointer rounded bg-blue-50 px-2 py-1 text-[10px] font-semibold text-blue-700 hover:bg-blue-100">+ Next steps</button>
+        </div>
+      </div>
+    </form>
+
+    <div class="space-y-4 lg:col-span-7">
+      <div class="ic-hide-print flex flex-wrap items-center justify-between gap-2 rounded-xl border border-slate-200 bg-white px-4 py-3 shadow-xs">
+        <span class="text-xs font-semibold text-slate-600">Live 1-Page Sheet Preview (auto-saved locally)</span>
+        <div class="flex flex-wrap gap-2">
+          <button id="ic-copy-btn" type="button" class="cursor-pointer rounded-lg border border-slate-300 bg-white px-3 py-1.5 text-xs font-semibold text-slate-700 hover:bg-slate-50">
+            Copy Text
+          </button>
+          <button id="ic-dl-btn" type="button" class="cursor-pointer rounded-lg border border-slate-300 bg-white px-3 py-1.5 text-xs font-semibold text-slate-700 hover:bg-slate-50">
+            Download .txt
+          </button>
+          <button id="ic-print-btn" type="button" class="cursor-pointer rounded-lg bg-blue-600 px-4 py-1.5 text-xs font-bold text-white hover:bg-blue-700 transition">
+            Print / Save as PDF
+          </button>
+        </div>
+      </div>
+
+      <section id="ic-print-area" class="rounded-2xl border border-slate-300 bg-white p-7 shadow-xs">
+        <header class="flex flex-wrap items-start justify-between gap-3 border-b-2 border-slate-900 pb-4">
+          <div>
+            <p class="text-[10px] font-bold uppercase tracking-widest text-blue-600">Interview Prep Sheet</p>
+            <h2 id="p-title" class="mt-0.5 text-2xl font-extrabold text-slate-900">Company - Role</h2>
+          </div>
+          <div class="text-right text-xs text-slate-600">
+            <p id="p-when" class="font-bold text-slate-900">-</p>
+            <p id="p-who">-</p>
+          </div>
+        </header>
+
+        <div class="mt-5 grid gap-5 sm:grid-cols-2">
+          <div class="sm:col-span-2">
+            <h3 class="text-[11px] font-bold uppercase tracking-wider text-slate-500">30-Second Intro Pitch</h3>
+            <p id="p-pitch" class="mt-1.5 text-sm leading-relaxed text-slate-800">-</p>
+          </div>
+
+          <div class="sm:col-span-2 rounded-lg bg-slate-50 p-3.5 ring-1 ring-slate-200">
+            <h3 class="text-[11px] font-bold uppercase tracking-wider text-slate-500">Company Notes &amp; Alignment</h3>
+            <p id="p-research" class="mt-1 text-xs leading-relaxed text-slate-800">-</p>
+          </div>
+
+          <div class="sm:col-span-2">
+            <h3 class="text-[11px] font-bold uppercase tracking-wider text-slate-500">3 Core STAR Stories (Keep Under 2 Min Each)</h3>
+            <ol id="p-stories" class="mt-2 space-y-2 text-xs text-slate-800"></ol>
+          </div>
+
+          <div class="rounded-lg border border-blue-200 bg-blue-50/40 p-3.5">
+            <h3 class="text-[10px] font-bold uppercase tracking-wider text-blue-700">Target Compensation</h3>
+            <p id="p-comp" class="mt-1 text-sm font-extrabold text-slate-900">-</p>
+          </div>
+
+          <div class="rounded-lg border border-emerald-200 bg-emerald-50/40 p-3.5">
+            <h3 class="text-[10px] font-bold uppercase tracking-wider text-emerald-700">Notice / Availability</h3>
+            <p id="p-notice" class="mt-1 text-sm font-extrabold text-slate-900">-</p>
+          </div>
+
+          <div class="sm:col-span-2 border-t border-slate-200 pt-4">
+            <h3 class="text-[11px] font-bold uppercase tracking-wider text-slate-500">Questions I Want to Ask</h3>
+            <ul id="p-questions" class="mt-2 list-disc space-y-1.5 pl-5 text-xs leading-relaxed text-slate-800"></ul>
+          </div>
+        </div>
+      </section>
+    </div>
+  </div>
+
+  <div slot="guide" class="space-y-8">
+    <section>
+      <h2 class="text-2xl font-bold text-slate-900">Use Keywords, Not Full Scripts</h2>
+      <p class="mt-2">
+        During a live video call, reading full paragraphs word-for-word sounds stiff and breaks eye contact. Keep each STAR box down to a single headline plus its anchor metric (for example, <em>"Carrier delay audit - cut late deliveries 17%"</em>) so a 1-second glance reminds you of the full story without sounding rehearsed.
+      </p>
+    </section>
+    <section>
+      <h2 class="text-2xl font-bold text-slate-900">How to Save Strictly as a 1-Page PDF</h2>
+      <p class="mt-2">
+        Click <strong>Print / Save as PDF</strong>, choose <strong>Save as PDF</strong> as the destination in Chrome, Edge, or Firefox, and uncheck <em>Headers and footers</em> under More Settings for the cleanest possible handout.
+      </p>
+    </section>
+  </div>
+
+  <script>
+    const KEY = 'easycvlab_interview_sheet_v1';
+    const fields = ['company', 'role', 'when', 'who', 'pitch', 'research', 's1', 's2', 's3', 'comp', 'notice', 'questions'] as const;
+    type FieldKey = typeof fields[number];
+
+    const getEl = (k: FieldKey) => document.getElementById(`ic-${k}`) as HTMLInputElement | HTMLTextAreaElement;
+
+    const SAMPLE: Record<FieldKey, string> = {
+      company: 'Northbridge Logistics',
+      role: 'Senior Data Analyst',
+      when: 'Thu 14:00 CET (45 min Zoom)',
+      who: 'Elena Mayer (Analytics Lead)',
+      pitch: 'Data analyst with 4+ years turning messy operations and billing feeds into automated SQL and Power BI dashboards—most recently saving leadership 12 hrs/week and cutting carrier delay spikes by 17%.',
+      research: 'Expanding regional EU warehouse network; hiring to unify carrier SLA reporting across 8 hubs. Mention experience with multi-source ETL checks.',
+      s1: 'Board deadline crunch: prioritized 4 core KPIs, parallel SQL checks -> shipped 2 days early, 0 errors, contract renewed.',
+      s2: 'Ops vs Finance metric conflict: defined single shared retention/margin SQL view -> ended weekly number disputes.',
+      s3: 'Manual CSV chaos: built validation script across 40+ supplier feeds -> cut reconciliation errors by 92%.',
+      comp: 'EUR 58,000 - 66,000 gross / yr + bonus',
+      notice: '4 weeks notice (available next month)',
+      questions: 'What does success look like in the first 90 days?\nWhich data source currently causes the most friction for the team?\nHow do analysts partner with operations leads on action items?\nWhat are the next stages and target timeline after this call?',
+    };
+
+    const readData = (): Record<FieldKey, string> => {
+      const out = {} as Record<FieldKey, string>;
+      fields.forEach((k) => { out[k] = getEl(k).value; });
+      return out;
+    };
+
+    const writeData = (d: Partial<Record<FieldKey, string>>) => {
+      fields.forEach((k) => { getEl(k).value = String(d[k] ?? ''); });
+    };
+
+    const saveLocal = (d: Record<FieldKey, string>) => {
+      try {
+        localStorage.setItem(KEY, JSON.stringify(d));
+      } catch {
+        // ignore restricted storage
+      }
+    };
+
+    const buildPlainText = (d: Record<FieldKey, string>) =>
+      [
+        `INTERVIEW PREP SHEET: ${d.company || '[Company]'} - ${d.role || '[Role]'}`,
+        `When: ${d.when || '-'} | Interviewer: ${d.who || '-'}`,
+        '',
+        `30-SECOND PITCH:\n${d.pitch || '-'}`,
+        '',
+        `COMPANY NOTES:\n${d.research || '-'}`,
+        '',
+        `STAR STORIES:\n1. ${d.s1 || '-'}\n2. ${d.s2 || '-'}\n3. ${d.s3 || '-'}`,
+        '',
+        `COMP TARGET: ${d.comp || '-'} | NOTICE: ${d.notice || '-'}`,
+        '',
+        `QUESTIONS TO ASK:\n${d.questions || '-'}`,
+      ].join('\n');
+
+    const renderPreview = () => {
+      const d = readData();
+      saveLocal(d);
+
+      (document.getElementById('p-title') as HTMLHeadingElement).textContent =
+        [d.company || 'Company', d.role || 'Role'].join(' - ');
+      (document.getElementById('p-when') as HTMLParagraphElement).textContent = d.when || 'Date & Time TBD';
+      (document.getElementById('p-who') as HTMLParagraphElement).textContent = d.who || 'Interviewer TBD';
+      (document.getElementById('p-pitch') as HTMLParagraphElement).textContent = d.pitch || 'Add your concise 30-second intro here.';
+      (document.getElementById('p-research') as HTMLParagraphElement).textContent = d.research || 'Add 2-3 facts about company priorities and why this role fits.';
+      (document.getElementById('p-comp') as HTMLParagraphElement).textContent = d.comp || 'Define your target range';
+      (document.getElementById('p-notice') as HTMLParagraphElement).textContent = d.notice || 'Define your start window';
+
+      const storiesList = document.getElementById('p-stories') as HTMLOListElement;
+      storiesList.replaceChildren();
+      [d.s1, d.s2, d.s3].forEach((s, idx) => {
+        const li = document.createElement('li');
+        li.className = 'flex gap-2.5 rounded-md border border-slate-200 px-3 py-2';
+        const num = document.createElement('span');
+        num.className = 'font-bold text-blue-600';
+        num.textContent = `${idx + 1}.`;
+        const txt = document.createElement('span');
+        txt.textContent = s.trim() || 'Headline + key metric cue';
+        li.appendChild(num);
+        li.appendChild(txt);
+        storiesList.appendChild(li);
+      });
+
+      const qList = document.getElementById('p-questions') as HTMLUListElement;
+      qList.replaceChildren();
+      const qs = d.questions.split(/\r?\n/).map((l) => l.trim()).filter(Boolean);
+      if (qs.length === 0) {
+        const li = document.createElement('li');
+        li.textContent = 'Add 3-4 thoughtful questions above.';
+        qList.appendChild(li);
+      } else {
+        qs.forEach((q) => {
+          const li = document.createElement('li');
+          li.textContent = q;
+          qList.appendChild(li);
+        });
+      }
+    };
+
+    try {
+      const saved = localStorage.getItem(KEY);
+      if (saved) writeData(JSON.parse(saved));
+      else writeData(SAMPLE);
+    } catch {
+      writeData(SAMPLE);
+    }
+    renderPreview();
+
+    fields.forEach((k) => {
+      getEl(k).addEventListener('input', renderPreview);
+    });
+
+    document.querySelectorAll('.ic-q-chip').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const q = (btn as HTMLButtonElement).dataset.q ?? '';
+        const qEl = getEl('questions');
+        if (!qEl.value.includes(q)) {
+          qEl.value = qEl.value.trim() ? `${qEl.value.trim()}\n${q}` : q;
+          renderPreview();
+        }
+      });
+    });
+
+    (document.getElementById('ic-sample-btn') as HTMLButtonElement).addEventListener('click', () => {
+      writeData(SAMPLE);
+      renderPreview();
+    });
+
+    (document.getElementById('ic-clear-btn') as HTMLButtonElement).addEventListener('click', () => {
+      writeData({});
+      renderPreview();
+    });
+
+    (document.getElementById('ic-print-btn') as HTMLButtonElement).addEventListener('click', () => {
+      window.print();
+    });
+
+    const copyBtn = document.getElementById('ic-copy-btn') as HTMLButtonElement;
+    copyBtn.addEventListener('click', () => {
+      navigator.clipboard?.writeText(buildPlainText(readData()));
+      copyBtn.textContent = 'Copied!';
+      setTimeout(() => { copyBtn.textContent = 'Copy Text'; }, 1200);
+    });
+
+    (document.getElementById('ic-dl-btn') as HTMLButtonElement).addEventListener('click', () => {
+      const blob = new Blob([buildPlainText(readData())], { type: 'text/plain;charset=utf-8' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = 'interview-cheat-sheet.txt';
+      a.click();
+      setTimeout(() => URL.revokeObjectURL(url), 2000);
+    });
+  </script>
+</ToolLayout>

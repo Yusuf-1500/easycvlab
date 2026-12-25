@@ -108,21 +108,20 @@ export const TOOL_CATALOG: ToolCatalogItem[] = [
     cat: 'Safety & Workspace',
     title: 'Job Scam & Red-Flag Scanner',
     shortDesc: 'Scan job postings for upfront-fee scams, Telegram traps, and culture red flags.',
-    badge: 'New',
+    badge: 'Popular',
   },
   {
     href: '/tools/job-application-tracker',
     cat: 'Safety & Workspace',
     title: 'Kanban Application Tracker',
     shortDesc: 'Track saved, applied, interview, and offer stages privately with CSV/JSON backup.',
-    badge: 'New',
+    badge: 'Popular',
   },
   {
     href: '/tools/country-cv-checklist',
     cat: 'Global & Academic',
     title: 'Country CV Checklist',
     shortDesc: 'Interactive pre-send checker across 15 global markets (photo, length, paper, IDs).',
-    badge: 'Popular',
   },
   {
     href: '/tools/global-gpa-converter',
@@ -135,7 +134,6 @@ export const TOOL_CATALOG: ToolCatalogItem[] = [
     cat: 'Letters & Scripts',
     title: 'Cover Letter Generator',
     shortDesc: 'Build a clean cover letter in 5 tones with instant copy and .txt export.',
-    badge: 'Popular',
   },
   {
     href: '/tools/resignation-letter-generator',
@@ -146,9 +144,23 @@ export const TOOL_CATALOG: ToolCatalogItem[] = [
   {
     href: '/tools/star-interview-builder',
     cat: 'Interviews',
-    title: 'STAR Interview Builder',
-    shortDesc: 'Structure behavioral stories with live 60-to-120-second speaking-time cues.',
-    badge: 'Popular',
+    title: 'STAR Builder & Pace Timer',
+    shortDesc: 'Structure stories with live stopwatch and optional voice filler-word counter.',
+    badge: 'Updated',
+  },
+  {
+    href: '/tools/remote-timezone-planner',
+    cat: 'Interviews',
+    title: 'Remote Timezone Planner',
+    shortDesc: 'Find DST-accurate interview overlap across 3 timezones and copy proposal text.',
+    badge: 'New',
+  },
+  {
+    href: '/tools/interview-cheat-sheet',
+    cat: 'Interviews',
+    title: 'Interview Cheat Sheet (Print)',
+    shortDesc: 'Build and print a clean 1-page interview prep sheet saved locally in your browser.',
+    badge: 'New',
   },
 ];
 

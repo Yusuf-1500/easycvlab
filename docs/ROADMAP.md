@@ -47,14 +47,14 @@
 - [x] Job Search Cash Runway Planner (savings, severance, monthly essentials)
 - [x] Global GPA Converter (US 4.0, UK, German Modified Bavarian Formula, France /20, India CGPA/%, ECTS)
 
-### Phase 6: Safety, Local-First Mini Apps & Interview Lab (Tracks 5-7) (6A DONE) (6A DONE)
+### Phase 6: Safety, Local-First Mini Apps & Interview Lab (Tracks 5-7) (COMPLETED) (6A DONE)
 - [x] Job Posting Red-Flag & Scam Scanner (pattern rules: upfront fee scams, Telegram/WhatsApp red flags, unrealistic experience traps)
 - [x] Kanban Job Application Tracker (localStorage columns + search + CSV/JSON import & export)
-- [ ] STAR Interview Answer Builder + Speaking Pace Timer
-- [ ] Remote Interview Timezone Overlap Planner + copyable meeting proposal text
-- [ ] Printable 1-Page Interview Cheat Sheet (@media print)
+- [x] STAR Interview Answer Builder + Speaking Pace Timer
+- [x] Remote Interview Timezone Overlap Planner + copyable meeting proposal text
+- [x] Printable 1-Page Interview Cheat Sheet (@media print)
 
-### Phase 7: High-Volume SEO Content Silos (Tracks 8-10)
+### Phase 7: High-Volume SEO Content Silos (Tracks 8-10) (NEXT)
 - [ ] Expand Countries from 5 to 30+ (batch 1: +10 markets; batch 2: +15 markets)
 - [ ] Interactive Country CV Compliance Checklist + Side-by-Side Country Comparator
 - [ ] Expand Resume Examples from 5 to 30+ professions
