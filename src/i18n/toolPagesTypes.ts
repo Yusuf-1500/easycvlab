@@ -16,7 +16,8 @@ export type LocalizedToolSlug =
   | 'resume-summary-generator'
   | 'interview-cheat-sheet'
   | 'star-interview-builder'
-  | 'job-scam-scanner';
+  | 'job-scam-scanner'
+  | 'action-verb-finder';
 
 export interface PhotoCropperPresetText {
   optionLabel: string;
@@ -1669,5 +1670,67 @@ export interface JobScamScannerMessages {
       q: string;
       a: string;
     }[];
+  };
+}
+
+export type ActionVerbCategoryKey =
+  | 'leadership'
+  | 'achievement'
+  | 'technical'
+  | 'analysis'
+  | 'communication'
+  | 'operations'
+  | 'creative'
+  | 'customer_sales';
+
+export interface ActionVerbItem {
+  v: string;
+  c: ActionVerbCategoryKey;
+  r: string;
+  e: string;
+}
+
+export interface ActionVerbFinderMessages {
+  code: string;
+  slug: 'action-verb-finder';
+  meta: {
+    title: string;
+    description: string;
+    heading: string;
+    summary: string;
+    breadcrumbLabel: string;
+    privacyNote: string;
+    nextStepHeading: string;
+    schemaName: string;
+    schemaDescription: string;
+  };
+  nextSteps: {
+    key: 'ats-keyword-matcher' | 'resume-summary-generator' | 'cv-readability-checker';
+    title: string;
+    desc: string;
+  }[];
+  workspace: {
+    searchPlaceholder: string;
+    countTemplate: string;
+    countSingleTemplate: string;
+    replacesTemplate: string;
+    copyBtn: string;
+    copiedBtn: string;
+    emptyState: string;
+    categories: Record<'all' | ActionVerbCategoryKey, string>;
+    verbs: ActionVerbItem[];
+  };
+  guide: {
+    formulaHeading: string;
+    formulaBody: string;
+    formulaStrong: string;
+    formulaAfter: string;
+    tenseHeading: string;
+    tenseRules: {
+      lead: string;
+      body: string;
+    }[];
+    nextBody: string;
+    nextToolText: string;
   };
 }

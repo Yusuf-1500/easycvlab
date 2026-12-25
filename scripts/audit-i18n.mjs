@@ -31,6 +31,7 @@ const LOCALIZED_TOOL_SLUGS = [
   'remote-timezone-planner',
   'job-application-tracker',
   'job-scam-scanner',
+  'action-verb-finder',
 ];
 const ORIGIN = 'https://www.easycvlab.com';
 
@@ -590,6 +591,28 @@ for (const slug of LOCALIZED_TOOL_SLUGS) {
       }
       if (!Array.isArray(w.rules) || w.rules.length !== 17) {
         errors.push(`[RULES] tool-pages/${slug}/${f} rules icinde 17 kural olmali`);
+      }
+    }
+    if (slug === 'action-verb-finder') {
+      const w = parsed.workspace ?? {};
+      const validCats = new Set(['leadership','achievement','technical','analysis','communication','operations','creative','customer_sales']);
+      if (!w.countTemplate?.includes('{count}') || !w.countSingleTemplate?.includes('{count}')) {
+        errors.push(`[PLACEHOLDER] tool-pages/${slug}/${f} countTemplate icinde {count} olmali`);
+      }
+      if (!w.replacesTemplate?.includes('{text}')) {
+        errors.push(`[PLACEHOLDER] tool-pages/${slug}/${f} replacesTemplate icinde {text} olmali`);
+      }
+      if (!parsed.guide?.nextBody?.includes('{tool}')) {
+        errors.push(`[PLACEHOLDER] tool-pages/${slug}/${f} guide.nextBody icinde {tool} olmali`);
+      }
+      if (!Array.isArray(w.verbs) || w.verbs.length !== 80) {
+        errors.push(`[VERBS] tool-pages/${slug}/${f} verbs icinde 80 fiil olmali`);
+      } else {
+        w.verbs.forEach((it, idx) => {
+          if (!validCats.has(it.c)) {
+            errors.push(`[CAT] tool-pages/${slug}/${f} verbs[${idx}].c gecersiz: ${it.c}`);
+          }
+        });
       }
     }
   });

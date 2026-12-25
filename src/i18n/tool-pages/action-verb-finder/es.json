@@ -1,0 +1,557 @@
+{
+  "code": "es",
+  "slug": "action-verb-finder",
+  "meta": {
+    "title": "Buscador de Verbos de Acción para CV - 80 Verbos ATS",
+    "description": "Reemplaza palabras débiles como ayudé, hice o encargado de por 80 verbos de acción potentes y ejemplos de logros listos para copiar.",
+    "heading": "Buscador de Verbos de Acción para CV",
+    "summary": "Filtra por categoría o escribe una frase débil (como ayudé, trabajé en o hice) para encontrar verbos compatibles con ATS y ejemplos adaptables.",
+    "breadcrumbLabel": "Verbos de Acción",
+    "privacyNote": "Biblioteca de búsqueda 100% local - 80 verbos con ejemplos copiables",
+    "nextStepHeading": "Siguiente paso sugerido",
+    "schemaName": "Buscador de Verbos de Acción para CV",
+    "schemaDescription": "Biblioteca buscable de 80 verbos de acción en 8 categorías con equivalencias débiles y viñetas listas para copiar."
+  },
+  "nextSteps": [
+    {
+      "key": "ats-keyword-matcher",
+      "title": "Comparador ATS de Palabras Clave",
+      "desc": "Comprueba tus viñetas actualizadas frente a ofertas reales."
+    },
+    {
+      "key": "resume-summary-generator",
+      "title": "Generador de Resumen para CV",
+      "desc": "Redacta un perfil de 3 líneas que refleje tus verbos más fuertes."
+    },
+    {
+      "key": "cv-readability-checker",
+      "title": "Comprobador de Legibilidad del CV",
+      "desc": "Revisa voz pasiva, muletillas y longitud de cada viñeta."
+    }
+  ],
+  "workspace": {
+    "searchPlaceholder": "Buscar verbo, habilidad o frase débil (ej. ayudé, SQL, hice)...",
+    "countTemplate": "Mostrando {count} verbos",
+    "countSingleTemplate": "Mostrando {count} verbo",
+    "replacesTemplate": "Reemplaza: {text}",
+    "copyBtn": "Copiar viñeta de ejemplo",
+    "copiedBtn": "¡Copiado!",
+    "emptyState": "Ningún verbo coincide con esa búsqueda. Limpia el filtro o elige la categoría Todos.",
+    "categories": {
+      "all": "Todos",
+      "leadership": "Liderazgo",
+      "achievement": "Logros",
+      "technical": "Técnico",
+      "analysis": "Análisis",
+      "communication": "Comunicación",
+      "operations": "Operaciones",
+      "creative": "Creatividad",
+      "customer_sales": "Clientes y Ventas"
+    },
+    "verbs": [
+      {
+        "v": "Lideré",
+        "c": "leadership",
+        "r": "gestioné / llevé",
+        "e": "Lideré el lanzamiento de un producto con 6 personas alcanzando el 120% de adopción del primer trimestre."
+      },
+      {
+        "v": "Mentoré",
+        "c": "leadership",
+        "r": "ayudé / formé",
+        "e": "Mentoré a 4 analistas júnior, reduciendo el tiempo de integración de 8 a 5 semanas."
+      },
+      {
+        "v": "Dirigí",
+        "c": "leadership",
+        "r": "estuve a cargo de",
+        "e": "Dirigí las operaciones diarias de almacén en 3 turnos con 42 personas."
+      },
+      {
+        "v": "Orquesté",
+        "c": "leadership",
+        "r": "organicé",
+        "e": "Orquesté el despliegue entre departamentos de una nueva plataforma de facturación sin interrupciones."
+      },
+      {
+        "v": "Delegué",
+        "c": "leadership",
+        "r": "repartí tareas",
+        "e": "Delegué hitos de sprint entre equipos de desarrollo y QA cumpliendo cada plazo."
+      },
+      {
+        "v": "Impulsé",
+        "c": "leadership",
+        "r": "apoyé",
+        "e": "Impulsé estándares de accesibilidad que llevaron los flujos web al cumplimiento WCAG AA."
+      },
+      {
+        "v": "Supervisé",
+        "c": "leadership",
+        "r": "vigilé",
+        "e": "Supervisé un equipo regional de soporte logrando un 94% de satisfacción del cliente."
+      },
+      {
+        "v": "Unifiqué",
+        "c": "leadership",
+        "r": "junté",
+        "e": "Unifiqué los informes de ventas y marketing en un único panel de KPI compartido."
+      },
+      {
+        "v": "Movilicé",
+        "c": "leadership",
+        "r": "preparé",
+        "e": "Movilicé a 15 voluntarios para organizar una feria de empleo comunitaria con 200 candidatos."
+      },
+      {
+        "v": "Capacité",
+        "c": "leadership",
+        "r": "ayudé",
+        "e": "Capacité al equipo comercial en manejo de objeciones, elevando la renovación un 11%."
+      },
+      {
+        "v": "Aceleré",
+        "c": "achievement",
+        "r": "agilicé / di prisa",
+        "e": "Aceleré el onboarding de clientes de 14 a 5 días mediante plantillas de control."
+      },
+      {
+        "v": "Superé",
+        "c": "achievement",
+        "r": "hice bien / gané",
+        "e": "Superé la cuota anual de ingresos en un 28%, quedando entre los 3 mejores de 24 representantes."
+      },
+      {
+        "v": "Sobrepasé",
+        "c": "achievement",
+        "r": "pasé de",
+        "e": "Sobrepasé la meta trimestral de retención del 90% manteniendo un 95,4% de renovaciones."
+      },
+      {
+        "v": "Generé",
+        "c": "achievement",
+        "r": "hice",
+        "e": "Generé $340K en oportunidades cualificadas mediante campañas salientes con socios."
+      },
+      {
+        "v": "Dupliqué",
+        "c": "achievement",
+        "r": "aumenté",
+        "e": "Dupliqué los suscriptores orgánicos del boletín de 6.000 a 12.400 en 9 meses."
+      },
+      {
+        "v": "Reduje",
+        "c": "achievement",
+        "r": "bajé / quité",
+        "e": "Reduje el gasto mensual en la nube un 22% desactivando instancias inactivas."
+      },
+      {
+        "v": "Potencié",
+        "c": "achievement",
+        "r": "mejoré",
+        "e": "Potencié la tasa de cierre en checkout móvil un 14% tras simplificar formularios."
+      },
+      {
+        "v": "Aseguré",
+        "c": "achievement",
+        "r": "conseguí",
+        "e": "Aseguré 3 contratos corporativos plurianuales por un valor conjunto de $480K en ARR."
+      },
+      {
+        "v": "Capté",
+        "c": "achievement",
+        "r": "obtuve",
+        "e": "Capté un 18% de cuota de mercado regional en una nueva gama de productos."
+      },
+      {
+        "v": "Eliminé",
+        "c": "achievement",
+        "r": "quité",
+        "e": "Eliminé errores de facturas duplicadas, ahorrando 10 horas mensuales a finanzas."
+      },
+      {
+        "v": "Diseñé la arquitectura",
+        "c": "technical",
+        "r": "construí / hice",
+        "e": "Diseñé la arquitectura de una canalización de notificaciones por eventos con 2M de peticiones diarias."
+      },
+      {
+        "v": "Desarrollé",
+        "c": "technical",
+        "r": "trabajé en",
+        "e": "Desarrollé API REST en Node.js con un 99,98% de disponibilidad en picos de tráfico."
+      },
+      {
+        "v": "Automaticé",
+        "c": "technical",
+        "r": "hice a mano",
+        "e": "Automaticé las validaciones CI/CD, reduciendo el tiempo de verificación un 60%."
+      },
+      {
+        "v": "Desplegué",
+        "c": "technical",
+        "r": "subí a producción",
+        "e": "Desplegué microservicios en contenedores en AWS con alertas de reversión y cero pérdida de datos."
+      },
+      {
+        "v": "Refactoricé",
+        "c": "technical",
+        "r": "arreglé / limpié",
+        "e": "Refactoricé consultas SQL heredadas para bajar la carga del panel de 7 s a 0,8 s."
+      },
+      {
+        "v": "Depuré",
+        "c": "technical",
+        "r": "arreglé fallos",
+        "e": "Depuré fugas de memoria en producción que provocaban reinicios intermitentes."
+      },
+      {
+        "v": "Integré",
+        "c": "technical",
+        "r": "conecté",
+        "e": "Integré webhooks de facturación de Stripe con los registros internos de suscripciones CRM."
+      },
+      {
+        "v": "Migré",
+        "c": "technical",
+        "r": "moví",
+        "e": "Migré 400 GB de datos históricos a PostgreSQL con integridad verificada por checksum."
+      },
+      {
+        "v": "Reforcé",
+        "c": "technical",
+        "r": "protegí",
+        "e": "Reforcé los endpoints de autenticación con limitación de tasa y cabeceras CSP estrictas."
+      },
+      {
+        "v": "Configuré",
+        "c": "technical",
+        "r": "monté",
+        "e": "Configuré alertas de monitoreo en Grafana para detectar picos de latencia en 60 segundos."
+      },
+      {
+        "v": "Analicé",
+        "c": "analysis",
+        "r": "miré / vi",
+        "e": "Analicé 12 meses de cohortes de cancelación para detectar 3 causas principales de baja."
+      },
+      {
+        "v": "Evalué",
+        "c": "analysis",
+        "r": "revisé",
+        "e": "Evalué 5 propuestas de proveedores según SLA y costes, ahorrando $42K al año."
+      },
+      {
+        "v": "Pronostiqué",
+        "c": "analysis",
+        "r": "supuse / planeé",
+        "e": "Pronostiqué la demanda estacional con un margen de error inferior al 4% en 120 SKU."
+      },
+      {
+        "v": "Diagnostiqué",
+        "c": "analysis",
+        "r": "encontré el fallo",
+        "e": "Diagnostiqué cuellos de botella en la cadena de suministro que retrasaban envíos 2 días."
+      },
+      {
+        "v": "Modelé",
+        "c": "analysis",
+        "r": "calculé",
+        "e": "Modelé escenarios de elasticidad de precios en Excel para comités de margen."
+      },
+      {
+        "v": "Audité",
+        "c": "analysis",
+        "r": "comprobé",
+        "e": "Audité más de 300 informes de gastos al trimestre logrando pleno cumplimiento fiscal."
+      },
+      {
+        "v": "Cuantifiqué",
+        "c": "analysis",
+        "r": "medí",
+        "e": "Cuantifiqué motivos de tickets de soporte aislando 2 errores UI que causaban el 35% del volumen."
+      },
+      {
+        "v": "Sinteticé",
+        "c": "analysis",
+        "r": "junté",
+        "e": "Sinteticé 40 entrevistas con usuarios en un resumen priorizado de hoja de ruta trimestral."
+      },
+      {
+        "v": "Comparé",
+        "c": "analysis",
+        "r": "contrasté",
+        "e": "Comparé métricas de velocidad web frente a 6 competidores clave para guiar mejoras SEO."
+      },
+      {
+        "v": "Descubrí",
+        "c": "analysis",
+        "r": "encontré",
+        "e": "Descubrí $19K en licencias SaaS sin uso durante la revisión anual de gasto TI."
+      },
+      {
+        "v": "Negocié",
+        "c": "communication",
+        "r": "hablé de",
+        "e": "Negocié plazos de pago con proveedores de 15 a 45 días liberando capital circulante."
+      },
+      {
+        "v": "Presenté",
+        "c": "communication",
+        "r": "mostré",
+        "e": "Presenté resultados trimestrales de crecimiento y propuestas de presupuesto a dirección."
+      },
+      {
+        "v": "Facilité",
+        "c": "communication",
+        "r": "llevé la reunión",
+        "e": "Facilité talleres semanales de diseño e ingeniería resolviendo bloqueos 2 veces más rápido."
+      },
+      {
+        "v": "Redacté",
+        "c": "communication",
+        "r": "escribí",
+        "e": "Redacté más de 25 manuales internos que bajaron las dudas repetidas de onboarding un 40%."
+      },
+      {
+        "v": "Aclaré",
+        "c": "communication",
+        "r": "expliqué",
+        "e": "Aclaré especificaciones técnicas en documentos claros para aprobación de clientes."
+      },
+      {
+        "v": "Colaboré",
+        "c": "communication",
+        "r": "trabajé con",
+        "e": "Colaboré con equipos legales y de seguridad para agilizar aprobaciones de compra corporativa."
+      },
+      {
+        "v": "Persuadí",
+        "c": "communication",
+        "r": "convencí",
+        "e": "Persuadí a los interesados para pilotar lanzamientos por fases, evitando reversiones."
+      },
+      {
+        "v": "Traduje",
+        "c": "communication",
+        "r": "expliqué",
+        "e": "Traduje datos brutos de encuestas en conclusiones accionables para gerentes regionales."
+      },
+      {
+        "v": "Coordiné",
+        "c": "communication",
+        "r": "trabajé en",
+        "e": "Coordiné ruedas de prensa en 4 zonas horarias durante el evento anual de producto."
+      },
+      {
+        "v": "Informé",
+        "c": "communication",
+        "r": "conté",
+        "e": "Informé a nuevos ejecutivos de cuenta sobre protocolos de escalado corporativo."
+      },
+      {
+        "v": "Agilicé",
+        "c": "operations",
+        "r": "hice más fácil",
+        "e": "Agilicé formularios de alta de proveedores reduciendo la aprobación de 6 a 1 día."
+      },
+      {
+        "v": "Estandaricé",
+        "c": "operations",
+        "r": "organicé",
+        "e": "Estandaricé listas de cierre de tienda en 14 sucursales minoristas."
+      },
+      {
+        "v": "Consolidé",
+        "c": "operations",
+        "r": "uní",
+        "e": "Consolidé 3 colas antiguas de incidencias en un único flujo de soporte."
+      },
+      {
+        "v": "Programé",
+        "c": "operations",
+        "r": "planifiqué",
+        "e": "Programé ventanas de mantenimiento preventivo para 35 equipos hospitalarios de imagen."
+      },
+      {
+        "v": "Reformé",
+        "c": "operations",
+        "r": "cambié",
+        "e": "Reformé políticas de gastos de empleados eliminando retrasos en reembolsos."
+      },
+      {
+        "v": "Reestructuré",
+        "c": "operations",
+        "r": "reorganicé",
+        "e": "Reestructuré la rotación de turnos para recortar el coste de horas extra un 16%."
+      },
+      {
+        "v": "Ejecuté",
+        "c": "operations",
+        "r": "hice",
+        "e": "Ejecuté la logística integral de una feria para 1.200 asistentes por debajo del presupuesto."
+      },
+      {
+        "v": "Apliqué",
+        "c": "operations",
+        "r": "me aseguré",
+        "e": "Apliqué protocolos de inspección de seguridad en 2 plantas de producción."
+      },
+      {
+        "v": "Adquirí",
+        "c": "operations",
+        "r": "compré",
+        "e": "Adquirí material de embalaje de dos proveedores para eliminar el riesgo de rotura de stock."
+      },
+      {
+        "v": "Cuadré",
+        "c": "operations",
+        "r": "llevé",
+        "e": "Cuadré cierres de caja diarios y conciliaciones contables con un 100% de precisión."
+      },
+      {
+        "v": "Diseñé",
+        "c": "creative",
+        "r": "hice",
+        "e": "Diseñé una librería modular en Figma adoptada en 5 aplicaciones web."
+      },
+      {
+        "v": "Prototipé",
+        "c": "creative",
+        "r": "probé idea",
+        "e": "Prototipé flujos interactivos de compra validados en 18 sesiones de usabilidad."
+      },
+      {
+        "v": "Renové",
+        "c": "creative",
+        "r": "rehíce",
+        "e": "Renové plantillas de correo elevando la tasa de clics del 2,1% al 3,9%."
+      },
+      {
+        "v": "Produje",
+        "c": "creative",
+        "r": "hice",
+        "e": "Produje más de 30 vídeos breves con una tasa media de visualización completa del 72%."
+      },
+      {
+        "v": "Elaboré",
+        "c": "creative",
+        "r": "escribí / hice",
+        "e": "Elaboré textos de landing page orientados a conversión que bajaron el rebote un 19%."
+      },
+      {
+        "v": "Conceptualicé",
+        "c": "creative",
+        "r": "pensé en",
+        "e": "Conceptualicé la temática de campaña estacional multiplicando por 2,4 la interacción social."
+      },
+      {
+        "v": "Ilustré",
+        "c": "creative",
+        "r": "dibujé",
+        "e": "Ilustré gráficos de bienvenida que simplifican trámites fiscales complejos."
+      },
+      {
+        "v": "Seleccioné",
+        "c": "creative",
+        "r": "elegí",
+        "e": "Seleccioné un boletín semanal de recursos del sector leído por 9.500 profesionales."
+      },
+      {
+        "v": "Reposicioné",
+        "c": "creative",
+        "r": "cambié imagen",
+        "e": "Reposicioné la imagen de empaques antes del lanzamiento minorista europeo."
+      },
+      {
+        "v": "Perfeccioné",
+        "c": "creative",
+        "r": "ajusté",
+        "e": "Perfeccioné la jerarquía tipográfica y espaciados móviles en 20 páginas de ayuda."
+      },
+      {
+        "v": "Resolví",
+        "c": "customer_sales",
+        "r": "arreglé problema",
+        "e": "Resolví más de 45 tickets escalados diarios manteniendo un 98% de cumplimiento SLA."
+      },
+      {
+        "v": "Incorporé",
+        "c": "customer_sales",
+        "r": "di de alta",
+        "e": "Incorporé 60 nuevas cuentas pyme durante el pico de lanzamiento del cuarto trimestre."
+      },
+      {
+        "v": "Retuve",
+        "c": "customer_sales",
+        "r": "mantuve",
+        "e": "Retuve al 92% de las cuentas en riesgo mediante revisiones trimestrales proactivas."
+      },
+      {
+        "v": "Cerré",
+        "c": "customer_sales",
+        "r": "vendí",
+        "e": "Cerré $520K en nuevas reservas anuales con clientes logísticos de mercado medio."
+      },
+      {
+        "v": "Convertí",
+        "c": "customer_sales",
+        "r": "pasé a",
+        "e": "Convertí el 29% de los asistentes a webinars en llamadas comerciales cualificadas."
+      },
+      {
+        "v": "Amplié",
+        "c": "customer_sales",
+        "r": "crecí",
+        "e": "Amplié cuentas existentes un 34% con propuestas personalizadas multiusuario."
+      },
+      {
+        "v": "Cultivé",
+        "c": "customer_sales",
+        "r": "construí",
+        "e": "Cultivé alianzas de recomendación con 12 firmas contables regionales."
+      },
+      {
+        "v": "Desescalé",
+        "c": "customer_sales",
+        "r": "calmé",
+        "e": "Desescalé disputas de facturación protegiendo suscripciones anuales de alto valor."
+      },
+      {
+        "v": "Asesoré",
+        "c": "customer_sales",
+        "r": "ayudé",
+        "e": "Asesoré a clientes potenciales sobre el plan adecuado según volumen operativo."
+      },
+      {
+        "v": "Guié",
+        "c": "customer_sales",
+        "r": "acompañé",
+        "e": "Guié a nuevos usuarios en llamadas de configuración, bajando el abandono a 30 días un 15%."
+      }
+    ]
+  },
+  "guide": {
+    "formulaHeading": "La fórmula de la viñeta de alto impacto",
+    "formulaBody": "Los verbos fuertes funcionan mejor unidos a contexto y resultados medibles:",
+    "formulaStrong": "Verbo de acción + tarea o herramienta concreta + resultado cuantificado.",
+    "formulaAfter": "Por ejemplo, cambiar \"Responsable de informes semanales\" por \"Automaticé paneles KPI semanales en Excel, ahorrando 4 horas manuales\" muestra impacto inmediato.",
+    "tenseHeading": "Regla rápida de tiempos verbales",
+    "tenseRules": [
+      {
+        "lead": "Puesto actual:",
+        "body": "Usa presente para tareas continuas (ej. Lidero, Mantengo, Coordino)."
+      },
+      {
+        "lead": "Puestos anteriores:",
+        "body": "Usa siempre pasado (ej. Lideré, Mantuve, Coordiné)."
+      },
+      {
+        "lead": "Evita repetir:",
+        "body": "No empieces dos viñetas seguidas con el mismo verbo."
+      }
+    ],
+    "nextBody": "Siguiente paso: comprueba tus viñetas actualizadas frente a una oferta real con nuestro {tool}.",
+    "nextToolText": "Comparador ATS de Palabras Clave"
+  }
+}

@@ -1,0 +1,557 @@
+{
+  "code": "tr",
+  "slug": "action-verb-finder",
+  "meta": {
+    "title": "CV Eylem Fiili Bulucu - 80 Güçlü ATS Fiili ve Örnek",
+    "description": "CV'nizdeki 'yardım etti', 'yaptı' veya 'sorumluydu' gibi zayıf ifadeleri 80 güçlü eylem fiili ve kopyalanmaya hazır örnek maddelerle değiştirin.",
+    "heading": "CV Eylem Fiili Bulucu",
+    "summary": "Beceri kategorisine göre filtreleyin veya zayıf bir ifade ('yardım etti', 'üzerinde çalıştı', 'yaptı') yazarak uyarlamaya hazır ATS dostu fiiller bulun.",
+    "breadcrumbLabel": "Eylem Fiili Bulucu",
+    "privacyNote": "%100 yerel arama kütüphanesi - 80 güçlü fiil ve kopyalanabilir örnek",
+    "nextStepHeading": "Önerilen Sonraki Adım",
+    "schemaName": "CV Eylem Fiili Bulucu",
+    "schemaDescription": "8 beceri kategorisinde 80 güçlü CV eylem fiili, zayıf ifade karşılıkları ve kopyalanabilir örnek başarı maddeleri."
+  },
+  "nextSteps": [
+    {
+      "key": "ats-keyword-matcher",
+      "title": "ATS Anahtar Kelime Eşleştirici",
+      "desc": "Güncellediğiniz maddeleri gerçek bir iş ilanıyla karşılaştırın."
+    },
+    {
+      "key": "resume-summary-generator",
+      "title": "CV Özet Oluşturucu",
+      "desc": "En güçlü eylem fiillerinizi yansıtan 3 satırlık net bir özet hazırlayın."
+    },
+    {
+      "key": "cv-readability-checker",
+      "title": "CV Okunabilirlik Kontrolü",
+      "desc": "Edilgen yapı, zayıf kelimeler ve madde uzunluğunu denetleyin."
+    }
+  ],
+  "workspace": {
+    "searchPlaceholder": "Fiil, beceri veya zayıf ifade ara (ör. yardım, SQL, yönetti)...",
+    "countTemplate": "{count} fiil gösteriliyor",
+    "countSingleTemplate": "{count} fiil gösteriliyor",
+    "replacesTemplate": "Yerine geçer: {text}",
+    "copyBtn": "Örnek Maddeyi Kopyala",
+    "copiedBtn": "Kopyalandı!",
+    "emptyState": "Aramayla eşleşen fiil bulunamadı. Arama kutusunu temizleyin veya Tümü kategorisini seçin.",
+    "categories": {
+      "all": "Tümü",
+      "leadership": "Liderlik",
+      "achievement": "Başarı",
+      "technical": "Teknik",
+      "analysis": "Analiz",
+      "communication": "İletişim",
+      "operations": "Operasyon",
+      "creative": "Yaratıcılık",
+      "customer_sales": "Müşteri ve Satış"
+    },
+    "verbs": [
+      {
+        "v": "Öncülük etti",
+        "c": "leadership",
+        "r": "yönetti / başlattı",
+        "e": "İlk çeyrek benimsenme hedefinin %120'sine ulaşan 6 kişilik ürün lansmanına öncülük ettim."
+      },
+      {
+        "v": "Mentorluk verdi",
+        "c": "leadership",
+        "r": "yardım etti / eğitti",
+        "e": "4 yeni analiste mentorluk vererek uyum süresini 8 haftadan 5 haftaya indirdim."
+      },
+      {
+        "v": "Yönlendirdi",
+        "c": "leadership",
+        "r": "sorumluydu",
+        "e": "3 vardiya ve 42 personel arasındaki günlük depo operasyonlarını yönlendirdim."
+      },
+      {
+        "v": "Orkestre etti",
+        "c": "leadership",
+        "r": "organize etti",
+        "e": "Yeni faturalama platformunun departmanlar arası geçişini sıfır kesintiyle orkestre ettim."
+      },
+      {
+        "v": "Delege etti",
+        "c": "leadership",
+        "r": "görev verdi",
+        "e": "Her teslim tarihini tutturmak için sprint hedeflerini yazılım ve QA ekiplerine delege ettim."
+      },
+      {
+        "v": "Savundu",
+        "c": "leadership",
+        "r": "destekledi",
+        "e": "Ana web akışlarını WCAG AA standardına taşıyan erişilebilirlik ilkelerini savundum."
+      },
+      {
+        "v": "Denetledi",
+        "c": "leadership",
+        "r": "göz kulak oldu",
+        "e": "%94 müşteri memnuniyetine ulaşan bölgesel destek ekibinin süreçlerini denetledim."
+      },
+      {
+        "v": "Birleştirdi",
+        "c": "leadership",
+        "r": "bir araya getirdi",
+        "e": "Satış ve pazarlama raporlamasını tek bir ortak KPI panosunda birleştirdim."
+      },
+      {
+        "v": "Harekete geçirdi",
+        "c": "leadership",
+        "r": "hazırladı",
+        "e": "200 iş arayana yönelik kariyer kliniği için 15 gönüllüyü harekete geçirdim."
+      },
+      {
+        "v": "Koçluk yaptı",
+        "c": "leadership",
+        "r": "yardım etti",
+        "e": "İtiraz yönetimi konusunda saha temsilcilerine koçluk yaparak yenileme oranını %11 artırdım."
+      },
+      {
+        "v": "Hızlandırdı",
+        "c": "achievement",
+        "r": "çabuklaştırdı",
+        "e": "Kontrol listesi şablonlarıyla müşteri kurulumunu 14 günden 5 güne hızlandırdım."
+      },
+      {
+        "v": "Aştı",
+        "c": "achievement",
+        "r": "geçti / iyi yaptı",
+        "e": "Yıllık gelir kotasını %28 aşarak 24 temsilci arasında ilk 3'e girdim."
+      },
+      {
+        "v": "Geride bıraktı",
+        "c": "achievement",
+        "r": "üstüne çıktı",
+        "e": "%95,4 yenileme oranıyla %90'lık çeyreklik elde tutma hedefini geride bıraktım."
+      },
+      {
+        "v": "Üretti",
+        "c": "achievement",
+        "r": "yaptı / sağladı",
+        "e": "Partner kampanyalarıyla 340 bin USD nitelikli satış fırsatı ürettim."
+      },
+      {
+        "v": "İkiye katladı",
+        "c": "achievement",
+        "r": "artırdı",
+        "e": "Organik bülten abonelerini 9 ayda 6.000'den 12.400'e ikiye katladım."
+      },
+      {
+        "v": "Azalttı",
+        "c": "achievement",
+        "r": "düşürdü / kıstı",
+        "e": "Atıl sunucuları kapatarak aylık bulut barındırma giderini %22 azalttım."
+      },
+      {
+        "v": "Yükseltti",
+        "c": "achievement",
+        "r": "iyileştirdi",
+        "e": "Form alanlarını sadeleştirerek mobil ödeme tamamlama oranını %14 yükselttim."
+      },
+      {
+        "v": "Güvenceye aldı",
+        "c": "achievement",
+        "r": "aldı / kazandı",
+        "e": "Toplam 480 bin USD yıllık değerinde 3 kurumsal sözleşmeyi güvenceye aldım."
+      },
+      {
+        "v": "Kazandı",
+        "c": "achievement",
+        "r": "elde etti",
+        "e": "Yeni ürün paketinde %18 bölgesel pazar payı kazandım."
+      },
+      {
+        "v": "Ortadan kaldırdı",
+        "c": "achievement",
+        "r": "sildi / çözdü",
+        "e": "Mükerrer fatura hatalarını ortadan kaldırarak finansa ayda 10 saat kazandırdım."
+      },
+      {
+        "v": "Mimarını kurdu",
+        "c": "technical",
+        "r": "yaptı / kurdu",
+        "e": "Günde 2 milyon isteği işleyen olay tabanlı bildirim altyapısının mimarisini kurdum."
+      },
+      {
+        "v": "Geliştirdi",
+        "c": "technical",
+        "r": "üzerinde çalıştı",
+        "e": "Yoğun trafikte %99,98 erişilebilirlikle Node.js REST API'leri geliştirdim."
+      },
+      {
+        "v": "Otomatikleştirdi",
+        "c": "technical",
+        "r": "elle yaptı",
+        "e": "CI/CD dağıtım kontrollerini otomatikleştirerek sürüm doğrulama süresini %60 kısalttım."
+      },
+      {
+        "v": "Yayına aldı",
+        "c": "technical",
+        "r": "canlıya attı",
+        "e": "Geri alma uyarıları ve sıfır veri kaybıyla AWS üzerinde mikroservisleri yayına aldım."
+      },
+      {
+        "v": "Yeniden yapılandırdı",
+        "c": "technical",
+        "r": "düzeltti / temizledi",
+        "e": "Eski SQL sorgularını yeniden yapılandırarak pano yüklenme süresini 7 sn'den 0,8 sn'ye indirdim."
+      },
+      {
+        "v": "Hata ayıkladı",
+        "c": "technical",
+        "r": "hata düzeltti",
+        "e": "Kesintili konteyner yeniden başlatmalarına yol açan bellek sızıntılarını hata ayıkladım."
+      },
+      {
+        "v": "Entegre etti",
+        "c": "technical",
+        "r": "bağladı",
+        "e": "Stripe webhook faturalamasını dahili CRM abonelik kayıtlarıyla entegre ettim."
+      },
+      {
+        "v": "Taşıdı",
+        "c": "technical",
+        "r": "aktardı",
+        "e": "400 GB eski kaydı doğrulanmış sağlama toplamıyla PostgreSQL'e taşıdım."
+      },
+      {
+        "v": "Güçlendirdi",
+        "c": "technical",
+        "r": "güvenli yaptı",
+        "e": "Kimlik doğrulama uç noktalarını hız sınırlaması ve sıkı CSP başlıklarıyla güçlendirdim."
+      },
+      {
+        "v": "Yapılandırdı",
+        "c": "technical",
+        "r": "kurdu / ayarladı",
+        "e": "Gecikme artışlarını 60 saniye içinde yakalayan Grafana alarmlarını yapılandırdım."
+      },
+      {
+        "v": "Analiz etti",
+        "c": "analysis",
+        "r": "baktı / inceledi",
+        "e": "3 temel ayrılma nedenini belirlemek için 12 aylık müşteri kayıp gruplarını analiz ettim."
+      },
+      {
+        "v": "Değerlendirdi",
+        "c": "analysis",
+        "r": "kontrol etti",
+        "e": "5 tedarikçi teklifini SLA ve maliyet kriterleriyle değerlendirerek yılda 42 bin USD tasarruf sağladım."
+      },
+      {
+        "v": "Tahminledi",
+        "c": "analysis",
+        "r": "planladı",
+        "e": "120 SKU genelinde mevsimsel stok talebini %4 hata payı içinde tahminledim."
+      },
+      {
+        "v": "Teşhis etti",
+        "c": "analysis",
+        "r": "sorun buldu",
+        "e": "Bölgesel sevkiyatları 2 gün geciktiren tedarik zinciri darboğazlarını teşhis ettim."
+      },
+      {
+        "v": "Modelledi",
+        "c": "analysis",
+        "r": "hesapladı",
+        "e": "Üst yönetim kârlılık incelemeleri için Excel'de fiyat esnekliği senaryoları modelledim."
+      },
+      {
+        "v": "Denetimden geçirdi",
+        "c": "analysis",
+        "r": "kontrol etti",
+        "e": "Çeyrek dönemde 300+ masraf raporunu denetimden geçirerek tam vergi uyumu sağladım."
+      },
+      {
+        "v": "Sayısallaştırdı",
+        "c": "analysis",
+        "r": "ölçtü",
+        "e": "Destek talebi nedenlerini sayısallaştırarak hacmin %35'ini yaratan 2 arayüz hatasını ayırdım."
+      },
+      {
+        "v": "Sentezledi",
+        "c": "analysis",
+        "r": "birleştirdi",
+        "e": "40 kullanıcı görüşmesini öncelikli bir çeyreklik yol haritası özetinde sentezledim."
+      },
+      {
+        "v": "Kıyasladı",
+        "c": "analysis",
+        "r": "karşılaştırdı",
+        "e": "SEO iyileştirmelerini yönlendirmek için sayfa hızı metriklerini 6 rakiple kıyasladım."
+      },
+      {
+        "v": "Ortaya çıkardı",
+        "c": "analysis",
+        "r": "buldu",
+        "e": "Yıllık BT harcama incelemesinde kullanılmayan 19 bin USD'lik SaaS lisansını ortaya çıkardım."
+      },
+      {
+        "v": "Müzakere etti",
+        "c": "communication",
+        "r": "konuştu",
+        "e": "Tedarikçi ödeme vadesini 15 günden 45 güne müzakere ederek işletme sermayesi rahatlattım."
+      },
+      {
+        "v": "Sundu",
+        "c": "communication",
+        "r": "gösterdi",
+        "e": "Çeyreklik büyüme sonuçlarını ve bütçe tekliflerini üst yönetime sundum."
+      },
+      {
+        "v": "Kolaylaştırdı",
+        "c": "communication",
+        "r": "toplantı yaptı",
+        "e": "Engelleyici kayıtları 2 kat hızlı çözen haftalık tasarım-yazılım atölyelerini kolaylaştırdım."
+      },
+      {
+        "v": "Kaleme aldı",
+        "c": "communication",
+        "r": "yazdı",
+        "e": "Tekrarlayan uyum sorularını %40 azaltan 25+ dahili işleyiş rehberi kaleme aldım."
+      },
+      {
+        "v": "Netleştirdi",
+        "c": "communication",
+        "r": "açıkladı",
+        "e": "Teknik şartnameleri müşterilerin kolay onaylayacağı yalın belgelere dönüştürerek netleştirdim."
+      },
+      {
+        "v": "İş birliği yaptı",
+        "c": "communication",
+        "r": "beraber çalıştı",
+        "e": "Kurumsal satın alma onaylarını tamamlamak için hukuk ve güvenlik ekipleriyle iş birliği yaptım."
+      },
+      {
+        "v": "İkna etti",
+        "c": "communication",
+        "r": "inandırdı",
+        "e": "Kademeli yayına geçiş için paydaşları ikna ederek yayın sonrası geri almaları sıfırladım."
+      },
+      {
+        "v": "Aktardı",
+        "c": "communication",
+        "r": "anlattı",
+        "e": "Ham anket verilerini bölge yöneticileri için uygulanabilir aksiyon maddelerine aktardım."
+      },
+      {
+        "v": "Koordine etti",
+        "c": "communication",
+        "r": "üzerinde çalıştı",
+        "e": "Yıllık ürün zirvesinde 4 saat dilimine yayılan basın toplantılarını koordine ettim."
+      },
+      {
+        "v": "Bilgilendirdi",
+        "c": "communication",
+        "r": "söyledi",
+        "e": "Yeni müşteri yöneticilerini kurumsal eskalasyon protokolleri konusunda bilgilendirdim."
+      },
+      {
+        "v": "Sadeleştirdi",
+        "c": "operations",
+        "r": "kolay yaptı",
+        "e": "Tedarikçi giriş formlarını sadeleştirerek onay süresini 6 günden 1 güne indirdim."
+      },
+      {
+        "v": "Standartlaştırdı",
+        "c": "operations",
+        "r": "düzenledi",
+        "e": "14 perakende şubede mağaza kapanış kontrol listelerini standartlaştırdım."
+      },
+      {
+        "v": "Tekilleştirdi",
+        "c": "operations",
+        "r": "birleştirdi",
+        "e": "3 eski destek kuyruğunu tek bir birleşik yardım masası akışında tekilleştirdim."
+      },
+      {
+        "v": "Planladı",
+        "c": "operations",
+        "r": "ayarladı",
+        "e": "35 hastane görüntüleme cihazı için koruyucu bakım pencerelerini planladım."
+      },
+      {
+        "v": "Yeniden düzenledi",
+        "c": "operations",
+        "r": "değiştirdi",
+        "e": "Geri ödeme birikmelerini bitirmek için personel masraf politikalarını yeniden düzenledim."
+      },
+      {
+        "v": "Yapısını yeniledi",
+        "c": "operations",
+        "r": "yeniden kurdu",
+        "e": "Fazla mesai giderlerini %16 azaltmak için vardiya döngülerinin yapısını yeniledim."
+      },
+      {
+        "v": "Yürüttü",
+        "c": "operations",
+        "r": "yaptı",
+        "e": "1.200 katılımcılı sektör fuarı lojistiğini bütçe altında baştan sona yürüttüm."
+      },
+      {
+        "v": "Uygulattı",
+        "c": "operations",
+        "r": "emin oldu",
+        "e": "2 üretim katında iş güvenliği denetim protokollerini titizlikle uygulattım."
+      },
+      {
+        "v": "Tedarik etti",
+        "c": "operations",
+        "r": "satın aldı",
+        "e": "Stoksuz kalma riskini sıfırlamak için ambalaj malzemelerini çift kaynaktan tedarik ettim."
+      },
+      {
+        "v": "Dengeledi",
+        "c": "operations",
+        "r": "ilgilendi",
+        "e": "Günlük kasa ve defter mutabakatlarını %100 doğrulukla dengeledim."
+      },
+      {
+        "v": "Tasarladı",
+        "c": "creative",
+        "r": "yaptı",
+        "e": "5 web uygulamasında kullanılan modüler bir Figma bileşen kütüphanesi tasarladım."
+      },
+      {
+        "v": "Prototipledi",
+        "c": "creative",
+        "r": "fikir denedi",
+        "e": "18 kullanılabilirlik oturumunda doğrulanan etkileşimli ödeme akışlarını prototipledim."
+      },
+      {
+        "v": "Yeniledi",
+        "c": "creative",
+        "r": "tekrar yaptı",
+        "e": "Marka e-posta şablonlarını yenileyerek tıklama oranını %2,1'den %3,9'a çıkardım."
+      },
+      {
+        "v": "Üretim yaptı",
+        "c": "creative",
+        "r": "yaptı",
+        "e": "Ortalama %72 izlenme tamamlama oranına sahip 30+ kısa anlatım videosu ürettim."
+      },
+      {
+        "v": "Kurguladı",
+        "c": "creative",
+        "r": "yazdı / yaptı",
+        "e": "Hemen çıkma oranını %19 düşüren dönüşüm odaklı açılış sayfası metinleri kurguladım."
+      },
+      {
+        "v": "Konsept geliştirdi",
+        "c": "creative",
+        "r": "düşündü",
+        "e": "Sosyal etkileşimi 2,4 kat artıran sezonluk kampanya temasını konsept olarak geliştirdim."
+      },
+      {
+        "v": "Resimledi",
+        "c": "creative",
+        "r": "çizdi",
+        "e": "Karmaşık vergi beyan adımlarını sadeleştiren kullanıcı karşılama grafiklerini resimledim."
+      },
+      {
+        "v": "Derledi",
+        "c": "creative",
+        "r": "seçti",
+        "e": "9.500 profesyonelin okuduğu haftalık sektörel kaynak özetini derledim."
+      },
+      {
+        "v": "Markayı yeniledi",
+        "c": "creative",
+        "r": "görünüm güncelledi",
+        "e": "Avrupa perakende lansmanı öncesinde ambalaj serilerini yeniden markalandırdım."
+      },
+      {
+        "v": "İncelikli düzenledi",
+        "c": "creative",
+        "r": "düzeltti",
+        "e": "20 yardım merkezi sayfasında tipografi hiyerarşisini ve mobil boşlukları ince ayarladım."
+      },
+      {
+        "v": "Çözüme kavuşturdu",
+        "c": "customer_sales",
+        "r": "sorunu düzeltti",
+        "e": "%98 SLA uyumunu koruyarak günde 45+ üst düzeye taşınan müşteri kaydını çözüme kavuşturdum."
+      },
+      {
+        "v": "Sisteme aldı",
+        "c": "customer_sales",
+        "r": "kaydetti",
+        "e": "4. çeyrek yoğun lansman döneminde 60 yeni KOBİ hesabını sisteme aldım."
+      },
+      {
+        "v": "Elde tuttu",
+        "c": "customer_sales",
+        "r": "korudu",
+        "e": "Proaktif çeyreklik sağlık görüşmeleriyle riskli hesapların %92'sini elde tuttum."
+      },
+      {
+        "v": "Kapattı",
+        "c": "customer_sales",
+        "r": "sattı",
+        "e": "Orta ölçekli lojistik müşterilerinde 520 bin USD yeni yıllık satış kapattım."
+      },
+      {
+        "v": "Dönüştürdü",
+        "c": "customer_sales",
+        "r": "çevirdi",
+        "e": "Webinar kaynaklı potansiyel müşterilerin %29'unu nitelikli keşif görüşmesine dönüştürdüm."
+      },
+      {
+        "v": "Büyüttü",
+        "c": "customer_sales",
+        "r": "artırdı",
+        "e": "Özelleştirilmiş çoklu kullanıcı teklifleriyle mevcut hesapları %34 büyüttüm."
+      },
+      {
+        "v": "Geliştirdi",
+        "c": "customer_sales",
+        "r": "kurdu",
+        "e": "12 bölgesel muhasebe firmasıyla yönlendirme ortaklıkları geliştirdim."
+      },
+      {
+        "v": "Yatıştırdı",
+        "c": "customer_sales",
+        "r": "sakinleştirdi",
+        "e": "Yüksek değerli yıllık abonelikleri korumak için fatura anlaşmazlıklarını yatıştırdım."
+      },
+      {
+        "v": "Danışmanlık yaptı",
+        "c": "customer_sales",
+        "r": "yardım etti",
+        "e": "Ekip iş hacmine göre doğru paket seçiminde potansiyel müşterilere danışmanlık yaptım."
+      },
+      {
+        "v": "Rehberlik etti",
+        "c": "customer_sales",
+        "r": "anlattı",
+        "e": "İlk kez kullananlara kurulum çağrılarında rehberlik ederek 30 günlük kaybı %15 azalttım."
+      }
+    ]
+  },
+  "guide": {
+    "formulaHeading": "Yüksek Etkili CV Maddesi Formülü",
+    "formulaBody": "Güçlü eylem fiilleri, bağlam ve ölçülebilir bir sonuçla birleştiğinde en iyi sonucu verir:",
+    "formulaStrong": "Eylem Fiili + Belirli Görev/Araç + Sayısal Sonuç.",
+    "formulaAfter": "Örneğin 'Haftalık raporlardan sorumluydu' yerine 'Excel'de haftalık KPI panolarını otomatikleştirerek manuel raporlama süresini 4 saat kısalttım' yazmak iş etkisini anında gösterir.",
+    "tenseHeading": "Hızlı Zaman Kuralı",
+    "tenseRules": [
+      {
+        "lead": "Mevcut rol:",
+        "body": "Devam eden sorumluluklar için geniş/şimdiki zaman kullanın (ör. Yönetiyor, Koordine ediyor)."
+      },
+      {
+        "lead": "Önceki roller:",
+        "body": "Her zaman geçmiş zaman kullanın (ör. Yönettim, Koordine ettim)."
+      },
+      {
+        "lead": "Tekrar etmeyin:",
+        "body": "Art arda iki maddeyi birebir aynı fiille bitirmekten veya başlatmaktan kaçının."
+      }
+    ],
+    "nextBody": "Sonraki adım: güncellenen CV maddelerinizi gerçek bir ilanla {tool} aracımızda karşılaştırın.",
+    "nextToolText": "ATS Anahtar Kelime Eşleştirici"
+  }
+}

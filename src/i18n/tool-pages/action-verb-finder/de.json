@@ -1,0 +1,557 @@
+{
+  "code": "de",
+  "slug": "action-verb-finder",
+  "meta": {
+    "title": "Aktionsverben für den Lebenslauf - 80 starke ATS-Verben",
+    "description": "Ersetze schwache Formulierungen wie 'geholfen', 'gemacht' oder 'zuständig für' durch 80 starke Aktionsverben mit kopierfertigen Beispielen.",
+    "heading": "Aktionsverben-Finder für den Lebenslauf",
+    "summary": "Filtere nach Kompetenzbereich oder gib eine schwache Formulierung ein (z. B. geholfen, erledigt), um prägnante, ATS-freundliche Verben samt Beispielen zu finden.",
+    "breadcrumbLabel": "Aktionsverben-Finder",
+    "privacyNote": "100% lokale Bibliothek - 80 starke Verben mit kopierbaren Beispielen",
+    "nextStepHeading": "Empfohlener nächster Schritt",
+    "schemaName": "Aktionsverben-Finder für den Lebenslauf",
+    "schemaDescription": "Durchsuchbare Bibliothek mit 80 starken Lebenslauf-Verben in 8 Kategorien, schwachen Alternativen und Beispielsätzen."
+  },
+  "nextSteps": [
+    {
+      "key": "ats-keyword-matcher",
+      "title": "ATS-Keyword-Abgleich",
+      "desc": "Prüfe deine überarbeiteten Stichpunkte direkt gegen echte Stellenanzeigen."
+    },
+    {
+      "key": "resume-summary-generator",
+      "title": "Kurzprofil-Generator",
+      "desc": "Erstelle eine prägnante 3-Zeilen-Zusammenfassung mit deinen besten Verben."
+    },
+    {
+      "key": "cv-readability-checker",
+      "title": "Lesbarkeits-Check für Lebensläufe",
+      "desc": "Prüfe Passivsätze, Floskeln und Länge deiner Stichpunkte."
+    }
+  ],
+  "workspace": {
+    "searchPlaceholder": "Verb, Skill oder schwache Floskel suchen (z. B. geholfen, SQL)...",
+    "countTemplate": "{count} Verben angezeigt",
+    "countSingleTemplate": "{count} Verb angezeigt",
+    "replacesTemplate": "Ersetzt: {text}",
+    "copyBtn": "Beispielsatz kopieren",
+    "copiedBtn": "Kopiert!",
+    "emptyState": "Keine Verben passen zu dieser Suche. Leere das Suchfeld oder wähle Alle Kategorien.",
+    "categories": {
+      "all": "Alle",
+      "leadership": "Führung",
+      "achievement": "Erfolge",
+      "technical": "Technik",
+      "analysis": "Analyse",
+      "communication": "Kommunikation",
+      "operations": "Abläufe",
+      "creative": "Kreativität",
+      "customer_sales": "Kunden & Vertrieb"
+    },
+    "verbs": [
+      {
+        "v": "Leitete",
+        "c": "leadership",
+        "r": "verwaltete / machte",
+        "e": "Leitete einen 6-köpfigen Produktlaunch, der 120% der Nutzungsziele im ersten Quartal erreichte."
+      },
+      {
+        "v": "Begleitete",
+        "c": "leadership",
+        "r": "half / schulte",
+        "e": "Begleitete 4 Junior-Analysten im Mentoring und verkürzte die Einarbeitung von 8 auf 5 Wochen."
+      },
+      {
+        "v": "Steuerte",
+        "c": "leadership",
+        "r": "war zuständig für",
+        "e": "Steuerte den täglichen Lagerbetrieb in 3 Schichten mit 42 Mitarbeitenden."
+      },
+      {
+        "v": "Orchestrierte",
+        "c": "leadership",
+        "r": "organisierte",
+        "e": "Orchestrierte die abteilungsübergreifende Einführung einer Abrechnungsplattform ohne Ausfallzeit."
+      },
+      {
+        "v": "Delegierte",
+        "c": "leadership",
+        "r": "gab Aufgaben",
+        "e": "Delegierte Sprint-Meilensteine an Engineering- und QA-Teams und hielt jede Frist ein."
+      },
+      {
+        "v": "Förderte",
+        "c": "leadership",
+        "r": "unterstützte",
+        "e": "Förderte Barrierefreiheitsstandards und erreichte WCAG-AA-Konformität in Kernprozessen."
+      },
+      {
+        "v": "Beaufsichtigte",
+        "c": "leadership",
+        "r": "schaute nach",
+        "e": "Beaufsichtigte ein regionales Supportteam mit 94% Kundenzufriedenheit."
+      },
+      {
+        "v": "Vereinheitlichte",
+        "c": "leadership",
+        "r": "brachte zusammen",
+        "e": "Vereinheitlichte Vertriebs- und Marketingberichte in einem gemeinsamen KPI-Dashboard."
+      },
+      {
+        "v": "Mobilisierte",
+        "c": "leadership",
+        "r": "bereitete vor",
+        "e": "Mobilisierte 15 Freiwillige für eine Bewerbungswerkstatt mit 200 Teilnehmenden."
+      },
+      {
+        "v": "Coachte",
+        "c": "leadership",
+        "r": "half",
+        "e": "Coachte Vertriebsteams im Umgang mit Einwänden und steigerte Verlängerungen um 11%."
+      },
+      {
+        "v": "Beschleunigte",
+        "c": "achievement",
+        "r": "machte schneller",
+        "e": "Beschleunigte das Kunden-Onboarding durch Checklisten von 14 auf 5 Tage."
+      },
+      {
+        "v": "Übertraf",
+        "c": "achievement",
+        "r": "war gut / schlug",
+        "e": "Übertraf das Jahresumsatzziel um 28% und erreichte Platz 3 von 24 Vertriebsprofis."
+      },
+      {
+        "v": "Überbot",
+        "c": "achievement",
+        "r": "lag über",
+        "e": "Überbot das Quartalsziel von 90% Bindung mit 95,4% Vertragsverlängerungen."
+      },
+      {
+        "v": "Generierte",
+        "c": "achievement",
+        "r": "machte",
+        "e": "Generierte 340.000 USD qualifizierte Pipeline durch Outbound-Partnerkampagnen."
+      },
+      {
+        "v": "Verdoppelte",
+        "c": "achievement",
+        "r": "steigerte",
+        "e": "Verdoppelte organische Newsletter-Abos in 9 Monaten von 6.000 auf 12.400."
+      },
+      {
+        "v": "Senkte",
+        "c": "achievement",
+        "r": "machte niedriger",
+        "e": "Senkte monatliche Cloud-Kosten um 22% durch Abschaltung ungenutzter Instanzen."
+      },
+      {
+        "v": "Steigerte",
+        "c": "achievement",
+        "r": "verbesserte",
+        "e": "Steigerte die mobile Checkout-Quote um 14% durch schlankere Formulare."
+      },
+      {
+        "v": "Sicherte",
+        "c": "achievement",
+        "r": "bekam / gewann",
+        "e": "Sicherte 3 mehrjährige Konzernverträge im Gesamtwert von 480.000 USD ARR."
+      },
+      {
+        "v": "Gewann",
+        "c": "achievement",
+        "r": "holte",
+        "e": "Gewann 18% regionalen Marktanteil in einer neu eingeführten Produktstufe."
+      },
+      {
+        "v": "Eliminierte",
+        "c": "achievement",
+        "r": "entfernte",
+        "e": "Eliminierte doppelte Rechnungsfehler und sparte der Finanzabteilung 10 Stunden pro Monat."
+      },
+      {
+        "v": "Entwarf",
+        "c": "technical",
+        "r": "baute / machte",
+        "e": "Entwarf eine ereignisgesteuerte Benachrichtigungs-Pipeline für 2 Mio. tägliche Anfragen."
+      },
+      {
+        "v": "Entwickelte",
+        "c": "technical",
+        "r": "arbeitete an",
+        "e": "Entwickelte REST-APIs in Node.js mit 99,98% Verfügbarkeit in Spitzenzeiten."
+      },
+      {
+        "v": "Automatisierte",
+        "c": "technical",
+        "r": "machte manuell",
+        "e": "Automatisierte CI/CD-Prüfungen und verkürzte die Release-Verifizierung um 60%."
+      },
+      {
+        "v": "Stellte bereit",
+        "c": "technical",
+        "r": "ging live",
+        "e": "Stellte containerisierte Microservices auf AWS mit Rollback-Alarmen und ohne Datenverlust bereit."
+      },
+      {
+        "v": "Refaktorierte",
+        "c": "technical",
+        "r": "räumte auf",
+        "e": "Refaktorierte alte SQL-Abfragen und reduzierte Ladezeiten von 7 s auf 0,8 s."
+      },
+      {
+        "v": "Behob Fehler",
+        "c": "technical",
+        "r": "reparierte Bugs",
+        "e": "Behob Speicherlecks in der Produktion, die zu unregelmäßigen Container-Neustarts führten."
+      },
+      {
+        "v": "Integrierte",
+        "c": "technical",
+        "r": "verband",
+        "e": "Integrierte Stripe-Webhook-Abrechnungen in interne CRM-Abonnementdaten."
+      },
+      {
+        "v": "Migrierte",
+        "c": "technical",
+        "r": "verschob",
+        "e": "Migrierte 400 GB Altdaten nach PostgreSQL mit geprüfter Prüfsummen-Integrität."
+      },
+      {
+        "v": "Härtete",
+        "c": "technical",
+        "r": "sicherte ab",
+        "e": "Härtete Login-Endpunkte mittels Rate-Limiting und strikten CSP-Headern."
+      },
+      {
+        "v": "Konfigurierte",
+        "c": "technical",
+        "r": "richtete ein",
+        "e": "Konfigurierte Grafana-Monitoring-Alarme zur Erkennung von Latenzspitzen binnen 60 Sekunden."
+      },
+      {
+        "v": "Analysierte",
+        "c": "analysis",
+        "r": "schaute an",
+        "e": "Analysierte 12 Monate Kündigungskohorten und fand 3 zentrale Abbruchgründe."
+      },
+      {
+        "v": "Bewertete",
+        "c": "analysis",
+        "r": "prüfte",
+        "e": "Bewertete 5 Lieferantenangebote nach SLA und Kosten und sparte 42.000 USD jährlich."
+      },
+      {
+        "v": "Prognostizierte",
+        "c": "analysis",
+        "r": "schätzte",
+        "e": "Prognostizierte saisonale Nachfrage über 120 SKUs mit 4% Genauigkeit."
+      },
+      {
+        "v": "Diagnostizierte",
+        "c": "analysis",
+        "r": "fand Problem",
+        "e": "Diagnostizierte Lieferketten-Engpässe, die regionale Sendungen um 2 Tage verzögerten."
+      },
+      {
+        "v": "Modellierte",
+        "c": "analysis",
+        "r": "berechnete",
+        "e": "Modellierte Preiselastizitätsszenarien in Excel für Margenreviews der Geschäftsführung."
+      },
+      {
+        "v": "Prüfte",
+        "c": "analysis",
+        "r": "kontrollierte",
+        "e": "Prüfte vierteljährlich 300+ Spesenabrechnungen bei voller steuerlicher Konformität."
+      },
+      {
+        "v": "Quantifizierte",
+        "c": "analysis",
+        "r": "maß",
+        "e": "Quantifizierte Support-Treiber und isolierte 2 UI-Fehler als Ursache für 35% aller Tickets."
+      },
+      {
+        "v": "Bündelte",
+        "c": "analysis",
+        "r": "fasste zusammen",
+        "e": "Bündelte 40 Nutzerinterviews zu einem priorisierten Quartals-Roadmap-Briefing."
+      },
+      {
+        "v": "Verglich",
+        "c": "analysis",
+        "r": "guckte ab",
+        "e": "Verglich Ladezeiten mit 6 Top-Wettbewerbern zur gezielten SEO-Optimierung."
+      },
+      {
+        "v": "Deckte auf",
+        "c": "analysis",
+        "r": "fand",
+        "e": "Deckte 19.000 USD an ungenutzten SaaS-Lizenzen in der IT-Kostenanalyse auf."
+      },
+      {
+        "v": "Verhandelte",
+        "c": "communication",
+        "r": "sprach über",
+        "e": "Verhandelte Zahlungsziele mit Lieferanten von 15 auf 45 Tage und stärkte die Liquidität."
+      },
+      {
+        "v": "Präsentierte",
+        "c": "communication",
+        "r": "zeigte",
+        "e": "Präsentierte Quartalsergebnisse und Budgetvorschläge vor der Geschäftsführung."
+      },
+      {
+        "v": "Moderierte",
+        "c": "communication",
+        "r": "leitete Meeting",
+        "e": "Moderierte wöchentliche Design-Engineering-Workshops und löste Blocker doppelt so schnell."
+      },
+      {
+        "v": "Verfasste",
+        "c": "communication",
+        "r": "schrieb",
+        "e": "Verfasste 25+ interne Runbooks, wodurch Onboarding-Rückfragen um 40% sanken."
+      },
+      {
+        "v": "Erläuterte",
+        "c": "communication",
+        "r": "erklärte",
+        "e": "Erläuterte technische Vorgaben verständlich in Freigabedokumenten für Kunden."
+      },
+      {
+        "v": "Kooperierte",
+        "c": "communication",
+        "r": "arbeitete mit",
+        "e": "Kooperierte mit Recht und Sicherheit für schnelle Enterprise-Einkaufsfreigaben."
+      },
+      {
+        "v": "Überzeugte",
+        "c": "communication",
+        "r": "überredete",
+        "e": "Überzeugte Stakeholder von schrittweisen Releases ohne spätere Rollbacks."
+      },
+      {
+        "v": "Übersetzte",
+        "c": "communication",
+        "r": "erklärte",
+        "e": "Übersetzte rohe Umfragedaten in umsetzbare Kernbotschaften für Regionalleitungen."
+      },
+      {
+        "v": "Koordinierte",
+        "c": "communication",
+        "r": "arbeitete an",
+        "e": "Koordinierte Pressebriefings über 4 Zeitzonen während der jährlichen Produktkonferenz."
+      },
+      {
+        "v": "Wies ein",
+        "c": "communication",
+        "r": "sagte",
+        "e": "Wies neue Account Executives in Eskalationsprozesse für Großkunden ein."
+      },
+      {
+        "v": "Straffte",
+        "c": "operations",
+        "r": "machte einfacher",
+        "e": "Straffte Lieferantenformulare und verkürzte Freigaben von 6 Tagen auf 1 Tag."
+      },
+      {
+        "v": "Standardisierte",
+        "c": "operations",
+        "r": "organisierte",
+        "e": "Standardisierte Checklisten für Ladenschlussabläufe in 14 Filialen."
+      },
+      {
+        "v": "Konsolidierte",
+        "c": "operations",
+        "r": "kombinierte",
+        "e": "Konsolidierte 3 alte Ticket-Warteschlangen zu einem zentralen Helpdesk-Prozess."
+      },
+      {
+        "v": "Plante",
+        "c": "operations",
+        "r": "machte Termin",
+        "e": "Plante Wartungsfenster für 35 medizinische Bildgebungsgeräte im Krankenhaus."
+      },
+      {
+        "v": "Überarbeitete",
+        "c": "operations",
+        "r": "änderte",
+        "e": "Überarbeitete Reiserichtlinien und beseitigte Rückstände bei Kostenerstattungen."
+      },
+      {
+        "v": "Strukturierte um",
+        "c": "operations",
+        "r": "sortierte neu",
+        "e": "Strukturierte Schichtpläne um und senkte Überstundenkosten um 16%."
+      },
+      {
+        "v": "Setzte um",
+        "c": "operations",
+        "r": "machte",
+        "e": "Setzte die gesamte Messelogistik für 1.200 Gäste unter Budget um."
+      },
+      {
+        "v": "Setzte durch",
+        "c": "operations",
+        "r": "achte auf",
+        "e": "Setzte Sicherheitsinspektionsregeln in 2 Produktionshallen konsequent durch."
+      },
+      {
+        "v": "Beschaffte",
+        "c": "operations",
+        "r": "kaufte",
+        "e": "Beschaffte Verpackungen bei zwei Lieferanten zur Vermeidung von Engpässen."
+      },
+      {
+        "v": "Glich ab",
+        "c": "operations",
+        "r": "machte Kasse",
+        "e": "Glich Tageskassen und Hauptbuchkonten zu 100% fehlerfrei ab."
+      },
+      {
+        "v": "Gestaltete",
+        "c": "creative",
+        "r": "machte",
+        "e": "Gestaltete eine modulare Figma-Bibliothek für 5 Webanwendungen."
+      },
+      {
+        "v": "Prototypisierte",
+        "c": "creative",
+        "r": "testete Idee",
+        "e": "Prototypisierte interaktive Checkout-Flows mit 18 Usability-Tests."
+      },
+      {
+        "v": "Neugestaltete",
+        "c": "creative",
+        "r": "machte neu",
+        "e": "Neugestaltete E-Mail-Vorlagen steigerten die Klickrate von 2,1% auf 3,9%."
+      },
+      {
+        "v": "Produzierte",
+        "c": "creative",
+        "r": "machte",
+        "e": "Produzierte 30+ Erklärvideos mit durchschnittlich 72% Abschlussquote."
+      },
+      {
+        "v": "Formulierte",
+        "c": "creative",
+        "r": "schrieb / machte",
+        "e": "Formulierte konversionsstarke Landingpage-Texte und senkte die Absprungrate um 19%."
+      },
+      {
+        "v": "Konzipierte",
+        "c": "creative",
+        "r": "dachte aus",
+        "e": "Konzipierte eine Saisonkampagne mit 2,4-fach höherem Social-Media-Engagement."
+      },
+      {
+        "v": "Illustrierte",
+        "c": "creative",
+        "r": "zeichnete",
+        "e": "Illustrierte Onboarding-Grafiken für komplexe Steuererklärungsschritte."
+      },
+      {
+        "v": "Kuratierte",
+        "c": "creative",
+        "r": "wählte aus",
+        "e": "Kuratierte ein wöchentliches Branchen-Briefing für 9.500 Fachkräfte."
+      },
+      {
+        "v": "Positionierte neu",
+        "c": "creative",
+        "r": "änderte Look",
+        "e": "Positionierte Verpackungslinien vor dem europäischen Handelsstart neu."
+      },
+      {
+        "v": "Verfeinerte",
+        "c": "creative",
+        "r": "besserte aus",
+        "e": "Verfeinerte Typografie und mobile Abstände auf 20 Hilfeseiten."
+      },
+      {
+        "v": "Löste",
+        "c": "customer_sales",
+        "r": "behob Problem",
+        "e": "Löste täglich 45+ eskalierte Tickets bei 98% SLA-Einhaltung."
+      },
+      {
+        "v": "Band ein",
+        "c": "customer_sales",
+        "r": "nahm auf",
+        "e": "Band im starken Q4-Launch 60 neue KMU-Kunden erfolgreich ein."
+      },
+      {
+        "v": "Hielt",
+        "c": "customer_sales",
+        "r": "behielt",
+        "e": "Hielt 92% gefährdeter Bestandskunden durch proaktive Quartalsgespräche."
+      },
+      {
+        "v": "Schloss ab",
+        "c": "customer_sales",
+        "r": "verkaufte",
+        "e": "Schloss 520.000 USD Jahresvolumen bei mittelständischen Logistikkunden ab."
+      },
+      {
+        "v": "Konvertierte",
+        "c": "customer_sales",
+        "r": "machte zu",
+        "e": "Konvertierte 29% der Webinar-Leads in qualifizierte Erstgespräche."
+      },
+      {
+        "v": "Baute aus",
+        "c": "customer_sales",
+        "r": "vergrößerte",
+        "e": "Baute Bestandskonten durch Mehrplatz-Upsells um 34% aus."
+      },
+      {
+        "v": "Pflegte",
+        "c": "customer_sales",
+        "r": "baute auf",
+        "e": "Pflegte Empfehlungspartnerschaften mit 12 regionalen Steuerkanzleien."
+      },
+      {
+        "v": "Deeskalierte",
+        "c": "customer_sales",
+        "r": "beruhigte",
+        "e": "Deeskalierte Abrechnungsstreitigkeiten und sicherte wertvolle Jahresabos."
+      },
+      {
+        "v": "Beriet",
+        "c": "customer_sales",
+        "r": "half",
+        "e": "Beriet Interessenten bei der Tarifwahl anhand des Teamvolumens."
+      },
+      {
+        "v": "Führte durch",
+        "c": "customer_sales",
+        "r": "erklärte",
+        "e": "Führte Neukunden durch Setup-Calls und senkte die 30-Tage-Abwanderung um 15%."
+      }
+    ]
+  },
+  "guide": {
+    "formulaHeading": "Die Formel für starke Stichpunkte",
+    "formulaBody": "Starke Aktionsverben wirken am besten zusammen mit Kontext und messbarem Ergebnis:",
+    "formulaStrong": "Aktionsverb + konkrete Aufgabe/Tool + messbares Ergebnis.",
+    "formulaAfter": "Beispiel: Statt \"Zuständig für Wochenberichte\" wirkt \"Automatisierte wöchentliche KPI-Dashboards in Excel und sparte 4 Stunden manuelle Arbeit\" sofort überzeugender.",
+    "tenseHeading": "Kurze Zeitform-Regel",
+    "tenseRules": [
+      {
+        "lead": "Aktuelle Rolle:",
+        "body": "Nutze Präsens für laufende Aufgaben (z. B. Leite, Pflege, Koordiniere)."
+      },
+      {
+        "lead": "Frühere Rollen:",
+        "body": "Nutze durchgängig Vergangenheit (z. B. Leitete, Pflegte, Koordinierte)."
+      },
+      {
+        "lead": "Keine Wiederholungen:",
+        "body": "Starte nicht zwei aufeinanderfolgende Punkte mit demselben Verb."
+      }
+    ],
+    "nextBody": "Nächster Schritt: Gleiche deine neuen Stichpunkte direkt mit echten Stellenanzeigen ab – in unserem {tool}.",
+    "nextToolText": "ATS-Keyword-Abgleich"
+  }
+}

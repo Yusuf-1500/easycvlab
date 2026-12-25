@@ -1,0 +1,557 @@
+{
+  "code": "en",
+  "slug": "action-verb-finder",
+  "meta": {
+    "title": "Resume Action Verb Finder - 80 Strong ATS Verbs & Examples",
+    "description": "Replace weak resume words like helped, managed, or responsible for with 80 powerful recruiter-approved action verbs and copy-ready bullet points.",
+    "heading": "Resume Action Verb Finder",
+    "summary": "Search by skill category or type a weak phrase (like helped, worked on, or did) to find sharper, ATS-friendly verbs with ready-to-adapt bullet examples.",
+    "breadcrumbLabel": "Action Verb Finder",
+    "privacyNote": "100% local searchable library - 80 recruiter-tested verbs with copyable examples",
+    "nextStepHeading": "Suggested Next Step",
+    "schemaName": "Resume Action Verb Finder",
+    "schemaDescription": "Searchable library of 80 strong resume action verbs organized by skill category with weak-phrase replacements and copy-ready bullet examples."
+  },
+  "nextSteps": [
+    {
+      "key": "ats-keyword-matcher",
+      "title": "ATS Keyword Matcher",
+      "desc": "Verify your updated bullets against real target job postings."
+    },
+    {
+      "key": "resume-summary-generator",
+      "title": "Resume Summary Generator",
+      "desc": "Draft a sharp 3-line summary echoing your top action verbs."
+    },
+    {
+      "key": "cv-readability-checker",
+      "title": "CV Readability Checker",
+      "desc": "Check passive voice, weak buzzwords, and bullet length."
+    }
+  ],
+  "workspace": {
+    "searchPlaceholder": "Search verb, skill, or weak phrase (e.g. helped, SQL, managed)...",
+    "countTemplate": "Showing {count} verbs",
+    "countSingleTemplate": "Showing {count} verb",
+    "replacesTemplate": "Replaces: {text}",
+    "copyBtn": "Copy Example Bullet",
+    "copiedBtn": "Copied!",
+    "emptyState": "No verbs match that search. Try clearing the search box or switching to All categories.",
+    "categories": {
+      "all": "All",
+      "leadership": "Leadership",
+      "achievement": "Achievement",
+      "technical": "Technical",
+      "analysis": "Analysis",
+      "communication": "Communication",
+      "operations": "Operations",
+      "creative": "Creative",
+      "customer_sales": "Customer & Sales"
+    },
+    "verbs": [
+      {
+        "v": "Spearheaded",
+        "c": "leadership",
+        "r": "managed / led",
+        "e": "Spearheaded a 6-person product launch that hit 120% of first-quarter adoption targets."
+      },
+      {
+        "v": "Mentored",
+        "c": "leadership",
+        "r": "helped / trained",
+        "e": "Mentored 4 junior analysts, shortening new-hire ramp time from 8 weeks to 5 weeks."
+      },
+      {
+        "v": "Directed",
+        "c": "leadership",
+        "r": "in charge of",
+        "e": "Directed daily warehouse operations across 3 shifts and 42 staff members."
+      },
+      {
+        "v": "Orchestrated",
+        "c": "leadership",
+        "r": "organized",
+        "e": "Orchestrated cross-department rollout of a new billing platform with zero downtime."
+      },
+      {
+        "v": "Delegated",
+        "c": "leadership",
+        "r": "gave tasks",
+        "e": "Delegated sprint milestones across engineering and QA squads to hit every deadline."
+      },
+      {
+        "v": "Championed",
+        "c": "leadership",
+        "r": "supported",
+        "e": "Championed accessibility standards that brought core web flows to WCAG AA compliance."
+      },
+      {
+        "v": "Supervised",
+        "c": "leadership",
+        "r": "watched over",
+        "e": "Supervised a regional support team achieving a 94% customer satisfaction score."
+      },
+      {
+        "v": "Unified",
+        "c": "leadership",
+        "r": "brought together",
+        "e": "Unified sales and marketing reporting under one shared KPI dashboard."
+      },
+      {
+        "v": "Mobilized",
+        "c": "leadership",
+        "r": "got ready",
+        "e": "Mobilized 15 volunteers to deliver a community hiring clinic for 200 job seekers."
+      },
+      {
+        "v": "Coached",
+        "c": "leadership",
+        "r": "helped",
+        "e": "Coached frontline reps on objection handling, lifting renewal rates by 11%."
+      },
+      {
+        "v": "Accelerated",
+        "c": "achievement",
+        "r": "sped up",
+        "e": "Accelerated client onboarding from 14 days to 5 days via checklist templates."
+      },
+      {
+        "v": "Exceeded",
+        "c": "achievement",
+        "r": "beat / did well",
+        "e": "Exceeded annual revenue quota by 28%, finishing top 3 out of 24 reps."
+      },
+      {
+        "v": "Surpassed",
+        "c": "achievement",
+        "r": "went over",
+        "e": "Surpassed quarterly retention benchmark of 90% by maintaining 95.4% renewals."
+      },
+      {
+        "v": "Generated",
+        "c": "achievement",
+        "r": "made",
+        "e": "Generated $340K in qualified pipeline through outbound partner campaigns."
+      },
+      {
+        "v": "Doubled",
+        "c": "achievement",
+        "r": "increased",
+        "e": "Doubled organic newsletter subscribers from 6,000 to 12,400 within 9 months."
+      },
+      {
+        "v": "Reduced",
+        "c": "achievement",
+        "r": "lowered / cut",
+        "e": "Reduced monthly cloud hosting expenditure by 22% by retiring idle instances."
+      },
+      {
+        "v": "Boosted",
+        "c": "achievement",
+        "r": "improved",
+        "e": "Boosted mobile checkout completion rate by 14% after simplifying form fields."
+      },
+      {
+        "v": "Secured",
+        "c": "achievement",
+        "r": "got / won",
+        "e": "Secured 3 multi-year enterprise contracts worth $480K in combined ARR."
+      },
+      {
+        "v": "Captured",
+        "c": "achievement",
+        "r": "got",
+        "e": "Captured 18% regional market share inside a newly launched product tier."
+      },
+      {
+        "v": "Eliminated",
+        "c": "achievement",
+        "r": "removed",
+        "e": "Eliminated duplicate invoice errors, saving finance 10 hours per month."
+      },
+      {
+        "v": "Architected",
+        "c": "technical",
+        "r": "built / made",
+        "e": "Architected an event-driven notification pipeline handling 2M daily requests."
+      },
+      {
+        "v": "Engineered",
+        "c": "technical",
+        "r": "worked on",
+        "e": "Engineered REST APIs in Node.js with 99.98% uptime across peak traffic windows."
+      },
+      {
+        "v": "Automated",
+        "c": "technical",
+        "r": "did manually",
+        "e": "Automated CI/CD deployment checks, cutting release verification time by 60%."
+      },
+      {
+        "v": "Deployed",
+        "c": "technical",
+        "r": "put live",
+        "e": "Deployed containerized microservices on AWS with rollback alerts and zero data loss."
+      },
+      {
+        "v": "Refactored",
+        "c": "technical",
+        "r": "fixed / cleaned",
+        "e": "Refactored legacy SQL queries to shrink dashboard load times from 7s to 0.8s."
+      },
+      {
+        "v": "Debugged",
+        "c": "technical",
+        "r": "fixed bugs",
+        "e": "Debugged production memory leaks causing intermittent container restarts."
+      },
+      {
+        "v": "Integrated",
+        "c": "technical",
+        "r": "connected",
+        "e": "Integrated Stripe webhook billing with internal CRM subscription records."
+      },
+      {
+        "v": "Migrated",
+        "c": "technical",
+        "r": "moved",
+        "e": "Migrated 400GB of legacy records to PostgreSQL with verified checksum integrity."
+      },
+      {
+        "v": "Hardened",
+        "c": "technical",
+        "r": "secured",
+        "e": "Hardened authentication endpoints with rate limiting and strict CSP headers."
+      },
+      {
+        "v": "Configured",
+        "c": "technical",
+        "r": "set up",
+        "e": "Configured monitoring alerts in Grafana to detect latency spikes within 60 seconds."
+      },
+      {
+        "v": "Analyzed",
+        "c": "analysis",
+        "r": "looked at",
+        "e": "Analyzed 12 months of churn cohorts to uncover 3 primary drop-off triggers."
+      },
+      {
+        "v": "Evaluated",
+        "c": "analysis",
+        "r": "checked",
+        "e": "Evaluated 5 vendor bids against SLA and cost criteria, saving $42K annually."
+      },
+      {
+        "v": "Forecasted",
+        "c": "analysis",
+        "r": "guessed / planned",
+        "e": "Forecasted seasonal inventory demand within 4% accuracy across 120 SKUs."
+      },
+      {
+        "v": "Diagnosed",
+        "c": "analysis",
+        "r": "found problem",
+        "e": "Diagnosed supply chain bottlenecks delaying regional shipments by 2 days."
+      },
+      {
+        "v": "Modeled",
+        "c": "analysis",
+        "r": "calculated",
+        "e": "Modeled pricing elasticity scenarios in Excel for executive margin reviews."
+      },
+      {
+        "v": "Audited",
+        "c": "analysis",
+        "r": "checked",
+        "e": "Audited 300+ expense reports quarterly, achieving full tax documentation compliance."
+      },
+      {
+        "v": "Quantified",
+        "c": "analysis",
+        "r": "measured",
+        "e": "Quantified support-ticket drivers, isolating 2 UI bugs causing 35% of volume."
+      },
+      {
+        "v": "Synthesized",
+        "c": "analysis",
+        "r": "combined",
+        "e": "Synthesized 40 user interviews into a prioritized quarterly roadmap brief."
+      },
+      {
+        "v": "Benchmarked",
+        "c": "analysis",
+        "r": "compared",
+        "e": "Benchmarked page-speed metrics against 6 top competitors to guide SEO fixes."
+      },
+      {
+        "v": "Uncovered",
+        "c": "analysis",
+        "r": "found",
+        "e": "Uncovered $19K in unused SaaS seat licenses during annual IT spend review."
+      },
+      {
+        "v": "Negotiated",
+        "c": "communication",
+        "r": "talked about",
+        "e": "Negotiated supplier payment terms from Net-15 to Net-45, freeing working capital."
+      },
+      {
+        "v": "Presented",
+        "c": "communication",
+        "r": "showed",
+        "e": "Presented quarterly growth results and budget proposals to executive leadership."
+      },
+      {
+        "v": "Facilitated",
+        "c": "communication",
+        "r": "ran meeting",
+        "e": "Facilitated weekly design-engineering workshops resolving blocker tickets 2x faster."
+      },
+      {
+        "v": "Authored",
+        "c": "communication",
+        "r": "wrote",
+        "e": "Authored 25+ internal runbooks that reduced repeat onboarding questions by 40%."
+      },
+      {
+        "v": "Clarified",
+        "c": "communication",
+        "r": "explained",
+        "e": "Clarified technical specifications into plain-language client approval docs."
+      },
+      {
+        "v": "Collaborated",
+        "c": "communication",
+        "r": "worked with",
+        "e": "Collaborated with legal and security teams to clear enterprise procurement reviews."
+      },
+      {
+        "v": "Persuaded",
+        "c": "communication",
+        "r": "convinced",
+        "e": "Persuaded stakeholders to pilot phased releases, eliminating post-launch rollbacks."
+      },
+      {
+        "v": "Translated",
+        "c": "communication",
+        "r": "explained",
+        "e": "Translated raw survey data into actionable talking points for regional managers."
+      },
+      {
+        "v": "Coordinated",
+        "c": "communication",
+        "r": "worked on",
+        "e": "Coordinated press briefings across 4 time zones during annual product summit."
+      },
+      {
+        "v": "Briefed",
+        "c": "communication",
+        "r": "told",
+        "e": "Briefed incoming account executives on enterprise escalation protocols."
+      },
+      {
+        "v": "Streamlined",
+        "c": "operations",
+        "r": "made easier",
+        "e": "Streamlined vendor intake forms, cutting approval turnaround from 6 days to 1 day."
+      },
+      {
+        "v": "Standardized",
+        "c": "operations",
+        "r": "organized",
+        "e": "Standardized store closing checklists across 14 retail branches."
+      },
+      {
+        "v": "Consolidated",
+        "c": "operations",
+        "r": "combined",
+        "e": "Consolidated 3 legacy ticket queues into one unified helpdesk workflow."
+      },
+      {
+        "v": "Scheduled",
+        "c": "operations",
+        "r": "planned",
+        "e": "Scheduled preventive maintenance windows for 35 hospital imaging devices."
+      },
+      {
+        "v": "Overhauled",
+        "c": "operations",
+        "r": "changed",
+        "e": "Overhauled employee expense policies to eliminate reimbursement backlogs."
+      },
+      {
+        "v": "Restructured",
+        "c": "operations",
+        "r": "reorganized",
+        "e": "Restructured shift rotations to reduce overtime spend by 16%."
+      },
+      {
+        "v": "Executed",
+        "c": "operations",
+        "r": "did",
+        "e": "Executed end-to-end trade show logistics for 1,200 attendees under budget."
+      },
+      {
+        "v": "Enforced",
+        "c": "operations",
+        "r": "made sure",
+        "e": "Enforced safety inspection protocols across 2 manufacturing floors."
+      },
+      {
+        "v": "Procured",
+        "c": "operations",
+        "r": "bought",
+        "e": "Procured packaging materials from dual suppliers to eliminate stockout risk."
+      },
+      {
+        "v": "Balanced",
+        "c": "operations",
+        "r": "handled",
+        "e": "Balanced daily cash drawers and ledger reconciliations with 100% accuracy."
+      },
+      {
+        "v": "Designed",
+        "c": "creative",
+        "r": "made",
+        "e": "Designed a modular Figma component library adopted across 5 web apps."
+      },
+      {
+        "v": "Prototyped",
+        "c": "creative",
+        "r": "tested idea",
+        "e": "Prototyped interactive checkout flows validated with 18 usability sessions."
+      },
+      {
+        "v": "Revamped",
+        "c": "creative",
+        "r": "redid",
+        "e": "Revamped brand email templates, lifting click-through rates from 2.1% to 3.9%."
+      },
+      {
+        "v": "Produced",
+        "c": "creative",
+        "r": "made",
+        "e": "Produced 30+ short-form explainer videos averaging 72% viewer completion."
+      },
+      {
+        "v": "Crafted",
+        "c": "creative",
+        "r": "wrote / made",
+        "e": "Crafted conversion-focused landing page copy that lowered bounce rate by 19%."
+      },
+      {
+        "v": "Conceptualized",
+        "c": "creative",
+        "r": "thought of",
+        "e": "Conceptualized seasonal campaign theme driving 2.4x social engagement."
+      },
+      {
+        "v": "Illustrated",
+        "c": "creative",
+        "r": "drew",
+        "e": "Illustrated onboarding graphics simplifying complex tax filing steps."
+      },
+      {
+        "v": "Curated",
+        "c": "creative",
+        "r": "picked",
+        "e": "Curated weekly industry resource digest read by 9,500 professionals."
+      },
+      {
+        "v": "Rebranded",
+        "c": "creative",
+        "r": "updated look",
+        "e": "Rebranded packaging lines ahead of European retail distribution launch."
+      },
+      {
+        "v": "Refined",
+        "c": "creative",
+        "r": "tweaked",
+        "e": "Refined typographic hierarchy and mobile spacing across 20 help-center pages."
+      },
+      {
+        "v": "Resolved",
+        "c": "customer_sales",
+        "r": "fixed issue",
+        "e": "Resolved 45+ escalated client tickets daily while keeping SLA compliance at 98%."
+      },
+      {
+        "v": "Onboarded",
+        "c": "customer_sales",
+        "r": "signed up",
+        "e": "Onboarded 60 new SMB accounts during peak Q4 launch window."
+      },
+      {
+        "v": "Retained",
+        "c": "customer_sales",
+        "r": "kept",
+        "e": "Retained 92% of at-risk accounts through proactive quarterly health reviews."
+      },
+      {
+        "v": "Closed",
+        "c": "customer_sales",
+        "r": "sold",
+        "e": "Closed $520K in net-new annual bookings across mid-market logistics clients."
+      },
+      {
+        "v": "Converted",
+        "c": "customer_sales",
+        "r": "turned into",
+        "e": "Converted 29% of inbound webinar leads into qualified discovery calls."
+      },
+      {
+        "v": "Expanded",
+        "c": "customer_sales",
+        "r": "grew",
+        "e": "Expanded existing accounts by 34% via tailored multi-seat upsell proposals."
+      },
+      {
+        "v": "Cultivated",
+        "c": "customer_sales",
+        "r": "built",
+        "e": "Cultivated referral partnerships with 12 regional accounting firms."
+      },
+      {
+        "v": "De-escalated",
+        "c": "customer_sales",
+        "r": "calmed",
+        "e": "De-escalated billing disputes to preserve high-value annual subscriptions."
+      },
+      {
+        "v": "Advised",
+        "c": "customer_sales",
+        "r": "helped",
+        "e": "Advised prospective clients on plan tiers based on team workflow volume."
+      },
+      {
+        "v": "Guided",
+        "c": "customer_sales",
+        "r": "walked through",
+        "e": "Guided first-time users through setup calls, cutting 30-day churn by 15%."
+      }
+    ]
+  },
+  "guide": {
+    "formulaHeading": "The High-Impact Bullet Formula",
+    "formulaBody": "Strong action verbs work best when paired with context and a measurable outcome:",
+    "formulaStrong": "Action Verb + Specific Task/Tool + Quantified Result.",
+    "formulaAfter": "For example, replacing \"Responsible for weekly reports\" with \"Automated weekly KPI dashboards in Excel, cutting manual reporting time by 4 hours\" immediately shows business impact.",
+    "tenseHeading": "Quick Tense Rule",
+    "tenseRules": [
+      {
+        "lead": "Current role:",
+        "body": "Use present tense for ongoing responsibilities (e.g., Lead, Maintain, Coordinate)."
+      },
+      {
+        "lead": "Previous roles:",
+        "body": "Always use past tense (e.g., Led, Maintained, Coordinated)."
+      },
+      {
+        "lead": "No repetition:",
+        "body": "Avoid starting two consecutive bullets with the exact same verb."
+      }
+    ],
+    "nextBody": "Next step: verify your updated resume bullets against a real posting using our {tool}.",
+    "nextToolText": "ATS Keyword Matcher"
+  }
+}

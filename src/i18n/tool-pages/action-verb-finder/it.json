@@ -1,0 +1,557 @@
+{
+  "code": "it",
+  "slug": "action-verb-finder",
+  "meta": {
+    "title": "Verbi d'Azione per il CV - 80 Verbi ATS ed Esempi",
+    "description": "Sostituisci espressioni deboli come aiutato, fatto o responsabile di con 80 verbi d'azione efficaci ed esempi di risultati pronti da copiare.",
+    "heading": "Motore di Ricerca Verbi d'Azione per CV",
+    "summary": "Filtra per categoria o digita una frase debole (come aiutato, lavorato su o fatto) per trovare verbi adatti agli ATS con esempi subito adattabili.",
+    "breadcrumbLabel": "Verbi d'Azione",
+    "privacyNote": "Libreria locale al 100% - 80 verbi efficaci con esempi copiabili",
+    "nextStepHeading": "Prossimo passo consigliato",
+    "schemaName": "Motore di Ricerca Verbi d'Azione per CV",
+    "schemaDescription": "Libreria ricercabile di 80 verbi d'azione in 8 categorie con alternative deboli ed esempi di punti elenco copiabili."
+  },
+  "nextSteps": [
+    {
+      "key": "ats-keyword-matcher",
+      "title": "Confronto Parole Chiave ATS",
+      "desc": "Verifica i tuoi punti aggiornati rispetto a un annuncio di lavoro reale."
+    },
+    {
+      "key": "resume-summary-generator",
+      "title": "Generatore di Profilo per CV",
+      "desc": "Scrivi un profilo breve di 3 righe che richiami i tuoi verbi migliori."
+    },
+    {
+      "key": "cv-readability-checker",
+      "title": "Controllo Leggibilità CV",
+      "desc": "Controlla forma passiva, parole deboli e lunghezza dei punti elenco."
+    }
+  ],
+  "workspace": {
+    "searchPlaceholder": "Cerca verbo, competenza o frase debole (es. aiutato, SQL)...",
+    "countTemplate": "{count} verbi mostrati",
+    "countSingleTemplate": "{count} verbo mostrato",
+    "replacesTemplate": "Sostituisce: {text}",
+    "copyBtn": "Copia esempio",
+    "copiedBtn": "Copiato!",
+    "emptyState": "Nessun verbo corrisponde alla ricerca. Svuota il campo o seleziona la categoria Tutti.",
+    "categories": {
+      "all": "Tutti",
+      "leadership": "Leadership",
+      "achievement": "Risultati",
+      "technical": "Tecnico",
+      "analysis": "Analisi",
+      "communication": "Comunicazione",
+      "operations": "Operazioni",
+      "creative": "Creatività",
+      "customer_sales": "Clienti e Vendite"
+    },
+    "verbs": [
+      {
+        "v": "Guidare",
+        "c": "leadership",
+        "r": "gestito / seguito",
+        "e": "Guidare un lancio prodotto con 6 persone raggiungendo il 120% degli obiettivi di adozione nel Q1."
+      },
+      {
+        "v": "Affiancare",
+        "c": "leadership",
+        "r": "aiutato / formato",
+        "e": "Affiancare 4 analisti junior riducendo i tempi di inserimento da 8 a 5 settimane."
+      },
+      {
+        "v": "Dirigere",
+        "c": "leadership",
+        "r": "responsabile di",
+        "e": "Dirigere le operazioni quotidiane di magazzino su 3 turni e 42 addetti."
+      },
+      {
+        "v": "Orchestrare",
+        "c": "leadership",
+        "r": "organizzato",
+        "e": "Orchestrare l'adozione interreparto di una nuova fatturazione senza interruzioni."
+      },
+      {
+        "v": "Delegare",
+        "c": "leadership",
+        "r": "dato compiti",
+        "e": "Delegare le scadenze di sprint tra team dev e QA rispettando ogni consegna."
+      },
+      {
+        "v": "Promuovere",
+        "c": "leadership",
+        "r": "sostenuto",
+        "e": "Promuovere standard di accessibilità portando i flussi web alla conformità WCAG AA."
+      },
+      {
+        "v": "Supervisionare",
+        "c": "leadership",
+        "r": "controllato",
+        "e": "Supervisionare un team regionale di assistenza raggiungendo il 94% di soddisfazione clienti."
+      },
+      {
+        "v": "Unificare",
+        "c": "leadership",
+        "r": "riunito",
+        "e": "Unificare la reportistica vendite e marketing in un unico cruscotto KPI condiviso."
+      },
+      {
+        "v": "Mobilitare",
+        "c": "leadership",
+        "r": "preparato",
+        "e": "Mobilitare 15 volontari per organizzare una giornata orientamento lavoro per 200 candidati."
+      },
+      {
+        "v": "Formare",
+        "c": "leadership",
+        "r": "aiutato",
+        "e": "Formare il team commerciale sulla gestione delle obiezioni, alzando i rinnovi dell'11%."
+      },
+      {
+        "v": "Accelerare",
+        "c": "achievement",
+        "r": "velocizzato",
+        "e": "Accelerare l'onboarding dei clienti da 14 a 5 giorni con modelli di checklist."
+      },
+      {
+        "v": "Superare",
+        "c": "achievement",
+        "r": "battuto / fatto bene",
+        "e": "Superare il budget annuale di vendita del 28%, posizionandosi nella top 3 su 24 colleghi."
+      },
+      {
+        "v": "Oltrepassare",
+        "c": "achievement",
+        "r": "andato oltre",
+        "e": "Oltrepassare l'obiettivo trimestrale di retention del 90% mantenendo il 95,4% di rinnovi."
+      },
+      {
+        "v": "Generare",
+        "c": "achievement",
+        "r": "fatto / creato",
+        "e": "Generare 340.000$ di pipeline qualificata tramite campagne partner outbound."
+      },
+      {
+        "v": "Raddoppiare",
+        "c": "achievement",
+        "r": "aumentato",
+        "e": "Raddoppiare gli iscritti organici alla newsletter da 6.000 a 12.400 in 9 mesi."
+      },
+      {
+        "v": "Ridurre",
+        "c": "achievement",
+        "r": "abbassato / tagliato",
+        "e": "Ridurre la spesa cloud mensile del 22% spegnendo le istanze inutilizzate."
+      },
+      {
+        "v": "Potenziare",
+        "c": "achievement",
+        "r": "migliorato",
+        "e": "Potenziare il tasso di completamento del checkout mobile del 14% semplificando i campi."
+      },
+      {
+        "v": "Assicurare",
+        "c": "achievement",
+        "r": "ottenuto / vinto",
+        "e": "Assicurare 3 contratti enterprise pluriennali per un valore complessivo di 480.000$ ARR."
+      },
+      {
+        "v": "Conquistare",
+        "c": "achievement",
+        "r": "preso",
+        "e": "Conquistare il 18% di quota di mercato regionale in una nuova linea prodotto."
+      },
+      {
+        "v": "Eliminare",
+        "c": "achievement",
+        "r": "tolto",
+        "e": "Eliminare errori di doppia fatturazione risparmiando 10 ore mensili al reparto finance."
+      },
+      {
+        "v": "Progettare",
+        "c": "technical",
+        "r": "costruito / fatto",
+        "e": "Progettare una pipeline di notifiche a eventi capace di gestire 2M di richieste al giorno."
+      },
+      {
+        "v": "Sviluppare",
+        "c": "technical",
+        "r": "lavorato su",
+        "e": "Sviluppare API REST in Node.js con uptime del 99,98% nei picchi di traffico."
+      },
+      {
+        "v": "Automatizzare",
+        "c": "technical",
+        "r": "fatto a mano",
+        "e": "Automatizzare i controlli CI/CD riducendo del 60% i tempi di verifica dei rilasci."
+      },
+      {
+        "v": "Distribuire",
+        "c": "technical",
+        "r": "messo online",
+        "e": "Distribuire microservizi containerizzati su AWS con avvisi di rollback e zero perdita dati."
+      },
+      {
+        "v": "Rifattorizzare",
+        "c": "technical",
+        "r": "sistemato / pulito",
+        "e": "Rifattorizzare query SQL legacy riducendo il caricamento dashboard da 7 s a 0,8 s."
+      },
+      {
+        "v": "Eseguire il debug",
+        "c": "technical",
+        "r": "tolto bug",
+        "e": "Eseguire il debug di memory leak in produzione responsabili di riavvii intermittenti."
+      },
+      {
+        "v": "Integrare",
+        "c": "technical",
+        "r": "collegato",
+        "e": "Integrare i webhook di pagamento Stripe con gli abbonamenti nel CRM interno."
+      },
+      {
+        "v": "Migrare",
+        "c": "technical",
+        "r": "spostato",
+        "e": "Migrare 400 GB di archivi legacy verso PostgreSQL con verifica checksum completa."
+      },
+      {
+        "v": "Rafforzare",
+        "c": "technical",
+        "r": "reso sicuro",
+        "e": "Rafforzare gli endpoint di autenticazione con rate limiting e header CSP rigorosi."
+      },
+      {
+        "v": "Configurare",
+        "c": "technical",
+        "r": "impostato",
+        "e": "Configurare avvisi di monitoraggio in Grafana per rilevare picchi di latenza in 60 secondi."
+      },
+      {
+        "v": "Analizzare",
+        "c": "analysis",
+        "r": "guardato",
+        "e": "Analizzare 12 mesi di coorti di abbandono isolando 3 cause principali di churn."
+      },
+      {
+        "v": "Valutare",
+        "c": "analysis",
+        "r": "controllato",
+        "e": "Valutare 5 offerte fornitori su SLA e costi risparmiando 42.000$ all'anno."
+      },
+      {
+        "v": "Prevedere",
+        "c": "analysis",
+        "r": "stimato / pianificato",
+        "e": "Prevedere la domanda stagionale entro un margine del 4% su 120 SKU."
+      },
+      {
+        "v": "Diagnosticare",
+        "c": "analysis",
+        "r": "trovato problema",
+        "e": "Diagnosticare colli di bottiglia logistici che ritardavano le spedizioni di 2 giorni."
+      },
+      {
+        "v": "Modellare",
+        "c": "analysis",
+        "r": "calcolato",
+        "e": "Modellare scenari di elasticità prezzo in Excel per le revisioni direzionali di margine."
+      },
+      {
+        "v": "Revisionare",
+        "c": "analysis",
+        "r": "controllato",
+        "e": "Revisionare 300+ note spese a trimestre raggiungendo piena conformità fiscale."
+      },
+      {
+        "v": "Quantificare",
+        "c": "analysis",
+        "r": "misurato",
+        "e": "Quantificare i motivi dei ticket di supporto isolando 2 bug UI pari al 35% del volume."
+      },
+      {
+        "v": "Sintetizzare",
+        "c": "analysis",
+        "r": "riunito",
+        "e": "Sintetizzare 40 interviste utenti in un documento di roadmap trimestrale prioritarizzata."
+      },
+      {
+        "v": "Confrontare",
+        "c": "analysis",
+        "r": "messo a paragone",
+        "e": "Confrontare la velocità pagina rispetto a 6 concorrenti chiave per guidare gli interventi SEO."
+      },
+      {
+        "v": "Individuare",
+        "c": "analysis",
+        "r": "trovato",
+        "e": "Individuare 19.000$ in licenze SaaS inutilizzate durante la revisione annuale IT."
+      },
+      {
+        "v": "Negoziare",
+        "c": "communication",
+        "r": "parlato di",
+        "e": "Negoziare termini fornitori da 15 a 45 giorni liberando capitale circolante."
+      },
+      {
+        "v": "Presentare",
+        "c": "communication",
+        "r": "mostrato",
+        "e": "Presentare risultati trimestrali di crescita e proposte di budget alla direzione."
+      },
+      {
+        "v": "Facilitare",
+        "c": "communication",
+        "r": "tenuto riunione",
+        "e": "Facilitare workshop settimanali design-sviluppo risolvendo i blocchi 2 volte più in fretta."
+      },
+      {
+        "v": "Redigere",
+        "c": "communication",
+        "r": "scritto",
+        "e": "Redigere 25+ manuali operativi interni riducendo del 40% le richieste di onboarding."
+      },
+      {
+        "v": "Chiarire",
+        "c": "communication",
+        "r": "spiegato",
+        "e": "Chiarire specifiche tecniche in documenti accessibili per l'approvazione dei clienti."
+      },
+      {
+        "v": "Collaborare",
+        "c": "communication",
+        "r": "lavorato con",
+        "e": "Collaborare con legale e sicurezza per accelerare le approvazioni procurement enterprise."
+      },
+      {
+        "v": "Persuadere",
+        "c": "communication",
+        "r": "convinto",
+        "e": "Persuadere gli stakeholder a testare rilasci graduali azzerando i rollback post-lancio."
+      },
+      {
+        "v": "Tradurre",
+        "c": "communication",
+        "r": "spiegato",
+        "e": "Tradurre dati grezzi dei sondaggi in azioni concrete per i responsabili regionali."
+      },
+      {
+        "v": "Coordinare",
+        "c": "communication",
+        "r": "seguito",
+        "e": "Coordinare briefing stampa su 4 fusi orari durante l'evento annuale di prodotto."
+      },
+      {
+        "v": "Informare",
+        "c": "communication",
+        "r": "detto",
+        "e": "Informare i nuovi account executive sui protocolli di escalation aziendali."
+      },
+      {
+        "v": "Snellire",
+        "c": "operations",
+        "r": "reso più facile",
+        "e": "Snellire i moduli fornitori riducendo i tempi di approvazione da 6 giorni a 1 giorno."
+      },
+      {
+        "v": "Standardizzare",
+        "c": "operations",
+        "r": "organizzato",
+        "e": "Standardizzare le checklist di chiusura punto vendita su 14 filiali retail."
+      },
+      {
+        "v": "Consolidare",
+        "c": "operations",
+        "r": "combinato",
+        "e": "Consolidare 3 code storiche di ticket in un unico flusso di assistenza centralizzato."
+      },
+      {
+        "v": "Pianificare",
+        "c": "operations",
+        "r": "fissato",
+        "e": "Pianificare la manutenzione preventiva di 35 dispositivi di diagnostica ospedaliera."
+      },
+      {
+        "v": "Riformare",
+        "c": "operations",
+        "r": "cambiato",
+        "e": "Riformare le politiche rimborso spese eliminando completamente gli arretrati."
+      },
+      {
+        "v": "Ristrutturare",
+        "c": "operations",
+        "r": "riorganizzato",
+        "e": "Ristrutturare la rotazione turni abbattendo i costi per straordinari del 16%."
+      },
+      {
+        "v": "Eseguire",
+        "c": "operations",
+        "r": "fatto",
+        "e": "Eseguire la logistica completa di una fiera da 1.200 partecipanti sotto budget."
+      },
+      {
+        "v": "Applicare",
+        "c": "operations",
+        "r": "fatto rispettare",
+        "e": "Applicare i protocolli di ispezione sicurezza in 2 reparti produttivi."
+      },
+      {
+        "v": "Approvvigionare",
+        "c": "operations",
+        "r": "comprato",
+        "e": "Approvvigionare imballaggi da doppio fornitore azzerando il rischio di esaurimento scorte."
+      },
+      {
+        "v": "Bilanciare",
+        "c": "operations",
+        "r": "gestito cassa",
+        "e": "Bilanciare chiusure di cassa e riconciliazioni contabili con il 100% di precisione."
+      },
+      {
+        "v": "Disegnare",
+        "c": "creative",
+        "r": "fatto",
+        "e": "Disegnare una libreria modulare Figma adottata da 5 applicazioni web."
+      },
+      {
+        "v": "Prototipare",
+        "c": "creative",
+        "r": "provato idea",
+        "e": "Prototipare flussi interattivi di acquisto validati tramite 18 test di usabilità."
+      },
+      {
+        "v": "Rinnovare",
+        "c": "creative",
+        "r": "rifatto",
+        "e": "Rinnovare i template email alzando il tasso di clic dal 2,1% al 3,9%."
+      },
+      {
+        "v": "Produrre",
+        "c": "creative",
+        "r": "fatto",
+        "e": "Produrre oltre 30 brevi video esplicativi con completamento medio del 72%."
+      },
+      {
+        "v": "Realizzare",
+        "c": "creative",
+        "r": "scritto / fatto",
+        "e": "Realizzare testi di landing page ad alta conversione riducendo il rimbalzo del 19%."
+      },
+      {
+        "v": "Ideare",
+        "c": "creative",
+        "r": "pensato",
+        "e": "Ideare la campagna stagionale moltiplicando per 2,4 il coinvolgimento social."
+      },
+      {
+        "v": "Illustrare",
+        "c": "creative",
+        "r": "disegnato",
+        "e": "Illustrare grafiche di benvenuto per semplificare adempimenti fiscali complessi."
+      },
+      {
+        "v": "Curare",
+        "c": "creative",
+        "r": "scelto",
+        "e": "Curare una rassegna settimanale di settore letta da 9.500 professionisti."
+      },
+      {
+        "v": "Riposizionare",
+        "c": "creative",
+        "r": "cambiato look",
+        "e": "Riposizionare le linee di packaging prima del lancio retail in Europa."
+      },
+      {
+        "v": "Rifinire",
+        "c": "creative",
+        "r": "sistemato",
+        "e": "Rifinire gerarchia tipografica e spaziature mobile su 20 pagine del centro assistenza."
+      },
+      {
+        "v": "Risolvere",
+        "c": "customer_sales",
+        "r": "sistemato problema",
+        "e": "Risolvere 45+ ticket critici al giorno mantenendo il rispetto SLA al 98%."
+      },
+      {
+        "v": "Attivare",
+        "c": "customer_sales",
+        "r": "iscritto",
+        "e": "Attivare 60 nuovi account PMI durante il picco di lancio del Q4."
+      },
+      {
+        "v": "Fidelizzare",
+        "c": "customer_sales",
+        "r": "tenuto",
+        "e": "Fidelizzare il 92% degli account a rischio con revisioni trimestrali proattive."
+      },
+      {
+        "v": "Chiudere",
+        "c": "customer_sales",
+        "r": "venduto",
+        "e": "Chiudere 520.000$ in nuovi contratti annuali presso clienti logistici mid-market."
+      },
+      {
+        "v": "Convertire",
+        "c": "customer_sales",
+        "r": "trasformato",
+        "e": "Convertire il 29% dei lead da webinar in chiamate esplorative qualificate."
+      },
+      {
+        "v": "Espandere",
+        "c": "customer_sales",
+        "r": "cresciuto",
+        "e": "Espandere i clienti attivi del 34% mediante proposte multi-utente mirate."
+      },
+      {
+        "v": "Coltivare",
+        "c": "customer_sales",
+        "r": "creato",
+        "e": "Coltivare partnership di segnalazione con 12 studi contabili regionali."
+      },
+      {
+        "v": "Disinnescare",
+        "c": "customer_sales",
+        "r": "calmato",
+        "e": "Disinnescare contestazioni di fatturazione salvaguardando abbonamenti annuali di alto valore."
+      },
+      {
+        "v": "Consigliare",
+        "c": "customer_sales",
+        "r": "aiutato",
+        "e": "Consigliare ai prospect il piano adatto in base ai volumi operativi del team."
+      },
+      {
+        "v": "Accompagnare",
+        "c": "customer_sales",
+        "r": "spiegato",
+        "e": "Accompagnare i nuovi utenti in chiamate di avvio riducendo il churn a 30 giorni del 15%."
+      }
+    ]
+  },
+  "guide": {
+    "formulaHeading": "La formula per punti elenco ad alto impatto",
+    "formulaBody": "I verbi forti danno il massimo se uniti a contesto e un risultato misurabile:",
+    "formulaStrong": "Verbo d'azione + attività/strumento specifico + risultato quantificato.",
+    "formulaAfter": "Ad esempio, sostituire \"Responsabile dei report settimanali\" con \"Automatizzare i dashboard KPI in Excel riducendo il lavoro manuale di 4 ore\" dimostra subito il valore generato.",
+    "tenseHeading": "Regola rapida di coerenza",
+    "tenseRules": [
+      {
+        "lead": "Ruolo attuale:",
+        "body": "Usa l'infinito o il presente in modo uniforme (es. Guidare, Mantenere, Coordinare)."
+      },
+      {
+        "lead": "Ruoli passati:",
+        "body": "Mantieni uno stile coerente lungo tutto il CV (es. participio passato o infinito)."
+      },
+      {
+        "lead": "Nessuna ripetizione:",
+        "body": "Evita di iniziare due punti consecutivi con lo stesso verbo."
+      }
+    ],
+    "nextBody": "Prossimo passo: verifica i tuoi punti elenco aggiornati rispetto a un annuncio reale con il nostro {tool}.",
+    "nextToolText": "Confronto Parole Chiave ATS"
+  }
+}

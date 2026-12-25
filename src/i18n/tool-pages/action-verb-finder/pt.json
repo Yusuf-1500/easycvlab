@@ -1,0 +1,557 @@
+{
+  "code": "pt",
+  "slug": "action-verb-finder",
+  "meta": {
+    "title": "Verbos de Ação para Currículo - 80 Verbos ATS e Exemplos",
+    "description": "Substitua palavras fracas como ajudei, fiz ou responsável por por 80 verbos de ação fortes e exemplos de tópicos prontos para copiar.",
+    "heading": "Localizador de Verbos de Ação para Currículo",
+    "summary": "Filtre por categoria ou digite uma expressão fraca (como ajudei, trabalhei em ou fiz) para encontrar verbos compatíveis com ATS e exemplos adaptáveis.",
+    "breadcrumbLabel": "Verbos de Ação",
+    "privacyNote": "Biblioteca de busca 100% local - 80 verbos com exemplos copiáveis",
+    "nextStepHeading": "Próximo passo sugerido",
+    "schemaName": "Localizador de Verbos de Ação para Currículo",
+    "schemaDescription": "Biblioteca pesquisável de 80 verbos de ação em 8 categorias com substituições de termos fracos e exemplos prontos para copiar."
+  },
+  "nextSteps": [
+    {
+      "key": "ats-keyword-matcher",
+      "title": "Comparador ATS de Palavras-chave",
+      "desc": "Valide seus tópicos atualizados contra vagas reais."
+    },
+    {
+      "key": "resume-summary-generator",
+      "title": "Gerador de Resumo Profissional",
+      "desc": "Crie um resumo direto de 3 linhas reforçando seus melhores verbos."
+    },
+    {
+      "key": "cv-readability-checker",
+      "title": "Verificador de Legibilidade de CV",
+      "desc": "Cheque voz passiva, clichês fracos e tamanho dos tópicos."
+    }
+  ],
+  "workspace": {
+    "searchPlaceholder": "Buscar verbo, habilidade ou frase fraca (ex. ajudei, SQL, fiz)...",
+    "countTemplate": "Mostrando {count} verbos",
+    "countSingleTemplate": "Mostrando {count} verbo",
+    "replacesTemplate": "Substitui: {text}",
+    "copyBtn": "Copiar exemplo",
+    "copiedBtn": "Copiado!",
+    "emptyState": "Nenhum verbo corresponde à busca. Limpe o filtro ou mude para a categoria Todos.",
+    "categories": {
+      "all": "Todos",
+      "leadership": "Liderança",
+      "achievement": "Resultados",
+      "technical": "Técnico",
+      "analysis": "Análise",
+      "communication": "Comunicação",
+      "operations": "Operações",
+      "creative": "Criatividade",
+      "customer_sales": "Clientes e Vendas"
+    },
+    "verbs": [
+      {
+        "v": "Liderei",
+        "c": "leadership",
+        "r": "gerenciei / toquei",
+        "e": "Liderei o lançamento de um produto com 6 pessoas atingindo 120% da meta de adoção no 1º trimestre."
+      },
+      {
+        "v": "Mentorei",
+        "c": "leadership",
+        "r": "ajudei / treinei",
+        "e": "Mentorei 4 analistas juniores, reduzindo o tempo de integração de 8 para 5 semanas."
+      },
+      {
+        "v": "Dirigi",
+        "c": "leadership",
+        "r": "era responsável por",
+        "e": "Dirigi operações diárias de estoque em 3 turnos com 42 colaboradores."
+      },
+      {
+        "v": "Orquestrei",
+        "c": "leadership",
+        "r": "organizei",
+        "e": "Orquestrei a implantação interdepartamental de uma nova plataforma de cobrança sem quedas."
+      },
+      {
+        "v": "Deleguei",
+        "c": "leadership",
+        "r": "passei tarefas",
+        "e": "Deleguei entregas de sprint entre equipes de engenharia e QA cumprindo todos os prazos."
+      },
+      {
+        "v": "Defendi",
+        "c": "leadership",
+        "r": "apoiei",
+        "e": "Defendi padrões de acessibilidade que levaram os fluxos principais ao nível WCAG AA."
+      },
+      {
+        "v": "Supervisionei",
+        "c": "leadership",
+        "r": "cuidei de",
+        "e": "Supervisionei uma equipe regional de suporte alcançando 94% de satisfação do cliente."
+      },
+      {
+        "v": "Unifiquei",
+        "c": "leadership",
+        "r": "juntei",
+        "e": "Unifiquei relatórios de vendas e marketing em um único painel compartilhado de KPIs."
+      },
+      {
+        "v": "Mobilizei",
+        "c": "leadership",
+        "r": "preparei",
+        "e": "Mobilizei 15 voluntários para realizar uma clínica comunitária de empregos para 200 candidatos."
+      },
+      {
+        "v": "Orientei",
+        "c": "leadership",
+        "r": "ajudei",
+        "e": "Orientei representantes comerciais no contorno de objeções, elevando renovações em 11%."
+      },
+      {
+        "v": "Acelerei",
+        "c": "achievement",
+        "r": "agilizei",
+        "e": "Acelerei o onboarding de clientes de 14 para 5 dias com modelos de checklist."
+      },
+      {
+        "v": "Superei",
+        "c": "achievement",
+        "r": "bati / fui bem",
+        "e": "Superei a meta anual de receita em 28%, ficando no top 3 entre 24 vendedores."
+      },
+      {
+        "v": "Ultrapassei",
+        "c": "achievement",
+        "r": "passei de",
+        "e": "Ultrapassei a meta trimestral de retenção de 90% mantendo 95,4% de renovações."
+      },
+      {
+        "v": "Gerei",
+        "c": "achievement",
+        "r": "fiz",
+        "e": "Gerei US$ 340 mil em pipeline qualificado por meio de campanhas ativas com parceiros."
+      },
+      {
+        "v": "Dobrei",
+        "c": "achievement",
+        "r": "aumentei",
+        "e": "Dobrei os assinantes orgânicos da newsletter de 6.000 para 12.400 em 9 meses."
+      },
+      {
+        "v": "Reduzi",
+        "c": "achievement",
+        "r": "diminuí / cortei",
+        "e": "Reduzi os custos mensais de nuvem em 22% desativando instâncias ociosas."
+      },
+      {
+        "v": "Impulsionei",
+        "c": "achievement",
+        "r": "melhorei",
+        "e": "Impulsionei a conclusão do checkout mobile em 14% após simplificar formulários."
+      },
+      {
+        "v": "Assegurei",
+        "c": "achievement",
+        "r": "consegui / ganhei",
+        "e": "Assegurei 3 contratos corporativos plurianuais somando US$ 480 mil em ARR."
+      },
+      {
+        "v": "Conquistei",
+        "c": "achievement",
+        "r": "obtive",
+        "e": "Conquistei 18% de participação regional em uma nova faixa de produto."
+      },
+      {
+        "v": "Eliminei",
+        "c": "achievement",
+        "r": "removi / tirei",
+        "e": "Eliminei faturas duplicadas, economizando 10 horas por mês para o financeiro."
+      },
+      {
+        "v": "Arquitetei",
+        "c": "technical",
+        "r": "construí / fiz",
+        "e": "Arquitetei um pipeline de notificações orientado a eventos processando 2M de requisições/dia."
+      },
+      {
+        "v": "Desenvolvi",
+        "c": "technical",
+        "r": "trabalhei em",
+        "e": "Desenvolvi APIs REST em Node.js com 99,98% de disponibilidade nos picos de tráfego."
+      },
+      {
+        "v": "Automatizei",
+        "c": "technical",
+        "r": "fiz manualmente",
+        "e": "Automatizei verificações de CI/CD, reduzindo o tempo de validação de releases em 60%."
+      },
+      {
+        "v": "Implantei",
+        "c": "technical",
+        "r": "coloquei no ar",
+        "e": "Implantei microsserviços em contêineres na AWS com alertas de rollback e zero perda de dados."
+      },
+      {
+        "v": "Refatorei",
+        "c": "technical",
+        "r": "arrumei / limpei",
+        "e": "Refatorei consultas SQL legadas reduzindo o carregamento do painel de 7 s para 0,8 s."
+      },
+      {
+        "v": "Depurei",
+        "c": "technical",
+        "r": "corrigi bugs",
+        "e": "Depurei vazamentos de memória em produção que causavam reinicializações intermitentes."
+      },
+      {
+        "v": "Integrei",
+        "c": "technical",
+        "r": "conectei",
+        "e": "Integrei webhooks de cobrança do Stripe aos registros de assinatura no CRM interno."
+      },
+      {
+        "v": "Migrei",
+        "c": "technical",
+        "r": "movi",
+        "e": "Migrei 400 GB de registros legados para PostgreSQL com integridade validada por checksum."
+      },
+      {
+        "v": "Blindei",
+        "c": "technical",
+        "r": "protegi",
+        "e": "Blindei endpoints de autenticação com limite de taxa e cabeçalhos CSP rigorosos."
+      },
+      {
+        "v": "Configurei",
+        "c": "technical",
+        "r": "instalei / ajustei",
+        "e": "Configurei alertas no Grafana para detectar picos de latência em menos de 60 segundos."
+      },
+      {
+        "v": "Analisei",
+        "c": "analysis",
+        "r": "olhei / vi",
+        "e": "Analisei 12 meses de saídas de clientes identificando 3 gatilhos principais de cancelamento."
+      },
+      {
+        "v": "Avaliei",
+        "c": "analysis",
+        "r": "chequei",
+        "e": "Avaliei 5 propostas de fornecedores por SLA e custo, economizando US$ 42 mil ao ano."
+      },
+      {
+        "v": "Projetei",
+        "c": "analysis",
+        "r": "chutei / planejei",
+        "e": "Projetei a demanda sazonal de estoque com 4% de margem de erro em 120 SKUs."
+      },
+      {
+        "v": "Diagnostiquei",
+        "c": "analysis",
+        "r": "achei problema",
+        "e": "Diagnostiquei gargalos logísticos que atrasavam entregas regionais em 2 dias."
+      },
+      {
+        "v": "Modelei",
+        "c": "analysis",
+        "r": "calculei",
+        "e": "Modelei cenários de elasticidade de preços no Excel para revisões executivas de margem."
+      },
+      {
+        "v": "Auditei",
+        "c": "analysis",
+        "r": "revisei",
+        "e": "Auditei mais de 300 relatórios de despesas por trimestre com 100% de conformidade fiscal."
+      },
+      {
+        "v": "Quantifiquei",
+        "c": "analysis",
+        "r": "medi",
+        "e": "Quantifiquei causas de chamados isolando 2 bugs de interface responsáveis por 35% do volume."
+      },
+      {
+        "v": "Sintetizei",
+        "c": "analysis",
+        "r": "juntei",
+        "e": "Sintetizei 40 entrevistas com usuários em um briefing priorizado do roadmap trimestral."
+      },
+      {
+        "v": "Comparei",
+        "c": "analysis",
+        "r": "testei contra",
+        "e": "Comparei métricas de velocidade com 6 concorrentes principais para orientar ajustes de SEO."
+      },
+      {
+        "v": "Identifiquei",
+        "c": "analysis",
+        "r": "encontrei",
+        "e": "Identifiquei US$ 19 mil em licenças SaaS ociosas durante a revisão anual de TI."
+      },
+      {
+        "v": "Negociei",
+        "c": "communication",
+        "r": "conversei sobre",
+        "e": "Negociei prazos com fornecedores de 15 para 45 dias, liberando capital de giro."
+      },
+      {
+        "v": "Apresentei",
+        "c": "communication",
+        "r": "mostrei",
+        "e": "Apresentei resultados trimestrais e propostas de orçamento à diretoria executiva."
+      },
+      {
+        "v": "Facilitei",
+        "c": "communication",
+        "r": "conduzi reunião",
+        "e": "Facilitei workshops semanais entre design e engenharia, destravando tarefas 2x mais rápido."
+      },
+      {
+        "v": "Redigi",
+        "c": "communication",
+        "r": "escrevi",
+        "e": "Redigi mais de 25 guias internos, reduzindo dúvidas repetidas de onboarding em 40%."
+      },
+      {
+        "v": "Esclareci",
+        "c": "communication",
+        "r": "expliquei",
+        "e": "Esclareci especificações técnicas em linguagem simples para aprovação de clientes."
+      },
+      {
+        "v": "Colaborei",
+        "c": "communication",
+        "r": "trabalhei com",
+        "e": "Colaborei com jurídico e segurança para agilizar compras corporativas."
+      },
+      {
+        "v": "Persuadi",
+        "c": "communication",
+        "r": "convenci",
+        "e": "Persuadi stakeholders a adotar lançamentos em fases, eliminando reversões pós-lançamento."
+      },
+      {
+        "v": "Traduzi",
+        "c": "communication",
+        "r": "expliquei",
+        "e": "Traduzi dados brutos de pesquisa em pontos acionáveis para gerentes regionais."
+      },
+      {
+        "v": "Coordenei",
+        "c": "communication",
+        "r": "trabalhei em",
+        "e": "Coordenei entrevistas à imprensa em 4 fusos horários durante o evento anual de produto."
+      },
+      {
+        "v": "Instruí",
+        "c": "communication",
+        "r": "contei / disse",
+        "e": "Instruí novos executivos de contas sobre protocolos de escalonamento corporativo."
+      },
+      {
+        "v": "Agilizei",
+        "c": "operations",
+        "r": "deixei mais fácil",
+        "e": "Agilizei formulários de cadastro de fornecedores, cortando a aprovação de 6 dias para 1 dia."
+      },
+      {
+        "v": "Padronizei",
+        "c": "operations",
+        "r": "organizei",
+        "e": "Padronizei checklists de fechamento em 14 lojas de varejo."
+      },
+      {
+        "v": "Consolidei",
+        "c": "operations",
+        "r": "combinei",
+        "e": "Consolidei 3 filas legadas de atendimento em um único fluxo de suporte."
+      },
+      {
+        "v": "Agendei",
+        "c": "operations",
+        "r": "marquei",
+        "e": "Agendei janelas de manutenção preventiva para 35 equipamentos hospitalares de imagem."
+      },
+      {
+        "v": "Reformulei",
+        "c": "operations",
+        "r": "mudei",
+        "e": "Reformulei políticas de despesas internas eliminando atrasos em reembolsos."
+      },
+      {
+        "v": "Reestruturei",
+        "c": "operations",
+        "r": "reorganizei",
+        "e": "Reestruturei escalas de turnos reduzindo gastos com horas extras em 16%."
+      },
+      {
+        "v": "Executei",
+        "c": "operations",
+        "r": "fiz",
+        "e": "Executei a logística completa de uma feira para 1.200 participantes abaixo do orçamento."
+      },
+      {
+        "v": "Apliquei",
+        "c": "operations",
+        "r": "garanti",
+        "e": "Apliquei protocolos de inspeção de segurança em 2 chãos de fábrica."
+      },
+      {
+        "v": "Adquiri",
+        "c": "operations",
+        "r": "comprei",
+        "e": "Adquiri embalagens de dois fornecedores para eliminar riscos de falta de estoque."
+      },
+      {
+        "v": "Conciliei",
+        "c": "operations",
+        "r": "cuidei do caixa",
+        "e": "Conciliei caixas diários e lançamentos contábeis com 100% de exatidão."
+      },
+      {
+        "v": "Desenhei",
+        "c": "creative",
+        "r": "fiz",
+        "e": "Desenhei uma biblioteca modular no Figma adotada por 5 aplicações web."
+      },
+      {
+        "v": "Prototipei",
+        "c": "creative",
+        "r": "testei ideia",
+        "e": "Prototipei fluxos interativos de compra validados em 18 sessões de usabilidade."
+      },
+      {
+        "v": "Renovei",
+        "c": "creative",
+        "r": "refiz",
+        "e": "Renovei modelos de e-mail elevando a taxa de cliques de 2,1% para 3,9%."
+      },
+      {
+        "v": "Produzi",
+        "c": "creative",
+        "r": "fiz",
+        "e": "Produzi mais de 30 vídeos curtos explicativos com média de 72% de visualização completa."
+      },
+      {
+        "v": "Elaborei",
+        "c": "creative",
+        "r": "escrevi / fiz",
+        "e": "Elaborei textos de página de destino focados em conversão, baixando a rejeição em 19%."
+      },
+      {
+        "v": "Conceituei",
+        "c": "creative",
+        "r": "pensei em",
+        "e": "Conceituei o tema da campanha sazonal gerando 2,4x mais engajamento social."
+      },
+      {
+        "v": "Ilustrei",
+        "c": "creative",
+        "r": "desenhei",
+        "e": "Ilustrei gráficos de onboarding simplificando etapas complexas de declaração fiscal."
+      },
+      {
+        "v": "Selecionei",
+        "c": "creative",
+        "r": "escolhi",
+        "e": "Selecionei uma curadoria semanal do setor lida por 9.500 profissionais."
+      },
+      {
+        "v": "Reposicionei",
+        "c": "creative",
+        "r": "mudei visual",
+        "e": "Reposicionei linhas de embalagem antes do lançamento no varejo europeu."
+      },
+      {
+        "v": "Refinei",
+        "c": "creative",
+        "r": "ajustei",
+        "e": "Refinei hierarquia tipográfica e espaçamentos mobile em 20 páginas de ajuda."
+      },
+      {
+        "v": "Resolvi",
+        "c": "customer_sales",
+        "r": "arrumei problema",
+        "e": "Resolvi 45+ chamados escalonados por dia mantendo 98% de cumprimento de SLA."
+      },
+      {
+        "v": "Ativei",
+        "c": "customer_sales",
+        "r": "cadastrei",
+        "e": "Ativei 60 novas contas PME durante o pico de lançamento do 4º trimestre."
+      },
+      {
+        "v": "Retive",
+        "c": "customer_sales",
+        "r": "mantive",
+        "e": "Retive 92% das contas em risco por meio de revisões trimestrais proativas."
+      },
+      {
+        "v": "Fechei",
+        "c": "customer_sales",
+        "r": "vendi",
+        "e": "Fechei US$ 520 mil em novos contratos anuais com clientes médios de logística."
+      },
+      {
+        "v": "Converti",
+        "c": "customer_sales",
+        "r": "transformei",
+        "e": "Converti 29% dos leads de webinar em chamadas de descoberta qualificadas."
+      },
+      {
+        "v": "Expandi",
+        "c": "customer_sales",
+        "r": "cresci",
+        "e": "Expandi contas existentes em 34% com propostas personalizadas multiusuário."
+      },
+      {
+        "v": "Cultivei",
+        "c": "customer_sales",
+        "r": "criei",
+        "e": "Cultivei parcerias de indicação com 12 escritórios regionais de contabilidade."
+      },
+      {
+        "v": "Pacifiquei",
+        "c": "customer_sales",
+        "r": "acalmei",
+        "e": "Pacifiquei disputas de faturamento preservando assinaturas anuais de alto valor."
+      },
+      {
+        "v": "Aconselhei",
+        "c": "customer_sales",
+        "r": "ajudei",
+        "e": "Aconselhei potenciais clientes na escolha do plano conforme o volume da equipe."
+      },
+      {
+        "v": "Guiei",
+        "c": "customer_sales",
+        "r": "mostrei como",
+        "e": "Guiei novos usuários em chamadas de configuração, reduzindo o churn em 30 dias em 15%."
+      }
+    ]
+  },
+  "guide": {
+    "formulaHeading": "A fórmula do tópico de alto impacto",
+    "formulaBody": "Verbos fortes entregam mais valor quando combinados a contexto e resultado mensurável:",
+    "formulaStrong": "Verbo de ação + tarefa/ferramenta específica + resultado quantificado.",
+    "formulaAfter": "Por exemplo, trocar \"Responsável pelos relatórios semanais\" por \"Automatizei painéis KPI semanais no Excel, reduzindo o trabalho manual em 4 horas\" mostra impacto real.",
+    "tenseHeading": "Regra rápida de tempo verbal",
+    "tenseRules": [
+      {
+        "lead": "Cargo atual:",
+        "body": "Use o presente para responsabilidades contínuas (ex.: Lidero, Mantenho, Coordeno)."
+      },
+      {
+        "lead": "Cargos anteriores:",
+        "body": "Use sempre o passado (ex.: Liderei, Mantive, Coordenei)."
+      },
+      {
+        "lead": "Sem repetição:",
+        "body": "Evite iniciar dois tópicos seguidos exatamente com o mesmo verbo."
+      }
+    ],
+    "nextBody": "Próximo passo: valide seus tópicos atualizados frente a uma vaga real com nosso {tool}.",
+    "nextToolText": "Comparador ATS de Palavras-chave"
+  }
+}

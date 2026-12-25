@@ -23,6 +23,7 @@ export const LOCALIZED_TOOL_SLUGS: LocalizedToolSlug[] = [
   'remote-timezone-planner',
   'job-application-tracker',
   'job-scam-scanner',
+  'action-verb-finder',
 ];
 
 const toolPageModules = import.meta.glob<{ default?: unknown }>(
