@@ -1,5 +1,5 @@
 ---
-import BaseLayout from '../../layouts/BaseLayout.astro';
+import ToolLayout from '../../layouts/ToolLayout.astro';
 import { getCollection } from 'astro:content';
 
 const countries = (await getCollection('countries'))
@@ -24,40 +24,48 @@ const schema = {
   operatingSystem: 'Any (Web Browser)',
   offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
   url: 'https://easycvlab.com/tools/country-cv-checklist',
-  description: `Interactive pre-submission CV compliance checklist covering ${countries.length} countries including photo rules, paper size, date format, length, and personal detail norms.',
+  description: `Interactive pre-submission CV compliance checklist covering ${countries.length} countries including photo rules, paper size, date format, length, and personal detail norms.`,
 };
+
+const nextSteps = [
+  {
+    title: 'Country CV Comparator',
+    desc: `Compare any 2 of ${countries.length} markets side by side before adapting your resume.`,
+    href: '/tools/country-cv-comparator',
+  },
+  {
+    title: 'PDF ATS Parser Simulator',
+    desc: 'Drop your finished PDF CV to verify text order and contact extraction locally.',
+    href: '/tools/pdf-ats-simulator',
+  },
+  {
+    title: 'Country CV Photo Cropper',
+    desc: 'Resize portraits to Germany, Japan 3x4 cm, EU 35x45 mm, or LinkedIn square presets.',
+    href: '/tools/cv-photo-cropper',
+  },
+];
 ---
 
-<BaseLayout
-  title={`Country CV Compliance Checklist - ${countries.length} Global Job Markets`}
-  description={`Select any of ${countries.length} countries to get an interactive CV checklist covering photo rules, length, paper size, date format, and personal detail norms before you apply.`}
+<ToolLayout
+  title={`Country CV Compliance Checklist - ${countries.length} Global Markets`}
+  description={`Select any of ${countries.length} countries to get an interactive pre-submission CV checklist covering photo rules, length, paper size, date format, and personal detail norms.`}
+  heading="Country CV Compliance Checklist"
+  summary={`Pick any of our ${countries.length} global markets below and tick off every regional requirement - photo etiquette, paper size, length, date format, and protected IDs - before hitting send.`}
+  breadcrumbLabel="Country CV Checklist"
+  privacyNote={`Covers all ${countries.length} verified country guides - instant local checklist`}
+  nextSteps={nextSteps}
   schema={schema}
 >
-  <section class="border-b border-slate-200 bg-white">
-    <div class="mx-auto max-w-5xl px-4 py-10 sm:px-6">
-      <nav class="text-xs font-medium text-slate-500">
-        <a href="/" class="hover:text-blue-600">Home</a>
-        <span class="mx-2">/</span>
-        <a href="/tools" class="hover:text-blue-600">Free Tools</a>
-        <span class="mx-2">/</span>
-        <span class="text-slate-800">Country CV Checklist</span>
-      </nav>
-      <h1 class="mt-3 text-3xl font-extrabold tracking-tight text-slate-900 sm:text-4xl">
-        Country CV Compliance Checklist
-      </h1>
-      <p class="mt-2 max-w-3xl text-slate-600">
-        Pick your target country below and tick off every regional requirement—photo etiquette, paper size, length, date format, and protected personal details—before hitting send.
-      </p>
-    </div>
-  </section>
-
-  <section class="mx-auto max-w-5xl px-4 py-10 sm:px-6">
-    <div class="flex flex-col gap-4 rounded-xl border border-slate-200 bg-white p-6 shadow-xs md:flex-row md:items-end md:justify-between">
+  <div slot="workspace" class="space-y-6">
+    <div class="flex flex-col gap-4 rounded-2xl border border-slate-200 bg-white p-6 shadow-xs md:flex-row md:items-end md:justify-between">
       <div class="flex-1">
         <label for="cc-select" class="block text-xs font-bold uppercase tracking-wider text-slate-700">
           Target Country ({countries.length} Markets Available)
         </label>
-        <select id="cc-select" class="mt-1.5 w-full rounded-lg border border-slate-300 bg-white px-3 py-2.5 text-sm font-semibold text-slate-900 focus:border-blue-500 focus:outline-none md:max-w-sm">
+        <select
+          id="cc-select"
+          class="mt-1.5 w-full rounded-lg border border-slate-300 bg-white px-3 py-2.5 text-sm font-semibold text-slate-900 focus:border-blue-500 focus:outline-none md:max-w-sm"
+        >
           {countries.map((c) => (
             <option value={c.slug}>{c.country} ({c.region})</option>
           ))}
@@ -75,13 +83,17 @@ const schema = {
       </div>
     </div>
 
-    <div id="cc-snapshot" class="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-4"></div>
+    <div id="cc-snapshot" class="grid gap-3 sm:grid-cols-2 lg:grid-cols-4"></div>
 
-    <div class="mt-6 rounded-xl border border-slate-200 bg-white p-6 shadow-xs">
+    <div class="rounded-2xl border border-slate-200 bg-white p-6 shadow-xs">
       <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-100 pb-4">
         <h2 id="cc-heading" class="text-lg font-bold text-slate-900">Pre-Submission Checklist</h2>
         <div class="flex items-center gap-3">
-          <button id="cc-reset" type="button" class="cursor-pointer rounded-md border border-slate-200 px-3 py-1 text-xs font-semibold text-slate-600 hover:bg-slate-50">
+          <button
+            id="cc-reset"
+            type="button"
+            class="cursor-pointer rounded-md border border-slate-200 px-3 py-1 text-xs font-semibold text-slate-600 hover:bg-slate-50 transition"
+          >
             Reset Boxes
           </button>
           <a id="cc-guide-link" href="/countries" class="text-xs font-semibold text-blue-600 hover:underline">
@@ -91,7 +103,39 @@ const schema = {
       </div>
       <div id="cc-list" class="mt-4 space-y-3"></div>
     </div>
-  </section>
+  </div>
+
+  <div slot="guide" class="space-y-8">
+    <section>
+      <h2 class="text-2xl font-bold text-slate-900">Why One Universal CV Template Fails Globally</h2>
+      <p class="mt-2">
+        Reusing a single document across borders silently disqualifies strong candidates. A portrait photo, birth date, or tax identifier that looks routine in one market violates anti-discrimination or data-privacy laws in another (such as POPIA in South Africa, LGPD in Brazil, or GDPR consent clauses in Poland and Italy). Running a 60-second checklist before exporting your PDF catches those mismatches immediately.
+      </p>
+    </section>
+
+    <section>
+      <h2 class="text-2xl font-bold text-slate-900">Three Quick Rules for Any Market</h2>
+      <ul class="mt-3 list-disc space-y-2 pl-5">
+        <li><strong>Match paper sizing:</strong> North America and Mexico use <em>US Letter (8.5 x 11 in)</em>; Europe, Asia-Pacific, Middle East, Africa, and South America almost universally print on <em>A4 (210 x 297 mm)</em>.</li>
+        <li><strong>Keep ID numbers off open CVs:</strong> Always remove SSN, SIN, PPS, NRIC, BSN, CPR, PESEL, CPF, CURP, T.C. Kimlik No, Iqama, or SA ID numbers before sending applications.</li>
+        <li><strong>Verify text extractability:</strong> After ticking every box above, run the exported PDF through our <a href="/tools/pdf-ats-simulator" class="font-semibold text-blue-600 underline">PDF ATS Parser Simulator</a> to confirm selectable reading order.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2 class="text-2xl font-bold text-slate-900">Frequently Asked Questions</h2>
+      <div class="mt-4 space-y-3">
+        <details class="rounded-xl border border-slate-200 bg-white p-4">
+          <summary class="cursor-pointer font-bold text-slate-900">Do I need 100% checked boxes before applying?</summary>
+          <p class="mt-2 text-sm text-slate-600">Focus on every Required and Avoid item first. Optional items (such as a portrait in Germany or notice period in Singapore/UAE) depend on the specific employer type and posting wording.</p>
+        </details>
+        <details class="rounded-xl border border-slate-200 bg-white p-4">
+          <summary class="cursor-pointer font-bold text-slate-900">Can I compare two countries side by side?</summary>
+          <p class="mt-2 text-sm text-slate-600">Yes - open the <a href="/tools/country-cv-comparator" class="font-semibold text-blue-600 underline">Country CV Comparator</a> to spot exact differences across photo rules, length, paper sizing, and privacy norms.</p>
+        </details>
+      </div>
+    </section>
+  </div>
 
   <script type="application/json" id="country-checklist-data" set:html={JSON.stringify(countries)} />
 
@@ -165,9 +209,21 @@ const schema = {
       });
 
       const items: Array<{ label: string; status: string; note: string }> = [
-        { label: `Paper size set to ${item.paperSize}`, status: 'Required', note: 'Verify page margins and PDF export alignment before sending.' },
-        { label: `Consistent date format (${item.dateFormat})`, status: 'Required', note: 'Use the exact same date style across every role and degree.' },
-        { label: `Length matches local target (${item.standardLength})`, status: 'Required', note: 'Trim filler or split older history into one-line summaries.' },
+        {
+          label: `Paper size set to ${item.paperSize}`,
+          status: 'Required',
+          note: 'Verify page margins and PDF export alignment before sending.',
+        },
+        {
+          label: `Consistent date format (${item.dateFormat})`,
+          status: 'Required',
+          note: 'Use the exact same date style across every role and degree.',
+        },
+        {
+          label: `Length matches local target (${item.standardLength})`,
+          status: 'Required',
+          note: 'Trim filler or compress older roles into concise one-line summaries.',
+        },
         ...item.quickRules,
       ];
 
@@ -229,4 +285,4 @@ const schema = {
 
     renderCountry();
   </script>
-</BaseLayout>
+</ToolLayout>
