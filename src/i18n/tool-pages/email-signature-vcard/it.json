@@ -1,0 +1,106 @@
+{
+  "code": "it",
+  "slug": "email-signature-vcard",
+  "meta": {
+    "title": "Generatore Firma Email HTML e QR Code vCard (.vcf)",
+    "description": "Crea firme email HTML pulite per Gmail e Outlook e un biglietto da visita digitale QR vCard (.vcf) per il tuo CV. 100% gratis, zero upload e zero filigrane.",
+    "heading": "Generatore Firma Email e QR vCard",
+    "summary": "Inserisci i tuoi recapiti una sola volta per generare una firma HTML pronta per Gmail/Outlook e un codice QR vCard salvabile subito dai recruiter.",
+    "breadcrumbLabel": "Firma Email e QR vCard",
+    "privacyNote": "Generazione 100% locale - zero pixel di tracciamento o link esterni",
+    "nextStepHeading": "Prossimo passo consigliato",
+    "schemaName": "Generatore Firma Email HTML e QR vCard",
+    "schemaDescription": "Genera firme HTML compatibili con Gmail/Outlook insieme a codici QR scansionabili e file contatto vCard (.vcf) per il CV."
+  },
+  "nextSteps": [
+    {
+      "key": "cv-photo-cropper",
+      "title": "Ritaglia Foto per CV",
+      "desc": "Prepara un avatar quadrato per LinkedIn o un ritratto conforme per il CV."
+    },
+    {
+      "key": "cover-letter-generator",
+      "title": "Generatore Lettera di Presentazione",
+      "desc": "Scrivi email di candidatura da abbinare alla tua nuova firma."
+    },
+    {
+      "key": "pdf-dossier-merger",
+      "title": "Unisci Dossier PDF",
+      "desc": "Raggruppa CV finale e certificati in un unico file pulito per i portali."
+    }
+  ],
+  "workspace": {
+    "detailsHeading": "I tuoi dati di contatto",
+    "resetSampleBtn": "Ripristina esempio",
+    "nameLabel": "Nome completo",
+    "titleLabel": "Ruolo / titolo",
+    "orgLabel": "Azienda (opzionale)",
+    "locLabel": "Città, Paese",
+    "emailLabel": "Indirizzo email",
+    "phoneLabel": "Numero di telefono",
+    "linkedinLabel": "URL LinkedIn",
+    "linkedinPlaceholder": "https://linkedin.com/in/tuonome",
+    "websiteLabel": "Portfolio / sito web (opzionale)",
+    "websitePlaceholder": "https://tuoportfolio.it",
+    "layoutLabel": "Layout firma",
+    "layouts": {
+      "bar": "Barra laterale colorata",
+      "minimal": "Classico minimale",
+      "compact": "Compatto due righe"
+    },
+    "colorLabel": "Colore d'accento",
+    "colors": {
+      "blue": "Blu Lab",
+      "slate": "Ardesia executive",
+      "emerald": "Smeraldo",
+      "indigo": "Indaco",
+      "teal": "Ottanio",
+      "crimson": "Cremisi"
+    },
+    "sigHeading": "1. Firma Email HTML (Gmail e Outlook)",
+    "copyRichBtn": "Copia firma",
+    "copiedRichBtn": "Copiato!",
+    "copiedHtmlFallbackBtn": "HTML copiato",
+    "copyHtmlBtn": "Copia HTML",
+    "dlHtmlBtn": "Scarica .html",
+    "sigTip": "Su Gmail: Impostazioni → Visualizza tutte le impostazioni → Generali → Firma → Incolla direttamente dopo aver cliccato Copia firma.",
+    "qrHeading": "2. Biglietto QR scansionabile (vCard 3.0)",
+    "qrSub": "Importazione diretta in rubrica - non scade mai, nessun reindirizzamento",
+    "dlQrBtn": "Scarica QR (.png)",
+    "dlVcfBtn": "Scarica .vcf",
+    "payloadHeading": "Contenuto vCard codificato",
+    "copyVcfBtn": "Copia testo",
+    "copiedBtn": "Copiato!",
+    "bytesTemplate": "{bytes} byte",
+    "qrWarnLong": "Dati lunghi - riduci i campi opzionali affinché il QR stampato resti facile da scansionare.",
+    "qrWarnTooLong": "Il testo è troppo lungo per un codice QR standard. Accorcia i campi.",
+    "portfolioLabel": "Portfolio",
+    "docTitle": "Firma Email",
+    "defaultName": "Alex Morgan",
+    "sample": {
+      "name": "Giulia Conti",
+      "title": "Data Analyst",
+      "org": "NordLogistica Srl",
+      "loc": "Milano, Italia",
+      "email": "giulia.conti@example.com",
+      "phone": "+39 340 555 0192",
+      "linkedin": "https://linkedin.com/in/giuliaconti",
+      "website": "https://giuliaconti.example.com"
+    }
+  },
+  "guide": {
+    "staticHeading": "QR vCard statico diretto vs. servizi QR \"dinamici\"",
+    "staticBody": "Molti generatori gratuiti inseriscono un link abbreviato che scade dopo 14 giorni o richiede un abbonamento proprio quando il recruiter scansiona il tuo CV stampato. Questo strumento scrive lo standard vCard 3.0 direttamente nel codice QR: funziona offline, per sempre e senza tracciamento.",
+    "whereHeading": "Dove usare firma email e codice QR",
+    "whereItems": [
+      {
+        "lead": "Email di candidatura e networking:",
+        "body": "Incolla la firma HTML a tabella in Gmail, Outlook o Apple Mail per rendere subito visibili LinkedIn e telefono."
+      },
+      {
+        "lead": "Fiere del lavoro e CV stampati:",
+        "body": "Posiziona il PNG del QR in un angolo pulito (almeno 20 x 20 mm) accanto a email e telefono in testo — per i sistemi ATS non affidarti solo al QR."
+      }
+    ]
+  }
+}

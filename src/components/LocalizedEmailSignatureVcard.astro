@@ -1,0 +1,599 @@
+---
+import ToolLayout from '../layouts/ToolLayout.astro';
+import { SITE } from '../data/site';
+import { getToolPageHref, getToolPageMessages } from '../i18n/toolPages';
+import type { Locale } from '../i18n/config';
+import type { EmailSignatureVcardMessages } from '../i18n/toolPagesTypes';
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const m = getToolPageMessages<EmailSignatureVcardMessages>('email-signature-vcard', locale);
+const isDefault = locale === 'en';
+const pageUrl = isDefault
+  ? `${SITE.url}/tools/email-signature-vcard/`
+  : `${SITE.url}/${locale}/tools/email-signature-vcard/`;
+
+const schema = {
+  '@context': 'https://schema.org',
+  '@type': 'SoftwareApplication',
+  name: m.meta.schemaName,
+  applicationCategory: 'BusinessApplication',
+  operatingSystem: 'Any (Web Browser)',
+  inLanguage: locale,
+  offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
+  url: pageUrl,
+  description: m.meta.schemaDescription,
+};
+
+const nextSteps = m.nextSteps.map((s) => ({
+  title: s.title,
+  desc: s.desc,
+  href: getToolPageHref(s.key, locale),
+}));
+
+const clientI18n = {
+  locale,
+  copyRichBtn: m.workspace.copyRichBtn,
+  copiedRichBtn: m.workspace.copiedRichBtn,
+  copiedHtmlFallbackBtn: m.workspace.copiedHtmlFallbackBtn,
+  copyHtmlBtn: m.workspace.copyHtmlBtn,
+  copyVcfBtn: m.workspace.copyVcfBtn,
+  copiedBtn: m.workspace.copiedBtn,
+  bytesTemplate: m.workspace.bytesTemplate,
+  qrWarnLong: m.workspace.qrWarnLong,
+  qrWarnTooLong: m.workspace.qrWarnTooLong,
+  portfolioLabel: m.workspace.portfolioLabel,
+  docTitle: m.workspace.docTitle,
+  defaultName: m.workspace.defaultName,
+  sample: m.workspace.sample,
+};
+---
+
+<ToolLayout
+  lang={locale}
+  title={m.meta.title}
+  description={m.meta.description}
+  heading={m.meta.heading}
+  summary={m.meta.summary}
+  breadcrumbLabel={m.meta.breadcrumbLabel}
+  privacyNote={m.meta.privacyNote}
+  nextStepHeading={m.meta.nextStepHeading}
+  nextSteps={nextSteps}
+  schema={schema}
+>
+  <div slot="workspace" class="grid gap-8 lg:grid-cols-12">
+    <form class="space-y-4 rounded-2xl border border-slate-200 bg-white p-6 shadow-xs lg:col-span-5">
+      <div class="flex items-center justify-between gap-2">
+        <h2 class="text-sm font-bold text-slate-900">{m.workspace.detailsHeading}</h2>
+        <button id="ev-sample-btn" type="button" class="cursor-pointer rounded-md border border-slate-200 px-2.5 py-1 text-[11px] font-semibold text-slate-700 hover:bg-slate-50">
+          {m.workspace.resetSampleBtn}
+        </button>
+      </div>
+
+      <div class="grid gap-3 sm:grid-cols-2">
+        <div>
+          <label for="ev-name" class="block text-xs font-bold text-slate-700">{m.workspace.nameLabel}</label>
+          <input id="ev-name" type="text" dir="auto" class="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2 text-sm focus:border-blue-500 focus:outline-none" />
+        </div>
+        <div>
+          <label for="ev-title" class="block text-xs font-bold text-slate-700">{m.workspace.titleLabel}</label>
+          <input id="ev-title" type="text" dir="auto" class="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2 text-sm focus:border-blue-500 focus:outline-none" />
+        </div>
+      </div>
+
+      <div class="grid gap-3 sm:grid-cols-2">
+        <div>
+          <label for="ev-org" class="block text-xs font-bold text-slate-700">{m.workspace.orgLabel}</label>
+          <input id="ev-org" type="text" dir="auto" class="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2 text-sm focus:border-blue-500 focus:outline-none" />
+        </div>
+        <div>
+          <label for="ev-loc" class="block text-xs font-bold text-slate-700">{m.workspace.locLabel}</label>
+          <input id="ev-loc" type="text" dir="auto" class="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2 text-sm focus:border-blue-500 focus:outline-none" />
+        </div>
+      </div>
+
+      <div class="grid gap-3 sm:grid-cols-2">
+        <div>
+          <label for="ev-email" class="block text-xs font-bold text-slate-700">{m.workspace.emailLabel}</label>
+          <input id="ev-email" type="email" dir="ltr" class="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2 text-start text-sm focus:border-blue-500 focus:outline-none" />
+        </div>
+        <div>
+          <label for="ev-phone" class="block text-xs font-bold text-slate-700">{m.workspace.phoneLabel}</label>
+          <input id="ev-phone" type="tel" dir="ltr" class="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2 text-start text-sm focus:border-blue-500 focus:outline-none" />
+        </div>
+      </div>
+
+      <div>
+        <label for="ev-linkedin" class="block text-xs font-bold text-slate-700">{m.workspace.linkedinLabel}</label>
+        <input id="ev-linkedin" type="url" dir="ltr" placeholder={m.workspace.linkedinPlaceholder} class="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2 text-start text-sm focus:border-blue-500 focus:outline-none" />
+      </div>
+
+      <div>
+        <label for="ev-website" class="block text-xs font-bold text-slate-700">{m.workspace.websiteLabel}</label>
+        <input id="ev-website" type="url" dir="ltr" placeholder={m.workspace.websitePlaceholder} class="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2 text-start text-sm focus:border-blue-500 focus:outline-none" />
+      </div>
+
+      <div class="grid gap-3 border-t border-slate-100 pt-4 sm:grid-cols-2">
+        <div>
+          <label for="ev-layout" class="block text-xs font-bold text-slate-700">{m.workspace.layoutLabel}</label>
+          <select id="ev-layout" class="mt-1 w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm focus:border-blue-500 focus:outline-none">
+            <option value="bar" selected>{m.workspace.layouts.bar}</option>
+            <option value="minimal">{m.workspace.layouts.minimal}</option>
+            <option value="compact">{m.workspace.layouts.compact}</option>
+          </select>
+        </div>
+        <div>
+          <label for="ev-color" class="block text-xs font-bold text-slate-700">{m.workspace.colorLabel}</label>
+          <select id="ev-color" class="mt-1 w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm focus:border-blue-500 focus:outline-none">
+            <option value="#2563EB" selected>{m.workspace.colors.blue}</option>
+            <option value="#0F172A">{m.workspace.colors.slate}</option>
+            <option value="#059669">{m.workspace.colors.emerald}</option>
+            <option value="#4F46E5">{m.workspace.colors.indigo}</option>
+            <option value="#0D9488">{m.workspace.colors.teal}</option>
+            <option value="#E11D48">{m.workspace.colors.crimson}</option>
+          </select>
+        </div>
+      </div>
+    </form>
+
+    <div class="space-y-6 lg:col-span-7">
+      <div class="rounded-2xl border border-slate-200 bg-white p-6 shadow-xs">
+        <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-100 pb-3">
+          <h2 class="text-base font-bold text-slate-900">{m.workspace.sigHeading}</h2>
+          <div class="flex flex-wrap gap-2">
+            <button id="ev-copy-rich" type="button" class="cursor-pointer rounded-lg bg-blue-600 px-3.5 py-1.5 text-xs font-semibold text-white hover:bg-blue-700 transition">
+              {m.workspace.copyRichBtn}
+            </button>
+            <button id="ev-copy-html" type="button" class="cursor-pointer rounded-lg border border-slate-300 bg-white px-3 py-1.5 text-xs font-semibold text-slate-700 hover:bg-slate-50 transition">
+              {m.workspace.copyHtmlBtn}
+            </button>
+            <button id="ev-dl-html" type="button" class="cursor-pointer rounded-lg border border-slate-300 bg-white px-3 py-1.5 text-xs font-semibold text-slate-700 hover:bg-slate-50 transition">
+              {m.workspace.dlHtmlBtn}
+            </button>
+          </div>
+        </div>
+        <div class="mt-4 overflow-x-auto rounded-xl border border-slate-200 bg-slate-50/70 p-5">
+          <div id="ev-sig-preview" class="rounded-lg border border-slate-200 bg-white p-4"></div>
+        </div>
+        <p id="ev-sig-tip" class="mt-2.5 text-[11px] text-slate-500">
+          {m.workspace.sigTip}
+        </p>
+      </div>
+
+      <div class="rounded-2xl border border-slate-200 bg-white p-6 shadow-xs">
+        <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-100 pb-3">
+          <div>
+            <h2 class="text-base font-bold text-slate-900">{m.workspace.qrHeading}</h2>
+            <p class="text-[11px] text-slate-500">{m.workspace.qrSub}</p>
+          </div>
+          <div class="flex flex-wrap gap-2">
+            <button id="ev-dl-qr" type="button" class="cursor-pointer rounded-lg bg-slate-900 px-3.5 py-1.5 text-xs font-semibold text-white hover:bg-slate-800 transition">
+              {m.workspace.dlQrBtn}
+            </button>
+            <button id="ev-dl-vcf" type="button" class="cursor-pointer rounded-lg border border-slate-300 bg-white px-3 py-1.5 text-xs font-semibold text-slate-700 hover:bg-slate-50 transition">
+              {m.workspace.dlVcfBtn}
+            </button>
+          </div>
+        </div>
+
+        <div class="mt-5 grid gap-5 sm:grid-cols-[220px_minmax(0,1fr)] sm:items-center">
+          <div class="flex flex-col items-center justify-center rounded-xl border border-slate-200 bg-white p-3">
+            <canvas id="ev-qr-canvas" class="h-48 w-48"></canvas>
+            <p id="ev-qr-bytes" dir="ltr" class="mt-2 inline-block text-[11px] font-medium text-slate-500">0 bytes</p>
+          </div>
+          <div class="min-w-0 space-y-2.5">
+            <div class="flex items-center justify-between gap-2">
+              <p class="text-xs font-bold uppercase tracking-wider text-slate-500">{m.workspace.payloadHeading}</p>
+              <button id="ev-copy-vcf" type="button" class="cursor-pointer text-xs font-semibold text-blue-600 hover:underline">
+                {m.workspace.copyVcfBtn}
+              </button>
+            </div>
+            <pre id="ev-vcf-preview" dir="ltr" class="max-h-48 overflow-auto whitespace-pre-wrap rounded-lg border border-slate-200 bg-slate-50 p-3 text-left font-mono text-[11px] leading-relaxed text-slate-700"></pre>
+            <p id="ev-qr-warn" class="hidden rounded-lg bg-amber-50 px-3 py-2 text-[11px] font-semibold text-amber-800 ring-1 ring-amber-200">
+              {m.workspace.qrWarnLong}
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div slot="guide" class="space-y-8">
+    <section>
+      <h2 class="text-2xl font-bold text-slate-900">{m.guide.staticHeading}</h2>
+      <p class="mt-2">{m.guide.staticBody}</p>
+    </section>
+
+    <section>
+      <h2 class="text-2xl font-bold text-slate-900">{m.guide.whereHeading}</h2>
+      <ul class="mt-3 list-disc space-y-2 ps-5">
+        {m.guide.whereItems.map((item) => (
+          <li><strong>{item.lead}</strong> {item.body}</li>
+        ))}
+      </ul>
+    </section>
+  </div>
+
+  <script type="application/json" id="ev-i18n" set:html={JSON.stringify(clientI18n).replaceAll('<', '\\u003c')} />
+
+  <script>
+    import QRCode from 'qrcode';
+
+    interface EvSample {
+      name: string;
+      title: string;
+      org: string;
+      loc: string;
+      email: string;
+      phone: string;
+      linkedin: string;
+      website: string;
+    }
+
+    interface EvI18n {
+      locale: string;
+      copyRichBtn: string;
+      copiedRichBtn: string;
+      copiedHtmlFallbackBtn: string;
+      copyHtmlBtn: string;
+      copyVcfBtn: string;
+      copiedBtn: string;
+      bytesTemplate: string;
+      qrWarnLong: string;
+      qrWarnTooLong: string;
+      portfolioLabel: string;
+      docTitle: string;
+      defaultName: string;
+      sample: EvSample;
+    }
+
+    const i18n = JSON.parse(document.getElementById('ev-i18n')?.textContent || '{}') as EvI18n;
+    const isRtl = document.documentElement.dir === 'rtl';
+
+    const nameEl = document.getElementById('ev-name') as HTMLInputElement;
+    const titleEl = document.getElementById('ev-title') as HTMLInputElement;
+    const orgEl = document.getElementById('ev-org') as HTMLInputElement;
+    const locEl = document.getElementById('ev-loc') as HTMLInputElement;
+    const emailEl = document.getElementById('ev-email') as HTMLInputElement;
+    const phoneEl = document.getElementById('ev-phone') as HTMLInputElement;
+    const liEl = document.getElementById('ev-linkedin') as HTMLInputElement;
+    const webEl = document.getElementById('ev-website') as HTMLInputElement;
+    const layoutEl = document.getElementById('ev-layout') as HTMLSelectElement;
+    const colorEl = document.getElementById('ev-color') as HTMLSelectElement;
+    const sampleBtn = document.getElementById('ev-sample-btn') as HTMLButtonElement;
+
+    const sigPreviewEl = document.getElementById('ev-sig-preview') as HTMLDivElement;
+    const copyRichBtn = document.getElementById('ev-copy-rich') as HTMLButtonElement;
+    const copyHtmlBtn = document.getElementById('ev-copy-html') as HTMLButtonElement;
+    const dlHtmlBtn = document.getElementById('ev-dl-html') as HTMLButtonElement;
+
+    const qrCanvas = document.getElementById('ev-qr-canvas') as HTMLCanvasElement;
+    const qrBytesEl = document.getElementById('ev-qr-bytes') as HTMLParagraphElement;
+    const vcfPreviewEl = document.getElementById('ev-vcf-preview') as HTMLPreElement;
+    const qrWarnEl = document.getElementById('ev-qr-warn') as HTMLParagraphElement;
+    const dlQrBtn = document.getElementById('ev-dl-qr') as HTMLButtonElement;
+    const dlVcfBtn = document.getElementById('ev-dl-vcf') as HTMLButtonElement;
+    const copyVcfBtn = document.getElementById('ev-copy-vcf') as HTMLButtonElement;
+
+    const escHtml = (s: string) =>
+      s
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#39;');
+
+    const safeHref = (raw: string): string => {
+      const t = raw.trim();
+      if (!t) return '';
+      if (/^https?:\/\//i.test(t)) return t;
+      if (/^[a-z0-9.-]+\.[a-z]{2,}/i.test(t)) return `https://${t}`;
+      return '';
+    };
+
+    const escVcard = (s: string) =>
+      s
+        .replace(/\r?\n/g, ' ')
+        .replace(/\\/g, '\\\\')
+        .replace(/;/g, '\\;')
+        .replace(/,/g, '\\,')
+        .trim();
+
+    const getFields = () => ({
+      name: nameEl.value.trim() || i18n.defaultName || 'Alex Morgan',
+      title: titleEl.value.trim(),
+      org: orgEl.value.trim(),
+      loc: locEl.value.trim(),
+      email: emailEl.value.trim(),
+      phone: phoneEl.value.trim(),
+      linkedin: safeHref(liEl.value),
+      website: safeHref(webEl.value),
+      layout: layoutEl.value,
+      color: colorEl.value,
+    });
+
+    const buildSignatureHtml = (f: ReturnType<typeof getFields>): string => {
+      const dirAttr = isRtl ? 'rtl' : 'ltr';
+      const alignStyle = isRtl ? 'text-align:right;' : 'text-align:left;';
+      const roleLine = [f.title, f.org].filter(Boolean).join(' | ');
+      const contactParts: string[] = [];
+      if (f.email) {
+        contactParts.push(
+          `<a href="mailto:${escHtml(f.email)}" dir="ltr" style="direction:ltr;unicode-bidi:embed;color:#334155;text-decoration:none;">${escHtml(f.email)}</a>`
+        );
+      }
+      if (f.phone) {
+        const telClean = f.phone.replace(/[^+\d]/g, '');
+        contactParts.push(
+          `<a href="tel:${escHtml(telClean)}" dir="ltr" style="direction:ltr;unicode-bidi:embed;color:#334155;text-decoration:none;">${escHtml(f.phone)}</a>`
+        );
+      }
+      const linkParts: string[] = [];
+      if (f.linkedin) {
+        linkParts.push(
+          `<a href="${escHtml(f.linkedin)}" style="color:${escHtml(f.color)};text-decoration:none;font-weight:600;">LinkedIn</a>`
+        );
+      }
+      if (f.website) {
+        linkParts.push(
+          `<a href="${escHtml(f.website)}" style="color:${escHtml(f.color)};text-decoration:none;font-weight:600;">${escHtml(i18n.portfolioLabel || 'Portfolio')}</a>`
+        );
+      }
+      if (f.loc) {
+        linkParts.push(`<span style="color:#64748B;">${escHtml(f.loc)}</span>`);
+      }
+
+      if (f.layout === 'compact') {
+        const inlineMeta = [...contactParts, ...linkParts].join(' &nbsp;|&nbsp; ');
+        return `<table dir="${dirAttr}" cellpadding="0" cellspacing="0" border="0" style="font-family:Arial,Helvetica,sans-serif;color:#0F172A;line-height:1.45;${alignStyle}"><tr><td><div style="font-size:15px;font-weight:700;color:#0F172A;">${escHtml(f.name)}${roleLine ? ` <span style="font-weight:400;color:${escHtml(f.color)};">- ${escHtml(roleLine)}</span>` : ''}</div>${inlineMeta ? `<div style="font-size:12px;margin-top:3px;color:#334155;">${inlineMeta}</div>` : ''}</td></tr></table>`;
+      }
+
+      const borderStyle = f.layout === 'bar'
+        ? isRtl
+          ? `border-right:3px solid ${escHtml(f.color)};padding-right:14px;`
+          : `border-left:3px solid ${escHtml(f.color)};padding-left:14px;`
+        : 'padding:0;';
+      return `<table dir="${dirAttr}" cellpadding="0" cellspacing="0" border="0" style="font-family:Arial,Helvetica,sans-serif;color:#0F172A;line-height:1.45;${alignStyle}"><tr><td style="${borderStyle}"><div style="font-size:16px;font-weight:700;color:#0F172A;">${escHtml(f.name)}</div>${roleLine ? `<div style="font-size:13px;font-weight:600;color:${escHtml(f.color)};margin-top:1px;">${escHtml(roleLine)}</div>` : ''}${contactParts.length ? `<div style="font-size:12px;color:#334155;margin-top:6px;">${contactParts.join(' &nbsp;&middot;&nbsp; ')}</div>` : ''}${linkParts.length ? `<div style="font-size:12px;margin-top:3px;">${linkParts.join(' &nbsp;&middot;&nbsp; ')}</div>` : ''}</td></tr></table>`;
+    };
+
+    const renderSafeSignaturePreview = (f: ReturnType<typeof getFields>) => {
+      sigPreviewEl.replaceChildren();
+      const wrap = document.createElement('div');
+      wrap.dir = isRtl ? 'rtl' : 'ltr';
+      wrap.style.fontFamily = 'Arial, Helvetica, sans-serif';
+      wrap.style.lineHeight = '1.45';
+      wrap.style.textAlign = isRtl ? 'right' : 'left';
+      if (f.layout === 'bar') {
+        if (isRtl) {
+          wrap.style.borderRight = `3px solid ${f.color}`;
+          wrap.style.paddingRight = '14px';
+        } else {
+          wrap.style.borderLeft = `3px solid ${f.color}`;
+          wrap.style.paddingLeft = '14px';
+        }
+      }
+
+      const roleLine = [f.title, f.org].filter(Boolean).join(' | ');
+      const top = document.createElement('div');
+      top.style.fontSize = f.layout === 'compact' ? '15px' : '16px';
+      top.style.fontWeight = '700';
+      top.style.color = '#0F172A';
+      top.textContent = f.name;
+
+      if (f.layout === 'compact' && roleLine) {
+        const inlineRole = document.createElement('span');
+        inlineRole.style.fontWeight = '400';
+        inlineRole.style.color = f.color;
+        inlineRole.textContent = ` - ${roleLine}`;
+        top.appendChild(inlineRole);
+      }
+      wrap.appendChild(top);
+
+      if (f.layout !== 'compact' && roleLine) {
+        const roleDiv = document.createElement('div');
+        roleDiv.style.fontSize = '13px';
+        roleDiv.style.fontWeight = '600';
+        roleDiv.style.color = f.color;
+        roleDiv.style.marginTop = '1px';
+        roleDiv.textContent = roleLine;
+        wrap.appendChild(roleDiv);
+      }
+
+      const addInlineRow = (items: HTMLElement[], marginTop: string) => {
+        if (!items.length) return;
+        const row = document.createElement('div');
+        row.style.fontSize = '12px';
+        row.style.marginTop = marginTop;
+        row.style.color = '#334155';
+        items.forEach((node, idx) => {
+          if (idx > 0) {
+            const sep = document.createElement('span');
+            sep.style.color = '#94A3B8';
+            sep.textContent = f.layout === 'compact' ? '  |  ' : '  -  ';
+            row.appendChild(sep);
+          }
+          row.appendChild(node);
+        });
+        wrap.appendChild(row);
+      };
+
+      const makeAnchor = (href: string, text: string, color: string, bold = false, forceLtr = false) => {
+        const a = document.createElement('a');
+        a.href = href;
+        a.textContent = text;
+        a.style.color = color;
+        a.style.textDecoration = 'none';
+        if (bold) a.style.fontWeight = '600';
+        if (forceLtr) {
+          a.dir = 'ltr';
+          a.style.unicodeBidi = 'embed';
+        }
+        return a;
+      };
+
+      const contacts: HTMLElement[] = [];
+      if (f.email) contacts.push(makeAnchor(`mailto:${f.email}`, f.email, '#334155', false, true));
+      if (f.phone) contacts.push(makeAnchor(`tel:${f.phone.replace(/[^+\d]/g, '')}`, f.phone, '#334155', false, true));
+
+      const links: HTMLElement[] = [];
+      if (f.linkedin) links.push(makeAnchor(f.linkedin, 'LinkedIn', f.color, true));
+      if (f.website) links.push(makeAnchor(f.website, i18n.portfolioLabel || 'Portfolio', f.color, true));
+      if (f.loc) {
+        const sp = document.createElement('span');
+        sp.style.color = '#64748B';
+        sp.textContent = f.loc;
+        links.push(sp);
+      }
+
+      if (f.layout === 'compact') {
+        addInlineRow([...contacts, ...links], '3px');
+      } else {
+        addInlineRow(contacts, '6px');
+        addInlineRow(links, '3px');
+      }
+
+      sigPreviewEl.appendChild(wrap);
+    };
+
+    const buildVcard = (f: ReturnType<typeof getFields>): string => {
+      const parts = f.name.split(/\s+/).filter(Boolean);
+      const last = parts.length > 1 ? parts.pop() ?? '' : '';
+      const first = parts.join(' ') || f.name;
+      const lines = [
+        'BEGIN:VCARD',
+        'VERSION:3.0',
+        `N:${escVcard(last)};${escVcard(first)};;;`,
+        `FN:${escVcard(f.name)}`,
+      ];
+      if (f.org) lines.push(`ORG:${escVcard(f.org)}`);
+      if (f.title) lines.push(`TITLE:${escVcard(f.title)}`);
+      if (f.phone) lines.push(`TEL;TYPE=CELL:${escVcard(f.phone)}`);
+      if (f.email) lines.push(`EMAIL;TYPE=INTERNET:${escVcard(f.email)}`);
+      if (f.loc) lines.push(`ADR;TYPE=HOME:;;${escVcard(f.loc)};;;;`);
+      if (f.linkedin) lines.push(`URL:${escVcard(f.linkedin)}`);
+      else if (f.website) lines.push(`URL:${escVcard(f.website)}`);
+      if (f.linkedin && f.website) lines.push(`NOTE:Portfolio ${escVcard(f.website)}`);
+      lines.push('END:VCARD');
+      return lines.join('\n');
+    };
+
+    let lastHtml = '';
+    let lastVcf = '';
+    let qrRenderTick = 0;
+
+    const updateAll = async () => {
+      const f = getFields();
+      lastHtml = buildSignatureHtml(f);
+      lastVcf = buildVcard(f);
+      renderSafeSignaturePreview(f);
+      vcfPreviewEl.textContent = lastVcf;
+
+      const byteLen = new TextEncoder().encode(lastVcf).length;
+      qrBytesEl.textContent = i18n.bytesTemplate.replaceAll('{bytes}', String(byteLen));
+      qrWarnEl.textContent = i18n.qrWarnLong;
+      qrWarnEl.classList.toggle('hidden', byteLen <= 380);
+
+      const ticket = ++qrRenderTick;
+      try {
+        await QRCode.toCanvas(qrCanvas, lastVcf, {
+          width: 240,
+          margin: 2,
+          errorCorrectionLevel: 'M',
+          color: { dark: '#0F172A', light: '#FFFFFF' },
+        });
+      } catch {
+        if (ticket === qrRenderTick) {
+          qrWarnEl.textContent = i18n.qrWarnTooLong;
+          qrWarnEl.classList.remove('hidden');
+        }
+      }
+    };
+
+    const flash = (btn: HTMLButtonElement, label: string, orig: string) => {
+      btn.textContent = label;
+      setTimeout(() => { btn.textContent = orig; }, 1200);
+    };
+
+    copyRichBtn.addEventListener('click', async () => {
+      try {
+        if (typeof ClipboardItem !== 'undefined' && navigator.clipboard?.write) {
+          const item = new ClipboardItem({
+            'text/html': new Blob([lastHtml], { type: 'text/html' }),
+            'text/plain': new Blob([sigPreviewEl.textContent ?? ''], { type: 'text/plain' }),
+          });
+          await navigator.clipboard.write([item]);
+          flash(copyRichBtn, i18n.copiedRichBtn, i18n.copyRichBtn);
+          return;
+        }
+      } catch {
+        // Fallback below
+      }
+      await navigator.clipboard?.writeText(lastHtml);
+      flash(copyRichBtn, i18n.copiedHtmlFallbackBtn, i18n.copyRichBtn);
+    });
+
+    copyHtmlBtn.addEventListener('click', async () => {
+      await navigator.clipboard?.writeText(lastHtml);
+      flash(copyHtmlBtn, i18n.copiedBtn, i18n.copyHtmlBtn);
+    });
+
+    dlHtmlBtn.addEventListener('click', () => {
+      const dirAttr = isRtl ? 'rtl' : 'ltr';
+      const fullDoc = `<!doctype html><html lang="${escHtml(i18n.locale)}" dir="${dirAttr}"><head><meta charset="utf-8"><title>${escHtml(i18n.docTitle)}</title></head><body>${lastHtml}</body></html>`;
+      const blob = new Blob([fullDoc], { type: 'text/html;charset=utf-8' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = 'email-signature.html';
+      a.click();
+      setTimeout(() => URL.revokeObjectURL(url), 2000);
+    });
+
+    dlQrBtn.addEventListener('click', () => {
+      const url = qrCanvas.toDataURL('image/png');
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = 'cv-contact-qr.png';
+      a.click();
+    });
+
+    dlVcfBtn.addEventListener('click', () => {
+      const blob = new Blob([lastVcf], { type: 'text/vcard;charset=utf-8' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = 'contact-card.vcf';
+      a.click();
+      setTimeout(() => URL.revokeObjectURL(url), 2000);
+    });
+
+    copyVcfBtn.addEventListener('click', async () => {
+      await navigator.clipboard?.writeText(lastVcf);
+      flash(copyVcfBtn, i18n.copiedBtn, i18n.copyVcfBtn);
+    });
+
+    const fillSample = () => {
+      const s = i18n.sample;
+      nameEl.value = s.name;
+      titleEl.value = s.title;
+      orgEl.value = s.org;
+      locEl.value = s.loc;
+      emailEl.value = s.email;
+      phoneEl.value = s.phone;
+      liEl.value = s.linkedin;
+      webEl.value = s.website;
+      updateAll();
+    };
+
+    sampleBtn.addEventListener('click', fillSample);
+    [nameEl, titleEl, orgEl, locEl, emailEl, phoneEl, liEl, webEl, layoutEl, colorEl].forEach((el) => {
+      el.addEventListener('input', updateAll);
+      el.addEventListener('change', updateAll);
+    });
+
+    fillSample();
+  </script>
+</ToolLayout>

@@ -1,0 +1,106 @@
+{
+  "code": "tr",
+  "slug": "email-signature-vcard",
+  "meta": {
+    "title": "HTML E-posta İmzası ve QR vCard (.vcf) Oluşturucu",
+    "description": "Gmail ve Outlook uyumlu temiz HTML e-posta imzaları ile CV başlığına eklenebilen taranabilir QR vCard (.vcf) kişi kartı oluşturun. %100 ücretsiz ve yerel.",
+    "heading": "E-posta İmzası ve QR vCard Oluşturucu",
+    "summary": "İletişim bilgilerinizi bir kez girin; hem Gmail/Outlook'a kopyalamaya hazır HTML imza hem de işe alım uzmanlarının telefona kaydedebileceği QR vCard oluşturun.",
+    "breadcrumbLabel": "E-posta İmzası ve QR vCard",
+    "privacyNote": "%100 yerel üretim - takip pikseli veya yönlendirme linki yok",
+    "nextStepHeading": "Önerilen Sonraki Adım",
+    "schemaName": "HTML E-posta İmzası ve QR vCard Oluşturucu",
+    "schemaDescription": "Gmail/Outlook uyumlu HTML e-posta imzaları, taranabilir QR kodlar ve indirilebilir vCard (.vcf) kişi kartları oluşturur."
+  },
+  "nextSteps": [
+    {
+      "key": "cv-photo-cropper",
+      "title": "Ülke Bazlı CV Fotoğraf Kırpıcı",
+      "desc": "LinkedIn kare profil veya Almanya/Japonya CV vesikalığı hazırlayın."
+    },
+    {
+      "key": "cover-letter-generator",
+      "title": "Ön Yazı Oluşturucu",
+      "desc": "Yeni imzanızla kullanabileceğiniz başvuru veya tanışma e-postaları yazın."
+    },
+    {
+      "key": "pdf-dossier-merger",
+      "title": "Başvuru Dosyası Birleştirici",
+      "desc": "Son CV PDF'inizi sertifikalarla tek bir temiz dosyada birleştirin."
+    }
+  ],
+  "workspace": {
+    "detailsHeading": "İletişim Bilgileriniz",
+    "resetSampleBtn": "Örneği Sıfırla",
+    "nameLabel": "Ad Soyad",
+    "titleLabel": "Unvan / Başlık",
+    "orgLabel": "Şirket (İsteğe Bağlı)",
+    "locLabel": "Şehir, Ülke",
+    "emailLabel": "E-posta Adresi",
+    "phoneLabel": "Telefon Numarası",
+    "linkedinLabel": "LinkedIn URL",
+    "linkedinPlaceholder": "https://linkedin.com/in/adiniz",
+    "websiteLabel": "Portföy / Web Sitesi (İsteğe Bağlı)",
+    "websitePlaceholder": "https://portfoyunuz.com",
+    "layoutLabel": "İmza Düzeni",
+    "layouts": {
+      "bar": "Sol Vurgu Çizgisi",
+      "minimal": "Klasik Sade",
+      "compact": "Kompakt İki Satır"
+    },
+    "colorLabel": "Vurgu Rengi",
+    "colors": {
+      "blue": "Lab Mavisi",
+      "slate": "Kurumsal Gri",
+      "emerald": "Zümrüt",
+      "indigo": "İndigo",
+      "teal": "Turkuaz",
+      "crimson": "Bordo"
+    },
+    "sigHeading": "1. HTML E-posta İmzası (Gmail & Outlook)",
+    "copyRichBtn": "İmzayı Kopyala",
+    "copiedRichBtn": "Kopyalandı!",
+    "copiedHtmlFallbackBtn": "HTML Kopyalandı",
+    "copyHtmlBtn": "HTML Kopyala",
+    "dlHtmlBtn": ".html İndir",
+    "sigTip": "Gmail'de: Ayarlar → Tüm ayarları görüntüle → Genel → İmza → 'İmzayı Kopyala' sonrası doğrudan yapıştırın.",
+    "qrHeading": "2. Taranabilir QR Kişi Kartı (vCard 3.0)",
+    "qrSub": "Telefona doğrudan kişi ekleme - süresiz, yönlendirme linki yok",
+    "dlQrBtn": "QR İndir (.png)",
+    "dlVcfBtn": ".vcf İndir",
+    "payloadHeading": "Kodlanmış vCard Verisi",
+    "copyVcfBtn": "Metni Kopyala",
+    "copiedBtn": "Kopyalandı!",
+    "bytesTemplate": "{bytes} bayt",
+    "qrWarnLong": "Veri uzun - küçük basılı CV boyutunda kolay taranması için isteğe bağlı alanları kısaltın.",
+    "qrWarnTooLong": "Metin standart QR kod için fazla uzun. Alanları kısaltın.",
+    "portfolioLabel": "Portföy",
+    "docTitle": "E-posta İmzası",
+    "defaultName": "Deniz Kaya",
+    "sample": {
+      "name": "Deniz Kaya",
+      "title": "Veri Analisti",
+      "org": "Kuzey Lojistik",
+      "loc": "Istanbul, TR",
+      "email": "deniz.kaya@example.com",
+      "phone": "+90 532 555 0192",
+      "linkedin": "https://linkedin.com/in/denizkaya",
+      "website": "https://denizkaya.example.com"
+    }
+  },
+  "guide": {
+    "staticHeading": "Sabit Doğrudan vCard QR vs. \"Dinamik\" QR Servisleri",
+    "staticBody": "Pek çok ücretsiz QR üreticisi gizlice 14 gün sonra süresi dolan veya aylık abonelik isteyen kısa yönlendirme linkleri kodlar. Bu araç standart vCard 3.0 kişi verisini doğrudan siyah-beyaz desenin içine yazar; hiçbir aracı sunucuya bağlı kalmadan çevrimdışı ve süresiz çalışır.",
+    "whereHeading": "İmza ve QR Kodu Nerede Kullanılır?",
+    "whereItems": [
+      {
+        "lead": "İş başvurusu ve networking e-postaları:",
+        "body": "Tablo tabanlı HTML imzayı Gmail, Outlook veya Apple Mail'e yapıştırın; işe alım yöneticileri LinkedIn ve telefonunuzu net görür."
+      },
+      {
+        "lead": "Kariyer fuarları ve basılı CV'ler:",
+        "body": "İndirilen QR PNG'yi düz metin e-posta ve telefonla birlikte temiz bir köşeye (en az 20 x 20 mm) yerleştirin — ATS sistemleri için yalnızca QR koda güvenmeyin."
+      }
+    ]
+  }
+}

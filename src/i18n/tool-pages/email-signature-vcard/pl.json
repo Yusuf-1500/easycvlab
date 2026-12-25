@@ -1,0 +1,106 @@
+{
+  "code": "pl",
+  "slug": "email-signature-vcard",
+  "meta": {
+    "title": "Generator Podpisu E-mail HTML i QR vCard (.vcf)",
+    "description": "Twórz czyste podpisy HTML do Gmaila i Outlooka oraz cyfrową wizytówkę QR vCard (.vcf) do nagłówka CV. 100% za darmo, bez wysyłania plików i znaków wodnych.",
+    "heading": "Generator Podpisu E-mail i QR vCard",
+    "summary": "Wpisz dane kontaktowe raz, aby wygenerować gotowy do wklejenia podpis HTML dla Gmaila/Outlooka oraz kod QR vCard do zapisania w telefonie rekrutera.",
+    "breadcrumbLabel": "Podpis HTML i QR vCard",
+    "privacyNote": "100% lokalnie - brak pikseli śledzących i przekierowań",
+    "nextStepHeading": "Sugerowany kolejny krok",
+    "schemaName": "Generator Podpisu HTML i QR vCard",
+    "schemaDescription": "Generuje bezpieczne podpisy HTML do Gmaila/Outlooka oraz kody QR i pliki kontaktowe vCard (.vcf) do CV."
+  },
+  "nextSteps": [
+    {
+      "key": "cv-photo-cropper",
+      "title": "Kadrowanie Zdjęcia do CV",
+      "desc": "Przygotuj czysty kwadratowy awatar na LinkedIn lub zdjęcie zgodne z normami CV."
+    },
+    {
+      "key": "cover-letter-generator",
+      "title": "Generator Listu Motywacyjnego",
+      "desc": "Przygotuj wiadomość aplikacyjną pasującą do nowego podpisu."
+    },
+    {
+      "key": "pdf-dossier-merger",
+      "title": "Łączenie Dokumentów PDF",
+      "desc": "Połącz finalne CV z certyfikatami w jeden czysty plik aplikacyjny."
+    }
+  ],
+  "workspace": {
+    "detailsHeading": "Twoje dane kontaktowe",
+    "resetSampleBtn": "Przywróć przykład",
+    "nameLabel": "Imię i nazwisko",
+    "titleLabel": "Stanowisko / nagłówek",
+    "orgLabel": "Firma (opcjonalnie)",
+    "locLabel": "Miasto, kraj",
+    "emailLabel": "Adres e-mail",
+    "phoneLabel": "Numer telefonu",
+    "linkedinLabel": "Link do LinkedIn",
+    "linkedinPlaceholder": "https://linkedin.com/in/twojanazwa",
+    "websiteLabel": "Portfolio / strona WWW (opcjonalnie)",
+    "websitePlaceholder": "https://twojeportfolio.pl",
+    "layoutLabel": "Układ podpisu",
+    "layouts": {
+      "bar": "Lewy pasek akcentu",
+      "minimal": "Klasyczny minimalny",
+      "compact": "Kompaktowy dwuwierszowy"
+    },
+    "colorLabel": "Kolor akcentu",
+    "colors": {
+      "blue": "Błękit Lab",
+      "slate": "Grafit biznesowy",
+      "emerald": "Szmaragd",
+      "indigo": "Indygo",
+      "teal": "Morski",
+      "crimson": "Karmazynowy"
+    },
+    "sigHeading": "1. Podpis HTML (Gmail i Outlook)",
+    "copyRichBtn": "Kopiuj podpis",
+    "copiedRichBtn": "Skopiowano!",
+    "copiedHtmlFallbackBtn": "HTML skopiowany",
+    "copyHtmlBtn": "Kopiuj HTML",
+    "dlHtmlBtn": "Pobierz .html",
+    "sigTip": "W Gmailu: Ustawienia → Zobacz wszystkie ustawienia → Ogólne → Podpis → wklej bezpośrednio po kliknięciu Kopiuj podpis.",
+    "qrHeading": "2. Skanowalna wizytówka QR (vCard 3.0)",
+    "qrSub": "Bezpośredni zapis w telefonie - bezterminowo, bez linku przekierowującego",
+    "dlQrBtn": "Pobierz QR (.png)",
+    "dlVcfBtn": "Pobierz .vcf",
+    "payloadHeading": "Zakodowane dane vCard",
+    "copyVcfBtn": "Kopiuj tekst",
+    "copiedBtn": "Skopiowano!",
+    "bytesTemplate": "{bytes} B",
+    "qrWarnLong": "Długie dane - skróć pola opcjonalne, aby wydrukowany kod QR dobrze się skanował.",
+    "qrWarnTooLong": "Tekst jest zbyt długi dla standardowego kodu QR. Skróć pola.",
+    "portfolioLabel": "Portfolio",
+    "docTitle": "Podpis E-mail",
+    "defaultName": "Alex Morgan",
+    "sample": {
+      "name": "Marek Nowak",
+      "title": "Analityk Danych",
+      "org": "Northbridge Sp. z o.o.",
+      "loc": "Warszawa, PL",
+      "email": "marek.nowak@example.com",
+      "phone": "+48 600 555 019",
+      "linkedin": "https://linkedin.com/in/mareknowak",
+      "website": "https://mareknowak.example.com"
+    }
+  },
+  "guide": {
+    "staticHeading": "Statyczny bezpośredni QR vCard vs. \"dynamiczne\" usługi QR",
+    "staticBody": "Wiele darmowych generatorów ukrywa krótki link przekierowujący, który wygasa po 14 dniach albo wymaga abonamentu, gdy rekruter skanuje wydrukowane CV. To narzędzie zapisuje standard vCard 3.0 bezpośrednio w kodzie QR — działa offline, bezterminowo i bez śledzenia.",
+    "whereHeading": "Gdzie używać podpisu i kodu QR",
+    "whereItems": [
+      {
+        "lead": "Wiadomości aplikacyjne i networking:",
+        "body": "Wklej tabelaryczny podpis HTML do Gmaila, Outlooka lub Apple Mail, aby rekruter zawsze widział Twój telefon i LinkedIn."
+      },
+      {
+        "lead": "Targi pracy i drukowane CV:",
+        "body": "Umieść pobrany plik QR PNG w czystym rogu (min. 20 x 20 mm) obok zwykłego tekstu z e-mailem i telefonem — dla systemów ATS nie polegaj wyłącznie na QR."
+      }
+    ]
+  }
+}

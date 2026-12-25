@@ -1,0 +1,106 @@
+{
+  "code": "ru",
+  "slug": "email-signature-vcard",
+  "meta": {
+    "title": "Генератор HTML-подписи для почты и QR vCard (.vcf)",
+    "description": "Создавайте чистые HTML-подписи для Gmail и Outlook, а также сканируемый QR-код визитки vCard (.vcf) для резюме. 100% бесплатно и локально.",
+    "heading": "Генератор подписи email и QR vCard",
+    "summary": "Введите контакты один раз, чтобы получить готовую HTML-подпись для Gmail/Outlook и QR-код vCard для мгновенного сохранения в телефон рекрутера.",
+    "breadcrumbLabel": "Подпись email и QR vCard",
+    "privacyNote": "100% локальная генерация — без пикселей слежения и редиректов",
+    "nextStepHeading": "Рекомендуемый следующий шаг",
+    "schemaName": "Генератор HTML-подписи и QR vCard",
+    "schemaDescription": "Создаёт совместимые с Gmail/Outlook HTML-подписи, сканируемые QR-коды и файлы контактов vCard (.vcf) для резюме."
+  },
+  "nextSteps": [
+    {
+      "key": "cv-photo-cropper",
+      "title": "Обрезка фото для резюме",
+      "desc": "Подготовьте аккуратный квадратный аватар LinkedIn или портрет под стандарты резюме."
+    },
+    {
+      "key": "cover-letter-generator",
+      "title": "Генератор сопроводительного письма",
+      "desc": "Составьте письмо для отклика в пару к вашей новой подписи."
+    },
+    {
+      "key": "pdf-dossier-merger",
+      "title": "Объединение PDF-досье",
+      "desc": "Соберите итоговое резюме и сертификаты в один аккуратный файл."
+    }
+  ],
+  "workspace": {
+    "detailsHeading": "Ваши контактные данные",
+    "resetSampleBtn": "Сбросить пример",
+    "nameLabel": "Имя и фамилия",
+    "titleLabel": "Должность / заголовок",
+    "orgLabel": "Компания (необязательно)",
+    "locLabel": "Город, страна",
+    "emailLabel": "Электронная почта",
+    "phoneLabel": "Номер телефона",
+    "linkedinLabel": "Ссылка на LinkedIn",
+    "linkedinPlaceholder": "https://linkedin.com/in/yourname",
+    "websiteLabel": "Портфолио / сайт (необязательно)",
+    "websitePlaceholder": "https://yourportfolio.com",
+    "layoutLabel": "Макет подписи",
+    "layouts": {
+      "bar": "Акцентная полоса слева",
+      "minimal": "Классический минимализм",
+      "compact": "Компактный (две строки)"
+    },
+    "colorLabel": "Цвет акцента",
+    "colors": {
+      "blue": "Лабораторный синий",
+      "slate": "Деловой графит",
+      "emerald": "Изумрудный",
+      "indigo": "Индиго",
+      "teal": "Бирюзовый",
+      "crimson": "Бордовый"
+    },
+    "sigHeading": "1. HTML-подпись (Gmail и Outlook)",
+    "copyRichBtn": "Копировать подпись",
+    "copiedRichBtn": "Скопировано!",
+    "copiedHtmlFallbackBtn": "HTML скопирован",
+    "copyHtmlBtn": "Копировать HTML",
+    "dlHtmlBtn": "Скачать .html",
+    "sigTip": "В Gmail: Настройки → Все настройки → Общие → Подпись → вставьте сразу после нажатия «Копировать подпись».",
+    "qrHeading": "2. Сканируемая QR-визитка (vCard 3.0)",
+    "qrSub": "Прямой импорт в контакты — бессрочно, без ссылок-посредников",
+    "dlQrBtn": "Скачать QR (.png)",
+    "dlVcfBtn": "Скачать .vcf",
+    "payloadHeading": "Закодированные данные vCard",
+    "copyVcfBtn": "Копировать текст",
+    "copiedBtn": "Скопировано!",
+    "bytesTemplate": "{bytes} байт",
+    "qrWarnLong": "Объём данных велик — сократите необязательные поля, чтобы печатный QR легко считывался.",
+    "qrWarnTooLong": "Текст слишком длинный для стандартного QR-кода. Сократите поля.",
+    "portfolioLabel": "Портфолио",
+    "docTitle": "Подпись Email",
+    "defaultName": "Alex Morgan",
+    "sample": {
+      "name": "Елена Соколова",
+      "title": "Аналитик данных",
+      "org": "СеверТех",
+      "loc": "Берлин, DE",
+      "email": "elena.s@example.com",
+      "phone": "+7 900 555 0192",
+      "linkedin": "https://linkedin.com/in/elenas",
+      "website": "https://elena.example.com"
+    }
+  },
+  "guide": {
+    "staticHeading": "Статический прямой vCard QR и «динамические» QR-сервисы",
+    "staticBody": "Многие бесплатные генераторы прячут короткую ссылку-редирект, которая перестаёт работать через 14 дней или требует подписку прямо в момент сканирования резюме. Наш инструмент записывает стандарт vCard 3.0 прямо в чёрно-белый рисунок — он работает офлайн, бессрочно и без слежки.",
+    "whereHeading": "Где использовать подпись и QR-код",
+    "whereItems": [
+      {
+        "lead": "Письма с откликами и нетворкинг:",
+        "body": "Вставьте табличную HTML-подпись в Gmail, Outlook или Apple Mail, чтобы телефон и LinkedIn всегда были на виду."
+      },
+      {
+        "lead": "Ярмарки вакансий и печатное резюме:",
+        "body": "Разместите скачанный QR PNG в чистом углу (минимум 20 x 20 мм) рядом с обычным текстом почты и телефона — для ATS не полагайтесь только на QR."
+      }
+    ]
+  }
+}

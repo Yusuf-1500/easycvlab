@@ -24,6 +24,7 @@ export const LOCALIZED_TOOL_SLUGS: LocalizedToolSlug[] = [
   'job-application-tracker',
   'job-scam-scanner',
   'action-verb-finder',
+  'email-signature-vcard',
 ];
 
 const toolPageModules = import.meta.glob<{ default?: unknown }>(

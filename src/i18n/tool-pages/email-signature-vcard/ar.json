@@ -1,0 +1,106 @@
+{
+  "code": "ar",
+  "slug": "email-signature-vcard",
+  "meta": {
+    "title": "مولّد توقيع البريد HTML وبطاقة QR vCard (.vcf)",
+    "description": "أنشئ توقيعات HTML أنيقة لـ Gmail وOutlook وبطاقة تواصل رقمية QR vCard (.vcf) قابلة للمسح لإضافتها إلى سيرتك الذاتية. مجاني 100% ومحلي.",
+    "heading": "مولّد توقيع البريد الإلكتروني وQR vCard",
+    "summary": "أدخل بيانات تواصلك مرة واحدة لتوليد توقيع HTML جاهز لـ Gmail/Outlook ورمز QR vCard يحفظه مسؤولو التوظيف مباشرة في هواتفهم.",
+    "breadcrumbLabel": "توقيع البريد وQR vCard",
+    "privacyNote": "توليد محلي 100% — دون بكسلات تتبّع أو روابط إعادة توجيه",
+    "nextStepHeading": "الخطوة التالية المقترحة",
+    "schemaName": "مولّد توقيع البريد HTML وبطاقة QR vCard",
+    "schemaDescription": "ينشئ توقيعات HTML متوافقة مع Gmail/Outlook مع رموز QR قابلة للمسح وملفات جهات اتصال vCard (.vcf)."
+  },
+  "nextSteps": [
+    {
+      "key": "cv-photo-cropper",
+      "title": "قص صورة السيرة الذاتية",
+      "desc": "جهّز صورة مربعة لـ LinkedIn أو صورة شخصية متوافقة مع معايير السيرة."
+    },
+    {
+      "key": "cover-letter-generator",
+      "title": "مولّد خطاب التقديم",
+      "desc": "اكتب رسائل التقديم لإرفاقها مع توقيعك الجديد."
+    },
+    {
+      "key": "pdf-dossier-merger",
+      "title": "دمج ملف التقديم PDF",
+      "desc": "اجمع سيرتك النهائية مع الشهادات في ملف PDF واحد منظم."
+    }
+  ],
+  "workspace": {
+    "detailsHeading": "بيانات التواصل الخاصة بك",
+    "resetSampleBtn": "إعادة تعيين المثال",
+    "nameLabel": "الاسم الكامل",
+    "titleLabel": "المسمى الوظيفي / العنوان",
+    "orgLabel": "الشركة (اختياري)",
+    "locLabel": "المدينة، البلد",
+    "emailLabel": "البريد الإلكتروني",
+    "phoneLabel": "رقم الهاتف",
+    "linkedinLabel": "رابط LinkedIn",
+    "linkedinPlaceholder": "https://linkedin.com/in/yourname",
+    "websiteLabel": "معرض الأعمال / الموقع (اختياري)",
+    "websitePlaceholder": "https://yourportfolio.com",
+    "layoutLabel": "تصميم التوقيع",
+    "layouts": {
+      "bar": "شريط جانبي ملوّن",
+      "minimal": "كلاسيكي بسيط",
+      "compact": "مدمج من سطرين"
+    },
+    "colorLabel": "اللون المميّز",
+    "colors": {
+      "blue": "أزرق احترافي",
+      "slate": "رمادي تنفيذي",
+      "emerald": "زمردي",
+      "indigo": "نيلي",
+      "teal": "فيروزي",
+      "crimson": "قرمزي"
+    },
+    "sigHeading": "1. توقيع البريد HTML (Gmail وOutlook)",
+    "copyRichBtn": "نسخ التوقيع",
+    "copiedRichBtn": "تم النسخ!",
+    "copiedHtmlFallbackBtn": "تم نسخ HTML",
+    "copyHtmlBtn": "نسخ HTML",
+    "dlHtmlBtn": "تنزيل .html",
+    "sigTip": "في Gmail: الإعدادات ← عرض جميع الإعدادات ← عام ← التوقيع ← الصق مباشرة بعد النقر على «نسخ التوقيع».",
+    "qrHeading": "2. بطاقة تواصل QR قابلة للمسح (vCard 3.0)",
+    "qrSub": "استيراد مباشر إلى الهاتف — لا تنتهي صلاحيته ودون روابط وسيطة",
+    "dlQrBtn": "تنزيل QR (.png)",
+    "dlVcfBtn": "تنزيل .vcf",
+    "payloadHeading": "بيانات vCard المرمّزة",
+    "copyVcfBtn": "نسخ النص",
+    "copiedBtn": "تم النسخ!",
+    "bytesTemplate": "{bytes} بايت",
+    "qrWarnLong": "البيانات طويلة — اختصر الحقول الاختيارية ليبقى رمز QR المطبوع سهل المسح.",
+    "qrWarnTooLong": "النص طويل جداً لرمز QR قياسي. يُرجى اختصار الحقول.",
+    "portfolioLabel": "المعرض",
+    "docTitle": "توقيع البريد الإلكتروني",
+    "defaultName": "Alex Morgan",
+    "sample": {
+      "name": "عمر حسن",
+      "title": "محلل بيانات",
+      "org": "نورث بريدج",
+      "loc": "دبي، الإمارات",
+      "email": "omar.h@example.com",
+      "phone": "+971 50 555 0192",
+      "linkedin": "https://linkedin.com/in/omarhasan",
+      "website": "https://omar.example.com"
+    }
+  },
+  "guide": {
+    "staticHeading": "رمز QR vCard الثابت المباشر مقابل خدمات QR «الديناميكية»",
+    "staticBody": "تقوم العديد من أدوات QR المجانية بتشفير رابط إعادة توجيه قصير تنتهي صلاحيته بعد 14 يوماً أو يطلب اشتراكاً شهرياً عندما يمسح مسؤول التوظيف سيرتك المطبوعة. تكتب أداتنا بيانات vCard 3.0 القياسية مباشرة داخل الرمز: يعمل دون إنترنت، للأبد، ودون أي تتبّع.",
+    "whereHeading": "أين تستخدم التوقيع ورمز QR؟",
+    "whereItems": [
+      {
+        "lead": "رسائل التقديم والتواصل المهني:",
+        "body": "الصق توقيع HTML المبني على الجداول في Gmail أو Outlook أو Apple Mail ليرى مديرو التوظيف رقمك وLinkedIn بوضوح."
+      },
+      {
+        "lead": "معارض التوظيف والسير المطبوعة:",
+        "body": "ضع صورة QR بصيغة PNG في زاوية نظيفة (20 × 20 مم على الأقل) بجانب البريد والهاتف النصيين — لا تعتمد على QR وحده لأنظمة ATS."
+      }
+    ]
+  }
+}

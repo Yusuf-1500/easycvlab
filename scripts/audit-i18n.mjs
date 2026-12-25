@@ -32,6 +32,7 @@ const LOCALIZED_TOOL_SLUGS = [
   'job-application-tracker',
   'job-scam-scanner',
   'action-verb-finder',
+  'email-signature-vcard',
 ];
 const ORIGIN = 'https://www.easycvlab.com';
 
@@ -613,6 +614,15 @@ for (const slug of LOCALIZED_TOOL_SLUGS) {
             errors.push(`[CAT] tool-pages/${slug}/${f} verbs[${idx}].c gecersiz: ${it.c}`);
           }
         });
+      }
+    }
+    if (slug === 'email-signature-vcard') {
+      const w = parsed.workspace ?? {};
+      if (!w.bytesTemplate?.includes('{bytes}')) {
+        errors.push(`[PLACEHOLDER] tool-pages/${slug}/${f} bytesTemplate icinde {bytes} olmali`);
+      }
+      if (!Array.isArray(parsed.guide?.whereItems) || parsed.guide.whereItems.length !== 2) {
+        errors.push(`[GUIDE] tool-pages/${slug}/${f} guide.whereItems 2 madde icermeli`);
       }
     }
   });

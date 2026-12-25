@@ -17,7 +17,8 @@ export type LocalizedToolSlug =
   | 'interview-cheat-sheet'
   | 'star-interview-builder'
   | 'job-scam-scanner'
-  | 'action-verb-finder';
+  | 'action-verb-finder'
+  | 'email-signature-vcard';
 
 export interface PhotoCropperPresetText {
   optionLabel: string;
@@ -1732,5 +1733,94 @@ export interface ActionVerbFinderMessages {
     }[];
     nextBody: string;
     nextToolText: string;
+  };
+}
+
+export interface EmailSignatureVcardMessages {
+  code: string;
+  slug: 'email-signature-vcard';
+  meta: {
+    title: string;
+    description: string;
+    heading: string;
+    summary: string;
+    breadcrumbLabel: string;
+    privacyNote: string;
+    nextStepHeading: string;
+    schemaName: string;
+    schemaDescription: string;
+  };
+  nextSteps: {
+    key: 'cv-photo-cropper' | 'cover-letter-generator' | 'pdf-dossier-merger';
+    title: string;
+    desc: string;
+  }[];
+  workspace: {
+    detailsHeading: string;
+    resetSampleBtn: string;
+    nameLabel: string;
+    titleLabel: string;
+    orgLabel: string;
+    locLabel: string;
+    emailLabel: string;
+    phoneLabel: string;
+    linkedinLabel: string;
+    linkedinPlaceholder: string;
+    websiteLabel: string;
+    websitePlaceholder: string;
+    layoutLabel: string;
+    layouts: {
+      bar: string;
+      minimal: string;
+      compact: string;
+    };
+    colorLabel: string;
+    colors: {
+      blue: string;
+      slate: string;
+      emerald: string;
+      indigo: string;
+      teal: string;
+      crimson: string;
+    };
+    sigHeading: string;
+    copyRichBtn: string;
+    copiedRichBtn: string;
+    copiedHtmlFallbackBtn: string;
+    copyHtmlBtn: string;
+    dlHtmlBtn: string;
+    sigTip: string;
+    qrHeading: string;
+    qrSub: string;
+    dlQrBtn: string;
+    dlVcfBtn: string;
+    payloadHeading: string;
+    copyVcfBtn: string;
+    copiedBtn: string;
+    bytesTemplate: string;
+    qrWarnLong: string;
+    qrWarnTooLong: string;
+    portfolioLabel: string;
+    docTitle: string;
+    defaultName: string;
+    sample: {
+      name: string;
+      title: string;
+      org: string;
+      loc: string;
+      email: string;
+      phone: string;
+      linkedin: string;
+      website: string;
+    };
+  };
+  guide: {
+    staticHeading: string;
+    staticBody: string;
+    whereHeading: string;
+    whereItems: {
+      lead: string;
+      body: string;
+    }[];
   };
 }

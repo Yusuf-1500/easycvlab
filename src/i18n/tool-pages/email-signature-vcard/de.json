@@ -1,0 +1,106 @@
+{
+  "code": "de",
+  "slug": "email-signature-vcard",
+  "meta": {
+    "title": "HTML-E-Mail-Signatur & QR-Code vCard (.vcf) Generator",
+    "description": "Erstelle saubere Gmail- & Outlook-HTML-Signaturen sowie eine scanbare QR-Visitenkarte (.vcf) für deinen Lebenslauf. 100% kostenlos, ohne Upload.",
+    "heading": "E-Mail-Signatur & QR-vCard-Generator",
+    "summary": "Gib deine Kontaktdaten einmal ein und erhalte sowohl eine kopierfertige Gmail/Outlook-Signatur als auch einen scanbaren vCard-QR-Code für Recruiter.",
+    "breadcrumbLabel": "E-Mail-Signatur & QR-vCard",
+    "privacyNote": "100% lokale Erstellung - keine Tracking-Pixel oder Weiterleitungen",
+    "nextStepHeading": "Empfohlener nächster Schritt",
+    "schemaName": "HTML-E-Mail-Signatur & QR-vCard-Generator",
+    "schemaDescription": "Erstellt Gmail-/Outlook-sichere HTML-Signaturen sowie scanbare QR-Codes und herunterladbare vCard-Dateien (.vcf)."
+  },
+  "nextSteps": [
+    {
+      "key": "cv-photo-cropper",
+      "title": "CV-Foto-Zuschneider",
+      "desc": "Erstelle einen sauberen LinkedIn-Avatar oder ein passendes Bewerbungsfoto."
+    },
+    {
+      "key": "cover-letter-generator",
+      "title": "Anschreiben-Generator",
+      "desc": "Verfasse Bewerbungs-E-Mails passend zu deiner neuen Signatur."
+    },
+    {
+      "key": "pdf-dossier-merger",
+      "title": "Bewerbungsmappen-Merger",
+      "desc": "Füge Lebenslauf und Zeugnisse in einer PDF-Datei zusammen."
+    }
+  ],
+  "workspace": {
+    "detailsHeading": "Deine Kontaktdaten",
+    "resetSampleBtn": "Beispiel laden",
+    "nameLabel": "Vollständiger Name",
+    "titleLabel": "Jobtitel / Headline",
+    "orgLabel": "Unternehmen (optional)",
+    "locLabel": "Stadt, Land",
+    "emailLabel": "E-Mail-Adresse",
+    "phoneLabel": "Telefonnummer",
+    "linkedinLabel": "LinkedIn-URL",
+    "linkedinPlaceholder": "https://linkedin.com/in/deinname",
+    "websiteLabel": "Portfolio / Website-URL (optional)",
+    "websitePlaceholder": "https://deinportfolio.de",
+    "layoutLabel": "Signatur-Layout",
+    "layouts": {
+      "bar": "Linke Akzentlinie",
+      "minimal": "Klassisch minimal",
+      "compact": "Kompakt zweizeilig"
+    },
+    "colorLabel": "Akzentfarbe",
+    "colors": {
+      "blue": "Lab-Blau",
+      "slate": "Executive-Schiefer",
+      "emerald": "Smaragd",
+      "indigo": "Indigo",
+      "teal": "Petrol",
+      "crimson": "Karminrot"
+    },
+    "sigHeading": "1. HTML-E-Mail-Signatur (Gmail & Outlook)",
+    "copyRichBtn": "Signatur kopieren",
+    "copiedRichBtn": "Kopiert!",
+    "copiedHtmlFallbackBtn": "HTML kopiert",
+    "copyHtmlBtn": "HTML kopieren",
+    "dlHtmlBtn": ".html laden",
+    "sigTip": "In Gmail: Einstellungen → Alle Einstellungen aufrufen → Allgemein → Signatur → nach Klick direkt einfügen.",
+    "qrHeading": "2. Scanbare QR-Visitenkarte (vCard 3.0)",
+    "qrSub": "Direkter Handy-Kontaktimport - läuft nie ab, kein Weiterleitungslink",
+    "dlQrBtn": "QR laden (.png)",
+    "dlVcfBtn": ".vcf laden",
+    "payloadHeading": "Kodierte vCard-Daten",
+    "copyVcfBtn": "Text kopieren",
+    "copiedBtn": "Kopiert!",
+    "bytesTemplate": "{bytes} Bytes",
+    "qrWarnLong": "Datenmenge ist groß - kürze optionale Felder, damit der gedruckte QR-Code gut scanbar bleibt.",
+    "qrWarnTooLong": "Text ist für einen Standard-QR-Code zu lang. Bitte Felder kürzen.",
+    "portfolioLabel": "Portfolio",
+    "docTitle": "E-Mail-Signatur",
+    "defaultName": "Alex Morgan",
+    "sample": {
+      "name": "Jonas Weber",
+      "title": "Senior Data Analyst",
+      "org": "Nordbruecke GmbH",
+      "loc": "Berlin, Germany",
+      "email": "jonas.weber@example.com",
+      "phone": "+49 170 555 0192",
+      "linkedin": "https://linkedin.com/in/jonasweber",
+      "website": "https://jonasweber.example.com"
+    }
+  },
+  "guide": {
+    "staticHeading": "Statischer direkter vCard-QR vs. \"dynamische\" QR-Dienste",
+    "staticBody": "Viele kostenlose QR-Generatoren verbergen einen Kurzlink, der nach 14 Tagen abläuft oder ein Abo verlangt, sobald Recruiter deinen gedruckten Lebenslauf scannen. Dieses Tool schreibt das Standardformat vCard 3.0 direkt ins Muster — dauerhaft offline nutzbar und ohne Tracking.",
+    "whereHeading": "Einsatzorte für Signatur & QR-Code",
+    "whereItems": [
+      {
+        "lead": "Bewerbungs- & Networking-E-Mails:",
+        "body": "Füge die tabellenbasierte HTML-Signatur in Gmail, Outlook oder Apple Mail ein, damit Telefon und LinkedIn klar sichtbar sind."
+      },
+      {
+        "lead": "Karrieremessen & gedruckter CV:",
+        "body": "Platziere den QR-PNG-Code (mind. 20 x 20 mm) neben deinen Klartext-Kontaktdaten — für ATS-Systeme nie nur auf QR setzen."
+      }
+    ]
+  }
+}

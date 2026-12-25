@@ -1,0 +1,106 @@
+{
+  "code": "ja",
+  "slug": "email-signature-vcard",
+  "meta": {
+    "title": "HTMLメール署名＆QRコードvCard（.vcf）作成ツール",
+    "description": "Gmail・Outlook対応の清潔なHTMLメール署名と、履歴書に貼れるスキャン可能なQRデジタル名刺（.vcf）を無料・ローカルで作成。透かしなし。",
+    "heading": "メール署名＆QR vCard作成ツール",
+    "summary": "連絡先を一度入力するだけで、Gmail/Outlookにそのまま貼れるHTML署名と、採用担当者がスマホへ即保存できるQRコードvCardを生成できます。",
+    "breadcrumbLabel": "メール署名＆QR vCard",
+    "privacyNote": "100%ローカル生成 — トラッキングや外部リダイレクトなし",
+    "nextStepHeading": "次におすすめのステップ",
+    "schemaName": "HTMLメール署名＆QR vCard作成ツール",
+    "schemaDescription": "Gmail/Outlook向けHTMLメール署名、スキャン可能なQRコード、ダウンロード用vCard（.vcf）を作成します。"
+  },
+  "nextSteps": [
+    {
+      "key": "cv-photo-cropper",
+      "title": "国別CV証明写真トリマー",
+      "desc": "LinkedIn用正方形アイコンや履歴書向けの証明写真を整えます。"
+    },
+    {
+      "key": "cover-letter-generator",
+      "title": "カバーレター作成ツール",
+      "desc": "新しい署名と組み合わせて使う応募メールを作成します。"
+    },
+    {
+      "key": "pdf-dossier-merger",
+      "title": "応募書類PDF結合ツール",
+      "desc": "完成した職務経歴書と証明書を1つのPDFへまとめます。"
+    }
+  ],
+  "workspace": {
+    "detailsHeading": "連絡先情報の入力",
+    "resetSampleBtn": "サンプルを戻す",
+    "nameLabel": "氏名",
+    "titleLabel": "職種・肩書き",
+    "orgLabel": "会社名（任意）",
+    "locLabel": "都市・国",
+    "emailLabel": "メールアドレス",
+    "phoneLabel": "電話番号",
+    "linkedinLabel": "LinkedIn URL",
+    "linkedinPlaceholder": "https://linkedin.com/in/yourname",
+    "websiteLabel": "ポートフォリオ / Webサイト（任意）",
+    "websitePlaceholder": "https://yourportfolio.jp",
+    "layoutLabel": "署名レイアウト",
+    "layouts": {
+      "bar": "左アクセントバー",
+      "minimal": "クラシックミニマル",
+      "compact": "コンパクト2行"
+    },
+    "colorLabel": "アクセントカラー",
+    "colors": {
+      "blue": "ラボブルー",
+      "slate": "スレートグレー",
+      "emerald": "エメラルド",
+      "indigo": "インディゴ",
+      "teal": "ティール",
+      "crimson": "クリムゾン"
+    },
+    "sigHeading": "1. HTMLメール署名（Gmail / Outlook）",
+    "copyRichBtn": "署名をコピー",
+    "copiedRichBtn": "コピー完了！",
+    "copiedHtmlFallbackBtn": "HTMLコピー完了",
+    "copyHtmlBtn": "HTMLをコピー",
+    "dlHtmlBtn": ".htmlを保存",
+    "sigTip": "Gmailの場合：設定 → すべての設定を表示 → 全般 → 署名 → 「署名をコピー」押下後にそのまま貼り付けます。",
+    "qrHeading": "2. スキャン用QR連絡先カード（vCard 3.0）",
+    "qrSub": "スマホ電話帳へ直接登録 — 有効期限なし・中継リンクなし",
+    "dlQrBtn": "QRを保存 (.png)",
+    "dlVcfBtn": ".vcfを保存",
+    "payloadHeading": "エンコードされたvCardデータ",
+    "copyVcfBtn": "テキストをコピー",
+    "copiedBtn": "コピー完了！",
+    "bytesTemplate": "{bytes} バイト",
+    "qrWarnLong": "データ量が多めです — 印刷時に読み取りやすくするため任意項目を短くしてください。",
+    "qrWarnTooLong": "標準QRコードの上限を超えています。入力を短くしてください。",
+    "portfolioLabel": "ポートフォリオ",
+    "docTitle": "メール署名",
+    "defaultName": "Alex Morgan",
+    "sample": {
+      "name": "佐藤 健太",
+      "title": "データアナリスト",
+      "org": "ノースブリッジ",
+      "loc": "東京, 日本",
+      "email": "k.sato@example.com",
+      "phone": "+81 90 5555 0192",
+      "linkedin": "https://linkedin.com/in/kentasato",
+      "website": "https://sato.example.com"
+    }
+  },
+  "guide": {
+    "staticHeading": "静的ダイレクトvCard QRと「動的」QRサービスの違い",
+    "staticBody": "無料QR作成サイトの中には、14日後に失効したり有料契約を求めたりする短縮リダイレクトURLを埋め込むものがあります。本ツールは標準のvCard 3.0データを直接白黒パターンに書き込むため、オフラインでも永久に使え、アクセス追跡も行われません。",
+    "whereHeading": "署名とQRコードの活用シーン",
+    "whereItems": [
+      {
+        "lead": "応募メール・カジュアル面談：",
+        "body": "テーブル構造のHTML署名をGmail・Outlook・Apple Mailへ貼れば、電話番号やLinkedInが崩れず表示されます。"
+      },
+      {
+        "lead": "転職フェア・紙の履歴書：",
+        "body": "ダウンロードしたQR PNGを余白のある隅（20×20mm以上）にメール・電話番号のテキストと併記してください。ATS対策としてQRのみへの依存は避けましょう。"
+      }
+    ]
+  }
+}

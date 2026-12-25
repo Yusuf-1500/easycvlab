@@ -1,0 +1,106 @@
+{
+  "code": "en",
+  "slug": "email-signature-vcard",
+  "meta": {
+    "title": "HTML Email Signature & QR Code vCard (.vcf) Generator",
+    "description": "Create clean Gmail & Outlook HTML email signatures and a scannable QR digital contact card (.vcf) to place in your CV header. 100% free, zero uploads, zero watermarks.",
+    "heading": "Email Signature & QR vCard Generator",
+    "summary": "Enter your contact details once to generate both a copy-ready Gmail/Outlook HTML email signature and a scannable vCard QR code recruiters can save directly to their phone.",
+    "breadcrumbLabel": "Email Signature & QR vCard",
+    "privacyNote": "100% local generation - zero tracking pixels or external redirects",
+    "nextStepHeading": "Suggested Next Step",
+    "schemaName": "Email Signature & QR vCard Generator",
+    "schemaDescription": "Generate email-client-safe HTML signatures for Gmail/Outlook plus scannable QR codes and downloadable vCard (.vcf) contact files for your CV."
+  },
+  "nextSteps": [
+    {
+      "key": "cv-photo-cropper",
+      "title": "Country CV Photo Cropper",
+      "desc": "Prepare a clean LinkedIn square avatar or Germany/Japan CV portrait."
+    },
+    {
+      "key": "cover-letter-generator",
+      "title": "Cover Letter Generator",
+      "desc": "Draft outreach or application emails to pair with your new signature."
+    },
+    {
+      "key": "pdf-dossier-merger",
+      "title": "Application Dossier Merger",
+      "desc": "Bundle your final CV PDF with certificates into one clean portal file."
+    }
+  ],
+  "workspace": {
+    "detailsHeading": "Your Contact Details",
+    "resetSampleBtn": "Reset Sample",
+    "nameLabel": "Full Name",
+    "titleLabel": "Job Title / Headline",
+    "orgLabel": "Company (Optional)",
+    "locLabel": "City, Country",
+    "emailLabel": "Email Address",
+    "phoneLabel": "Phone Number",
+    "linkedinLabel": "LinkedIn URL",
+    "linkedinPlaceholder": "https://linkedin.com/in/yourname",
+    "websiteLabel": "Portfolio / Website URL (Optional)",
+    "websitePlaceholder": "https://yourportfolio.com",
+    "layoutLabel": "Signature Layout",
+    "layouts": {
+      "bar": "Accent Left Bar",
+      "minimal": "Classic Minimal",
+      "compact": "Compact Two-Line"
+    },
+    "colorLabel": "Accent Color",
+    "colors": {
+      "blue": "Lab Blue",
+      "slate": "Executive Slate",
+      "emerald": "Emerald",
+      "indigo": "Indigo",
+      "teal": "Teal",
+      "crimson": "Crimson"
+    },
+    "sigHeading": "1. HTML Email Signature (Gmail & Outlook)",
+    "copyRichBtn": "Copy Signature",
+    "copiedRichBtn": "Copied!",
+    "copiedHtmlFallbackBtn": "HTML Copied",
+    "copyHtmlBtn": "Copy HTML",
+    "dlHtmlBtn": "Download .html",
+    "sigTip": "In Gmail: Settings → See all settings → General → Signature → Paste directly after clicking Copy Signature.",
+    "qrHeading": "2. Scannable QR Contact Card (vCard 3.0)",
+    "qrSub": "Direct phone contact import - never expires, no redirect link",
+    "dlQrBtn": "Download QR (.png)",
+    "dlVcfBtn": "Download .vcf",
+    "payloadHeading": "Encoded vCard Payload",
+    "copyVcfBtn": "Copy Text",
+    "copiedBtn": "Copied!",
+    "bytesTemplate": "{bytes} bytes",
+    "qrWarnLong": "Payload is long - trim optional fields so the printed QR stays easy to scan at small CV sizes.",
+    "qrWarnTooLong": "Text is too long for a standard QR code. Shorten your fields.",
+    "portfolioLabel": "Portfolio",
+    "docTitle": "Email Signature",
+    "defaultName": "Alex Morgan",
+    "sample": {
+      "name": "Jordan Taylor",
+      "title": "Senior Data Analyst",
+      "org": "Northbridge Logistics",
+      "loc": "Berlin, Germany",
+      "email": "jordan.taylor@example.com",
+      "phone": "+49 170 555 0192",
+      "linkedin": "https://linkedin.com/in/jordantaylor",
+      "website": "https://jordantaylor.example.com"
+    }
+  },
+  "guide": {
+    "staticHeading": "Static Direct vCard QR vs. \"Dynamic\" QR Services",
+    "staticBody": "Many free online QR generators quietly encode a short redirect link that expires after 14 days or asks for a monthly subscription right when recruiters scan your printed CV. Our generator writes standard vCard 3.0 contact data directly into the black-and-white pattern. Because it does not rely on any middleman server, it keeps working forever offline and never tracks who scans it.",
+    "whereHeading": "Where to Use Your Signature & QR Code",
+    "whereItems": [
+      {
+        "lead": "Job-application & networking emails:",
+        "body": "Paste the table-based HTML signature into Gmail, Outlook, or Apple Mail so hiring managers always see your LinkedIn and phone clearly."
+      },
+      {
+        "lead": "Career fairs & printed CVs:",
+        "body": "Place the downloaded QR PNG in a clean corner (at least 20 x 20 mm / 0.8 in square) alongside plain text email and phone details — never rely solely on a QR code for ATS systems."
+      }
+    ]
+  }
+}
