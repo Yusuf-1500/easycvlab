@@ -1,0 +1,105 @@
+{
+  "code": "en",
+  "slug": "cover-letter-generator",
+  "meta": {
+    "title": "Free Cover Letter Generator - 5 Templates, Copy or Download",
+    "description": "Build a tailored, ATS-friendly cover letter in seconds. Choose from standard, career-change, entry-level, internal transfer, or cold outreach templates. 100% private.",
+    "heading": "Cover Letter Generator",
+    "summary": "Draft a crisp, human-sounding cover letter directly in your browser. Zero sign-ups, zero AI clichés, zero server uploads.",
+    "breadcrumbLabel": "Cover Letter Generator",
+    "privacyNote": "100% local drafting - your cover letter never leaves this browser",
+    "nextStepHeading": "Suggested Next Step",
+    "schemaName": "Cover Letter Generator",
+    "schemaDescription": "Free browser-based cover letter builder with 5 templates (standard, career change, entry-level, internal role, cold outreach), copy button, and .txt download."
+  },
+  "nextSteps": [
+    {
+      "key": "country-cv-checklist",
+      "title": "Country CV Compliance Checklist",
+      "desc": "Verify photo, paper size, and cover letter norms across 30 markets before attaching."
+    },
+    {
+      "key": "ats-keyword-matcher",
+      "title": "ATS Keyword Matcher",
+      "desc": "Check your CV and cover letter terminology against the target job description."
+    },
+    {
+      "key": "pdf-dossier-merger",
+      "title": "Application Dossier Merger",
+      "desc": "Combine your finished cover letter, CV, and diplomas into one portal-ready PDF."
+    }
+  ],
+  "workspace": {
+    "templateLabel": "Scenario / Tone",
+    "templates": {
+      "standard": "Standard Job Application",
+      "entry": "Entry-Level / Recent Graduate",
+      "pivot": "Career Change / Transferable Skills",
+      "internal": "Internal Role Application",
+      "cold": "Cold Outreach / Speculative Note"
+    },
+    "nameLabel": "Your Full Name",
+    "namePlaceholder": "Jordan Taylor",
+    "managerLabel": "Hiring Manager",
+    "managerPlaceholder": "Hiring Team",
+    "roleLabel": "Target Job Title",
+    "rolePlaceholder": "Data Analyst",
+    "companyLabel": "Company Name",
+    "companyPlaceholder": "Northbridge Labs",
+    "skillsLabel": "Top 2-3 Relevant Skills",
+    "skillsPlaceholder": "SQL, Power BI, and stakeholder reporting",
+    "winLabel": "One Concrete Achievement",
+    "winPlaceholder": "automated weekly KPI dashboards, saving managers 12 hours every week",
+    "whyLabel": "Why This Company? (1 Specific Reason)",
+    "whyPlaceholder": "your focus on self-serve logistics analytics for growing European retailers",
+    "contactLabel": "Email & Phone (Signature)",
+    "contactPlaceholder": "jordan.taylor@example.com | +1 (555) 234-5678",
+    "previewHeading": "Live Cover Letter",
+    "wcDefault": "Target length: 180 to 320 words",
+    "wcTemplate": "{count} words (target: 180 to 320 words)",
+    "copyBtn": "Copy Letter",
+    "copiedBtn": "Copied!",
+    "dlBtn": "Download .txt",
+    "placeholderName": "[Your Full Name]",
+    "placeholderManager": "Hiring Team",
+    "placeholderRole": "[Target Job Title]",
+    "placeholderCompany": "[Company Name]",
+    "placeholderSkills": "[core skills relevant to the role]",
+    "placeholderWin": "[a measurable result or completed project]",
+    "placeholderWhy": "[a specific product, value, or goal at this company]",
+    "placeholderContact": "[Your Email] | [Your Phone]",
+    "greetingTemplate": "Dear {manager},",
+    "thanks": "Thank you for your time and consideration.",
+    "closing": "Best regards,",
+    "letterTemplate": "{date}\n\n{greeting}\n\n{body}\n\n{thanks}\n\n{closing}\n{name}\n{contact}",
+    "bodies": {
+      "standard": "I am writing to apply for the {role} position at {company}. With hands-on strengths in {skills}, I focus on turning daily operational requirements into reliable, measurable results.\n\nIn my recent work, I {win}. I would bring that same practical discipline to your team while ramping up quickly on {company}'s current priorities.\n\nWhat drew me specifically to {company} is {why}. I would welcome the chance to discuss how my background aligns with what you need for this role.",
+      "entry": "I am excited to apply for the {role} opportunity at {company}. Through coursework, internships, and practical projects focused on {skills}, I have built a solid foundation ready to contribute from day one.\n\nRecently, I {win}. This experience taught me how to stay organized, ask sharp questions, and follow through on concrete deliverables.\n\nI admire {why}, and I would be grateful to speak with you about how my energy and skills can support your team.",
+      "pivot": "I am applying for the {role} role at {company}. As I transition into this next stage of my career, I bring transferable strengths in {skills} backed by focused preparation.\n\nFor example, I recently {win}, demonstrating that I can adapt quickly and deliver measurable impact in unfamiliar environments.\n\nI am particularly drawn to {company} because of {why}. I would appreciate the opportunity to share how my fresh perspective and disciplined execution can add immediate value.",
+      "internal": "I am writing to express my interest in the open {role} position here at {company}. Having already worked inside our culture and workflows, I bring both institutional context and practical experience with {skills}.\n\nIn my current team, I {win}. Stepping into this role would let me build on those relationships and contribute at a broader scope without an external onboarding delay.\n\nI am especially motivated by {why}, and I would welcome a conversation about how I can support the team's next milestones.",
+      "cold": "I have been following {company} closely and wanted to reach out directly regarding potential opportunities as a {role}. I specialize in {skills} and regularly partner with teams solving practical growth and execution challenges.\n\nTo give a quick snapshot of my work, I recently {win}. I reached out because I genuinely respect {why}.\n\nIf you are planning to hire for this area soon, I would love to share my CV and have a brief 15-minute conversation."
+    }
+  },
+  "guide": {
+    "practicesHeading": "Cover Letter Best Practices",
+    "practices": [
+      {
+        "lead": "Keep it concise:",
+        "body": "Aim for 3 to 4 short paragraphs (under 320 words) so recruiters read it in 30 seconds."
+      },
+      {
+        "lead": "Do not repeat your entire CV:",
+        "body": "Pick one standout metric that proves you can solve a problem named in the posting."
+      },
+      {
+        "lead": "Personalize the company sentence:",
+        "body": "Mention a product, market expansion, or published mission rather than saying \"I am excited about your innovative company.\""
+      },
+      {
+        "lead": "Match the country norm:",
+        "body": "Check our {tool} before attaching."
+      }
+    ],
+    "checklistToolText": "Country CV Compliance Checklist"
+  }
+}

@@ -1,0 +1,401 @@
+---
+import ToolLayout from '../layouts/ToolLayout.astro';
+import { SITE } from '../data/site';
+import { getToolPageHref, getToolPageMessages } from '../i18n/toolPages';
+import type { Locale } from '../i18n/config';
+import type { ResumeSummaryMessages } from '../i18n/toolPagesTypes';
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const m = getToolPageMessages<ResumeSummaryMessages>('resume-summary-generator', locale);
+const isDefault = locale === 'en';
+const pageUrl = isDefault
+  ? `${SITE.url}/tools/resume-summary-generator/`
+  : `${SITE.url}/${locale}/tools/resume-summary-generator/`;
+
+const schema = {
+  '@context': 'https://schema.org',
+  '@type': 'SoftwareApplication',
+  name: m.meta.schemaName,
+  applicationCategory: 'BusinessApplication',
+  operatingSystem: 'Any (Web Browser)',
+  inLanguage: locale,
+  offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
+  url: pageUrl,
+  description: m.meta.schemaDescription,
+};
+
+const nextSteps = m.nextSteps.map((s) => ({
+  title: s.title,
+  desc: s.desc,
+  href: getToolPageHref(s.key, locale),
+}));
+
+const readHref = getToolPageHref('cv-readability-checker', locale);
+const matchHref = getToolPageHref('ats-keyword-matcher', locale);
+
+const splitTwo = (text: string): [string, string, string] | null => {
+  const i1 = text.indexOf('{tool1}');
+  const i2 = text.indexOf('{tool2}');
+  if (i1 === -1 || i2 === -1 || i2 < i1) return null;
+  return [text.slice(0, i1), text.slice(i1 + 7, i2), text.slice(i2 + 7)];
+};
+
+const clientI18n = {
+  locale,
+  copyBtn: m.workspace.copyBtn,
+  copiedBtn: m.workspace.copiedBtn,
+  wcTemplate: m.workspace.wcTemplate,
+  placeholderRole: m.workspace.placeholderRole,
+  defaultSkills: m.workspace.defaultSkills,
+  commaSep: m.workspace.commaSep,
+  listJoin2Template: m.workspace.listJoin2Template,
+  listJoinManyTemplate: m.workspace.listJoinManyTemplate,
+  headingUs: m.workspace.headingUs,
+  headingUk: m.workspace.headingUk,
+  focusedUs: m.workspace.focusedUs,
+  focusedUk: m.workspace.focusedUk,
+  optimiseUs: m.workspace.optimiseUs,
+  optimiseUk: m.workspace.optimiseUk,
+  organisedUs: m.workspace.organisedUs,
+  organisedUk: m.workspace.organisedUk,
+  introEntry: m.workspace.introEntry,
+  introPivot: m.workspace.introPivot,
+  introSenior: m.workspace.introSenior,
+  introDefault: m.workspace.introDefault,
+  expEntry: m.workspace.expEntry,
+  expPivotWithYearsTemplate: m.workspace.expPivotWithYearsTemplate,
+  expPivotNoYears: m.workspace.expPivotNoYears,
+  expYearsTemplate: m.workspace.expYearsTemplate,
+  defaultYearsSenior: m.workspace.defaultYearsSenior,
+  defaultYearsEarly: m.workspace.defaultYearsEarly,
+  defaultYearsMid: m.workspace.defaultYearsMid,
+  yearsOptWithTemplate: m.workspace.yearsOptWithTemplate,
+  yearsOptEmpty: m.workspace.yearsOptEmpty,
+  win1WithImpactTemplate: m.workspace.win1WithImpactTemplate,
+  win1Default: m.workspace.win1Default,
+  win2WithImpactTemplate: m.workspace.win2WithImpactTemplate,
+  win2Default: m.workspace.win2Default,
+  win3WithImpactTemplate: m.workspace.win3WithImpactTemplate,
+  win3Default: m.workspace.win3Default,
+  cards: m.workspace.cards,
+  sampleRole: m.workspace.sampleRole,
+  sampleYears: m.workspace.sampleYears,
+  sampleSkills: m.workspace.sampleSkills,
+  sampleImpact: m.workspace.sampleImpact,
+};
+---
+
+<ToolLayout
+  lang={locale}
+  title={m.meta.title}
+  description={m.meta.description}
+  heading={m.meta.heading}
+  summary={m.meta.summary}
+  breadcrumbLabel={m.meta.breadcrumbLabel}
+  privacyNote={m.meta.privacyNote}
+  nextStepHeading={m.meta.nextStepHeading}
+  nextSteps={nextSteps}
+  schema={schema}
+>
+  <div slot="workspace" class="grid gap-8 lg:grid-cols-12">
+    <form id="sum-form" class="space-y-4 rounded-xl border border-slate-200 bg-white p-6 shadow-xs lg:col-span-5">
+      <div>
+        <label for="s-role" class="block text-xs font-bold uppercase tracking-wider text-slate-700">{m.workspace.roleLabel}</label>
+        <input id="s-role" type="text" dir="auto" placeholder={m.workspace.rolePlaceholder} class="mt-1.5 w-full rounded-lg border border-slate-300 px-3 py-2 text-sm focus:border-blue-500 focus:outline-none" />
+      </div>
+
+      <div class="grid gap-4 sm:grid-cols-2">
+        <div>
+          <label for="s-level" class="block text-xs font-bold text-slate-700">{m.workspace.levelLabel}</label>
+          <select id="s-level" class="mt-1 w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm focus:border-blue-500 focus:outline-none">
+            <option value="entry">{m.workspace.levels.entry}</option>
+            <option value="early">{m.workspace.levels.early}</option>
+            <option value="mid" selected>{m.workspace.levels.mid}</option>
+            <option value="senior">{m.workspace.levels.senior}</option>
+            <option value="pivot">{m.workspace.levels.pivot}</option>
+          </select>
+        </div>
+        <div>
+          <label for="s-years" class="block text-xs font-bold text-slate-700">{m.workspace.yearsLabel}</label>
+          <input id="s-years" type="text" dir="auto" placeholder={m.workspace.yearsPlaceholder} class="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2 text-sm focus:border-blue-500 focus:outline-none" />
+        </div>
+      </div>
+
+      <div>
+        <label for="s-skills" class="block text-xs font-bold text-slate-700">{m.workspace.skillsLabel}</label>
+        <input id="s-skills" type="text" dir="auto" placeholder={m.workspace.skillsPlaceholder} class="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2 text-sm focus:border-blue-500 focus:outline-none" />
+      </div>
+
+      <div>
+        <label for="s-impact" class="block text-xs font-bold text-slate-700">{m.workspace.impactLabel}</label>
+        <input id="s-impact" type="text" dir="auto" placeholder={m.workspace.impactPlaceholder} class="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2 text-sm focus:border-blue-500 focus:outline-none" />
+      </div>
+
+      <div>
+        <label for="s-style" class="block text-xs font-bold text-slate-700">{m.workspace.styleLabel}</label>
+        <select id="s-style" class="mt-1 w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm focus:border-blue-500 focus:outline-none">
+          <option value="us">{m.workspace.styles.us}</option>
+          <option value="uk">{m.workspace.styles.uk}</option>
+        </select>
+      </div>
+
+      <div class="flex flex-wrap gap-2 pt-2">
+        <button id="s-generate" type="button" class="cursor-pointer rounded-lg bg-blue-600 px-5 py-2.5 text-sm font-semibold text-white hover:bg-blue-700 transition">
+          {m.workspace.generateBtn}
+        </button>
+        <button id="s-sample" type="button" class="cursor-pointer rounded-lg border border-slate-300 bg-white px-4 py-2.5 text-sm font-semibold text-slate-700 hover:bg-slate-50 transition">
+          {m.workspace.sampleBtn}
+        </button>
+      </div>
+    </form>
+
+    <div id="s-output" class="space-y-4 lg:col-span-7"></div>
+  </div>
+
+  <div slot="guide" class="space-y-6">
+    <section>
+      <h2 class="text-2xl font-bold text-slate-900">{m.guide.strongHeading}</h2>
+      <p class="mt-2">{m.guide.strongBody}</p>
+    </section>
+    <section>
+      <h2 class="text-2xl font-bold text-slate-900">{m.guide.compareHeading}</h2>
+      <ul class="mt-2 list-disc space-y-1.5 ps-5">
+        {m.guide.compareItems.map((it) => {
+          const parts = splitTwo(it.body);
+          return (
+            <li>
+              <strong>{it.lead}</strong>{' '}
+              {parts ? (
+                <>
+                  {parts[0]}
+                  <a href={readHref} class="font-semibold text-blue-600 underline">{m.guide.readabilityToolText}</a>
+                  {parts[1]}
+                  <a href={matchHref} class="font-semibold text-blue-600 underline">{m.guide.matcherToolText}</a>
+                  {parts[2]}
+                </>
+              ) : (
+                it.body
+              )}
+            </li>
+          );
+        })}
+      </ul>
+    </section>
+  </div>
+
+  <script type="application/json" id="rs-i18n" set:html={JSON.stringify(clientI18n).replaceAll('<', '\\u003c')} />
+
+  <script>
+    interface SummaryI18n {
+      locale: string;
+      copyBtn: string;
+      copiedBtn: string;
+      wcTemplate: string;
+      placeholderRole: string;
+      defaultSkills: string;
+      commaSep: string;
+      listJoin2Template: string;
+      listJoinManyTemplate: string;
+      headingUs: string;
+      headingUk: string;
+      focusedUs: string;
+      focusedUk: string;
+      optimiseUs: string;
+      optimiseUk: string;
+      organisedUs: string;
+      organisedUk: string;
+      introEntry: string;
+      introPivot: string;
+      introSenior: string;
+      introDefault: string;
+      expEntry: string;
+      expPivotWithYearsTemplate: string;
+      expPivotNoYears: string;
+      expYearsTemplate: string;
+      defaultYearsSenior: string;
+      defaultYearsEarly: string;
+      defaultYearsMid: string;
+      yearsOptWithTemplate: string;
+      yearsOptEmpty: string;
+      win1WithImpactTemplate: string;
+      win1Default: string;
+      win2WithImpactTemplate: string;
+      win2Default: string;
+      win3WithImpactTemplate: string;
+      win3Default: string;
+      cards: { label: string; badge: string; template: string }[];
+      sampleRole: string;
+      sampleYears: string;
+      sampleSkills: string;
+      sampleImpact: string;
+    }
+
+    const i18n = JSON.parse(document.getElementById('rs-i18n')?.textContent || '{}') as SummaryI18n;
+    const rawLocale = i18n.locale || 'en';
+
+    const CJK_RX = /[\u3040-\u30FF\u4E00-\u9FFF]/;
+    const hasJaSegmenter = rawLocale === 'ja' && typeof Intl !== 'undefined' && 'Segmenter' in Intl;
+    const jaSegmenter = hasJaSegmenter
+      ? new (Intl as unknown as { Segmenter: new (loc: string, opts: { granularity: string }) => { segment: (s: string) => Iterable<{ isWordLike?: boolean }> } }).Segmenter('ja', { granularity: 'word' })
+      : null;
+
+    const countWords = (text: string): number => {
+      if (jaSegmenter && CJK_RX.test(text)) {
+        let count = 0;
+        for (const seg of jaSegmenter.segment(text)) {
+          if (seg.isWordLike) count++;
+        }
+        return count;
+      }
+      return text.split(/\s+/).filter(Boolean).length;
+    };
+
+    const roleEl = document.getElementById('s-role') as HTMLInputElement;
+    const levelEl = document.getElementById('s-level') as HTMLSelectElement;
+    const yearsEl = document.getElementById('s-years') as HTMLInputElement;
+    const skillsEl = document.getElementById('s-skills') as HTMLInputElement;
+    const impactEl = document.getElementById('s-impact') as HTMLInputElement;
+    const styleEl = document.getElementById('s-style') as HTMLSelectElement;
+    const genBtn = document.getElementById('s-generate') as HTMLButtonElement;
+    const sampleBtn = document.getElementById('s-sample') as HTMLButtonElement;
+    const outEl = document.getElementById('s-output') as HTMLDivElement;
+
+    const formatSkills = (raw: string): string => {
+      const items = raw.split(/[,،、]/).map((s) => s.trim()).filter(Boolean);
+      if (items.length === 0) return i18n.defaultSkills;
+      if (items.length === 1) return items[0];
+      if (items.length === 2) {
+        return i18n.listJoin2Template.replaceAll('{a}', items[0]).replaceAll('{b}', items[1]);
+      }
+      const head = items.slice(0, -1).join(i18n.commaSep);
+      return i18n.listJoinManyTemplate.replaceAll('{head}', head).replaceAll('{last}', items[items.length - 1]);
+    };
+
+    const trimDot = (s: string) => s.replace(/[.。\u06D4]+$/, '');
+
+    const generateOptions = () => {
+      const role = roleEl.value.trim() || i18n.placeholderRole;
+      const level = levelEl.value;
+      const years = yearsEl.value.trim();
+      const skillsText = formatSkills(skillsEl.value);
+      const impact = trimDot(impactEl.value.trim());
+      const style = styleEl.value;
+
+      const heading = style === 'uk' ? i18n.headingUk : i18n.headingUs;
+      const focused = style === 'uk' ? i18n.focusedUk : i18n.focusedUs;
+      const optimise = style === 'uk' ? i18n.optimiseUk : i18n.optimiseUs;
+      const organised = style === 'uk' ? i18n.organisedUk : i18n.organisedUs;
+
+      let intro = i18n.introDefault;
+      if (level === 'entry') intro = i18n.introEntry;
+      else if (level === 'pivot') intro = i18n.introPivot;
+      else if (level === 'senior') intro = i18n.introSenior;
+
+      const defaultYears =
+        level === 'senior' ? i18n.defaultYearsSenior : level === 'early' ? i18n.defaultYearsEarly : i18n.defaultYearsMid;
+      const exp =
+        level === 'entry'
+          ? i18n.expEntry
+          : level === 'pivot'
+          ? years
+            ? i18n.expPivotWithYearsTemplate.replaceAll('{years}', years)
+            : i18n.expPivotNoYears
+          : i18n.expYearsTemplate.replaceAll('{years}', years || defaultYears);
+
+      const yearsOpt = years ? i18n.yearsOptWithTemplate.replaceAll('{years}', years) : i18n.yearsOptEmpty;
+
+      const wins = [
+        impact ? i18n.win1WithImpactTemplate.replaceAll('{impact}', impact) : i18n.win1Default,
+        impact ? i18n.win2WithImpactTemplate.replaceAll('{impact}', impact) : i18n.win2Default,
+        impact ? i18n.win3WithImpactTemplate.replaceAll('{impact}', impact) : i18n.win3Default,
+      ];
+
+      const rendered = (i18n.cards ?? []).map((c, idx) => {
+        const text = c.template
+          .replaceAll('{intro}', intro)
+          .replaceAll('{role}', role)
+          .replaceAll('{exp}', exp)
+          .replaceAll('{skills}', skillsText)
+          .replaceAll('{focused}', focused)
+          .replaceAll('{yearsOpt}', yearsOpt)
+          .replaceAll('{optimise}', optimise)
+          .replaceAll('{organised}', organised)
+          .replaceAll('{win}', wins[idx] ?? '');
+        return { label: c.label, badge: c.badge, text };
+      });
+
+      outEl.replaceChildren();
+      for (const item of rendered) {
+        const card = document.createElement('article');
+        card.className = 'rounded-xl border border-slate-200 bg-white p-6 shadow-xs';
+
+        const top = document.createElement('div');
+        top.className = 'flex flex-wrap items-center justify-between gap-2';
+
+        const left = document.createElement('div');
+        const label = document.createElement('h2');
+        label.className = 'text-base font-bold text-slate-900';
+        label.textContent = item.label;
+        const badge = document.createElement('span');
+        badge.className = 'mt-1 inline-block rounded-md bg-blue-50 px-2 py-0.5 text-[11px] font-semibold text-blue-700';
+        badge.textContent = item.badge;
+        left.appendChild(label);
+        left.appendChild(badge);
+
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'cursor-pointer rounded-lg border border-slate-300 bg-white px-3.5 py-1.5 text-xs font-semibold text-slate-700 hover:bg-blue-50 hover:border-blue-300 hover:text-blue-700 transition';
+        btn.textContent = i18n.copyBtn;
+        btn.addEventListener('click', () => {
+          navigator.clipboard?.writeText(item.text);
+          btn.textContent = i18n.copiedBtn;
+          setTimeout(() => { btn.textContent = i18n.copyBtn; }, 1200);
+        });
+
+        top.appendChild(left);
+        top.appendChild(btn);
+
+        const headLine = document.createElement('p');
+        headLine.className = 'mt-4 text-[11px] font-bold tracking-wider text-slate-400';
+        headLine.textContent = heading;
+
+        const body = document.createElement('p');
+        body.dir = 'auto';
+        body.className = 'mt-1 text-start text-sm leading-relaxed text-slate-800';
+        body.textContent = item.text;
+
+        const wc = countWords(item.text);
+        const meta = document.createElement('p');
+        meta.className = 'mt-3 text-xs text-slate-500';
+        meta.textContent = i18n.wcTemplate.replaceAll('{count}', String(wc));
+
+        card.appendChild(top);
+        card.appendChild(headLine);
+        card.appendChild(body);
+        card.appendChild(meta);
+        outEl.appendChild(card);
+      }
+    };
+
+    genBtn.addEventListener('click', generateOptions);
+    sampleBtn.addEventListener('click', () => {
+      roleEl.value = i18n.sampleRole;
+      levelEl.value = 'mid';
+      yearsEl.value = i18n.sampleYears;
+      skillsEl.value = i18n.sampleSkills;
+      impactEl.value = i18n.sampleImpact;
+      generateOptions();
+    });
+
+    [roleEl, levelEl, yearsEl, skillsEl, impactEl, styleEl].forEach((el) => {
+      el.addEventListener('input', generateOptions);
+      el.addEventListener('change', generateOptions);
+    });
+
+    generateOptions();
+  </script>
+</ToolLayout>

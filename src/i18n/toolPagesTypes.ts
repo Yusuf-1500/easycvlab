@@ -11,7 +11,9 @@ export type LocalizedToolSlug =
   | 'freelance-rate-calculator'
   | 'resignation-letter-generator'
   | 'country-cv-checklist'
-  | 'country-cv-comparator';
+  | 'country-cv-comparator'
+  | 'cover-letter-generator'
+  | 'resume-summary-generator';
 
 export interface PhotoCropperPresetText {
   optionLabel: string;
@@ -948,5 +950,180 @@ export interface CountryComparatorMessages {
   guide: {
     trapsHeading: string;
     traps: { lead: string; body: string }[];
+  };
+}
+
+export interface CoverLetterMessages {
+  code: string;
+  slug: 'cover-letter-generator';
+  meta: {
+    title: string;
+    description: string;
+    heading: string;
+    summary: string;
+    breadcrumbLabel: string;
+    privacyNote: string;
+    nextStepHeading: string;
+    schemaName: string;
+    schemaDescription: string;
+  };
+  nextSteps: {
+    key: 'country-cv-checklist' | 'ats-keyword-matcher' | 'pdf-dossier-merger';
+    title: string;
+    desc: string;
+  }[];
+  workspace: {
+    templateLabel: string;
+    templates: {
+      standard: string;
+      entry: string;
+      pivot: string;
+      internal: string;
+      cold: string;
+    };
+    nameLabel: string;
+    namePlaceholder: string;
+    managerLabel: string;
+    managerPlaceholder: string;
+    roleLabel: string;
+    rolePlaceholder: string;
+    companyLabel: string;
+    companyPlaceholder: string;
+    skillsLabel: string;
+    skillsPlaceholder: string;
+    winLabel: string;
+    winPlaceholder: string;
+    whyLabel: string;
+    whyPlaceholder: string;
+    contactLabel: string;
+    contactPlaceholder: string;
+    previewHeading: string;
+    wcDefault: string;
+    wcTemplate: string;
+    copyBtn: string;
+    copiedBtn: string;
+    dlBtn: string;
+    placeholderName: string;
+    placeholderManager: string;
+    placeholderRole: string;
+    placeholderCompany: string;
+    placeholderSkills: string;
+    placeholderWin: string;
+    placeholderWhy: string;
+    placeholderContact: string;
+    greetingTemplate: string;
+    thanks: string;
+    closing: string;
+    letterTemplate: string;
+    bodies: {
+      standard: string;
+      entry: string;
+      pivot: string;
+      internal: string;
+      cold: string;
+    };
+  };
+  guide: {
+    practicesHeading: string;
+    practices: { lead: string; body: string }[];
+    checklistToolText: string;
+  };
+}
+
+export interface ResumeSummaryMessages {
+  code: string;
+  slug: 'resume-summary-generator';
+  meta: {
+    title: string;
+    description: string;
+    heading: string;
+    summary: string;
+    breadcrumbLabel: string;
+    privacyNote: string;
+    nextStepHeading: string;
+    schemaName: string;
+    schemaDescription: string;
+  };
+  nextSteps: {
+    key: 'cv-readability-checker' | 'ats-keyword-matcher' | 'action-verb-finder';
+    title: string;
+    desc: string;
+  }[];
+  workspace: {
+    roleLabel: string;
+    rolePlaceholder: string;
+    levelLabel: string;
+    levels: {
+      entry: string;
+      early: string;
+      mid: string;
+      senior: string;
+      pivot: string;
+    };
+    yearsLabel: string;
+    yearsPlaceholder: string;
+    skillsLabel: string;
+    skillsPlaceholder: string;
+    impactLabel: string;
+    impactPlaceholder: string;
+    styleLabel: string;
+    styles: {
+      us: string;
+      uk: string;
+    };
+    generateBtn: string;
+    sampleBtn: string;
+    copyBtn: string;
+    copiedBtn: string;
+    wcTemplate: string;
+    placeholderRole: string;
+    defaultSkills: string;
+    commaSep: string;
+    listJoin2Template: string;
+    listJoinManyTemplate: string;
+    headingUs: string;
+    headingUk: string;
+    focusedUs: string;
+    focusedUk: string;
+    optimiseUs: string;
+    optimiseUk: string;
+    organisedUs: string;
+    organisedUk: string;
+    introEntry: string;
+    introPivot: string;
+    introSenior: string;
+    introDefault: string;
+    expEntry: string;
+    expPivotWithYearsTemplate: string;
+    expPivotNoYears: string;
+    expYearsTemplate: string;
+    defaultYearsSenior: string;
+    defaultYearsEarly: string;
+    defaultYearsMid: string;
+    yearsOptWithTemplate: string;
+    yearsOptEmpty: string;
+    win1WithImpactTemplate: string;
+    win1Default: string;
+    win2WithImpactTemplate: string;
+    win2Default: string;
+    win3WithImpactTemplate: string;
+    win3Default: string;
+    cards: {
+      label: string;
+      badge: string;
+      template: string;
+    }[];
+    sampleRole: string;
+    sampleYears: string;
+    sampleSkills: string;
+    sampleImpact: string;
+  };
+  guide: {
+    strongHeading: string;
+    strongBody: string;
+    compareHeading: string;
+    compareItems: { lead: string; body: string }[];
+    readabilityToolText: string;
+    matcherToolText: string;
   };
 }

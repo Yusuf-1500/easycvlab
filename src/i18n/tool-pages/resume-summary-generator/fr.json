@@ -1,0 +1,134 @@
+{
+  "code": "fr",
+  "slug": "resume-summary-generator",
+  "meta": {
+    "title": "Générateur d'Accroche CV Gratuit — 3 Options",
+    "description": "Générez une accroche CV ou un profil professionnel percutant en quelques secondes selon votre poste, expérience, outils et résultats.",
+    "heading": "Générateur d'Accroche / Résumé CV",
+    "summary": "Créez 3 accroches claires adaptées à votre niveau et marché cible. Personnalisez chaque ligne avec vos chiffres avant de la coller sur votre CV.",
+    "breadcrumbLabel": "Accroche CV",
+    "privacyNote": "Génération 100% locale - vos données restent dans le navigateur",
+    "nextStepHeading": "Étape suivante recommandée",
+    "schemaName": "Générateur d'Accroche / Résumé CV",
+    "schemaDescription": "Outil gratuit produisant 3 variantes d'accroche CV ou profil personnel avec copie en un clic."
+  },
+  "nextSteps": [
+    {
+      "key": "cv-readability-checker",
+      "title": "Vérificateur de Lisibilité CV",
+      "desc": "Contrôlez longueur, tournures passives, pronoms et densité chiffrée."
+    },
+    {
+      "key": "ats-keyword-matcher",
+      "title": "Comparateur de Mots-clés ATS",
+      "desc": "Comparez votre accroche et CV à une fiche de poste cible."
+    },
+    {
+      "key": "action-verb-finder",
+      "title": "Détecteur de verbes d'action",
+      "desc": "Remplacez les formulations molles par des verbes d'impact."
+    }
+  ],
+  "workspace": {
+    "roleLabel": "Poste visé",
+    "rolePlaceholder": "ex. Data Analyst",
+    "levelLabel": "Niveau d'expérience",
+    "levels": {
+      "entry": "Débutant / Diplômé",
+      "early": "Junior (1-3 ans)",
+      "mid": "Confirmé (4-7 ans)",
+      "senior": "Senior / Lead (8+ ans)",
+      "pivot": "Reconversion"
+    },
+    "yearsLabel": "Années d'expérience",
+    "yearsPlaceholder": "ex. 4+",
+    "skillsLabel": "2-4 compétences / outils (séparés par virgule)",
+    "skillsPlaceholder": "ex. SQL, Power BI, Python, reporting KPI",
+    "impactLabel": "Résultat ou impact clé",
+    "impactPlaceholder": "ex. réduction de 12 heures sur le reporting hebdomadaire",
+    "styleLabel": "Titre régional et style",
+    "styles": {
+      "us": "États-Unis / Canada — Résumé Professionnel",
+      "uk": "UK / Europe — Profil Personnel"
+    },
+    "generateBtn": "Générer 3 options",
+    "sampleBtn": "Charger un exemple",
+    "copyBtn": "Copier le texte",
+    "copiedBtn": "Copié !",
+    "wcTemplate": "{count} mots",
+    "placeholderRole": "[Poste visé]",
+    "defaultSkills": "outils clés du secteur et processus transverses",
+    "commaSep": ", ",
+    "listJoin2Template": "{a} et {b}",
+    "listJoinManyTemplate": "{head} et {last}",
+    "headingUs": "RÉSUMÉ PROFESSIONNEL",
+    "headingUk": "PROFIL PERSONNEL",
+    "focusedUs": "spécialisé(e) en",
+    "focusedUk": "axé(e) sur",
+    "optimiseUs": "optimisant les processus et la qualité",
+    "optimiseUk": "améliorant la performance et les standards qualité",
+    "organisedUs": "Rigoureux(se)",
+    "organisedUk": "Organisé(e)",
+    "introEntry": "Jeune diplômé(e) visant",
+    "introPivot": "Profil en reconversion vers",
+    "introSenior": "Senior",
+    "introDefault": "Méthodique,",
+    "expEntry": "doté(e) d'une expérience pratique académique et projet en",
+    "expPivotWithYearsTemplate": "avec {years} ans de parcours transférable et une formation en",
+    "expPivotNoYears": "avec un parcours transférable et une formation en",
+    "expYearsTemplate": "fort(e) de {years} ans d'expérience en",
+    "defaultYearsSenior": "8+",
+    "defaultYearsEarly": "2+",
+    "defaultYearsMid": "4+",
+    "yearsOptWithTemplate": "avec {years} ans de pratique ",
+    "yearsOptEmpty": "avec une pratique solide ",
+    "win1WithImpactTemplate": "Résultat notable : {impact}.",
+    "win1Default": "Engagé(e) pour une qualité mesurable et une exécution fiable.",
+    "win2WithImpactTemplate": "Référence clé : {impact} en coordination avec les parties prenantes.",
+    "win2Default": "Habitué(e) à collaborer avec des équipes pluridisciplinaires dans des délais courts.",
+    "win3WithImpactTemplate": "Impact livré : {impact}.",
+    "win3Default": "Opérationnel(le) immédiatement grâce à une vraie rigueur technique.",
+    "cards": [
+      {
+        "label": "Option 1 — Orientée résultats",
+        "badge": "Idéal ATS Tech/US",
+        "template": "{intro} {role} {exp} {skills}. {win}"
+      },
+      {
+        "label": "Option 2 — Équilibrée & Corporate",
+        "badge": "Idéal entreprise",
+        "template": "{role} {focused} {skills}, {yearsOpt}{optimise}. {win}"
+      },
+      {
+        "label": "Option 3 — Courte et directe (2 lignes)",
+        "badge": "Idéal CV 1 page",
+        "template": "{organised} {role} maîtrisant {skills}. {win}"
+      }
+    ],
+    "sampleRole": "Chef de Projet",
+    "sampleYears": "5+",
+    "sampleSkills": "Agile, Jira, gestion des parties prenantes, budget",
+    "sampleImpact": "livraison de projets logiciels à 1,2M$ avec 2 semaines d'avance et 6% sous le budget"
+  },
+  "guide": {
+    "strongHeading": "Qu'est-ce qui rend une accroche CV efficace ?",
+    "strongBody": "Les recruteurs parcourent d'abord le tiers supérieur. Les meilleures accroches tiennent en 2 à 4 lignes (35 à 60 mots) : qui vous êtes, quels outils vous maîtrisez et quel résultat mesurable le prouve.",
+    "compareHeading": "Summary vs Profil Personnel",
+    "compareItems": [
+      {
+        "lead": "États-Unis et Canada :",
+        "body": "Privilégiez le titre Professional Summary sans pronom personnel."
+      },
+      {
+        "lead": "Royaume-Uni et Irlande :",
+        "body": "Utilisez Personal Profile en anglais britannique (organised, analysed, specialised)."
+      },
+      {
+        "lead": "Contrôle suivant :",
+        "body": "Testez votre CV complet dans notre {tool1} ou vérifiez vos mots-clés avec {tool2}."
+      }
+    ],
+    "readabilityToolText": "Vérificateur de Lisibilité CV",
+    "matcherToolText": "Comparateur de Mots-clés ATS"
+  }
+}

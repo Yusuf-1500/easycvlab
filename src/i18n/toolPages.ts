@@ -15,6 +15,8 @@ export const LOCALIZED_TOOL_SLUGS: LocalizedToolSlug[] = [
   'resignation-letter-generator',
   'country-cv-checklist',
   'country-cv-comparator',
+  'cover-letter-generator',
+  'resume-summary-generator',
 ];
 
 const toolPageModules = import.meta.glob<{ default?: unknown }>(

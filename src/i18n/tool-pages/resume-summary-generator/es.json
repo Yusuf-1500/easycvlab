@@ -1,0 +1,134 @@
+{
+  "code": "es",
+  "slug": "resume-summary-generator",
+  "meta": {
+    "title": "Generador de Resumen de CV Gratis — 3 Opciones",
+    "description": "Crea un resumen profesional o perfil personal impactante en segundos. Introduce tu puesto, años, habilidades y logro — sin registro ni subidas.",
+    "heading": "Generador de Resumen para CV",
+    "summary": "Crea 3 resúmenes claros y listos para reclutadores adaptados a tu nivel y región. Ajusta cualquier cifra antes de pegarlo en tu currículum.",
+    "breadcrumbLabel": "Resumen de CV",
+    "privacyNote": "Generación 100% local - tus datos nunca salen del navegador",
+    "nextStepHeading": "Siguiente paso sugerido",
+    "schemaName": "Generador de Resumen para CV",
+    "schemaDescription": "Generador gratuito de resúmenes de CV y perfiles personales con 3 variantes listas para copiar."
+  },
+  "nextSteps": [
+    {
+      "key": "cv-readability-checker",
+      "title": "Verificador de Legibilidad CV",
+      "desc": "Revisa extensión, inicios débiles, pronombres y densidad de métricas."
+    },
+    {
+      "key": "ats-keyword-matcher",
+      "title": "Comparador ATS de Palabras Clave",
+      "desc": "Compara tu resumen y CV con una oferta de empleo real."
+    },
+    {
+      "key": "action-verb-finder",
+      "title": "Buscador de verbos de acción",
+      "desc": "Cambia expresiones pasivas por verbos de logro claros."
+    }
+  ],
+  "workspace": {
+    "roleLabel": "Puesto objetivo",
+    "rolePlaceholder": "ej. Analista de Datos",
+    "levelLabel": "Nivel de experiencia",
+    "levels": {
+      "entry": "Nivel inicial / Graduado",
+      "early": "Junior (1-3 años)",
+      "mid": "Intermedio (4-7 años)",
+      "senior": "Sénior / Líder (8+ años)",
+      "pivot": "Cambio de carrera"
+    },
+    "yearsLabel": "Años de experiencia",
+    "yearsPlaceholder": "ej. 4+",
+    "skillsLabel": "2-4 habilidades o herramientas (por comas)",
+    "skillsPlaceholder": "ej. SQL, Power BI, Python, informes KPI",
+    "impactLabel": "Logro o resultado clave",
+    "impactPlaceholder": "ej. reducir el tiempo de informes semanales en 12 horas",
+    "styleLabel": "Encabezado y estilo regional",
+    "styles": {
+      "us": "EE. UU. / Canadá — Resumen Profesional",
+      "uk": "Europa / Reino Unido — Perfil Personal"
+    },
+    "generateBtn": "Generar 3 opciones",
+    "sampleBtn": "Cargar ejemplo",
+    "copyBtn": "Copiar texto",
+    "copiedBtn": "¡Copiado!",
+    "wcTemplate": "{count} palabras",
+    "placeholderRole": "[Puesto objetivo]",
+    "defaultSkills": "herramientas clave del sector y flujos transversales",
+    "commaSep": ", ",
+    "listJoin2Template": "{a} y {b}",
+    "listJoinManyTemplate": "{head} y {last}",
+    "headingUs": "RESUMEN PROFESIONAL",
+    "headingUk": "PERFIL PERSONAL",
+    "focusedUs": "especializado/a en",
+    "focusedUk": "enfocado/a en",
+    "optimiseUs": "optimizando flujos de trabajo y estándares de calidad",
+    "optimiseUk": "mejorando procesos y eficiencia operativa",
+    "organisedUs": "Organizado/a,",
+    "organisedUk": "Metódico/a,",
+    "introEntry": "Recién graduado/a y aspirante a",
+    "introPivot": "Profesional en transición hacia",
+    "introSenior": "Sénior",
+    "introDefault": "Orientado/a al detalle,",
+    "expEntry": "con experiencia práctica académica y de proyectos en",
+    "expPivotWithYearsTemplate": "con trayectoria transferible ({years} años) y formación práctica en",
+    "expPivotNoYears": "con trayectoria transferible y formación práctica en",
+    "expYearsTemplate": "con {years} años de experiencia en",
+    "defaultYearsSenior": "8+",
+    "defaultYearsEarly": "2+",
+    "defaultYearsMid": "4+",
+    "yearsOptWithTemplate": "aportando {years} años de base práctica ",
+    "yearsOptEmpty": "aportando base práctica ",
+    "win1WithImpactTemplate": "Reconocido/a por {impact}.",
+    "win1Default": "Comprometido/a con la calidad medible, precisión y ejecución fiable.",
+    "win2WithImpactTemplate": "Incluye resultados como {impact} colaborando con distintas áreas.",
+    "win2Default": "Experiencia coordinando equipos multidisciplinares bajo plazos exigentes.",
+    "win3WithImpactTemplate": "Logros destacados: {impact}.",
+    "win3Default": "Listo/a para aportar desde el inicio con dominio técnico y disciplina.",
+    "cards": [
+      {
+        "label": "Opción 1 — Orientada a resultados",
+        "badge": "Ideal para ATS tech/US",
+        "template": "{intro} {role} {exp} {skills}. {win}"
+      },
+      {
+        "label": "Opción 2 — Equilibrada y corporativa",
+        "badge": "Ideal para empresa",
+        "template": "{role} {focused} {skills}, {yearsOpt}{optimise}. {win}"
+      },
+      {
+        "label": "Opción 3 — Breve y directa (2 líneas)",
+        "badge": "Ideal para CV de 1 pág.",
+        "template": "{organised} {role} con dominio de {skills}. {win}"
+      }
+    ],
+    "sampleRole": "Project Manager",
+    "sampleYears": "5+",
+    "sampleSkills": "Agile, Jira, gestión de stakeholders, control presupuestario",
+    "sampleImpact": "entregar proyectos de software de 1,2M$ dos semanas antes y un 6% bajo presupuesto"
+  },
+  "guide": {
+    "strongHeading": "¿Qué hace fuerte a un resumen de CV?",
+    "strongBody": "Los reclutadores leen primero el tercio superior. Los mejores resúmenes ocupan entre 2 y 4 líneas (35 a 60 palabras) y responden rápido: quién eres profesionalmente, qué herramientas aportas y qué logro medible lo demuestra.",
+    "compareHeading": "Resumen profesional vs. Perfil personal",
+    "compareItems": [
+      {
+        "lead": "EE. UU. y Canadá:",
+        "body": "Usa el título Professional Summary con cifras claras y sin primera persona."
+      },
+      {
+        "lead": "Reino Unido e Irlanda:",
+        "body": "Usa Personal Profile en inglés británico (organised, analysed, specialised)."
+      },
+      {
+        "lead": "Siguiente paso:",
+        "body": "Revisa el borrador completo en nuestro {tool1} o comprueba palabras clave en el {tool2}."
+      }
+    ],
+    "readabilityToolText": "Verificador de Legibilidad CV",
+    "matcherToolText": "Comparador ATS de Palabras Clave"
+  }
+}

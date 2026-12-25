@@ -1,0 +1,134 @@
+{
+  "code": "de",
+  "slug": "resume-summary-generator",
+  "meta": {
+    "title": "Kostenloser Lebenslauf-Kurzprofil-Generator — 3 Optionen",
+    "description": "Erstelle in Sekunden ein prägnantes Kurzprofil oder Summary für deinen Lebenslauf mit Position, Erfahrung, Skills und Erfolgen — ohne Anmeldung.",
+    "heading": "Kurzprofil- & Summary-Generator",
+    "summary": "Erstelle 3 klare, recruiter-taugliche Einleitungen passend zu Erfahrungsstufe und Region. Passe alle Zahlen vor dem Einfügen in den Lebenslauf an.",
+    "breadcrumbLabel": "Kurzprofil-Generator",
+    "privacyNote": "100% lokal generiert - deine Daten verlassen den Browser nicht",
+    "nextStepHeading": "Empfohlener nächster Schritt",
+    "schemaName": "Kurzprofil- & Summary-Generator",
+    "schemaDescription": "Kostenloser Generator für Lebenslauf-Kurzprofile und Summaries mit 3 Varianten zum direkten Kopieren."
+  },
+  "nextSteps": [
+    {
+      "key": "cv-readability-checker",
+      "title": "CV-Lesbarkeits-Check",
+      "desc": "Prüfe Gesamtlänge, schwache Satzanfänge, Pronomen und Kennzahlen."
+    },
+    {
+      "key": "ats-keyword-matcher",
+      "title": "ATS-Keyword-Abgleich",
+      "desc": "Vergleiche dein Profil und deinen Lebenslauf mit der Stellenanzeige."
+    },
+    {
+      "key": "action-verb-finder",
+      "title": "Aktionsverben-Finder",
+      "desc": "Ersetze passive Formulierungen durch messbare Erfolgsverben."
+    }
+  ],
+  "workspace": {
+    "roleLabel": "Zielposition",
+    "rolePlaceholder": "z. B. Data Analyst",
+    "levelLabel": "Erfahrungsstufe",
+    "levels": {
+      "entry": "Berufseinstieg / Absolvent",
+      "early": "Berufserfahren (1-3 J.)",
+      "mid": "Mid-Level (4-7 J.)",
+      "senior": "Senior / Lead (8+ J.)",
+      "pivot": "Quereinstieg"
+    },
+    "yearsLabel": "Jahre Erfahrung",
+    "yearsPlaceholder": "z. B. 4+",
+    "skillsLabel": "2-4 Top-Skills / Tools (kommagetrennt)",
+    "skillsPlaceholder": "z. B. SQL, Power BI, Python, KPI-Reporting",
+    "impactLabel": "Wichtigster Erfolg / Ergebnis",
+    "impactPlaceholder": "z. B. wöchentliche Berichtszeit um 12 Stunden gesenkt",
+    "styleLabel": "Regionaler Titel & Stil",
+    "styles": {
+      "us": "USA / Kanada — Professional Summary",
+      "uk": "UK / Europa — Kurzprofil / Personal Profile"
+    },
+    "generateBtn": "3 Optionen erzeugen",
+    "sampleBtn": "Beispiel laden",
+    "copyBtn": "Text kopieren",
+    "copiedBtn": "Kopiert!",
+    "wcTemplate": "{count} Wörter",
+    "placeholderRole": "[Zielposition]",
+    "defaultSkills": "zentrale Branchentools und bereichsübergreifende Abläufe",
+    "commaSep": ", ",
+    "listJoin2Template": "{a} und {b}",
+    "listJoinManyTemplate": "{head} und {last}",
+    "headingUs": "ZUSAMMENFASSUNG / SUMMARY",
+    "headingUk": "KURZPROFIL",
+    "focusedUs": "spezialisiert auf",
+    "focusedUk": "mit Schwerpunkt auf",
+    "optimiseUs": "Prozesse und Qualitätsstandards optimiert",
+    "optimiseUk": "Abläufe und Effizienz steigert",
+    "organisedUs": "Strukturierte/r",
+    "organisedUk": "Organisierte/r",
+    "introEntry": "Absolvent/in und angehende/r",
+    "introPivot": "Quereinsteiger/in mit Ziel",
+    "introSenior": "Senior",
+    "introDefault": "Detailorientierte/r",
+    "expEntry": "mit praktischer Studien- und Projekterfahrung in",
+    "expPivotWithYearsTemplate": "mit übertragbarer Erfahrung ({years} Jahre) und Training in",
+    "expPivotNoYears": "mit übertragbarer Erfahrung und gezieltem Training in",
+    "expYearsTemplate": "mit {years} Jahren Erfahrung in",
+    "defaultYearsSenior": "8+",
+    "defaultYearsEarly": "2+",
+    "defaultYearsMid": "4+",
+    "yearsOptWithTemplate": "und {years} Jahren Praxis, der/die ",
+    "yearsOptEmpty": "der/die ",
+    "win1WithImpactTemplate": "Erfolgsbeleg: {impact}.",
+    "win1Default": "Fokus auf messbare Qualität, Genauigkeit und verlässliche Umsetzung.",
+    "win2WithImpactTemplate": "Nachgewiesener Erfolg: {impact} in enger Abstimmung mit Stakeholdern.",
+    "win2Default": "Erfahren in der Zusammenarbeit mit interdisziplinären Teams unter klaren Fristen.",
+    "win3WithImpactTemplate": "Ergebnis: {impact}.",
+    "win3Default": "Sofort einsatzbereit mit fundiertem Fachwissen und strukturierter Arbeitsweise.",
+    "cards": [
+      {
+        "label": "Option 1 — Ergebnisorientiert",
+        "badge": "Ideal für Tech/ATS",
+        "template": "{intro} {role} {exp} {skills}. {win}"
+      },
+      {
+        "label": "Option 2 — Ausgewogen & Corporate",
+        "badge": "Ideal für Konzerne",
+        "template": "{role} {focused} {skills}, {yearsOpt}{optimise}. {win}"
+      },
+      {
+        "label": "Option 3 — Kurz & prägnant (2 Zeilen)",
+        "badge": "Ideal für 1-Seiter",
+        "template": "{organised} {role} mit Erfahrung in {skills}. {win}"
+      }
+    ],
+    "sampleRole": "Projektmanager/in",
+    "sampleYears": "5+",
+    "sampleSkills": "Agile, Jira, Stakeholder-Management, Budgetkontrolle",
+    "sampleImpact": "1,2-Mio.-$-Software-Rollouts 2 Wochen früher und 6% unter Budget abgeschlossen"
+  },
+  "guide": {
+    "strongHeading": "Was macht ein starkes Kurzprofil aus?",
+    "strongBody": "Recruiter scannen zuerst das obere Drittel. Die besten Kurzprofile sind 2 bis 4 Zeilen (35 bis 60 Wörter) lang und beantworten drei Fragen: Wer bist du beruflich? Welche Tools/Skills bringst du mit? Welcher messbare Erfolg belegt das?",
+    "compareHeading": "Summary vs. Personal Profile",
+    "compareItems": [
+      {
+        "lead": "USA & Kanada:",
+        "body": "Verwende die Überschrift Professional Summary mit Zahlen und ohne Ich-Pronomen."
+      },
+      {
+        "lead": "UK & Irland:",
+        "body": "Verwende Personal Profile in britischem Englisch (organised, analysed, specialised)."
+      },
+      {
+        "lead": "Nächster Check:",
+        "body": "Prüfe deinen Gesamttext mit dem {tool1} oder vergleiche Keywords im {tool2}."
+      }
+    ],
+    "readabilityToolText": "CV-Lesbarkeits-Check",
+    "matcherToolText": "ATS-Keyword-Abgleich"
+  }
+}

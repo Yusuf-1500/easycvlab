@@ -1,0 +1,134 @@
+{
+  "code": "tr",
+  "slug": "resume-summary-generator",
+  "meta": {
+    "title": "Ücretsiz CV Özet Oluşturucu — 3 Farklı Profil Seçeneği",
+    "description": "Saniyeler içinde etkili bir özgeçmiş özeti veya kişisel profil oluşturun. Rolünüzü, deneyiminizi, becerilerinizi ve başarınızı girin — kayıtsız ve gizli.",
+    "heading": "CV Özet (Summary) Oluşturucu",
+    "summary": "Deneyim seviyenize ve bölgenize uygun 3 net, işe alım uzmanı odaklı giriş özeti oluşturun. CV'nize yapıştırmadan önce sayılarınızla özelleştirin.",
+    "breadcrumbLabel": "CV Özet Oluşturucu",
+    "privacyNote": "%100 yerel oluşturma - bilgileriniz tarayıcınızdan çıkmaz",
+    "nextStepHeading": "Önerilen Sonraki Adım",
+    "schemaName": "CV Özet Oluşturucu",
+    "schemaDescription": "3 farklı özgeçmiş özeti ve kişisel profil varyasyonu üreten ücretsiz tarayıcı aracı."
+  },
+  "nextSteps": [
+    {
+      "key": "cv-readability-checker",
+      "title": "CV Okunabilirlik Denetleyicisi",
+      "desc": "Tüm CV uzunluğunuzu, zayıf girişleri, zamirleri ve sayısal yoğunluğu kontrol edin."
+    },
+    {
+      "key": "ats-keyword-matcher",
+      "title": "ATS Anahtar Kelime Eşleştirici",
+      "desc": "Özetinizi ve özgeçmişinizi hedef iş ilanıyla karşılaştırın."
+    },
+    {
+      "key": "action-verb-finder",
+      "title": "Güçlü Fiil Bulucu",
+      "desc": "Pasif ifadeleri ölçülebilir etki fiilleriyle güçlendirin."
+    }
+  ],
+  "workspace": {
+    "roleLabel": "Hedef Pozisyon",
+    "rolePlaceholder": "Örn. Veri Analisti",
+    "levelLabel": "Deneyim Seviyesi",
+    "levels": {
+      "entry": "Giriş Seviyesi / Yeni Mezun",
+      "early": "Erken Kariyer (1-3 yıl)",
+      "mid": "Orta Düzey (4-7 yıl)",
+      "senior": "Kıdemli / Lider (8+ yıl)",
+      "pivot": "Kariyer Değişikliği"
+    },
+    "yearsLabel": "Deneyim Yılı",
+    "yearsPlaceholder": "Örn. 4+",
+    "skillsLabel": "Öne Çıkan 2-4 Beceri / Araç (virgülle)",
+    "skillsPlaceholder": "Örn. SQL, Power BI, Python, KPI raporlama",
+    "impactLabel": "Temel Başarı veya Sonuç",
+    "impactPlaceholder": "Örn. haftalık raporlama süresini 12 saat azaltmak",
+    "styleLabel": "Bölgesel Başlık ve Stil",
+    "styles": {
+      "us": "ABD / Kanada — Profesyonel Özet",
+      "uk": "İngiltere / Avrupa — Kişisel Profil"
+    },
+    "generateBtn": "3 Seçenek Oluştur",
+    "sampleBtn": "Örnek Yükle",
+    "copyBtn": "Metni Kopyala",
+    "copiedBtn": "Kopyalandı!",
+    "wcTemplate": "{count} kelime",
+    "placeholderRole": "[Hedef Pozisyon]",
+    "defaultSkills": "temel sektör araçları ve ekipler arası süreçler",
+    "commaSep": ", ",
+    "listJoin2Template": "{a} ve {b}",
+    "listJoinManyTemplate": "{head} ve {last}",
+    "headingUs": "PROFESYONEL ÖZET",
+    "headingUk": "KİŞİSEL PROFİL",
+    "focusedUs": "uzmanlık:",
+    "focusedUk": "odak alanı:",
+    "optimiseUs": "iş akışlarını ve kalite standartlarını optimize eder",
+    "optimiseUk": "süreç verimliliğini ve kaliteyi artırır",
+    "organisedUs": "Organize",
+    "organisedUk": "Planlı ve disiplinli",
+    "introEntry": "Yeni mezun ve gelişime açık",
+    "introPivot": "Kariyer geçişindeki",
+    "introSenior": "Kıdemli",
+    "introDefault": "Detay odaklı",
+    "expEntry": "uygulamalı akademik ve proje deneyimine sahip:",
+    "expPivotWithYearsTemplate": "{years} yıllık aktarılabilir deneyim ve pratik eğitimle:",
+    "expPivotNoYears": "aktarılabilir deneyim ve pratik eğitimle:",
+    "expYearsTemplate": "{years} yıllık deneyime sahip:",
+    "defaultYearsSenior": "8+",
+    "defaultYearsEarly": "2+",
+    "defaultYearsMid": "4+",
+    "yearsOptWithTemplate": "{years} yıllık pratik deneyimle ",
+    "yearsOptEmpty": "pratik deneyimle ",
+    "win1WithImpactTemplate": "Öne çıkan başarı: {impact}.",
+    "win1Default": "Ölçülebilir kalite, doğruluk ve güvenilir ekip çıktısı sunmaya odaklıdır.",
+    "win2WithImpactTemplate": "Paydaşlarla uyumlu çalışarak elde edilen sonuç: {impact}.",
+    "win2Default": "Sıkı operasyonel hedeflere ulaşmak için farklı ekiplerle iş birliği yapmıştır.",
+    "win3WithImpactTemplate": "Somut sonuç: {impact}.",
+    "win3Default": "Pratik teknik hâkimiyet ve disiplinli uygulamayla ilk günden katkıya hazırdır.",
+    "cards": [
+      {
+        "label": "Seçenek 1 — Sonuç Odaklı",
+        "badge": "ABD / Teknoloji ATS İçin",
+        "template": "{intro} {role}; {exp} {skills}. {win}"
+      },
+      {
+        "label": "Seçenek 2 — Dengeli ve Paydaş Odaklı",
+        "badge": "Kurumsal Roller İçin",
+        "template": "{role} ({focused} {skills}) — {yearsOpt}{optimise}. {win}"
+      },
+      {
+        "label": "Seçenek 3 — Kısa ve Etkili (2 Satır)",
+        "badge": "1 Sayfalık CV İçin",
+        "template": "{organised} {role}; {skills} konularında yetkin. {win}"
+      }
+    ],
+    "sampleRole": "Proje Yöneticisi",
+    "sampleYears": "5+",
+    "sampleSkills": "Agile, Jira, paydaş yönetimi, bütçe kontrolü",
+    "sampleImpact": "1,2M$ yazılım projelerini 2 hafta erken ve %6 bütçe altında teslim etmek"
+  },
+  "guide": {
+    "strongHeading": "Güçlü Bir CV Özeti Nasıl Olur?",
+    "strongBody": "İşe alım uzmanları ilk olarak CV'nizin üst üçte birine bakar. En etkili özetler 2 ila 4 satır (35-60 kelime) arasındadır ve üç soruyu hızlıca yanıtlar: Profesyonel olarak kimsiniz? Hangi araç ve becerileri getiriyorsunuz? Bunu hangi ölçülebilir sonuç kanıtlıyor?",
+    "compareHeading": "Özet vs. Kişisel Profil",
+    "compareItems": [
+      {
+        "lead": "ABD ve Kanada:",
+        "body": "Birinci tekil zamir kullanmadan sayısal sonuç odaklı Professional Summary başlığını tercih edin."
+      },
+      {
+        "lead": "İngiltere ve İrlanda:",
+        "body": "İngiliz İngilizcesiyle (organised, analysed, specialised) Personal Profile başlığı kullanın."
+      },
+      {
+        "lead": "Bir sonraki kontrol:",
+        "body": "Tam CV taslağınızı {tool1} ile inceleyin veya ilan terimlerini {tool2} aracında eşleştirin."
+      }
+    ],
+    "readabilityToolText": "CV Okunabilirlik Denetleyicisi",
+    "matcherToolText": "ATS Anahtar Kelime Eşleştirici"
+  }
+}

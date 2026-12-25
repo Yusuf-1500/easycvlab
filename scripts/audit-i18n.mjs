@@ -23,6 +23,8 @@ const LOCALIZED_TOOL_SLUGS = [
   'resignation-letter-generator',
   'country-cv-checklist',
   'country-cv-comparator',
+  'cover-letter-generator',
+  'resume-summary-generator',
 ];
 const ORIGIN = 'https://www.easycvlab.com';
 
@@ -427,6 +429,58 @@ for (const slug of LOCALIZED_TOOL_SLUGS) {
       if (!w.guideBtnTemplate?.includes('{country}')) errors.push(`[PLACEHOLDER] tool-pages/${slug}/${f} guideBtnTemplate icinde {country} olmali`);
       if (Object.keys(w.countryNames ?? {}).length !== 30) {
         errors.push(`[ULKE SAYI] tool-pages/${slug}/${f} countryNames icinde 30 ulke olmali`);
+      }
+    }
+    if (slug === 'cover-letter-generator') {
+      const w = parsed.workspace ?? {};
+      if (!w.wcTemplate?.includes('{count}')) errors.push(`[PLACEHOLDER] tool-pages/${slug}/${f} wcTemplate icinde {count} olmali`);
+      if (!w.greetingTemplate?.includes('{manager}')) errors.push(`[PLACEHOLDER] tool-pages/${slug}/${f} greetingTemplate icinde {manager} olmali`);
+      for (const tok of ['{date}', '{greeting}', '{body}', '{thanks}', '{closing}', '{name}', '{contact}']) {
+        if (!w.letterTemplate?.includes(tok)) {
+          errors.push(`[PLACEHOLDER] tool-pages/${slug}/${f} letterTemplate icinde ${tok} olmali`);
+        }
+      }
+      for (const k of ['standard', 'entry', 'pivot', 'internal', 'cold']) {
+        const b = w.bodies?.[k] ?? '';
+        for (const tok of ['{role}', '{company}', '{skills}', '{win}', '{why}']) {
+          if (!b.includes(tok)) {
+            errors.push(`[PLACEHOLDER] tool-pages/${slug}/${f} bodies.${k} icinde ${tok} olmali`);
+          }
+        }
+      }
+      if (!parsed.guide?.practices?.[3]?.body?.includes('{tool}')) {
+        errors.push(`[PLACEHOLDER] tool-pages/${slug}/${f} guide.practices[3].body icinde {tool} olmali`);
+      }
+    }
+    if (slug === 'resume-summary-generator') {
+      const w = parsed.workspace ?? {};
+      if (!w.wcTemplate?.includes('{count}')) errors.push(`[PLACEHOLDER] tool-pages/${slug}/${f} wcTemplate icinde {count} olmali`);
+      if (!w.listJoin2Template?.includes('{a}') || !w.listJoin2Template?.includes('{b}')) {
+        errors.push(`[PLACEHOLDER] tool-pages/${slug}/${f} listJoin2Template icinde {a}/{b} olmali`);
+      }
+      if (!w.listJoinManyTemplate?.includes('{head}') || !w.listJoinManyTemplate?.includes('{last}')) {
+        errors.push(`[PLACEHOLDER] tool-pages/${slug}/${f} listJoinManyTemplate icinde {head}/{last} olmali`);
+      }
+      for (const key of ['expPivotWithYearsTemplate', 'expYearsTemplate', 'yearsOptWithTemplate']) {
+        if (!w[key]?.includes('{years}')) errors.push(`[PLACEHOLDER] tool-pages/${slug}/${f} ${key} icinde {years} olmali`);
+      }
+      for (const key of ['win1WithImpactTemplate', 'win2WithImpactTemplate', 'win3WithImpactTemplate']) {
+        if (!w[key]?.includes('{impact}')) errors.push(`[PLACEHOLDER] tool-pages/${slug}/${f} ${key} icinde {impact} olmali`);
+      }
+      for (const tok of ['{intro}', '{role}', '{exp}', '{skills}', '{win}']) {
+        if (!w.cards?.[0]?.template?.includes(tok)) errors.push(`[PLACEHOLDER] tool-pages/${slug}/${f} cards[0].template icinde ${tok} olmali`);
+      }
+      for (const tok of ['{role}', '{focused}', '{skills}', '{yearsOpt}', '{optimise}', '{win}']) {
+        if (!w.cards?.[1]?.template?.includes(tok)) errors.push(`[PLACEHOLDER] tool-pages/${slug}/${f} cards[1].template icinde ${tok} olmali`);
+      }
+      for (const tok of ['{organised}', '{role}', '{skills}', '{win}']) {
+        if (!w.cards?.[2]?.template?.includes(tok)) errors.push(`[PLACEHOLDER] tool-pages/${slug}/${f} cards[2].template icinde ${tok} olmali`);
+      }
+      const b2 = parsed.guide?.compareItems?.[2]?.body ?? '';
+      const i1 = b2.indexOf('{tool1}');
+      const i2 = b2.indexOf('{tool2}');
+      if (i1 === -1 || i2 === -1 || i2 < i1) {
+        errors.push(`[PLACEHOLDER] tool-pages/${slug}/${f} guide.compareItems[2].body icinde {tool1} sonra {tool2} olmali`);
       }
     }
   });

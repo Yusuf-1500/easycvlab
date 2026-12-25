@@ -1,0 +1,134 @@
+{
+  "code": "pt",
+  "slug": "resume-summary-generator",
+  "meta": {
+    "title": "Gerador de Resumo Profissional Grátis — 3 Opções",
+    "description": "Crie um resumo profissional ou perfil pessoal direto ao ponto em segundos. Informe cargo, anos, habilidades e conquista — sem cadastro.",
+    "heading": "Gerador de Resumo Profissional",
+    "summary": "Gere 3 resumos claros e prontos para recrutadores conforme seu nível e mercado. Personalize seus números antes de colar no currículo.",
+    "breadcrumbLabel": "Resumo Profissional",
+    "privacyNote": "Geração 100% local - seus dados nunca saem do navegador",
+    "nextStepHeading": "Próximo passo sugerido",
+    "schemaName": "Gerador de Resumo Profissional",
+    "schemaDescription": "Gerador gratuito de resumo de currículo e perfil pessoal com 3 variações copiáveis."
+  },
+  "nextSteps": [
+    {
+      "key": "cv-readability-checker",
+      "title": "Verificador de Legibilidade CV",
+      "desc": "Avalie tamanho total, inícios passivos, pronomes e métricas."
+    },
+    {
+      "key": "ats-keyword-matcher",
+      "title": "Comparador ATS de Palavras-chave",
+      "desc": "Compare seu resumo e CV com uma vaga real."
+    },
+    {
+      "key": "action-verb-finder",
+      "title": "Buscador de verbos de ação",
+      "desc": "Troque frases fracas por verbos de impacto claros."
+    }
+  ],
+  "workspace": {
+    "roleLabel": "Cargo desejado",
+    "rolePlaceholder": "ex. Analista de Dados",
+    "levelLabel": "Nível de experiência",
+    "levels": {
+      "entry": "Estágio / Recém-formado",
+      "early": "Júnior (1-3 anos)",
+      "mid": "Pleno (4-7 anos)",
+      "senior": "Sênior / Líder (8+ anos)",
+      "pivot": "Transição de carreira"
+    },
+    "yearsLabel": "Anos de experiência",
+    "yearsPlaceholder": "ex. 4+",
+    "skillsLabel": "2-4 habilidades ou ferramentas (por vírgula)",
+    "skillsPlaceholder": "ex. SQL, Power BI, Python, relatórios KPI",
+    "impactLabel": "Principal conquista ou resultado",
+    "impactPlaceholder": "ex. reduzir o tempo de relatórios semanais em 12 horas",
+    "styleLabel": "Título regional e estilo",
+    "styles": {
+      "us": "EUA / Canadá — Resumo Profissional",
+      "uk": "Reino Unido / Europa — Perfil Pessoal"
+    },
+    "generateBtn": "Gerar 3 opções",
+    "sampleBtn": "Carregar exemplo",
+    "copyBtn": "Copiar texto",
+    "copiedBtn": "Copiado!",
+    "wcTemplate": "{count} palavras",
+    "placeholderRole": "[Cargo desejado]",
+    "defaultSkills": "ferramentas essenciais do setor e fluxos integrados",
+    "commaSep": ", ",
+    "listJoin2Template": "{a} e {b}",
+    "listJoinManyTemplate": "{head} e {last}",
+    "headingUs": "RESUMO PROFISSIONAL",
+    "headingUk": "PERFIL PESSOAL",
+    "focusedUs": "especializado(a) em",
+    "focusedUk": "focado(a) em",
+    "optimiseUs": "otimizando processos e padrões de qualidade",
+    "optimiseUk": "aprimorando fluxos e eficiência operacional",
+    "organisedUs": "Organizado(a),",
+    "organisedUk": "Planejado(a),",
+    "introEntry": "Recém-formado(a) e aspirante a",
+    "introPivot": "Profissional em transição para",
+    "introSenior": "Sênior",
+    "introDefault": "Atento(a) a detalhes,",
+    "expEntry": "com experiência prática acadêmica e de projetos em",
+    "expPivotWithYearsTemplate": "com bagagem transferível ({years} anos) e treino prático em",
+    "expPivotNoYears": "com bagagem transferível e treino prático em",
+    "expYearsTemplate": "com {years} anos de experiência em",
+    "defaultYearsSenior": "8+",
+    "defaultYearsEarly": "2+",
+    "defaultYearsMid": "4+",
+    "yearsOptWithTemplate": "trazendo {years} anos de prática ",
+    "yearsOptEmpty": "trazendo prática sólida ",
+    "win1WithImpactTemplate": "Reconhecido(a) por {impact}.",
+    "win1Default": "Comprometido(a) com qualidade mensurável, precisão e entrega confiável.",
+    "win2WithImpactTemplate": "Histórico inclui {impact} em parceria direta com stakeholders.",
+    "win2Default": "Experiente em colaborar com times multidisciplinares sob prazos desafiadores.",
+    "win3WithImpactTemplate": "Resultados incluem {impact}.",
+    "win3Default": "Pronto(a) para contribuir de imediato com domínio técnico e disciplina.",
+    "cards": [
+      {
+        "label": "Opção 1 — Foco em resultados",
+        "badge": "Ideal para ATS/Tech",
+        "template": "{intro} {role} {exp} {skills}. {win}"
+      },
+      {
+        "label": "Opção 2 — Equilibrado e corporativo",
+        "badge": "Ideal para empresas",
+        "template": "{role} {focused} {skills}, {yearsOpt}{optimise}. {win}"
+      },
+      {
+        "label": "Opção 3 — Curto e direto (2 linhas)",
+        "badge": "Ideal para CV de 1 pág.",
+        "template": "{organised} {role} com domínio em {skills}. {win}"
+      }
+    ],
+    "sampleRole": "Gerente de Projetos",
+    "sampleYears": "5+",
+    "sampleSkills": "Agile, Jira, gestão de stakeholders, controle orçamentário",
+    "sampleImpact": "entregar projetos de software de US$ 1,2M duas semanas antes e 6% abaixo do orçamento"
+  },
+  "guide": {
+    "strongHeading": "O que torna um resumo profissional forte?",
+    "strongBody": "Recrutadores analisam primeiro o terço superior do CV. Os melhores resumos têm de 2 a 4 linhas (35 a 60 palavras) e respondem a três pontos: quem você é profissionalmente, quais ferramentas domina e qual resultado mensurável comprova sua entrega.",
+    "compareHeading": "Resumo vs. Perfil Pessoal",
+    "compareItems": [
+      {
+        "lead": "EUA e Canadá:",
+        "body": "Use o título Professional Summary com métricas claras e sem pronomes em primeira pessoa."
+      },
+      {
+        "lead": "Reino Unido e Irlanda:",
+        "body": "Use Personal Profile em inglês britânico (organised, analysed, specialised)."
+      },
+      {
+        "lead": "Próxima verificação:",
+        "body": "Avalie o texto completo no {tool1} ou compare termos da vaga no {tool2}."
+      }
+    ],
+    "readabilityToolText": "Verificador de Legibilidade CV",
+    "matcherToolText": "Comparador ATS de Palavras-chave"
+  }
+}

@@ -1,0 +1,20 @@
+---
+import LocalizedResumeSummary from '../../../components/LocalizedResumeSummary.astro';
+import { getNonDefaultToolPageLocales } from '../../../i18n/toolPages';
+import type { Locale } from '../../../i18n/config';
+
+export function getStaticPaths() {
+  return getNonDefaultToolPageLocales('resume-summary-generator').map((lang) => ({
+    params: { lang },
+    props: { locale: lang },
+  }));
+}
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+---
+
+<LocalizedResumeSummary locale={locale} />

@@ -1,0 +1,134 @@
+{
+  "code": "ja",
+  "slug": "resume-summary-generator",
+  "meta": {
+    "title": "無料レジュメ要約・プロフィール作成ツール — 3パターン生成",
+    "description": "職種・経験年数・スキル・実績を入力するだけで、採用担当者に響く職務要約や英文プロフィールを3種類生成します。登録不要。",
+    "heading": "レジュメ要約（Summary）作成ツール",
+    "summary": "経験レベルと応募地域に合った3パターンの冒頭サマリーを作成します。数値を調整してCVや職務経歴書へそのまま貼り付けられます。",
+    "breadcrumbLabel": "レジュメ要約作成",
+    "privacyNote": "100%ローカル生成 — 入力内容はブラウザ外へ送信されません",
+    "nextStepHeading": "次におすすめのステップ",
+    "schemaName": "レジュメ要約作成ツール",
+    "schemaDescription": "3パターンの職務要約・英文プロフィールをブラウザ内で生成しワンクリックでコピーできる無料ツール。"
+  },
+  "nextSteps": [
+    {
+      "key": "cv-readability-checker",
+      "title": "CV可読性チェッカー",
+      "desc": "CV全体の文字数・弱い書き出し・一人称・数値密度を診断します。"
+    },
+    {
+      "key": "ats-keyword-matcher",
+      "title": "ATSキーワード照合ツール",
+      "desc": "作成した要約とCV本文を募集要項と照合します。"
+    },
+    {
+      "key": "action-verb-finder",
+      "title": "アクション動詞検索",
+      "desc": "受動的な表現を成果重視の動詞に置き換えます。"
+    }
+  ],
+  "workspace": {
+    "roleLabel": "応募職種",
+    "rolePlaceholder": "例：データアナリスト",
+    "levelLabel": "経験レベル",
+    "levels": {
+      "entry": "未経験・新卒",
+      "early": "若手（1〜3年）",
+      "mid": "中堅（4〜7年）",
+      "senior": "シニア・リーダー（8年以上）",
+      "pivot": "キャリアチェンジ"
+    },
+    "yearsLabel": "経験年数",
+    "yearsPlaceholder": "例：4+",
+    "skillsLabel": "主要スキル・ツール 2〜4個（カンマ区切り）",
+    "skillsPlaceholder": "例：SQL、Power BI、Python、KPIレポーティング",
+    "impactLabel": "代表的な成果・実績",
+    "impactPlaceholder": "例：週次レポート作成時間を12時間削減",
+    "styleLabel": "地域別見出し・スタイル",
+    "styles": {
+      "us": "米国・カナダ — 職務要約（Summary）",
+      "uk": "英国・欧州 — プロフィール（Personal Profile）"
+    },
+    "generateBtn": "3パターン生成",
+    "sampleBtn": "サンプル読込",
+    "copyBtn": "テキストをコピー",
+    "copiedBtn": "コピー完了！",
+    "wcTemplate": "{count}語",
+    "placeholderRole": "[応募職種]",
+    "defaultSkills": "主要業務ツールと部門横断ワークフロー",
+    "commaSep": "、",
+    "listJoin2Template": "{a}・{b}",
+    "listJoinManyTemplate": "{head}、{last}",
+    "headingUs": "職務要約 / PROFESSIONAL SUMMARY",
+    "headingUk": "プロフィール / PERSONAL PROFILE",
+    "focusedUs": "専門領域：",
+    "focusedUk": "注力領域：",
+    "optimiseUs": "業務プロセスと品質基準を最適化",
+    "optimiseUk": "ワークフローの効率化と品質向上を推進",
+    "organisedUs": "計画性と実行力を備えた",
+    "organisedUk": "整理力と再現性を備えた",
+    "introEntry": "基礎を固めた新卒・未経験の",
+    "introPivot": "キャリア転換を目指す",
+    "introSenior": "シニア",
+    "introDefault": "細部まで正確な",
+    "expEntry": "として学業・実践プロジェクトで経験を積んだ分野：",
+    "expPivotWithYearsTemplate": "として{years}年の応用可能な経験と実践研修を積んだ分野：",
+    "expPivotNoYears": "として応用可能な経験と実践研修を積んだ分野：",
+    "expYearsTemplate": "として{years}年の実務経験を持つ分野：",
+    "defaultYearsSenior": "8+",
+    "defaultYearsEarly": "2+",
+    "defaultYearsMid": "4+",
+    "yearsOptWithTemplate": "{years}年の実務に基づき",
+    "yearsOptEmpty": "実務経験に基づき",
+    "win1WithImpactTemplate": "主な実績は{impact}です。",
+    "win1Default": "定量的な品質・正確性・安定したチーム実行を重視しています。",
+    "win2WithImpactTemplate": "関係者と連携しながら{impact}を達成した実績があります。",
+    "win2Default": "部門横断チームと協力し厳しい納期を守る経験があります。",
+    "win3WithImpactTemplate": "実績：{impact}。",
+    "win3Default": "実践的な技術理解と規律ある推進力で即戦力として貢献します。",
+    "cards": [
+      {
+        "label": "案1 — 成果重視",
+        "badge": "米国・IT ATS向け",
+        "template": "{intro}{role}{exp}{skills}。{win}"
+      },
+      {
+        "label": "案2 — バランス・調整重視",
+        "badge": "一般企業・法人向け",
+        "template": "{role}（{focused}{skills}）。{yearsOpt}{optimise}。{win}"
+      },
+      {
+        "label": "案3 — 簡潔・2行",
+        "badge": "1枚CV向け",
+        "template": "{organised}{role}（{skills}に精通）。{win}"
+      }
+    ],
+    "sampleRole": "プロジェクトマネージャー",
+    "sampleYears": "5+",
+    "sampleSkills": "Agile、Jira、ステークホルダー管理、予算統制",
+    "sampleImpact": "120万ドル規模のソフト導入を2週間前倒し・予算6%削減で完了"
+  },
+  "guide": {
+    "strongHeading": "強いレジュメ要約の条件とは？",
+    "strongBody": "採用担当者はまずCVの上部3分の1を流し読みします。最も効果的な要約は2〜4行（英語35〜60語）に収まり、「職種・専門性」「扱えるツールやスキル」「それを裏付ける定量実績」の3点に即答します。",
+    "compareHeading": "Summary と Personal Profile の違い",
+    "compareItems": [
+      {
+        "lead": "米国・カナダ：",
+        "body": "一人称を使わず数値中心の Professional Summary 見出しを使います。"
+      },
+      {
+        "lead": "英国・アイルランド：",
+        "body": "イギリス英語（organised, analysed, specialised）で Personal Profile 見出しを使います。"
+      },
+      {
+        "lead": "次のチェック：",
+        "body": "全体の文章を{tool1}で確認し、求人票との語句一致は{tool2}で照合しましょう。"
+      }
+    ],
+    "readabilityToolText": "CV可読性チェッカー",
+    "matcherToolText": "ATSキーワード照合ツール"
+  }
+}

@@ -93,4 +93,5 @@
 - [x] Phase 9K: Localize cv-readability-checker & pdf-dossier-merger interactive tools (ToolLayout, Unicode/ja Segmenter audit, case-sensitive pronouns, pdf-lib safe filename) across 11 languages (341 pages, 242 reciprocal hreflang pages)
 - [x] Phase 9L: Localize freelance-rate-calculator & resignation-letter-generator interactive tools (ToolLayout, RTL-safe currency/dates, dir="auto" letter preview, UTF-8 .txt export) across 11 languages (361 pages, 264 reciprocal hreflang pages)
 - [x] Phase 9M: Localize country-cv-checklist & country-cv-comparator interactive tools (ToolLayout, 30 localized country names, localeCompare sorting, localized status badges, RTL-safe data isolation, English data notice) across 11 languages (381 pages, 286 reciprocal hreflang pages)
-- [ ] Phase 9N: Localize next interactive tools (e.g. cover-letter-generator & resume-summary-generator) or add 12th language (uz)
+- [x] Phase 9N: Localize cover-letter-generator & resume-summary-generator interactive tools (ToolLayout, 5 cover letter templates, 3 summary options, ja Intl.Segmenter, RTL-safe dir="auto" previews, UTF-8 .txt export) across 11 languages (401 pages, 308 reciprocal hreflang pages)
+- [ ] Phase 9O: Localize next interactive tools (e.g. star-interview-builder & interview-cheat-sheet) or add 12th language (uz)

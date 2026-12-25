@@ -1,0 +1,105 @@
+{
+  "code": "es",
+  "slug": "cover-letter-generator",
+  "meta": {
+    "title": "Generador de Carta de Presentación Gratis - 5 Plantillas",
+    "description": "Crea una carta de presentación adaptada y apta para ATS en segundos. Plantillas estándar, primer empleo, cambio de carrera, movilidad interna y contacto directo.",
+    "heading": "Generador de Carta de Presentación",
+    "summary": "Redacta una carta clara y natural directamente en tu navegador. Sin registro, sin clichés artificiales y sin subir datos a servidores.",
+    "breadcrumbLabel": "Carta de Presentación",
+    "privacyNote": "Redacción 100% local - tu carta nunca sale del navegador",
+    "nextStepHeading": "Siguiente paso sugerido",
+    "schemaName": "Generador de Carta de Presentación",
+    "schemaDescription": "Generador gratuito de cartas de presentación con 5 plantillas, contador de palabras, botón de copia y descarga .txt."
+  },
+  "nextSteps": [
+    {
+      "key": "country-cv-checklist",
+      "title": "Lista de control de CV por país",
+      "desc": "Comprueba reglas de foto, papel y carta en 30 mercados antes de adjuntar."
+    },
+    {
+      "key": "ats-keyword-matcher",
+      "title": "Comparador ATS de Palabras Clave",
+      "desc": "Compara los términos de tu CV y carta con la oferta real."
+    },
+    {
+      "key": "pdf-dossier-merger",
+      "title": "Unificador de dossier PDF",
+      "desc": "Une tu carta terminada, CV y diplomas en un solo PDF."
+    }
+  ],
+  "workspace": {
+    "templateLabel": "Escenario / Tono",
+    "templates": {
+      "standard": "Candidatura estándar",
+      "entry": "Primer empleo / Recién graduado",
+      "pivot": "Cambio de carrera / Habilidades transferibles",
+      "internal": "Candidatura interna",
+      "cold": "Contacto directo / Autocandidatura"
+    },
+    "nameLabel": "Tu nombre completo",
+    "namePlaceholder": "Jordan Taylor",
+    "managerLabel": "Responsable de selección",
+    "managerPlaceholder": "Equipo de Selección",
+    "roleLabel": "Puesto objetivo",
+    "rolePlaceholder": "Analista de Datos",
+    "companyLabel": "Nombre de la empresa",
+    "companyPlaceholder": "Northbridge Labs",
+    "skillsLabel": "2-3 habilidades clave",
+    "skillsPlaceholder": "SQL, Power BI e informes para dirección",
+    "winLabel": "Un logro concreto",
+    "winPlaceholder": "automatizar paneles semanales de KPI y ahorrar 12 horas cada semana",
+    "whyLabel": "¿Por qué esta empresa? (1 razón concreta)",
+    "whyPlaceholder": "su enfoque en analítica logística autoservicio para minoristas europeos",
+    "contactLabel": "Correo y teléfono (firma)",
+    "contactPlaceholder": "jordan.taylor@example.com | +34 600 123 456",
+    "previewHeading": "Carta en vivo",
+    "wcDefault": "Extensión ideal: 180 a 320 palabras",
+    "wcTemplate": "{count} palabras (objetivo: 180 a 320 palabras)",
+    "copyBtn": "Copiar carta",
+    "copiedBtn": "¡Copiada!",
+    "dlBtn": "Descargar .txt",
+    "placeholderName": "[Tu nombre completo]",
+    "placeholderManager": "Equipo de Selección",
+    "placeholderRole": "[Puesto objetivo]",
+    "placeholderCompany": "[Nombre de la empresa]",
+    "placeholderSkills": "[habilidades clave para el puesto]",
+    "placeholderWin": "[un resultado medible o proyecto completado]",
+    "placeholderWhy": "[un producto, valor o meta específica de la empresa]",
+    "placeholderContact": "[Tu correo] | [Tu teléfono]",
+    "greetingTemplate": "Estimado/a {manager}:",
+    "thanks": "Gracias por su tiempo y consideración.",
+    "closing": "Atentamente,",
+    "letterTemplate": "{date}\n\n{greeting}\n\n{body}\n\n{thanks}\n\n{closing}\n{name}\n{contact}",
+    "bodies": {
+      "standard": "Le escribo para postularme al puesto de {role} en {company}. Con experiencia práctica en {skills}, me centro en convertir necesidades operativas diarias en resultados fiables y medibles.\n\nRecientemente logré {win}. Aportaría esa misma disciplina práctica a su equipo integrándome rápidamente en las prioridades de {company}.\n\nLo que me atrajo específicamente de {company} es {why}. Estaría encantado/a de conversar sobre cómo mi perfil encaja con el puesto.",
+      "entry": "Me ilusiona postularme a la oportunidad de {role} en {company}. A través de formación, prácticas y proyectos centrados en {skills}, he construido una base sólida para aportar desde el primer día.\n\nRecientemente logré {win}. Esta experiencia reforzó mi organización, criterio y cumplimiento de entregables.\n\nAdmiro {why}, y agradecería poder hablar sobre cómo mis habilidades pueden apoyar a su equipo.",
+      "pivot": "Me postulo al puesto de {role} en {company} al dar el siguiente paso en mi carrera. Aunque parto de otra trayectoria, aporto fortalezas transferibles en {skills} respaldadas por preparación enfocada.\n\nPor ejemplo, recientemente logré {win}, demostrando capacidad de adaptación e impacto medible en nuevos entornos.\n\nMe interesa especialmente {company} por {why}. Sería un placer explicar cómo mi perspectiva aporta valor inmediato.",
+      "internal": "Le escribo para expresar mi interés en el puesto abierto de {role} aquí en {company}. Conociendo nuestra cultura y procesos, aporto contexto interno y experiencia práctica en {skills}.\n\nEn mi equipo actual logré {win}. Asumir este rol me permitiría ampliar ese impacto sin retrasos de incorporación.\n\nMe motiva especialmente {why}, y me gustaría comentar cómo apoyar los próximos objetivos del equipo.",
+      "cold": "Sigo de cerca la trayectoria de {company} y quería escribir directamente sobre posibles oportunidades como {role}. Me especializo en {skills} y colaboro con equipos que resuelven retos de crecimiento y ejecución.\n\nComo breve muestra de mi trabajo, recientemente logré {win}. Escribo porque respeto especialmente {why}.\n\nSi planean contratar en esta área pronto, estaría encantado/a de enviar mi CV y conversar 15 minutos."
+    }
+  },
+  "guide": {
+    "practicesHeading": "Buenas prácticas para cartas de presentación",
+    "practices": [
+      {
+        "lead": "Sé conciso:",
+        "body": "Busca entre 3 y 4 párrafos breves (menos de 320 palabras) para que pueda leerse en 30 segundos."
+      },
+      {
+        "lead": "No repitas todo tu CV:",
+        "body": "Elige una métrica destacada que demuestre que puedes resolver un reto de la oferta."
+      },
+      {
+        "lead": "Personaliza la mención a la empresa:",
+        "body": "Cita un producto, expansión o misión real en lugar de frases genéricas."
+      },
+      {
+        "lead": "Respeta la norma local:",
+        "body": "Consulta nuestra {tool} antes de adjuntar el documento."
+      }
+    ],
+    "checklistToolText": "Lista de control de CV por país"
+  }
+}

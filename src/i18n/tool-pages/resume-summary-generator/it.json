@@ -1,0 +1,134 @@
+{
+  "code": "it",
+  "slug": "resume-summary-generator",
+  "meta": {
+    "title": "Generatore di Riepilogo CV Gratis — 3 Opzioni",
+    "description": "Genera un riepilogo professionale o un profilo personale efficace in pochi secondi inserendo ruolo, anni, competenze e risultato — senza registrazione.",
+    "heading": "Generatore di Riepilogo CV",
+    "summary": "Crea 3 sintesi introduttive chiare e pronte per i selezionatori, adattate al tuo livello ed area geografica. Personalizza i numeri prima di copiarle nel CV.",
+    "breadcrumbLabel": "Riepilogo CV",
+    "privacyNote": "Generazione 100% locale - i tuoi dati restano nel browser",
+    "nextStepHeading": "Prossimo passo consigliato",
+    "schemaName": "Generatore di Riepilogo CV",
+    "schemaDescription": "Generatore gratuito di riepilogo CV e profilo personale con 3 varianti copiabili istantaneamente."
+  },
+  "nextSteps": [
+    {
+      "key": "cv-readability-checker",
+      "title": "Controllo leggibilità CV",
+      "desc": "Verifica lunghezza totale, aperture deboli, pronomi e metriche numeriche."
+    },
+    {
+      "key": "ats-keyword-matcher",
+      "title": "Confronto Parole Chiave ATS",
+      "desc": "Confronta il riepilogo e il CV con l'annuncio di lavoro."
+    },
+    {
+      "key": "action-verb-finder",
+      "title": "Cercatore di verbi d'azione",
+      "desc": "Sostituisci frasi passive con verbi di impatto misurabili."
+    }
+  ],
+  "workspace": {
+    "roleLabel": "Ruolo obiettivo",
+    "rolePlaceholder": "es. Analista Dati",
+    "levelLabel": "Livello di esperienza",
+    "levels": {
+      "entry": "Primo impiego / Laureato",
+      "early": "Junior (1-3 anni)",
+      "mid": "Intermedio (4-7 anni)",
+      "senior": "Senior / Lead (8+ anni)",
+      "pivot": "Cambio carriera"
+    },
+    "yearsLabel": "Anni di esperienza",
+    "yearsPlaceholder": "es. 4+",
+    "skillsLabel": "2-4 competenze o strumenti (separati da virgola)",
+    "skillsPlaceholder": "es. SQL, Power BI, Python, report KPI",
+    "impactLabel": "Risultato o traguardo chiave",
+    "impactPlaceholder": "es. ridurre di 12 ore i report settimanali",
+    "styleLabel": "Intestazione regionale e stile",
+    "styles": {
+      "us": "USA / Canada — Riepilogo Professionale",
+      "uk": "UK / Europa — Profilo Personale"
+    },
+    "generateBtn": "Genera 3 opzioni",
+    "sampleBtn": "Carica esempio",
+    "copyBtn": "Copia testo",
+    "copiedBtn": "Copiato!",
+    "wcTemplate": "{count} parole",
+    "placeholderRole": "[Ruolo obiettivo]",
+    "defaultSkills": "strumenti chiave del settore e flussi interfunzionali",
+    "commaSep": ", ",
+    "listJoin2Template": "{a} e {b}",
+    "listJoinManyTemplate": "{head} e {last}",
+    "headingUs": "RIEPILOGO PROFESSIONALE",
+    "headingUk": "PROFILO PERSONALE",
+    "focusedUs": "specializzato/a in",
+    "focusedUk": "focalizzato/a su",
+    "optimiseUs": "ottimizzando processi e standard qualitativi",
+    "optimiseUk": "migliorando flussi operativi ed efficienza",
+    "organisedUs": "Organizzato/a,",
+    "organisedUk": "Metodico/a,",
+    "introEntry": "Neolaureato/a e futuro/a",
+    "introPivot": "Professionista in transizione verso",
+    "introSenior": "Senior",
+    "introDefault": "Preciso/a e affidabile,",
+    "expEntry": "con esperienza accademica e progettuale in",
+    "expPivotWithYearsTemplate": "con background trasferibile ({years} anni) e formazione pratica in",
+    "expPivotNoYears": "con background trasferibile e formazione pratica in",
+    "expYearsTemplate": "con {years} anni di esperienza in",
+    "defaultYearsSenior": "8+",
+    "defaultYearsEarly": "2+",
+    "defaultYearsMid": "4+",
+    "yearsOptWithTemplate": "con {years} anni di pratica ",
+    "yearsOptEmpty": "con esperienza pratica ",
+    "win1WithImpactTemplate": "Riconosciuto/a per {impact}.",
+    "win1Default": "Impegnato/a a garantire qualità misurabile, precisione ed esecuzione affidabile.",
+    "win2WithImpactTemplate": "Include risultati quali {impact} in collaborazione con gli stakeholder.",
+    "win2Default": "Abituato/a a collaborare con team multidisciplinari rispettando scadenze stringenti.",
+    "win3WithImpactTemplate": "Risultati ottenuti: {impact}.",
+    "win3Default": "Pronto/a a contribuire subito con solide basi tecniche e metodo.",
+    "cards": [
+      {
+        "label": "Opzione 1 — Orientata ai risultati",
+        "badge": "Ideale per ATS Tech/USA",
+        "template": "{intro} {role} {exp} {skills}. {win}"
+      },
+      {
+        "label": "Opzione 2 — Equilibrata e aziendale",
+        "badge": "Ideale per ruoli corporate",
+        "template": "{role} {focused} {skills}, {yearsOpt}{optimise}. {win}"
+      },
+      {
+        "label": "Opzione 3 — Breve e diretta (2 righe)",
+        "badge": "Ideale per CV 1 pagina",
+        "template": "{organised} {role} esperto/a in {skills}. {win}"
+      }
+    ],
+    "sampleRole": "Project Manager",
+    "sampleYears": "5+",
+    "sampleSkills": "Agile, Jira, gestione stakeholder, controllo budget",
+    "sampleImpact": "consegnare progetti software da 1,2M$ con 2 settimane di anticipo e il 6% sotto budget"
+  },
+  "guide": {
+    "strongHeading": "Cosa rende efficace un riepilogo CV?",
+    "strongBody": "I selezionatori leggono per prima la parte superiore del CV. I riepiloghi più efficaci restano tra 2 e 4 righe (35-60 parole) e rispondono a tre domande: chi sei professionalmente, quali strumenti porti e quale risultato misurabile lo dimostra.",
+    "compareHeading": "Riepilogo vs. Profilo Personale",
+    "compareItems": [
+      {
+        "lead": "USA e Canada:",
+        "body": "Usa l'intestazione Professional Summary con dati numerici e zero pronomi in prima persona."
+      },
+      {
+        "lead": "Regno Unito e Irlanda:",
+        "body": "Usa Personal Profile in inglese britannico (organised, analysed, specialised)."
+      },
+      {
+        "lead": "Prossima verifica:",
+        "body": "Controlla la bozza completa nel nostro {tool1} o abbina le parole chiave con il {tool2}."
+      }
+    ],
+    "readabilityToolText": "Controllo leggibilità CV",
+    "matcherToolText": "Confronto Parole Chiave ATS"
+  }
+}

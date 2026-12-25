@@ -1,0 +1,134 @@
+{
+  "code": "en",
+  "slug": "resume-summary-generator",
+  "meta": {
+    "title": "Free Resume Summary Generator — 3 Tailored Profile Options",
+    "description": "Generate a punchy resume summary or UK/EU personal profile in seconds. Enter your role, years of experience, top skills, and achievement — zero sign-up or uploads.",
+    "heading": "Resume Summary Generator",
+    "summary": "Create 3 clear, recruiter-ready opening summaries tailored to your experience level and region. Customize any line with your exact numbers before pasting onto your CV.",
+    "breadcrumbLabel": "Resume Summary Generator",
+    "privacyNote": "100% local generation - your details never leave this browser",
+    "nextStepHeading": "Suggested Next Step",
+    "schemaName": "Resume Summary Generator",
+    "schemaDescription": "Free browser-based resume summary and personal profile generator creating 3 tailored variations with instant copy."
+  },
+  "nextSteps": [
+    {
+      "key": "cv-readability-checker",
+      "title": "CV Readability Checker",
+      "desc": "Check your full CV length, weak bullet openers, pronouns, and metric density."
+    },
+    {
+      "key": "ats-keyword-matcher",
+      "title": "ATS Keyword Matcher",
+      "desc": "Compare your summary and resume against a target job description."
+    },
+    {
+      "key": "action-verb-finder",
+      "title": "Action Verb Finder",
+      "desc": "Swap passive phrases for crisp, high-impact achievement verbs."
+    }
+  ],
+  "workspace": {
+    "roleLabel": "Target Job Title",
+    "rolePlaceholder": "e.g. Data Analyst",
+    "levelLabel": "Experience Level",
+    "levels": {
+      "entry": "Entry-Level / Graduate",
+      "early": "Early-Career (1-3 yrs)",
+      "mid": "Mid-Level (4-7 yrs)",
+      "senior": "Senior / Lead (8+ yrs)",
+      "pivot": "Career Changer"
+    },
+    "yearsLabel": "Years of Experience",
+    "yearsPlaceholder": "e.g. 4+",
+    "skillsLabel": "Top 2-4 Skills or Tools (comma-separated)",
+    "skillsPlaceholder": "e.g. SQL, Power BI, Python, KPI reporting",
+    "impactLabel": "Key Achievement or Outcome",
+    "impactPlaceholder": "e.g. cutting weekly reporting time by 12 hours",
+    "styleLabel": "Regional Heading & Spelling Style",
+    "styles": {
+      "us": "US / Canada — Professional Summary",
+      "uk": "UK / Europe — Personal Profile"
+    },
+    "generateBtn": "Generate 3 Options",
+    "sampleBtn": "Load Sample",
+    "copyBtn": "Copy Text",
+    "copiedBtn": "Copied!",
+    "wcTemplate": "{count} words",
+    "placeholderRole": "[Target Job Title]",
+    "defaultSkills": "core industry tools and cross-functional workflows",
+    "commaSep": ", ",
+    "listJoin2Template": "{a} and {b}",
+    "listJoinManyTemplate": "{head}, and {last}",
+    "headingUs": "PROFESSIONAL SUMMARY",
+    "headingUk": "PERSONAL PROFILE",
+    "focusedUs": "specializing in",
+    "focusedUk": "specialising in",
+    "optimiseUs": "optimizing workflows and quality standards",
+    "optimiseUk": "optimising workflows and quality standards",
+    "organisedUs": "Well-organized",
+    "organisedUk": "Well-organised",
+    "introEntry": "Recent graduate and aspiring",
+    "introPivot": "Transitioning professional targeting",
+    "introSenior": "Senior",
+    "introDefault": "Detail-oriented",
+    "expEntry": "with hands-on academic and project experience in",
+    "expPivotWithYearsTemplate": "with transferable background ({years} years) and practical training in",
+    "expPivotNoYears": "with transferable background and practical training in",
+    "expYearsTemplate": "with {years} years of experience in",
+    "defaultYearsSenior": "8+",
+    "defaultYearsEarly": "2+",
+    "defaultYearsMid": "4+",
+    "yearsOptWithTemplate": "bringing {years} years of practical background ",
+    "yearsOptEmpty": "bringing practical background ",
+    "win1WithImpactTemplate": "Known for {impact}.",
+    "win1Default": "Committed to delivering measurable quality, accuracy, and reliable team execution.",
+    "win2WithImpactTemplate": "Track record includes {impact} while partnering smoothly with stakeholders.",
+    "win2Default": "Experienced collaborating with cross-functional teams to meet tight operational deadlines.",
+    "win3WithImpactTemplate": "Delivered results including {impact}.",
+    "win3Default": "Ready to contribute immediately with practical technical fluency and disciplined execution.",
+    "cards": [
+      {
+        "label": "Option 1 — Results-Driven",
+        "badge": "Best for US/Tech ATS",
+        "template": "{intro} {role} {exp} {skills}. {win}"
+      },
+      {
+        "label": "Option 2 — Balanced & Stakeholder-Focused",
+        "badge": "Best for Corporate Roles",
+        "template": "{role} {focused} {skills}, {yearsOpt}{optimise}. {win}"
+      },
+      {
+        "label": "Option 3 — Short & Punchy (2 Lines)",
+        "badge": "Best for 1-Page CVs",
+        "template": "{organised} {role} skilled in {skills}. {win}"
+      }
+    ],
+    "sampleRole": "Project Manager",
+    "sampleYears": "5+",
+    "sampleSkills": "Agile, Jira, stakeholder management, budget control",
+    "sampleImpact": "delivering $1.2M software rollouts 2 weeks early and 6% under budget"
+  },
+  "guide": {
+    "strongHeading": "What Makes a Strong Resume Summary?",
+    "strongBody": "Hiring managers skim the top third of your CV first. The strongest summaries stay between 2 and 4 lines (35 to 60 words) and answer three quick questions: Who are you professionally? What exact tools or skills do you bring? What measurable result proves you can deliver?",
+    "compareHeading": "Summary vs. Personal Profile",
+    "compareItems": [
+      {
+        "lead": "United States & Canada:",
+        "body": "Use the heading Professional Summary with crisp metric-led phrasing and zero first-person pronouns."
+      },
+      {
+        "lead": "United Kingdom & Ireland:",
+        "body": "Use the heading Personal Profile in grounded British English (organised, analysed, specialised)."
+      },
+      {
+        "lead": "Check it next:",
+        "body": "Run your full CV draft through our {tool1} or match job terms inside the {tool2}."
+      }
+    ],
+    "readabilityToolText": "CV Readability Checker",
+    "matcherToolText": "ATS Keyword Matcher"
+  }
+}

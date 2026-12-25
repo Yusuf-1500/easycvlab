@@ -1,0 +1,105 @@
+{
+  "code": "de",
+  "slug": "cover-letter-generator",
+  "meta": {
+    "title": "Kostenloser Anschreiben-Generator - 5 Vorlagen (.txt)",
+    "description": "Erstelle in Sekunden ein klares, ATS-freundliches Anschreiben: Standard, Berufseinstieg, Quereinstieg, interne Bewerbung oder Initiativbewerbung.",
+    "heading": "Anschreiben-Generator",
+    "summary": "Erstelle direkt im Browser ein prägnantes, natürlich klingendes Anschreiben. Ohne Anmeldung, ohne Floskeln und ohne Server-Upload.",
+    "breadcrumbLabel": "Anschreiben-Generator",
+    "privacyNote": "100% lokal erstellt - dein Anschreiben bleibt im Browser",
+    "nextStepHeading": "Empfohlener nächster Schritt",
+    "schemaName": "Anschreiben-Generator",
+    "schemaDescription": "Kostenloser Anschreiben-Generator mit 5 Vorlagen, Wortzähler, Kopierfunktion und .txt-Download."
+  },
+  "nextSteps": [
+    {
+      "key": "country-cv-checklist",
+      "title": "Länder-CV-Checkliste",
+      "desc": "Prüfe Foto-, Papier- und Anschreiben-Normen für 30 Märkte vor dem Versand."
+    },
+    {
+      "key": "ats-keyword-matcher",
+      "title": "ATS-Keyword-Abgleich",
+      "desc": "Gleiche die Begriffe in CV und Anschreiben mit der Stellenanzeige ab."
+    },
+    {
+      "key": "pdf-dossier-merger",
+      "title": "Bewerbungsmappe PDF",
+      "desc": "Verbinde Anschreiben, Lebenslauf und Zeugnisse in einer einzigen PDF-Datei."
+    }
+  ],
+  "workspace": {
+    "templateLabel": "Szenario / Ton",
+    "templates": {
+      "standard": "Standard-Bewerbung",
+      "entry": "Berufseinstieg / Absolvent",
+      "pivot": "Quereinstieg / Übertragbare Skills",
+      "internal": "Interne Bewerbung",
+      "cold": "Initiativbewerbung / Direktanfrage"
+    },
+    "nameLabel": "Vollständiger Name",
+    "namePlaceholder": "Jordan Taylor",
+    "managerLabel": "Ansprechperson",
+    "managerPlaceholder": "Recruiting-Team",
+    "roleLabel": "Zielposition",
+    "rolePlaceholder": "Data Analyst",
+    "companyLabel": "Unternehmen",
+    "companyPlaceholder": "Northbridge Labs GmbH",
+    "skillsLabel": "2-3 wichtigste Kompetenzen",
+    "skillsPlaceholder": "SQL, Power BI und Stakeholder-Reporting",
+    "winLabel": "Ein konkreter Erfolg",
+    "winPlaceholder": "wöchentliche KPI-Dashboards automatisiert und 12 Stunden pro Woche eingespart",
+    "whyLabel": "Warum dieses Unternehmen? (1 konkreter Grund)",
+    "whyPlaceholder": "der Fokus auf Self-Service-Logistikanalysen für wachsende europäische Händler",
+    "contactLabel": "E-Mail & Telefon (Signatur)",
+    "contactPlaceholder": "jordan.taylor@example.com | +49 170 1234567",
+    "previewHeading": "Live-Anschreiben",
+    "wcDefault": "Ziellänge: 180 bis 320 Wörter",
+    "wcTemplate": "{count} Wörter (Ziel: 180 bis 320 Wörter)",
+    "copyBtn": "Text kopieren",
+    "copiedBtn": "Kopiert!",
+    "dlBtn": ".txt herunterladen",
+    "placeholderName": "[Ihr vollständiger Name]",
+    "placeholderManager": "Recruiting-Team",
+    "placeholderRole": "[Zielposition]",
+    "placeholderCompany": "[Unternehmen]",
+    "placeholderSkills": "[relevante Kernkompetenzen]",
+    "placeholderWin": "[ein messbares Ergebnis oder Projekt]",
+    "placeholderWhy": "[ein konkretes Produkt, Ziel oder Wertversprechen]",
+    "placeholderContact": "[E-Mail] | [Telefon]",
+    "greetingTemplate": "Sehr geehrte/r {manager},",
+    "thanks": "Vielen Dank für Ihre Zeit und die Prüfung meiner Unterlagen.",
+    "closing": "Mit freundlichen Grüßen",
+    "letterTemplate": "{date}\n\n{greeting}\n\n{body}\n\n{thanks}\n\n{closing}\n{name}\n{contact}",
+    "bodies": {
+      "standard": "mit großem Interesse bewerbe ich mich auf die Stelle als {role} bei {company}. Mit praktischer Stärke in {skills} konzentriere ich mich darauf, tägliche Anforderungen in verlässliche, messbare Ergebnisse zu übersetzen.\n\nZuletzt habe ich {win}. Genau diese strukturierte Arbeitsweise möchte ich zügig in die Prioritäten von {company} einbringen.\n\nBesonders angesprochen hat mich bei {company} {why}. Gerne bespreche ich persönlich, wie mein Hintergrund zu Ihren Zielen passt.",
+      "entry": "gerne bewerbe ich mich auf die Position als {role} bei {company}. Durch Studium, Praktika und Projekte rund um {skills} bringe ich eine solide Grundlage mit, um ab Tag eins beizutragen.\n\nZuletzt habe ich {win}. Dadurch habe ich gelernt, strukturiert zu arbeiten, präzise Fragen zu stellen und Aufgaben verlässlich abzuschließen.\n\nIch schätze {why} und freue mich darauf zu erläutern, wie ich Ihr Team unterstützen kann.",
+      "pivot": "im Rahmen meines nächsten Karriereschritts bewerbe ich mich als {role} bei {company}. Auch wenn mein bisheriger Weg anders begann, bringe ich übertragbare Stärken in {skills} und gezielte Vorbereitung mit.\n\nZuletzt habe ich {win} — ein Beleg dafür, dass ich mich schnell einarbeiten und messbaren Mehrwert schaffen kann.\n\nAn {company} reizt mich besonders {why}. Gerne zeige ich Ihnen, wie meine Perspektive direkt Nutzen stiftet.",
+      "internal": "gerne bekunde ich mein Interesse an der internen Position als {role} bei {company}. Da ich unsere Kultur und Abläufe bereits kenne, verbinde ich internes Wissen mit praktischer Erfahrung in {skills}.\n\nIn meinem aktuellen Team habe ich {win}. Mit diesem Schritt könnte ich ohne lange Einarbeitungszeit größere Verantwortung übernehmen.\n\nBesonders motiviert mich {why}. Ich freue mich auf ein kurzes Gespräch über die nächsten Meilensteine.",
+      "cold": "ich verfolge {company} seit einiger Zeit aufmerksam und melde mich direkt bezüglich möglicher Aufgaben als {role}. Ich bin auf {skills} spezialisiert und unterstütze Teams bei konkreten Wachstums- und Umsetzungszielen.\n\nAls kurzer Einblick: Zuletzt habe ich {win}. Der Grund meiner Nachricht ist {why}.\n\nFalls hier zeitnah Bedarf besteht, sende ich gerne meinen Lebenslauf für ein kurzes 15-Minuten-Gespräch."
+    }
+  },
+  "guide": {
+    "practicesHeading": "Tipps für ein starkes Anschreiben",
+    "practices": [
+      {
+        "lead": "Kurz fassen:",
+        "body": "Nutze 3 bis 4 kurze Absätze (unter 320 Wörtern), damit Recruiter es in 30 Sekunden erfassen."
+      },
+      {
+        "lead": "Nicht den ganzen Lebenslauf wiederholen:",
+        "body": "Wähle eine konkrete Kennzahl, die ein Problem aus der Anzeige löst."
+      },
+      {
+        "lead": "Unternehmensbezug personalisieren:",
+        "body": "Nenne ein Produkt, einen Zielmarkt oder eine echte Initiative statt leerer Lobfloskeln."
+      },
+      {
+        "lead": "Länderstandard beachten:",
+        "body": "Prüfe vor dem Versand unsere {tool}."
+      }
+    ],
+    "checklistToolText": "Länder-CV-Checkliste"
+  }
+}

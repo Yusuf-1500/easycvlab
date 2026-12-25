@@ -1,0 +1,105 @@
+{
+  "code": "ja",
+  "slug": "cover-letter-generator",
+  "meta": {
+    "title": "無料カバーレター作成ツール - 5つのテンプレート",
+    "description": "ATS対応のカバーレター・添え状を数秒で作成。標準応募・新卒/未経験・キャリアチェンジ・社内公募・直接アプローチの5種類に対応。",
+    "heading": "カバーレター作成ツール",
+    "summary": "登録やサーバー送信なしで、自然で簡潔なカバーレターをブラウザ内に直接作成できます。コピーや.txt保存もワンクリック。",
+    "breadcrumbLabel": "カバーレター作成",
+    "privacyNote": "100%ローカル作成 — 入力内容はブラウザ外へ送信されません",
+    "nextStepHeading": "次におすすめのステップ",
+    "schemaName": "カバーレター作成ツール",
+    "schemaDescription": "5つのテンプレート・語数カウント・コピー・.txt保存に対応した無料ブラウザカバーレタージェネレーター。"
+  },
+  "nextSteps": [
+    {
+      "key": "country-cv-checklist",
+      "title": "国別CVチェックリスト",
+      "desc": "添付する前に30市場の写真・用紙サイズ・カバーレターの慣習を確認します。"
+    },
+    {
+      "key": "ats-keyword-matcher",
+      "title": "ATSキーワード照合ツール",
+      "desc": "CVとカバーレターの語句を募集要項と比較して不足を確かめます。"
+    },
+    {
+      "key": "pdf-dossier-merger",
+      "title": "応募書類PDF結合ツール",
+      "desc": "完成したカバーレター・CV・学位記を1つのPDFへまとめます。"
+    }
+  ],
+  "workspace": {
+    "templateLabel": "シナリオ / トーン",
+    "templates": {
+      "standard": "標準的な求人応募",
+      "entry": "未経験・新卒応募",
+      "pivot": "キャリアチェンジ・異業種応募",
+      "internal": "社内異動・公募応募",
+      "cold": "直接アプローチ / オープン応募"
+    },
+    "nameLabel": "氏名",
+    "namePlaceholder": "山田 太郎",
+    "managerLabel": "採用担当者名",
+    "managerPlaceholder": "採用ご担当者様",
+    "roleLabel": "応募職種",
+    "rolePlaceholder": "データアナリスト",
+    "companyLabel": "企業名",
+    "companyPlaceholder": "Northbridge Labs",
+    "skillsLabel": "関連スキル 2〜3個",
+    "skillsPlaceholder": "SQL、Power BI、経営レポーティング",
+    "winLabel": "具体的な実績 1つ",
+    "winPlaceholder": "週次KPIダッシュボードを自動化し、毎週12時間の工数を削減した",
+    "whyLabel": "志望理由（具体的な1点）",
+    "whyPlaceholder": "欧州小売向けのセルフサービス物流分析に注力している点",
+    "contactLabel": "メール・電話番号（署名）",
+    "contactPlaceholder": "taro@example.com | 090-1234-5678",
+    "previewHeading": "リアルタイムプレビュー",
+    "wcDefault": "目安：180〜320語",
+    "wcTemplate": "{count}語（目安：180〜320語）",
+    "copyBtn": "本文をコピー",
+    "copiedBtn": "コピー完了！",
+    "dlBtn": ".txt をダウンロード",
+    "placeholderName": "[氏名]",
+    "placeholderManager": "採用ご担当者",
+    "placeholderRole": "[応募職種]",
+    "placeholderCompany": "[企業名]",
+    "placeholderSkills": "[関連スキル]",
+    "placeholderWin": "[数値実績またはプロジェクト]",
+    "placeholderWhy": "[企業固有の製品・価値・目標]",
+    "placeholderContact": "[メールアドレス] | [電話番号]",
+    "greetingTemplate": "{manager} 様",
+    "thanks": "お忙しいところご確認いただき誠にありがとうございます。",
+    "closing": "よろしくお願いいたします。",
+    "letterTemplate": "{date}\n\n{greeting}\n\n{body}\n\n{thanks}\n\n{closing}\n{name}\n{contact}",
+    "bodies": {
+      "standard": "{company}の{role}ポジションに応募いたします。{skills}の実務経験を活かし、日々の業務課題を信頼性の高い数値成果へつなげることを重視してきました。\n\n直近では「{win}」を達成しました。{company}の優先課題にも迅速に適応し、同様の実践力をお届けできればと考えております。\n\n特に{company}に惹かれた理由は「{why}」です。ぜひ私の経験がどのように貢献できるかお話しする機会をいただけますと幸いです。",
+      "entry": "{company}の{role}の機会にぜひ応募したくご連絡いたしました。授業・インターン・実践課題で{skills}に取り組んだ経験を活かし、初日から貢献する準備ができております。\n\n最近では「{win}」に取り組み、段取りよく課題へ向き合い最後までやり切る力を培いました。\n\n「{why}」に強く共感しており、私の行動力とスキルでチームに貢献できる点をぜひお話しさせてください。",
+      "pivot": "次のキャリアステップとして、{company}の{role}ポジションに応募いたします。従来の職種名とは異なる背景を持ちますが、重点的な準備で裏付けた{skills}の応用力を備えております。\n\nたとえば直近では「{win}」を実現し、新しい環境でも素早く順応して成果を出せることを示しました。\n\n特に「{why}」という点から{company}に関心を持っており、新たな視点で価値を出せる点をお伝えできれば幸いです。",
+      "internal": "{company}内の{role}ポジションに関心があり応募いたします。社内の文化や業務フローをすでに理解しているため、組織の文脈と{skills}の実務力を同時に活かせます。\n\n現チームでは「{win}」を達成しました。この役割へ進むことで、立ち上がりの遅れなくより広い範囲で貢献できます。\n\n特に「{why}」に意欲を感じており、チームの次の目標達成に向けてお話しできれば幸いです。",
+      "cold": "{company}の取り組みに注目しており、今後の{role}としての可能性について直接ご連絡いたしました。{skills}を専門とし、成長や実行の課題に向き合うチームを支援しております。\n\n一例として直近では「{win}」を行いました。「{why}」に深く共感したためご連絡しております。\n\n近い将来この領域で採用をご予定でしたら、CVを共有のうえ15分ほどお話しできますと幸いです。"
+    }
+  },
+  "guide": {
+    "practicesHeading": "効果的なカバーレターのポイント",
+    "practices": [
+      {
+        "lead": "簡潔にまとめる：",
+        "body": "採用担当者が30秒で読めるよう、3〜4つの短い段落（320語未満）に収めましょう。"
+      },
+      {
+        "lead": "CVの丸写しを避ける：",
+        "body": "募集要項の課題を解決できる根拠となる実績を1つ厳選して強調します。"
+      },
+      {
+        "lead": "企業ごとの理由を入れる：",
+        "body": "定型句ではなく、具体的な製品・市場展開・理念に触れましょう。"
+      },
+      {
+        "lead": "国別の慣習に合わせる：",
+        "body": "提出前に{tool}で要件を確認してください。"
+      }
+    ],
+    "checklistToolText": "国別CVチェックリスト"
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "code": "fr",
+  "slug": "cover-letter-generator",
+  "meta": {
+    "title": "Générateur de Lettre de Motivation Gratuit - 5 Modèles",
+    "description": "Rédigez une lettre de motivation claire et compatible ATS en quelques secondes : standard, débutant, reconversion, mobilité interne ou candidature spontanée.",
+    "heading": "Générateur de Lettre de Motivation",
+    "summary": "Rédigez directement dans votre navigateur une lettre concise et naturelle. Sans inscription, sans clichés artificiels et sans envoi serveur.",
+    "breadcrumbLabel": "Lettre de Motivation",
+    "privacyNote": "Rédaction 100% locale - votre lettre ne quitte pas le navigateur",
+    "nextStepHeading": "Étape suivante recommandée",
+    "schemaName": "Générateur de Lettre de Motivation",
+    "schemaDescription": "Outil gratuit de lettre de motivation avec 5 modèles, compteur de mots, copie rapide et téléchargement .txt."
+  },
+  "nextSteps": [
+    {
+      "key": "country-cv-checklist",
+      "title": "Checklist CV par pays",
+      "desc": "Vérifiez les normes photo, papier et lettre sur 30 marchés avant l'envoi."
+    },
+    {
+      "key": "ats-keyword-matcher",
+      "title": "Comparateur de Mots-clés ATS",
+      "desc": "Vérifiez les termes de votre CV et lettre face à l'offre ciblée."
+    },
+    {
+      "key": "pdf-dossier-merger",
+      "title": "Fusion de dossier PDF",
+      "desc": "Assemblez lettre de motivation, CV et diplômes en un seul PDF."
+    }
+  ],
+  "workspace": {
+    "templateLabel": "Scénario / Ton",
+    "templates": {
+      "standard": "Candidature standard",
+      "entry": "Débutant / Jeune diplômé",
+      "pivot": "Reconversion / Compétences transférables",
+      "internal": "Mobilité interne",
+      "cold": "Candidature spontanée"
+    },
+    "nameLabel": "Votre nom complet",
+    "namePlaceholder": "Jordan Taylor",
+    "managerLabel": "Destinataire",
+    "managerPlaceholder": "Équipe Recrutement",
+    "roleLabel": "Poste visé",
+    "rolePlaceholder": "Data Analyst",
+    "companyLabel": "Entreprise",
+    "companyPlaceholder": "Northbridge Labs",
+    "skillsLabel": "2-3 compétences clés",
+    "skillsPlaceholder": "SQL, Power BI et reporting décisionnel",
+    "winLabel": "Une réussite concrète",
+    "winPlaceholder": "j'ai automatisé les tableaux de bord KPI hebdomadaires, faisant gagner 12 heures par semaine",
+    "whyLabel": "Pourquoi cette entreprise ? (1 raison précise)",
+    "whyPlaceholder": "votre approche analytique logistique en libre-service pour les distributeurs européens",
+    "contactLabel": "E-mail et téléphone (signature)",
+    "contactPlaceholder": "jordan.taylor@example.com | +33 6 12 34 56 78",
+    "previewHeading": "Lettre en direct",
+    "wcDefault": "Longueur cible : 180 à 320 mots",
+    "wcTemplate": "{count} mots (cible : 180 à 320 mots)",
+    "copyBtn": "Copier la lettre",
+    "copiedBtn": "Copiée !",
+    "dlBtn": "Télécharger .txt",
+    "placeholderName": "[Votre nom complet]",
+    "placeholderManager": "Équipe Recrutement",
+    "placeholderRole": "[Poste visé]",
+    "placeholderCompany": "[Entreprise]",
+    "placeholderSkills": "[compétences clés pour le poste]",
+    "placeholderWin": "[un résultat chiffré ou projet réussi]",
+    "placeholderWhy": "[un produit, projet ou objectif précis de l'entreprise]",
+    "placeholderContact": "[Votre e-mail] | [Votre téléphone]",
+    "greetingTemplate": "Madame, Monsieur {manager},",
+    "thanks": "Je vous remercie de votre attention et du temps accordé à ma candidature.",
+    "closing": "Cordialement,",
+    "letterTemplate": "{date}\n\n{greeting}\n\n{body}\n\n{thanks}\n\n{closing}\n{name}\n{contact}",
+    "bodies": {
+      "standard": "Je vous adresse ma candidature pour le poste de {role} au sein de {company}. Fort(e) d'une expérience concrète en {skills}, je transforme les besoins opérationnels en résultats fiables et mesurables.\n\nRécemment, {win}. Je serais ravi(e) d'apporter cette même rigueur aux priorités actuelles de {company}.\n\nCe qui m'attire particulièrement chez {company}, c'est {why}. Je serais heureux(se) d'échanger sur la manière dont mon profil répond à vos attentes.",
+      "entry": "Je souhaite vivement rejoindre {company} en tant que {role}. Grâce à mes projets, stages et cours axés sur {skills}, j'ai acquis des bases solides pour contribuer rapidement.\n\nRécemment, {win}. Cette expérience m'a appris la méthode, la précision et le sens du résultat.\n\nJ'apprécie particulièrement {why} et reste disponible pour discuter de ma motivation.",
+      "pivot": "Dans le cadre de mon évolution professionnelle, je postule au poste de {role} chez {company}. Mon parcours initial est différent, mais j'apporte des compétences transférables en {skills} appuyées par une préparation rigoureuse.\n\nRécemment, {win}, prouvant ma capacité d'adaptation rapide dans un nouvel environnement.\n\nJe suis attiré(e) par {company} pour {why} et serais ravi(e) d'expliquer comment mon regard neuf crée de la valeur.",
+      "internal": "Je vous fais part de mon intérêt pour le poste ouvert de {role} au sein de {company}. Connaissant déjà notre culture et nos outils, j'associe contexte interne et maîtrise de {skills}.\n\nAu sein de mon équipe actuelle, {win}. Cette mobilité me permettrait d'agir à plus grande échelle sans délai d'intégration.\n\nJe suis particulièrement motivé(e) par {why} et disponible pour en discuter.",
+      "cold": "Je suis l'évolution de {company} avec intérêt et souhaite vous contacter directement au sujet de besoins éventuels en {role}. Spécialisé(e) en {skills}, j'accompagne des équipes face à des défis concrets de croissance.\n\nRécemment, {win}. Je vous écris notamment pour {why}.\n\nSi vous prévoyez un recrutement prochain, je vous transmettrai volontiers mon CV pour un échange de 15 minutes."
+    }
+  },
+  "guide": {
+    "practicesHeading": "Bonnes pratiques pour votre lettre",
+    "practices": [
+      {
+        "lead": "Restez concis :",
+        "body": "Visez 3 à 4 paragraphes courts (moins de 320 mots) pour une lecture en 30 secondes."
+      },
+      {
+        "lead": "Ne répétez pas tout le CV :",
+        "body": "Choisissez un chiffre marquant qui prouve votre capacité à résoudre un besoin de l'offre."
+      },
+      {
+        "lead": "Personnalisez la phrase sur l'entreprise :",
+        "body": "Mentionnez un produit, un marché ou une mission précise plutôt qu'une formule générique."
+      },
+      {
+        "lead": "Respectez les usages locaux :",
+        "body": "Vérifiez notre {tool} avant de joindre la lettre."
+      }
+    ],
+    "checklistToolText": "Checklist CV par pays"
+  }
+}

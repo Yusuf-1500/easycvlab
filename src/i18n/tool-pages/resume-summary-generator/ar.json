@@ -1,0 +1,134 @@
+{
+  "code": "ar",
+  "slug": "resume-summary-generator",
+  "meta": {
+    "title": "منشئ الملخص المهني للسيرة الذاتية مجاناً — 3 خيارات",
+    "description": "أنشئ ملخصاً مهنياً قوياً أو نبذة شخصية للسيرة الذاتية في ثوانٍ بإدخال المسمى والسنوات والمهارات والإنجاز — دون تسجيل.",
+    "heading": "منشئ الملخص المهني (Summary)",
+    "summary": "احصل على 3 صياغات افتتاحية واضحة وجاهزة لمسؤولي التوظيف حسب مستواك والمنطقة المستهدفة. عدّل الأرقام قبل لصقها في سيرتك الذاتية.",
+    "breadcrumbLabel": "الملخص المهني",
+    "privacyNote": "إنشاء محلي 100% — بياناتك لا تغادر هذا المتصفح",
+    "nextStepHeading": "الخطوة التالية المقترحة",
+    "schemaName": "منشئ الملخص المهني للسيرة الذاتية",
+    "schemaDescription": "أداة مجانية لإنشاء 3 خيارات للملخص المهني والنبذة الشخصية في السيرة الذاتية مع نسخ فوري."
+  },
+  "nextSteps": [
+    {
+      "key": "cv-readability-checker",
+      "title": "فاحص قابلية قراءة السيرة",
+      "desc": "افحص طول السيرة بالكامل وبدايات النقاط الضعيفة والضمائر وكثافة الأرقام."
+    },
+    {
+      "key": "ats-keyword-matcher",
+      "title": "مطابقة الكلمات المفتاحية لـ ATS",
+      "desc": "قارن الملخص المهني وسيرتك بإعلان الوظيفة المستهدفة."
+    },
+    {
+      "key": "action-verb-finder",
+      "title": "مكتشف أفعال التأثير",
+      "desc": "استبدل الصياغات الضعيفة بأفعال إنجاز قوية وملموسة."
+    }
+  ],
+  "workspace": {
+    "roleLabel": "المسمى الوظيفي المستهدف",
+    "rolePlaceholder": "مثال: محلل بيانات",
+    "levelLabel": "مستوى الخبرة",
+    "levels": {
+      "entry": "مبتدئ / خريج حديث",
+      "early": "بداية المسيرة (1–3 سنوات)",
+      "mid": "متوسط الخبرة (4–7 سنوات)",
+      "senior": "خبير / قائد فريق (8+ سنوات)",
+      "pivot": "تحوّل مهني"
+    },
+    "yearsLabel": "سنوات الخبرة",
+    "yearsPlaceholder": "مثال: 4+",
+    "skillsLabel": "أبرز 2–4 مهارات أو أدوات (مفصولة بفاصلة)",
+    "skillsPlaceholder": "مثال: SQL، Power BI، Python، تقارير KPI",
+    "impactLabel": "أهم إنجاز أو نتيجة",
+    "impactPlaceholder": "مثال: خفض وقت التقارير الأسبوعية بمقدار 12 ساعة",
+    "styleLabel": "العنوان الإقليمي والأسلوب",
+    "styles": {
+      "us": "أمريكا / كندا — ملخص مهني",
+      "uk": "بريطانيا / أوروبا — نبذة شخصية"
+    },
+    "generateBtn": "إنشاء 3 خيارات",
+    "sampleBtn": "تحميل مثال",
+    "copyBtn": "نسخ النص",
+    "copiedBtn": "تم النسخ!",
+    "wcTemplate": "{count} كلمة",
+    "placeholderRole": "[المسمى الوظيفي]",
+    "defaultSkills": "أدوات القطاع الأساسية وسير العمل المشترك بين الفرق",
+    "commaSep": "، ",
+    "listJoin2Template": "{a} و{b}",
+    "listJoinManyTemplate": "{head} و{last}",
+    "headingUs": "الملخص المهني",
+    "headingUk": "النبذة الشخصية",
+    "focusedUs": "متخصص في",
+    "focusedUk": "يركز على",
+    "optimiseUs": "تحسين سير العمل ومعايير الجودة",
+    "optimiseUk": "تطوير الإجراءات والكفاءة التشغيلية",
+    "organisedUs": "منظّم،",
+    "organisedUk": "منهجي،",
+    "introEntry": "خريج حديث وطموح نحو",
+    "introPivot": "محترف ينتقل إلى مسار",
+    "introSenior": "خبير أول في",
+    "introDefault": "دقيق التفاصيل ومهني،",
+    "expEntry": "مع خبرة أكاديمية ومشاريع عملية في",
+    "expPivotWithYearsTemplate": "بخلفية قابلة للنقل ({years} سنوات) وتدريب عملي في",
+    "expPivotNoYears": "بخلفية قابلة للنقل وتدريب عملي في",
+    "expYearsTemplate": "مع خبرة تمتد لـ {years} سنوات في",
+    "defaultYearsSenior": "8+",
+    "defaultYearsEarly": "2+",
+    "defaultYearsMid": "4+",
+    "yearsOptWithTemplate": "بخبرة عملية تمتد لـ {years} سنوات في ",
+    "yearsOptEmpty": "بخبرة عملية في ",
+    "win1WithImpactTemplate": "معروف بـ {impact}.",
+    "win1Default": "ملتزم بتقديم جودة قابلة للقياس ودقة عالية وتنفيذ موثوق ضمن الفريق.",
+    "win2WithImpactTemplate": "سجل يشمل {impact} بالتنسيق السلس مع أصحاب المصلحة.",
+    "win2Default": "خبرة في التعاون مع فرق متعددة التخصصات للالتزام بالمواعيد الضيقة.",
+    "win3WithImpactTemplate": "أبرز النتائج: {impact}.",
+    "win3Default": "جاهز للمساهمة الفورية بإتقان تقني وانضباط مهني.",
+    "cards": [
+      {
+        "label": "الخيار 1 — موجّه بالنتائج",
+        "badge": "مثالي لـ ATS والتقنية",
+        "template": "{intro} {role} {exp} {skills}. {win}"
+      },
+      {
+        "label": "الخيار 2 — متوازن ومؤسسي",
+        "badge": "مثالي للشركات الكبرى",
+        "template": "{role} {focused} {skills}، {yearsOpt}{optimise}. {win}"
+      },
+      {
+        "label": "الخيار 3 — مختصر ومباشر (سطران)",
+        "badge": "مثالي لسيرة من صفحة",
+        "template": "{organised} {role} متقن لـ {skills}. {win}"
+      }
+    ],
+    "sampleRole": "مدير مشاريع",
+    "sampleYears": "5+",
+    "sampleSkills": "Agile، Jira، إدارة أصحاب المصلحة، ضبط الميزانية",
+    "sampleImpact": "تسليم مشاريع برمجية بقيمة 1.2 مليون دولار قبل الموعد بأسبوعين وأقل من الميزانية بنسبة 6%"
+  },
+  "guide": {
+    "strongHeading": "ما الذي يجعل الملخص المهني قوياً؟",
+    "strongBody": "يتصفّح مسؤولو التوظيف الثلث العلوي من السيرة أولاً. أفضل الملخصات تتراوح بين سطرين و4 أسطر (35 إلى 60 كلمة) وتجيب سريعاً عن ثلاثة أسئلة: من أنت مهنياً؟ وما الأدوات أو المهارات التي تمتلكها؟ وما النتيجة الرقمية التي تثبت قدرتك؟",
+    "compareHeading": "Summary مقابل Personal Profile",
+    "compareItems": [
+      {
+        "lead": "الولايات المتحدة وكندا:",
+        "body": "استخدم عنوان Professional Summary بصياغة مركّزة على الأرقام ودون ضمائر المتكلم."
+      },
+      {
+        "lead": "المملكة المتحدة وأيرلندا:",
+        "body": "استخدم عنوان Personal Profile بالإنجليزية البريطانية (organised, analysed, specialised)."
+      },
+      {
+        "lead": "الخطوة التالية:",
+        "body": "راجع المسودة الكاملة عبر {tool1} أو طابق كلمات الوظيفة باستخدام {tool2}."
+      }
+    ],
+    "readabilityToolText": "فاحص قابلية قراءة السيرة",
+    "matcherToolText": "مطابقة الكلمات المفتاحية لـ ATS"
+  }
+}

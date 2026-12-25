@@ -1,0 +1,105 @@
+{
+  "code": "tr",
+  "slug": "cover-letter-generator",
+  "meta": {
+    "title": "Ücretsiz Ön Yazı Oluşturucu - 5 Şablon, Kopyala veya İndir",
+    "description": "Saniyeler içinde pozisyona özel ve ATS uyumlu ön yazı hazırlayın. Standart, kariyer değişikliği, yeni mezun, kurum içi geçiş veya doğrudan iletişim şablonlarından seçin.",
+    "heading": "Ön Yazı (Cover Letter) Oluşturucu",
+    "summary": "Tarayıcınızda doğrudan net, doğal ve ikna edici bir ön yazı hazırlayın. Kayıt yok, yapay klişe yok, sunucuya yükleme yok.",
+    "breadcrumbLabel": "Ön Yazı Oluşturucu",
+    "privacyNote": "%100 yerel yazım - ön yazınız bu tarayıcıdan hiç çıkmaz",
+    "nextStepHeading": "Önerilen Sonraki Adım",
+    "schemaName": "Ön Yazı Oluşturucu",
+    "schemaDescription": "5 profesyonel şablon, canlı kelime sayacı, kopyalama ve .txt indirme destekli ücretsiz ön yazı aracı."
+  },
+  "nextSteps": [
+    {
+      "key": "country-cv-checklist",
+      "title": "Ülke Bazlı CV Kontrol Listesi",
+      "desc": "Eklerken 30 pazardaki fotoğraf, kağıt boyutu ve ön yazı kurallarını doğrulayın."
+    },
+    {
+      "key": "ats-keyword-matcher",
+      "title": "ATS Anahtar Kelime Eşleştirici",
+      "desc": "CV ve ön yazı terimlerinizi hedef iş ilanıyla karşılaştırın."
+    },
+    {
+      "key": "pdf-dossier-merger",
+      "title": "Başvuru Dosyası PDF Birleştirici",
+      "desc": "Hazır ön yazı, CV ve diplomalarınızı tek PDF dosyasında toplayın."
+    }
+  ],
+  "workspace": {
+    "templateLabel": "Senaryo / Ton",
+    "templates": {
+      "standard": "Standart İş Başvurusu",
+      "entry": "Giriş Seviyesi / Yeni Mezun",
+      "pivot": "Kariyer Değişikliği / Aktarılabilir Beceriler",
+      "internal": "Kurum İçi Pozisyon Başvurusu",
+      "cold": "Doğrudan İletişim / Spekülatif Başvuru"
+    },
+    "nameLabel": "Adınız Soyadınız",
+    "namePlaceholder": "Deniz Kaya",
+    "managerLabel": "İşe Alım Yetkilisi",
+    "managerPlaceholder": "İşe Alım Ekibi",
+    "roleLabel": "Hedef Pozisyon",
+    "rolePlaceholder": "Veri Analisti",
+    "companyLabel": "Şirket Adı",
+    "companyPlaceholder": "Northbridge Teknoloji",
+    "skillsLabel": "Öne Çıkan 2-3 Beceri",
+    "skillsPlaceholder": "SQL, Power BI ve yönetici raporlaması",
+    "winLabel": "Somut Bir Başarı",
+    "winPlaceholder": "haftalık KPI panolarını otomatikleştirerek yöneticilere her hafta 12 saat kazandırdım",
+    "whyLabel": "Neden Bu Şirket? (1 Net Neden)",
+    "whyPlaceholder": "Avrupa perakende markalarına yönelik self-servis lojistik analitiği odağınız",
+    "contactLabel": "E-posta ve Telefon (İmza)",
+    "contactPlaceholder": "deniz.kaya@example.com | +90 555 234 5678",
+    "previewHeading": "Canlı Ön Yazı",
+    "wcDefault": "Hedef uzunluk: 180 - 320 kelime",
+    "wcTemplate": "{count} kelime (hedef: 180 - 320 kelime)",
+    "copyBtn": "Metni Kopyala",
+    "copiedBtn": "Kopyalandı!",
+    "dlBtn": ".txt İndir",
+    "placeholderName": "[Adınız Soyadınız]",
+    "placeholderManager": "İşe Alım Ekibi",
+    "placeholderRole": "[Hedef Pozisyon]",
+    "placeholderCompany": "[Şirket Adı]",
+    "placeholderSkills": "[pozisyona uygun temel beceriler]",
+    "placeholderWin": "[ölçülebilir bir sonuç veya tamamlanan proje]",
+    "placeholderWhy": "[bu şirkete özgü bir ürün, değer veya hedef]",
+    "placeholderContact": "[E-posta] | [Telefon]",
+    "greetingTemplate": "Sayın {manager},",
+    "thanks": "Zamanınız ve değerlendirmeniz için teşekkür ederim.",
+    "closing": "Saygılarımla,",
+    "letterTemplate": "{date}\n\n{greeting}\n\n{body}\n\n{thanks}\n\n{closing}\n{name}\n{contact}",
+    "bodies": {
+      "standard": "{company} bünyesindeki {role} pozisyonu için başvurumu iletmekten memnuniyet duyuyorum. {skills} alanlarındaki uygulamalı deneyimimle günlük operasyonel ihtiyaçları güvenilir ve ölçülebilir sonuçlara dönüştürmeye odaklanıyorum.\n\nSon dönemdeki çalışmamda {win}. {company} önceliklerine hızlı uyum sağlayarak aynı pratik disiplini ekibinize taşımak isterim.\n\nBeni özellikle {company} tarafına yönelten unsur: {why}. Deneyimimin bu rolün ihtiyaçlarıyla nasıl örtüştüğünü görüşmek isterim.",
+      "entry": "{company} bünyesindeki {role} fırsatı için başvurmaktan heyecan duyuyorum. {skills} odaklı dersler, stajlar ve pratik projeler sayesinde ilk günden katkı sunabilecek sağlam bir temel oluşturdum.\n\nYakın zamanda {win}. Bu deneyim bana planlı çalışmayı, doğru sorular sormayı ve somut çıktılarla iş bitirmeyi öğretti.\n\n{why} yaklaşımınızı takdir ediyorum; enerjim ve becerilerimle ekibinize nasıl destek olabileceğimi görüşmekten mutluluk duyarım.",
+      "pivot": "Kariyerimin bir sonraki adımına geçerken {company} bünyesindeki {role} pozisyonuna başvuruyorum. Farklı bir unvandan geliyor olsam da hedefli hazırlıkla desteklenmiş {skills} yetkinliklerini beraberimde getiriyorum.\n\nÖrneğin yakın zamanda {win}; bu da yeni ortamlara hızlı uyum sağlayıp ölçülebilir etki yaratabildiğimi gösteriyor.\n\n{company} şirketini özellikle tercih etme sebebim: {why}. Taze bakış açımın ekibinize nasıl hızlı değer katabileceğini paylaşmak isterim.",
+      "internal": "{company} içindeki açık {role} pozisyonuna olan ilgimi paylaşmak için yazıyorum. Şirket kültürümüze ve iş akışlarımıza hâkim olduğum için hem kurumsal bağlam hem de {skills} deneyimi sunuyorum.\n\nMevcut ekibimde {win}. Bu role geçmem, dış uyum süresi olmadan daha geniş bir kapsamda katkı sağlamamı mümkün kılacaktır.\n\nBeni özellikle motive eden unsur: {why}. Ekibin bir sonraki hedeflerine nasıl destek olabileceğimi konuşmak isterim.",
+      "cold": "{company} gelişmelerini yakından takip ediyor ve olası {role} fırsatları hakkında doğrudan iletişime geçmek istiyorum. {skills} alanında uzmanlaşıyor ve büyüme ile uygulama sorunlarını çözen ekiplerle çalışıyorum.\n\nÇalışmalarımdan kısa bir örnek olarak yakın zamanda {win}. Ulaşma sebebim: {why}.\n\nYakın dönemde bu alanda alım planlıyorsanız CV'mi paylaşmaktan ve 15 dakikalık kısa bir görüşme yapmaktan memnuniyet duyarım."
+    }
+  },
+  "guide": {
+    "practicesHeading": "İyi Bir Ön Yazı İçin Uygulama İpuçları",
+    "practices": [
+      {
+        "lead": "Kısa ve net tutun:",
+        "body": "İşe alım uzmanlarının 30 saniyede okuyabilmesi için 3-4 kısa paragraf (320 kelime altı) hedefleyin."
+      },
+      {
+        "lead": "Tüm CV'nizi tekrar etmeyin:",
+        "body": "İlandaki bir problemi çözebileceğinizi kanıtlayan tek ve güçlü bir metrik seçin."
+      },
+      {
+        "lead": "Şirket cümlesini kişiselleştirin:",
+        "body": "\"Yenilikçi şirketiniz beni heyecanlandırdı\" yerine somut bir ürün, pazar büyümesi veya hedef belirtin."
+      },
+      {
+        "lead": "Ülke normuna uyum sağlayın:",
+        "body": "Eklerken mutlaka {tool} ile kuralları kontrol edin."
+      }
+    ],
+    "checklistToolText": "Ülke Bazlı CV Kontrol Listesi"
+  }
+}

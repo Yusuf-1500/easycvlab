@@ -1,0 +1,105 @@
+{
+  "code": "it",
+  "slug": "cover-letter-generator",
+  "meta": {
+    "title": "Generatore Lettera di Presentazione Gratis - 5 Modelli",
+    "description": "Crea una lettera di presentazione mirata e compatibile ATS in pochi secondi: standard, primo impiego, cambio carriera, ruolo interno o autocandidatura.",
+    "heading": "Generatore di Lettera di Presentazione",
+    "summary": "Scrivi una lettera chiara e naturale direttamente nel browser. Nessuna registrazione, nessun cliché artificiale e nessun caricamento su server.",
+    "breadcrumbLabel": "Lettera di Presentazione",
+    "privacyNote": "Bozza 100% locale - la tua lettera non lascia mai il browser",
+    "nextStepHeading": "Prossimo passo consigliato",
+    "schemaName": "Generatore di Lettera di Presentazione",
+    "schemaDescription": "Strumento gratuito per creare lettere di presentazione con 5 modelli, conteggio parole, copia rapida e download .txt."
+  },
+  "nextSteps": [
+    {
+      "key": "country-cv-checklist",
+      "title": "Checklist CV per paese",
+      "desc": "Verifica foto, formato carta e regole della lettera in 30 mercati prima dell'invio."
+    },
+    {
+      "key": "ats-keyword-matcher",
+      "title": "Confronto Parole Chiave ATS",
+      "desc": "Confronta i termini del tuo CV e della lettera con l'annuncio di lavoro."
+    },
+    {
+      "key": "pdf-dossier-merger",
+      "title": "Unione dossier PDF",
+      "desc": "Combina lettera, CV e diplomi in un unico PDF pronto per i portali."
+    }
+  ],
+  "workspace": {
+    "templateLabel": "Scenario / Tono",
+    "templates": {
+      "standard": "Candidatura standard",
+      "entry": "Primo impiego / Neolaureato",
+      "pivot": "Cambio carriera / Competenze trasferibili",
+      "internal": "Candidatura interna",
+      "cold": "Contatto diretto / Autocandidatura"
+    },
+    "nameLabel": "Nome e cognome",
+    "namePlaceholder": "Jordan Taylor",
+    "managerLabel": "Responsabile selezione",
+    "managerPlaceholder": "Team Selezione",
+    "roleLabel": "Ruolo desiderato",
+    "rolePlaceholder": "Analista Dati",
+    "companyLabel": "Nome azienda",
+    "companyPlaceholder": "Northbridge Labs",
+    "skillsLabel": "2-3 competenze chiave",
+    "skillsPlaceholder": "SQL, Power BI e reporting direzionale",
+    "winLabel": "Un risultato concreto",
+    "winPlaceholder": "ho automatizzato le dashboard KPI settimanali, facendo risparmiare 12 ore a settimana",
+    "whyLabel": "Perché questa azienda? (1 motivo specifico)",
+    "whyPlaceholder": "la vostra attenzione all'analisi logistica self-service per i retailer europei",
+    "contactLabel": "Email e telefono (firma)",
+    "contactPlaceholder": "jordan.taylor@example.com | +39 333 123 4567",
+    "previewHeading": "Anteprima dal vivo",
+    "wcDefault": "Lunghezza consigliata: 180-320 parole",
+    "wcTemplate": "{count} parole (obiettivo: 180-320 parole)",
+    "copyBtn": "Copia lettera",
+    "copiedBtn": "Copiata!",
+    "dlBtn": "Scarica .txt",
+    "placeholderName": "[Nome e cognome]",
+    "placeholderManager": "Team Selezione",
+    "placeholderRole": "[Ruolo desiderato]",
+    "placeholderCompany": "[Nome azienda]",
+    "placeholderSkills": "[competenze chiave per il ruolo]",
+    "placeholderWin": "[un risultato misurabile o progetto completato]",
+    "placeholderWhy": "[un prodotto, valore o obiettivo specifico dell'azienda]",
+    "placeholderContact": "[Email] | [Telefono]",
+    "greetingTemplate": "Gentile {manager},",
+    "thanks": "Grazie per il tempo e l'attenzione dedicati alla mia candidatura.",
+    "closing": "Cordiali saluti,",
+    "letterTemplate": "{date}\n\n{greeting}\n\n{body}\n\n{thanks}\n\n{closing}\n{name}\n{contact}",
+    "bodies": {
+      "standard": "Le scrivo per candidarmi alla posizione di {role} presso {company}. Grazie a competenze pratiche in {skills}, trasformo le esigenze operative quotidiane in risultati affidabili e misurabili.\n\nDi recente {win}. Vorrei portare la stessa concretezza nel vostro team, allineandomi rapidamente alle priorità di {company}.\n\nCiò che mi ha attratto maggiormente di {company} è {why}. Sarò lieto/a di discutere come il mio profilo possa supportare il ruolo.",
+      "entry": "Sono entusiasta di candidarmi per l'opportunità di {role} presso {company}. Attraverso corsi, stage e progetti focalizzati su {skills}, ho costruito basi solide pronte a dare un contributo fin dal primo giorno.\n\nRecentemente {win}. Questa esperienza mi ha insegnato a organizzarmi bene, fare domande mirate e rispettare le scadenze.\n\nAmmiro {why} e sarei felice di raccontare come il mio impegno possa affiancare il team.",
+      "pivot": "Mi candido per il ruolo di {role} in {company} in questa nuova fase del mio percorso. Anche provenendo da un titolo diverso, porto competenze trasferibili in {skills} supportate da una preparazione mirata.\n\nPer esempio, di recente {win}, dimostrando rapidità di adattamento e impatto misurabile in contesti nuovi.\n\nMi colpisce particolarmente {company} per {why}. Sarebbe un piacere condividere il valore della mia prospettiva.",
+      "internal": "Le scrivo per esprimere il mio interesse verso la posizione aperta di {role} qui in {company}. Conoscendo già cultura e flussi interni, unisco contesto aziendale ed esperienza pratica in {skills}.\n\nNel mio team attuale {win}. Passare a questo ruolo mi permetterebbe di ampliare tale contributo senza tempi di inserimento esterni.\n\nMi motiva in modo speciale {why} e sarei felice di confrontarmi sui prossimi obiettivi.",
+      "cold": "Seguo con attenzione {company} e desidero contattarla direttamente per eventuali opportunità come {role}. Sono specializzato/a in {skills} e collaboro con team impegnati su crescita ed esecuzione concreta.\n\nCome breve esempio, di recente {win}. Le scrivo perché apprezzo realmente {why}.\n\nSe state valutando nuove assunzioni in quest'area, sarò felice di inviare il CV per una breve chiamata di 15 minuti."
+    }
+  },
+  "guide": {
+    "practicesHeading": "Buone pratiche per la lettera di presentazione",
+    "practices": [
+      {
+        "lead": "Resta conciso:",
+        "body": "Scrivi 3 o 4 brevi paragrafi (meno di 320 parole) leggibili in 30 secondi."
+      },
+      {
+        "lead": "Non ripetere tutto il CV:",
+        "body": "Scegli una metrica di spicco che dimostri come sai risolvere una sfida indicata nell'annuncio."
+      },
+      {
+        "lead": "Personalizza la frase sull'azienda:",
+        "body": "Cita un prodotto, un mercato o un obiettivo pubblicato invece di frasi generiche."
+      },
+      {
+        "lead": "Rispetta le norme del paese:",
+        "body": "Consulta la nostra {tool} prima di allegare la lettera."
+      }
+    ],
+    "checklistToolText": "Checklist CV per paese"
+  }
+}

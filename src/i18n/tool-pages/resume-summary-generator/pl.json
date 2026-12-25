@@ -1,0 +1,134 @@
+{
+  "code": "pl",
+  "slug": "resume-summary-generator",
+  "meta": {
+    "title": "Darmowy Generator Podsumowania CV — 3 Opcje",
+    "description": "Wygeneruj zwięzłe podsumowanie zawodowe do CV w kilka sekund. Podaj stanowisko, lata doświadczenia, umiejętności i wynik — bez rejestracji.",
+    "heading": "Generator Podsumowania CV",
+    "summary": "Utwórz 3 klarowne podsumowania gotowe dla rekrutera, dopasowane do poziomu i rynku. Zmień liczby przed wklejeniem do swojego CV.",
+    "breadcrumbLabel": "Podsumowanie CV",
+    "privacyNote": "Generowanie w 100% lokalne - dane zostają w przeglądarce",
+    "nextStepHeading": "Sugerowany kolejny krok",
+    "schemaName": "Generator Podsumowania CV",
+    "schemaDescription": "Darmowy generator podsumowań zawodowych i profili do CV z 3 wariantami do szybkiego skopiowania."
+  },
+  "nextSteps": [
+    {
+      "key": "cv-readability-checker",
+      "title": "Sprawdzanie czytelności CV",
+      "desc": "Zweryfikuj długość CV, bierne otwarcia, zaimki i metryki liczbowe."
+    },
+    {
+      "key": "ats-keyword-matcher",
+      "title": "Dopasowanie Słów Kluczowych ATS",
+      "desc": "Porównaj podsumowanie i treść CV z realną ofertą pracy."
+    },
+    {
+      "key": "action-verb-finder",
+      "title": "Wyszukiwarka czasowników akcji",
+      "desc": "Zamień słabe frazy na mocne czasowniki osiągnięć."
+    }
+  ],
+  "workspace": {
+    "roleLabel": "Docelowe stanowisko",
+    "rolePlaceholder": "np. Analityk Danych",
+    "levelLabel": "Poziom doświadczenia",
+    "levels": {
+      "entry": "Junior / Absolwent",
+      "early": "Początkujący (1-3 lata)",
+      "mid": "Mid (4-7 lat)",
+      "senior": "Senior / Lead (8+ lat)",
+      "pivot": "Zmiana branży"
+    },
+    "yearsLabel": "Lata doświadczenia",
+    "yearsPlaceholder": "np. 4+",
+    "skillsLabel": "2-4 kluczowe umiejętności lub narzędzia (po przecinku)",
+    "skillsPlaceholder": "np. SQL, Power BI, Python, raporty KPI",
+    "impactLabel": "Kluczowe osiągnięcie lub wynik",
+    "impactPlaceholder": "np. skrócenie tygodniowego raportowania o 12 godzin",
+    "styleLabel": "Nagłówek regionalny i styl",
+    "styles": {
+      "us": "USA / Kanada — Podsumowanie Zawodowe",
+      "uk": "UK / Europa — Profil Zawodowy"
+    },
+    "generateBtn": "Generuj 3 opcje",
+    "sampleBtn": "Załaduj przykład",
+    "copyBtn": "Kopiuj tekst",
+    "copiedBtn": "Skopiowano!",
+    "wcTemplate": "{count} słów",
+    "placeholderRole": "[Docelowe stanowisko]",
+    "defaultSkills": "kluczowe narzędzia branżowe i procesy międzyzespołowe",
+    "commaSep": ", ",
+    "listJoin2Template": "{a} i {b}",
+    "listJoinManyTemplate": "{head} i {last}",
+    "headingUs": "PODSUMOWANIE ZAWODOWE",
+    "headingUk": "PROFIL ZAWODOWY",
+    "focusedUs": "ze specjalizacją w obszarze",
+    "focusedUk": "skupienie na obszarze",
+    "optimiseUs": "optymalizacji procesów i standardów jakości",
+    "optimiseUk": "usprawnianiu przepływów pracy i jakości",
+    "organisedUs": "Dobrze zorganizowany",
+    "organisedUk": "Uporządkowany",
+    "introEntry": "Absolwent i początkujący",
+    "introPivot": "Specjalista w trakcie zmiany w kierunku",
+    "introSenior": "Senior",
+    "introDefault": "Dokładny",
+    "expEntry": "z praktycznym doświadczeniem akademickim i projektowym w",
+    "expPivotWithYearsTemplate": "z przenośnym doświadczeniem ({years} lat) i praktyką w",
+    "expPivotNoYears": "z przenośnym doświadczeniem i praktyką w",
+    "expYearsTemplate": "z {years}-letnim doświadczeniem w",
+    "defaultYearsSenior": "8+",
+    "defaultYearsEarly": "2+",
+    "defaultYearsMid": "4+",
+    "yearsOptWithTemplate": "posiadając {years} lat praktyki w ",
+    "yearsOptEmpty": "z praktycznym doświadczeniem w ",
+    "win1WithImpactTemplate": "Główny efekt: {impact}.",
+    "win1Default": "Skupienie na mierzalnej jakości, dokładności i terminowej realizacji.",
+    "win2WithImpactTemplate": "Udokumentowane wyniki obejmują {impact} we współpracy z interesariuszami.",
+    "win2Default": "Doświadczenie we współpracy międzyzespołowej pod presją terminów.",
+    "win3WithImpactTemplate": "Osiągnięcia: {impact}.",
+    "win3Default": "Gotowość do szybkiego wdrożenia i zdyscyplinowanej realizacji zadań.",
+    "cards": [
+      {
+        "label": "Opcja 1 — Wynikowa",
+        "badge": "Najlepsza dla ATS Tech/USA",
+        "template": "{intro} {role} {exp} {skills}. {win}"
+      },
+      {
+        "label": "Opcja 2 — Zrównoważona i biznesowa",
+        "badge": "Najlepsza dla korporacji",
+        "template": "{role} {focused} {skills}, {yearsOpt}{optimise}. {win}"
+      },
+      {
+        "label": "Opcja 3 — Krótka i konkretna (2 linie)",
+        "badge": "Najlepsza dla CV 1 str.",
+        "template": "{organised} {role} ze znajomością {skills}. {win}"
+      }
+    ],
+    "sampleRole": "Kierownik Projektów",
+    "sampleYears": "5+",
+    "sampleSkills": "Agile, Jira, zarządzanie interesariuszami, kontrola budżetu",
+    "sampleImpact": "dostarczanie wdrożeń software o wartości 1,2 mln USD 2 tygodnie przed czasem i 6% poniżej budżetu"
+  },
+  "guide": {
+    "strongHeading": "Co wyróżnia mocne podsumowanie CV?",
+    "strongBody": "Rekruterzy najpierw skanują górną część CV. Najlepsze podsumowania mają 2 do 4 linijek (35 do 60 słów) i odpowiadają na trzy pytania: kim jesteś zawodowo, jakie narzędzia znasz i jaki mierzalny wynik to potwierdza.",
+    "compareHeading": "Podsumowanie vs. Profil Zawodowy",
+    "compareItems": [
+      {
+        "lead": "USA i Kanada:",
+        "body": "Stosuj nagłówek Professional Summary z liczbami i bez zaimków w pierwszej osobie."
+      },
+      {
+        "lead": "Wielka Brytania i Irlandia:",
+        "body": "Używaj Personal Profile po brytyjsku (organised, analysed, specialised)."
+      },
+      {
+        "lead": "Kolejny krok:",
+        "body": "Sprawdź pełny szkic w {tool1} lub dopasuj słowa kluczowe w narzędziu {tool2}."
+      }
+    ],
+    "readabilityToolText": "Sprawdzanie czytelności CV",
+    "matcherToolText": "Dopasowanie Słów Kluczowych ATS"
+  }
+}

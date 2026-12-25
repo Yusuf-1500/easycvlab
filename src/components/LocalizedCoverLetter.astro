@@ -1,0 +1,314 @@
+---
+import ToolLayout from '../layouts/ToolLayout.astro';
+import { SITE } from '../data/site';
+import { getToolPageHref, getToolPageMessages } from '../i18n/toolPages';
+import type { Locale } from '../i18n/config';
+import type { CoverLetterMessages } from '../i18n/toolPagesTypes';
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const m = getToolPageMessages<CoverLetterMessages>('cover-letter-generator', locale);
+const isDefault = locale === 'en';
+const pageUrl = isDefault
+  ? `${SITE.url}/tools/cover-letter-generator/`
+  : `${SITE.url}/${locale}/tools/cover-letter-generator/`;
+
+const schema = {
+  '@context': 'https://schema.org',
+  '@type': 'SoftwareApplication',
+  name: m.meta.schemaName,
+  applicationCategory: 'BusinessApplication',
+  operatingSystem: 'Any (Web Browser)',
+  inLanguage: locale,
+  offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
+  url: pageUrl,
+  description: m.meta.schemaDescription,
+};
+
+const nextSteps = m.nextSteps.map((s) => ({
+  title: s.title,
+  desc: s.desc,
+  href: getToolPageHref(s.key, locale),
+}));
+
+const checklistHref = getToolPageHref('country-cv-checklist', locale);
+const splitOne = (text: string, token: string): [string, string] | null => {
+  const idx = text.indexOf(token);
+  if (idx === -1) return null;
+  return [text.slice(0, idx), text.slice(idx + token.length)];
+};
+
+const clientI18n = {
+  locale,
+  wcTemplate: m.workspace.wcTemplate,
+  copyBtn: m.workspace.copyBtn,
+  copiedBtn: m.workspace.copiedBtn,
+  placeholderName: m.workspace.placeholderName,
+  placeholderManager: m.workspace.placeholderManager,
+  placeholderRole: m.workspace.placeholderRole,
+  placeholderCompany: m.workspace.placeholderCompany,
+  placeholderSkills: m.workspace.placeholderSkills,
+  placeholderWin: m.workspace.placeholderWin,
+  placeholderWhy: m.workspace.placeholderWhy,
+  placeholderContact: m.workspace.placeholderContact,
+  greetingTemplate: m.workspace.greetingTemplate,
+  thanks: m.workspace.thanks,
+  closing: m.workspace.closing,
+  letterTemplate: m.workspace.letterTemplate,
+  bodies: m.workspace.bodies,
+};
+---
+
+<ToolLayout
+  lang={locale}
+  title={m.meta.title}
+  description={m.meta.description}
+  heading={m.meta.heading}
+  summary={m.meta.summary}
+  breadcrumbLabel={m.meta.breadcrumbLabel}
+  privacyNote={m.meta.privacyNote}
+  nextStepHeading={m.meta.nextStepHeading}
+  nextSteps={nextSteps}
+  schema={schema}
+>
+  <div slot="workspace" class="grid gap-8 lg:grid-cols-12">
+    <form id="cl-form" class="space-y-4 rounded-xl border border-slate-200 bg-white p-6 shadow-xs lg:col-span-5">
+      <div>
+        <label for="cl-template" class="block text-xs font-bold uppercase tracking-wider text-slate-700">{m.workspace.templateLabel}</label>
+        <select id="cl-template" class="mt-1.5 w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm focus:border-blue-500 focus:outline-none">
+          <option value="standard">{m.workspace.templates.standard}</option>
+          <option value="entry">{m.workspace.templates.entry}</option>
+          <option value="pivot">{m.workspace.templates.pivot}</option>
+          <option value="internal">{m.workspace.templates.internal}</option>
+          <option value="cold">{m.workspace.templates.cold}</option>
+        </select>
+      </div>
+
+      <div class="grid gap-4 sm:grid-cols-2">
+        <div>
+          <label for="cl-name" class="block text-xs font-bold text-slate-700">{m.workspace.nameLabel}</label>
+          <input id="cl-name" type="text" dir="auto" placeholder={m.workspace.namePlaceholder} class="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2 text-sm focus:border-blue-500 focus:outline-none" />
+        </div>
+        <div>
+          <label for="cl-manager" class="block text-xs font-bold text-slate-700">{m.workspace.managerLabel}</label>
+          <input id="cl-manager" type="text" dir="auto" placeholder={m.workspace.managerPlaceholder} class="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2 text-sm focus:border-blue-500 focus:outline-none" />
+        </div>
+      </div>
+
+      <div class="grid gap-4 sm:grid-cols-2">
+        <div>
+          <label for="cl-role" class="block text-xs font-bold text-slate-700">{m.workspace.roleLabel}</label>
+          <input id="cl-role" type="text" dir="auto" placeholder={m.workspace.rolePlaceholder} class="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2 text-sm focus:border-blue-500 focus:outline-none" />
+        </div>
+        <div>
+          <label for="cl-company" class="block text-xs font-bold text-slate-700">{m.workspace.companyLabel}</label>
+          <input id="cl-company" type="text" dir="auto" placeholder={m.workspace.companyPlaceholder} class="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2 text-sm focus:border-blue-500 focus:outline-none" />
+        </div>
+      </div>
+
+      <div>
+        <label for="cl-skills" class="block text-xs font-bold text-slate-700">{m.workspace.skillsLabel}</label>
+        <input id="cl-skills" type="text" dir="auto" placeholder={m.workspace.skillsPlaceholder} class="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2 text-sm focus:border-blue-500 focus:outline-none" />
+      </div>
+
+      <div>
+        <label for="cl-win" class="block text-xs font-bold text-slate-700">{m.workspace.winLabel}</label>
+        <textarea id="cl-win" dir="auto" rows="2" placeholder={m.workspace.winPlaceholder} class="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2 text-sm focus:border-blue-500 focus:outline-none"></textarea>
+      </div>
+
+      <div>
+        <label for="cl-why" class="block text-xs font-bold text-slate-700">{m.workspace.whyLabel}</label>
+        <textarea id="cl-why" dir="auto" rows="2" placeholder={m.workspace.whyPlaceholder} class="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2 text-sm focus:border-blue-500 focus:outline-none"></textarea>
+      </div>
+
+      <div>
+        <label for="cl-contact" class="block text-xs font-bold text-slate-700">{m.workspace.contactLabel}</label>
+        <input id="cl-contact" type="text" dir="ltr" placeholder={m.workspace.contactPlaceholder} class="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2 text-sm focus:border-blue-500 focus:outline-none" />
+      </div>
+    </form>
+
+    <div class="flex flex-col rounded-xl border border-slate-200 bg-white p-6 shadow-xs lg:col-span-7">
+      <div class="flex flex-wrap items-center justify-between gap-3 border-b border-slate-100 pb-4">
+        <div>
+          <h2 class="text-base font-bold text-slate-900">{m.workspace.previewHeading}</h2>
+          <p id="cl-wc" class="text-xs text-slate-500">{m.workspace.wcDefault}</p>
+        </div>
+        <div class="flex gap-2">
+          <button id="cl-copy" type="button" class="cursor-pointer rounded-lg bg-blue-600 px-4 py-2 text-xs font-semibold text-white hover:bg-blue-700 transition">
+            {m.workspace.copyBtn}
+          </button>
+          <button id="cl-download" type="button" class="cursor-pointer rounded-lg border border-slate-300 bg-white px-4 py-2 text-xs font-semibold text-slate-700 hover:bg-slate-50 transition">
+            {m.workspace.dlBtn}
+          </button>
+        </div>
+      </div>
+      <pre id="cl-preview" dir="auto" class="mt-5 flex-1 whitespace-pre-wrap text-start font-sans text-sm leading-relaxed text-slate-800"></pre>
+    </div>
+  </div>
+
+  <div slot="guide" class="space-y-6">
+    <section>
+      <h2 class="text-2xl font-bold text-slate-900">{m.guide.practicesHeading}</h2>
+      <ul class="mt-3 list-disc space-y-2 ps-5">
+        {m.guide.practices.map((p) => {
+          const parts = splitOne(p.body, '{tool}');
+          return (
+            <li>
+              <strong>{p.lead}</strong>{' '}
+              {parts ? (
+                <>
+                  {parts[0]}
+                  <a href={checklistHref} class="font-semibold text-blue-600 underline">{m.guide.checklistToolText}</a>
+                  {parts[1]}
+                </>
+              ) : (
+                p.body
+              )}
+            </li>
+          );
+        })}
+      </ul>
+    </section>
+  </div>
+
+  <script type="application/json" id="cl-i18n" set:html={JSON.stringify(clientI18n).replaceAll('<', '\\u003c')} />
+
+  <script>
+    interface CoverI18n {
+      locale: string;
+      wcTemplate: string;
+      copyBtn: string;
+      copiedBtn: string;
+      placeholderName: string;
+      placeholderManager: string;
+      placeholderRole: string;
+      placeholderCompany: string;
+      placeholderSkills: string;
+      placeholderWin: string;
+      placeholderWhy: string;
+      placeholderContact: string;
+      greetingTemplate: string;
+      thanks: string;
+      closing: string;
+      letterTemplate: string;
+      bodies: Record<'standard' | 'entry' | 'pivot' | 'internal' | 'cold', string>;
+    }
+
+    const i18n = JSON.parse(document.getElementById('cl-i18n')?.textContent || '{}') as CoverI18n;
+    const rawLocale = i18n.locale || 'en';
+    const dateLocale = rawLocale === 'ar' ? 'ar-u-nu-latn' : rawLocale;
+
+    const CJK_RX = /[\u3040-\u30FF\u4E00-\u9FFF]/;
+    const hasJaSegmenter = rawLocale === 'ja' && typeof Intl !== 'undefined' && 'Segmenter' in Intl;
+    const jaSegmenter = hasJaSegmenter
+      ? new (Intl as unknown as { Segmenter: new (loc: string, opts: { granularity: string }) => { segment: (s: string) => Iterable<{ isWordLike?: boolean }> } }).Segmenter('ja', { granularity: 'word' })
+      : null;
+
+    const countWords = (text: string): number => {
+      if (jaSegmenter && CJK_RX.test(text)) {
+        let count = 0;
+        for (const seg of jaSegmenter.segment(text)) {
+          if (seg.isWordLike) count++;
+        }
+        return count;
+      }
+      return text.split(/\s+/).filter(Boolean).length;
+    };
+
+    const fmtDate = (d: Date) => {
+      try {
+        return d.toLocaleDateString(dateLocale, {
+          year: 'numeric',
+          month: 'long',
+          day: 'numeric',
+          numberingSystem: 'latn',
+        });
+      } catch {
+        return d.toLocaleDateString('en-US', {
+          year: 'numeric',
+          month: 'long',
+          day: 'numeric',
+        });
+      }
+    };
+
+    const tplEl = document.getElementById('cl-template') as HTMLSelectElement;
+    const nameEl = document.getElementById('cl-name') as HTMLInputElement;
+    const mgrEl = document.getElementById('cl-manager') as HTMLInputElement;
+    const roleEl = document.getElementById('cl-role') as HTMLInputElement;
+    const compEl = document.getElementById('cl-company') as HTMLInputElement;
+    const skillsEl = document.getElementById('cl-skills') as HTMLInputElement;
+    const winEl = document.getElementById('cl-win') as HTMLTextAreaElement;
+    const whyEl = document.getElementById('cl-why') as HTMLTextAreaElement;
+    const contactEl = document.getElementById('cl-contact') as HTMLInputElement;
+    const wcEl = document.getElementById('cl-wc') as HTMLParagraphElement;
+    const previewEl = document.getElementById('cl-preview') as HTMLPreElement;
+    const copyBtn = document.getElementById('cl-copy') as HTMLButtonElement;
+    const dlBtn = document.getElementById('cl-download') as HTMLButtonElement;
+
+    const today = fmtDate(new Date());
+    const trimDot = (s: string) => s.replace(/[.。\u06D4]+$/, '');
+
+    const buildLetter = () => {
+      const tpl = (tplEl.value || 'standard') as 'standard' | 'entry' | 'pivot' | 'internal' | 'cold';
+      const name = nameEl.value.trim() || i18n.placeholderName;
+      const mgr = mgrEl.value.trim() || i18n.placeholderManager;
+      const role = roleEl.value.trim() || i18n.placeholderRole;
+      const comp = compEl.value.trim() || i18n.placeholderCompany;
+      const skills = skillsEl.value.trim() || i18n.placeholderSkills;
+      const win = trimDot(winEl.value.trim() || i18n.placeholderWin);
+      const why = trimDot(whyEl.value.trim() || i18n.placeholderWhy);
+      const contact = contactEl.value.trim() || i18n.placeholderContact;
+
+      const body = (i18n.bodies[tpl] ?? i18n.bodies.standard)
+        .replaceAll('{role}', role)
+        .replaceAll('{company}', comp)
+        .replaceAll('{skills}', skills)
+        .replaceAll('{win}', win)
+        .replaceAll('{why}', why);
+
+      const greeting = i18n.greetingTemplate.replaceAll('{manager}', mgr);
+      return i18n.letterTemplate
+        .replaceAll('{date}', today)
+        .replaceAll('{greeting}', greeting)
+        .replaceAll('{body}', body)
+        .replaceAll('{thanks}', i18n.thanks)
+        .replaceAll('{closing}', i18n.closing)
+        .replaceAll('{name}', name)
+        .replaceAll('{contact}', contact);
+    };
+
+    const render = () => {
+      const txt = buildLetter();
+      previewEl.textContent = txt;
+      const wc = countWords(txt);
+      wcEl.textContent = i18n.wcTemplate.replaceAll('{count}', String(wc));
+    };
+
+    [tplEl, nameEl, mgrEl, roleEl, compEl, skillsEl, winEl, whyEl, contactEl].forEach((el) => {
+      el.addEventListener('input', render);
+      el.addEventListener('change', render);
+    });
+
+    copyBtn.addEventListener('click', () => {
+      navigator.clipboard?.writeText(buildLetter());
+      copyBtn.textContent = i18n.copiedBtn;
+      setTimeout(() => { copyBtn.textContent = i18n.copyBtn; }, 1200);
+    });
+
+    dlBtn.addEventListener('click', () => {
+      const blob = new Blob([buildLetter()], { type: 'text/plain;charset=utf-8' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = 'cover-letter.txt';
+      a.click();
+      URL.revokeObjectURL(url);
+    });
+
+    render();
+  </script>
+</ToolLayout>

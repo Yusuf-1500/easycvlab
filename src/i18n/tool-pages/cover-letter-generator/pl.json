@@ -1,0 +1,105 @@
+{
+  "code": "pl",
+  "slug": "cover-letter-generator",
+  "meta": {
+    "title": "Darmowy Generator Listu Motywacyjnego - 5 Szablonów",
+    "description": "Stwórz dopasowany list motywacyjny zgodny z ATS w kilka sekund: standardowy, pierwsza praca, zmiana branży, rekrutacja wewnętrzna lub bezpośrednie zapytanie.",
+    "heading": "Generator Listu Motywacyjnego",
+    "summary": "Przygotuj zwarty, naturalnie brzmiący list motywacyjny bezpośrednio w przeglądarce. Bez rejestracji, sztucznych frazesów i wysyłania plików.",
+    "breadcrumbLabel": "List motywacyjny",
+    "privacyNote": "Pisanie w 100% lokalne - Twój list nigdy nie opuszcza przeglądarki",
+    "nextStepHeading": "Sugerowany kolejny krok",
+    "schemaName": "Generator Listu Motywacyjnego",
+    "schemaDescription": "Darmowy kreator listów motywacyjnych z 5 szablonami, licznikiem słów, kopiowaniem i pobieraniem .txt."
+  },
+  "nextSteps": [
+    {
+      "key": "country-cv-checklist",
+      "title": "Lista kontrolna CV dla kraju",
+      "desc": "Sprawdź zasady zdjęcia, papieru i listu na 30 rynkach przed wysłaniem."
+    },
+    {
+      "key": "ats-keyword-matcher",
+      "title": "Dopasowanie Słów Kluczowych ATS",
+      "desc": "Porównaj terminy z CV i listu motywacyjnego z ogłoszeniem o pracę."
+    },
+    {
+      "key": "pdf-dossier-merger",
+      "title": "Łączenie pakietu PDF",
+      "desc": "Połącz gotowy list, CV i dyplomy w jeden plik PDF."
+    }
+  ],
+  "workspace": {
+    "templateLabel": "Scenariusz / Ton",
+    "templates": {
+      "standard": "Standardowa aplikacja o pracę",
+      "entry": "Pierwsza praca / Absolwent",
+      "pivot": "Zmiana branży / Kompetencje transferowalne",
+      "internal": "Rekrutacja wewnętrzna",
+      "cold": "Wiadomość bezpośrednia / Aplikacja spontaniczna"
+    },
+    "nameLabel": "Twoje imię i nazwisko",
+    "namePlaceholder": "Jordan Taylor",
+    "managerLabel": "Osoba rekrutująca",
+    "managerPlaceholder": "Zespół Rekrutacji",
+    "roleLabel": "Docelowe stanowisko",
+    "rolePlaceholder": "Analityk Danych",
+    "companyLabel": "Nazwa firmy",
+    "companyPlaceholder": "Northbridge Labs",
+    "skillsLabel": "2-3 kluczowe umiejętności",
+    "skillsPlaceholder": "SQL, Power BI i raportowanie dla kadry zarządzającej",
+    "winLabel": "Jedno konkretne osiągnięcie",
+    "winPlaceholder": "zautomatyzowanie tygodniowych raportów KPI i oszczędność 12 godzin tygodniowo",
+    "whyLabel": "Dlaczego ta firma? (1 konkretny powód)",
+    "whyPlaceholder": "koncentracja na samoobsługowej analityce logistycznej dla europejskich firm",
+    "contactLabel": "E-mail i telefon (podpis)",
+    "contactPlaceholder": "jordan.taylor@example.com | +48 600 123 456",
+    "previewHeading": "Podgląd listu na żywo",
+    "wcDefault": "Zalecana długość: 180 do 320 słów",
+    "wcTemplate": "{count} słów (cel: 180 do 320 słów)",
+    "copyBtn": "Kopiuj list",
+    "copiedBtn": "Skopiowano!",
+    "dlBtn": "Pobierz .txt",
+    "placeholderName": "[Twoje imię i nazwisko]",
+    "placeholderManager": "Zespół Rekrutacji",
+    "placeholderRole": "[Docelowe stanowisko]",
+    "placeholderCompany": "[Nazwa firmy]",
+    "placeholderSkills": "[kluczowe umiejętności dla roli]",
+    "placeholderWin": "[mierzalny wynik lub zrealizowany projekt]",
+    "placeholderWhy": "[konkretny produkt, wartość lub cel firmy]",
+    "placeholderContact": "[E-mail] | [Telefon]",
+    "greetingTemplate": "Szanowny/a {manager},",
+    "thanks": "Dziękuję za poświęcony czas i rozważenie mojej kandydatury.",
+    "closing": "Z poważaniem,",
+    "letterTemplate": "{date}\n\n{greeting}\n\n{body}\n\n{thanks}\n\n{closing}\n{name}\n{contact}",
+    "bodies": {
+      "standard": "Pisze, aby zgłosić swój udział w rekrutacji na stanowisko {role} w firmie {company}. Dzięki praktycznym umiejętnościom w zakresie {skills} przekładam codzienne potrzeby operacyjne na mierzalne wyniki.\n\nOstatnio udało mi się osiągnąć: {win}. Chętnie przeniosę to samo uporz?dkowane podejście do priorytetów {company}.\n\nSzczególnie zainteresowało mnie w {company}: {why}. Chętnie omówię, jak moje doświadczenie odpowiada potrzebom zespołu.",
+      "entry": "Z radością aplikuję na stanowisko {role} w firmie {company}. Poprzez zajęcia, staże i projekty z obszaru {skills} zbudowałem solidne podstawy do pracy od pierwszego dnia.\n\nOstatnio udało mi się osiągnąć: {win}. To doświadczenie nauczyło mnie dobrej organizacji i konsekwentnego dostarczania efektów.\n\nDoceniam {why} i chętnie porozmawiam o tym, jak mogę wesprzeć zespół.",
+      "pivot": "Aplikuję na rolę {role} w firmie {company} jako kolejny etap kariery. Choć wcześniej pracowałem pod innym tytułem, wnoszę transferowalne umiejętności z zakresu {skills} poparte przygotowaniem.\n\nPrzykładem jest ostatnie osiągnięcie: {win}, pokazujące szybkie wdrażanie się i realny wpływ w nowym środowisku.\n\nWybrałem {company} ze względu na {why}. Chętnie przedstawię, jak moje świeże spojrzenie przyniesie wartość.",
+      "internal": "Chcę wyrazić zainteresowanie otwartym stanowiskiem {role} w naszej firmie {company}. Znając już kulturę i procesy, ??czę kontekst organizacji z praktyką w {skills}.\n\nW obecnym zespole osiągnąłem: {win}. Przejście do tej roli pozwoli mi rozwinąć ten wpływ bez opóźnień wdrożeniowych.\n\nMotywuje mnie szczególnie {why} i chętnie porozmawiam o kolejnych celach zespołu.",
+      "cold": "Od dłuższego czasu obserwuję rozwój {company} i chciałem zapytać bezpośrednio o potencjalne możliwości jako {role}. Specjalizuję się w {skills} i wspieram zespoły w wyzwaniach operacyjnych.\n\nJako krótki przykład pracy: {win}. Piszę, ponieważ cenię {why}.\n\nJeśli planują Państwo rekrutację w tym obszarze, chętnie prześlę CV i porozmawiam przez 15 minut."
+    }
+  },
+  "guide": {
+    "practicesHeading": "Dobre praktyki pisania listu motywacyjnego",
+    "practices": [
+      {
+        "lead": "Zachowaj zwięzłość:",
+        "body": "Napisz 3 do 4 krótkich akapitów (poniżej 320 słów), aby rekruter przeczytał list w 30 sekund."
+      },
+      {
+        "lead": "Nie przepisuj całego CV:",
+        "body": "Wybierz jedną konkretną liczbę potwierdzającą, że rozwiążesz problem wskazany w ofercie."
+      },
+      {
+        "lead": "Spersonalizuj zdanie o firmie:",
+        "body": "Wymień produkt, kierunek rozwoju lub misję zamiast ogólnikowych pochwał."
+      },
+      {
+        "lead": "Dostosuj do kraju:",
+        "body": "Sprawdź naszą {tool} przed załączeniem dokumentu."
+      }
+    ],
+    "checklistToolText": "Lista kontrolna CV dla kraju"
+  }
+}
