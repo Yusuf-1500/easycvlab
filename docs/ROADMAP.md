@@ -35,13 +35,13 @@
 - [x] Create CLS-safe AdSlot.astro placeholder component (activated only after AdSense approval)
 - [x] Add sticky desktop Table of Contents (TOC) to Country and Resume guide templates
 
-### Phase 4: File, PDF & Photo Lab (Tracks 1-2) (4A DONE)
+### Phase 4: File, PDF & Photo Lab (Tracks 1-2) (COMPLETED)
 - [x] Real PDF "What ATS Sees" Simulator (pdfjs-dist client-side extraction + layout warning check)
 - [x] Application Dossier PDF/JPG Merger & Page Reorderer (pdf-lib, max-size indicator for DE/CH/EU)
-- [ ] Country CV Photo Cropper & Size Guide (Canvas, mm/px presets for DE, JP, EU, US/CA)
-- [ ] HTML Email Signature + QR vCard (.vcf) Generator
+- [x] Country CV Photo Cropper & Size Guide (Canvas, mm/px presets for DE, JP, EU, US/CA)
+- [x] HTML Email Signature + QR vCard (.vcf) Generator
 
-### Phase 5: Decision, Finance & Academic Calculators (Tracks 3-4, High CPC)
+### Phase 5: Decision, Finance & Academic Calculators (Tracks 3-4, High CPC) (NEXT)
 - [ ] Job Offer Comparator (Offer A vs Offer B: base, bonus, commute, remote savings, PTO, real hourly value)
 - [ ] Freelance Minimum Hourly/Day Rate Calculator (unpaid leave, tax estimate, non-billable hours)
 - [ ] Job Search Cash Runway Planner (savings, severance, monthly essentials)

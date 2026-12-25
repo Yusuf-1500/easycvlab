@@ -9,7 +9,7 @@ export const SITE = {
 export interface ToolCatalogItem {
   href: string;
   cat:
-    | 'PDF & Files'
+    | 'PDF, Photo & Files'
     | 'Resume & ATS'
     | 'Global Standards'
     | 'Letters & Scripts'
@@ -23,16 +23,29 @@ export interface ToolCatalogItem {
 export const TOOL_CATALOG: ToolCatalogItem[] = [
   {
     href: '/tools/pdf-ats-simulator',
-    cat: 'PDF & Files',
+    cat: 'PDF, Photo & Files',
     title: 'PDF ATS Parser Simulator',
     shortDesc: 'Drop a real PDF resume to compare visual layout vs. raw text ATS bots read.',
-    badge: 'New',
+    badge: 'Popular',
   },
   {
     href: '/tools/pdf-dossier-merger',
-    cat: 'PDF & Files',
+    cat: 'PDF, Photo & Files',
     title: 'Application Dossier Merger',
     shortDesc: 'Combine PDF/JPG/PNG CV, cover letter, and diplomas into one portal-ready PDF.',
+  },
+  {
+    href: '/tools/cv-photo-cropper',
+    cat: 'PDF, Photo & Files',
+    title: 'Country CV Photo Cropper',
+    shortDesc: 'Crop portraits to DE, JP 3x4 cm, EU 35x45 mm, LinkedIn, or 4:5 headshot sizes.',
+    badge: 'New',
+  },
+  {
+    href: '/tools/email-signature-vcard',
+    cat: 'PDF, Photo & Files',
+    title: 'Email Signature & QR vCard',
+    shortDesc: 'Create Gmail/Outlook signatures and scannable QR digital contact cards (.vcf).',
     badge: 'New',
   },
   {
@@ -103,7 +116,7 @@ export const TOOL_CATALOG: ToolCatalogItem[] = [
 ];
 
 export const TOOL_CATEGORIES = [
-  'PDF & Files',
+  'PDF, Photo & Files',
   'Resume & ATS',
   'Global Standards',
   'Offers & Transitions',
