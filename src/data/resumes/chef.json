@@ -1,0 +1,50 @@
+{
+  "role": "Chef",
+  "industry": "Hospitality & Culinary",
+  "experienceLevel": "Chef de Partie / Sous Chef (3-7 Years)",
+  "title": "Chef & Sous Chef Resume Example, Food Cost & Safety Keywords",
+  "description": "Clean ATS-ready Chef and Sous Chef resume example covering cover counts, food/labor cost %, HACCP/ServSafe compliance, kitchen leadership, and bullet rewrites.",
+  "lastUpdated": "December 2026",
+  "overview": "Executive chefs and hotel F&B directors do not just hire culinary creativity—they hire kitchen calm, food-cost discipline, spotless hygiene audits, and low staff turnover. State daily cover counts, kitchen brigade size, food/waste cost percentages, and active food-safety credentials.",
+  "recommendedFormat": "Reverse-Chronological (Kitchen Scale & Safety High)",
+  "idealLength": "1-2 pages",
+  "topKeywords": ["Kitchen Management", "Sous Chef", "Menu Development", "Food Cost Control", "HACCP", "ServSafe", "Allergen Safety", "Inventory & Ordering", "FIFO Rotation", "Prep Scheduling", "Banquet / High-Volume Service", "Line Execution", "Knife Skills", "Supplier Negotiation", "Staff Training", "Labor Cost Control", "Health Inspection Compliance", "Butchery & Pastry Basics"],
+  "certifications": [
+    "ServSafe Food Protection Manager (US) or Level 3 Food Hygiene (UK/EU)",
+    "HACCP Food Safety Certification",
+    "Allergen Awareness & First Aid Certified"
+  ],
+  "bulletComparisons": [
+    {
+      "weak": "Cooked food on the line and helped manage kitchen prep and cleaning.",
+      "strong": "Directed dinner service for a 140-seat bistro serving 240+ covers nightly alongside a brigade of 9 cooks, keeping average ticket times under 14 minutes.",
+      "why": "Gives seating scale, nightly covers, team size, and service execution speed."
+    },
+    {
+      "weak": "Ordered vegetables and meat from suppliers every week.",
+      "strong": "Controlled monthly inventory, FIFO prep, and supplier costing, trimming food cost percentage from 31.5% to 27.8% while cutting spoilage waste by 22%.",
+      "why": "Speaks the exact profit language of hotel F&B directors and restaurant owners."
+    },
+    {
+      "weak": "Kept the kitchen clean and followed health rules.",
+      "strong": "Enforced daily HACCP temperature logs, allergen separation, and deep-clean rosters—earning 100/100 scores across 3 consecutive municipal health inspections.",
+      "why": "Converts routine hygiene into verified audit reliability."
+    }
+  ],
+  "sampleResume": "MARCO BELLINI\nMelbourne, VIC | +61 400 555 019 | marco.bellini@example.com\nFood Safety Supervisor (SITSS00069) | Full Work Rights\n\nSUMMARY\nCalm, financially minded Sous Chef with 6 years of high-volume modern European, hotel banquet, and bistro kitchen experience. Leads brigades of 8-12 cooks delivering consistent plate quality for 240+ nightly covers while tightening food cost %, eliminating waste, and sustaining spotless HACCP compliance.\n\nCORE CULINARY & KITCHEN SKILLS\nOperations: Brigade Scheduling, High-Volume Line Control, Menu Costing & Recipe Specs, Supplier Ordering, FIFO & Waste Reduction, Banquet Prep\nCuisine & Technique: Modern European, Wood-Fire Grill, Fresh Pasta & Stocks, Garde Manger, Sauces, Dietary & Allergen Adaptations\nSafety & Systems: HACCP, Allergen Control, Cold-Chain Temp Logs, Deputy / RosterOn, Basic Excel Costing\n\nEXPERIENCE\nSous Chef | Docklands Bistro & Wine Bar | Melbourne, VIC | 03/2024 - Present\n- Run daily prep and dinner pass for a 140-seat restaurant executing 220-260 covers/night, sustaining ticket times under 14 minutes.\n- Manage ordering, portion specs, and weekly stocktakes, lowering food cost from 31.5% to 27.8% and trimming kitchen waste by 22%.\n- Created seasonal tasting menus and allergen-safe vegan/gluten-free options that raised dessert and share-plate revenue by 15%.\n- Trained 6 junior chefs and dishhands on knife safety and FIFO labeling, achieving zero LTI incidents and 100% council hygiene pass ratings.\n\nChef de Partie (Saucier & Grill) | Grand Southern Hotel | Sydney, NSW | 08/2021 - 02/2024\n- Executed sauces, braises, and grilled mains across a-la-carte dining and 300-guest corporate banquet functions.\n- Built standardized prep sheets and photo plating guides reducing onboarding ramp time for casual chefs.\n\nEDUCATION & CERTIFICATES\nCertificate IV in Commercial Cookery | William Angliss Institute | 2021\nFood Safety Supervisor Certificate | First Aid & CPR (Active)",
+  "sectionTips": [
+    { "heading": "Include Daily Covers & Seat Count", "tip": "Running 40 fine-dining tasting seats vs. 350 hotel buffet covers require completely different pacing—state exact volume." },
+    { "heading": "Put Food Cost % Front and Center", "tip": "Restaurants run on razor-thin margins; citing even a 2-3% food or waste reduction grabs an owner's attention instantly." },
+    { "heading": "Note Shift & Cuisine Versatility", "tip": "Keep certifications (ServSafe, Level 3 Food Hygiene, Food Safety Supervisor) right under your header." }
+  ],
+  "relatedCountries": [
+    { "label": "Australia Resume Format", "slug": "australia-cv-format" },
+    { "label": "UK CV Format", "slug": "united-kingdom-cv-format" },
+    { "label": "UAE CV Format", "slug": "uae-cv-format" },
+    { "label": "Italy CV Format", "slug": "italy-cv-format" }
+  ],
+  "faqs": [
+    { "q": "Should chefs link Instagram or plating photos on a CV?", "a": "Optional—a tidy portfolio link showcasing 6-10 clean signature plates works great, while keeping the CV PDF itself plain and ATS-friendly." },
+    { "q": "Should I list culinary stages or short seasonal gigs?", "a": "Group brief seasonal roles neatly under one line if older than 3 years so your CV stays clean and avoids looking choppy." }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "role": "Civil Engineer",
+  "industry": "Engineering",
+  "experienceLevel": "Mid-Level (3-6 Years)",
+  "title": "Civil Engineer Resume Example, AutoCAD/Civil 3D Keywords",
+  "description": "ATS-friendly Civil Engineer resume sample with AutoCAD Civil 3D, Revit, structural/site design, PE/CEng licensure, project budgets, safety, and bullet rewrites.",
+  "lastUpdated": "December 2026",
+  "overview": "Civil engineering employers look closely at discipline specialty (structural, geotechnical, transportation, water, or construction site management), software mastery (AutoCAD Civil 3D, Revit, SAP2000), building codes, and the dollar/unit scale of delivered infrastructure.",
+  "recommendedFormat": "Reverse-Chronological (Licenses & Project Scale)",
+  "idealLength": "1-2 pages",
+  "topKeywords": ["AutoCAD Civil 3D", "Revit", "MicroStation", "SAP2000 / ETABS", "HEC-RAS", "Stormwater & Drainage", "Site Grading", "Structural Design", "Cost Estimation / BOQ", "RFI & Submittals", "Project Scheduling (Primavera P6)", "Building Codes (IBC/Eurocode)", "Geotechnical Reports", "QA/QC Inspections", "OSHA / Site Safety", "BIM Coordination", "Contract Administration", "Quantity Surveying"],
+  "certifications": [
+    "Engineer-in-Training (EIT / FE Exam Passed)",
+    "Professional Engineer (PE) or Chartered Engineer (CEng / ICE)",
+    "PMP or Primavera P6 Scheduling Certificate",
+    "OSHA 10 / 30 Construction Safety"
+  ],
+  "bulletComparisons": [
+    {
+      "weak": "Drew site plans in AutoCAD and visited construction sites.",
+      "strong": "Engineered grading, utility, and stormwater drainage plans in AutoCAD Civil 3D for 8 commercial developments totaling $22M, securing municipal permits on first resubmission.",
+      "why": "Combines exact software, project type, construction value, and permitting efficiency."
+    },
+    {
+      "weak": "Checked contractor work and answered engineering questions.",
+      "strong": "Reviewed 120+ RFIs, concrete mix submittals, and rebar inspections across a highway bridge rehabilitation, lowering QA rework costs by 19%.",
+      "why": "Quantifies field construction oversight with clear cost-protection impact."
+    },
+    {
+      "weak": "Helped calculate materials and budgets for bids.",
+      "strong": "Prepared BOQ takeoffs and value-engineering alternatives in Excel and Primavera P6, shaving $310K off earthwork hauling costs without altering structural specs.",
+      "why": "Highlights commercial engineering value alongside technical accuracy."
+    }
+  ],
+  "sampleResume": "PRIYA SHARMA, EIT\nToronto, ON | +1 (555) 731-4098 | priya.sharma@example.com | linkedin.com/in/priyasharma-civil\n\nPROFESSIONAL SUMMARY\nCivil Engineer (EIT, M.Eng.) with 4+ years of land-development, stormwater, and municipal infrastructure design experience. Proficient in AutoCAD Civil 3D, HEC-RAS, BIM coordination, and construction site QA/QC—delivering permitted drawings and zero-safety-incident projects up to $22M total construction value.\n\nTECHNICAL SKILLS & CODES\nDesign & Modeling: AutoCAD Civil 3D, Revit, MicroStation, HEC-RAS, StormCAD, SAP2000, GIS (QGIS/ArcGIS)\nConstruction & Controls: BOQ & Cost Estimation, RFIs & Submittals, Primavera P6, MS Project, QA/QC Field Inspections, Site Grading & Utilities\nCodes & Standards: Municipal Design Manuals, AASHTO, Eurocode Basics, Ontario Building Code\n\nEXPERIENCE\nCivil Engineer (Land Development & Municipal) | Crestline Infrastructure | Toronto, ON | 04/2024 - Present\n- Lead site grading, sanitary/storm sewer, and watermain designs in AutoCAD Civil 3D across 8 commercial/mixed-use projects totaling CAD 22M.\n- Model 100-year stormwater detention systems in HEC-RAS and StormCAD, earning municipal approval within 1 review cycle.\n- Oversee construction contract administration, resolving 120+ RFIs and submittal reviews while cutting field rework spend by 19%.\n- Coordinate weekly utility-clash BIM meetings with architects, geotechnical leads, and municipal inspectors.\n\nJunior Site / Civil Engineer | GreatLakes Civil Contractors | Hamilton, ON | 07/2022 - 03/2024\n- Performed daily earthwork compaction, asphalt, and concrete QA/QC inspections across a CAD 9.5M arterial road widening project.\n- Built BOQ quantity takeoffs and value-engineering hauling schedules that saved CAD 310K over 11 months.\n\nEDUCATION\nM.Eng. in Civil Engineering | University of Waterloo | 06/2022\n\nLICENSES & SAFETY\nEngineer-in-Training (EIT - Active) | WHMIS & Construction Safety Certified",
+  "sectionTips": [
+    { "heading": "Add a Compact Project Highlights Line", "tip": "State total construction values ($M), corridor km, or structural span sizes so senior engineers gauge project scale instantly." },
+    { "heading": "Separate Design vs. Field Site Roles", "tip": "Consultancies screen for Civil 3D/Revit/modeling; contractors prioritize Primavera P6, RFIs, BOQ, safety, and subcontractor management." },
+    { "heading": "Include Code Standards", "tip": "List IBC, AASHTO, ACI, Eurocode, or BS standards explicitly for international and PE/CEng applications." }
+  ],
+  "relatedCountries": [
+    { "label": "Canada Resume Format", "slug": "canada-cv-format" },
+    { "label": "Australia Resume Format", "slug": "australia-cv-format" },
+    { "label": "Saudi Arabia CV Format", "slug": "saudi-arabia-cv-format" },
+    { "label": "UAE CV Format", "slug": "uae-cv-format" }
+  ],
+  "faqs": [
+    { "q": "Should Civil Engineers use 1 page or 2 pages?", "a": "One page suits EIT/early-career candidates; two clean pages is standard once you have 4+ years plus a major built-project list." },
+    { "q": "Should I attach CAD PDF drawings with my initial resume?", "a": "Never clutter an ATS upload with heavy blueprint sets. Mention a brief sanitized project summary or keep sample sheets ready if requested in interview." }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "role": "Paralegal",
+  "industry": "Legal & Compliance",
+  "experienceLevel": "Mid-Level (3-6 Years)",
+  "title": "Paralegal Resume Example, eDiscovery & Legal Keywords",
+  "description": "ATS-friendly Paralegal resume sample covering litigation/corporate workflows, Relativity eDiscovery, contract review, Westlaw/LexisNexis, and NALA/NFPA certs.",
+  "lastUpdated": "December 2026",
+  "overview": "Law firms and in-house legal teams look for precision, calm deadline discipline, confidentiality, and hands-on platform mastery (Westlaw, LexisNexis, Relativity, DocuSign CLM). Highlight practice areas, active caseload counts, filing accuracy, and document volumes.",
+  "recommendedFormat": "Reverse-Chronological (Practice Areas High)",
+  "idealLength": "1-2 pages",
+  "topKeywords": ["Legal Research", "Contract Review", "Document Production", "eDiscovery", "Relativity", "Westlaw", "LexisNexis", "Litigation Support", "Case Management", "Clio / iManage", "Court E-Filing", "Deposition Summaries", "Discovery Requests", "NDA / MSA Redlines", "Regulatory Compliance", "Trial Preparation", "Subpoenas", "Deadline Calendaring"],
+  "certifications": [
+    "Certified Paralegal (CP - NALA) or RP (NFPA)",
+    "Relativity Certified Review Specialist",
+    "Notary Public Commission (if applicable)"
+  ],
+  "bulletComparisons": [
+    {
+      "weak": "Helped lawyers prepare for court and organized case files.",
+      "strong": "Managed discovery timelines, trial binders, and federal/state e-filings for 35+ concurrent commercial litigation matters with 100% deadline compliance.",
+      "why": "Specifies practice area, active caseload, filing scope, and spotless deadline record."
+    },
+    {
+      "weak": "Searched documents and summarized depositions.",
+      "strong": "Led first-pass privilege and relevance review across 45,000+ Relativity eDiscovery records, cutting outside vendor review hours by 28%.",
+      "why": "Shows tool mastery, record scale, and direct client cost reduction."
+    },
+    {
+      "weak": "Edited contracts and tracked NDA signatures.",
+      "strong": "Redlined 180+ annual NDAs, DPAs, and vendor MSAs inside Ironclad CLM using playbook templates, shrinking average contract turnaround from 8 days to 3.",
+      "why": "Appeals strongly to both in-house corporate teams and law firms."
+    }
+  ],
+  "sampleResume": "RACHEL KIM, CP\nChicago, IL | +1 (555) 904-1277 | rachel.kim@example.com | linkedin.com/in/rachelkim-legal\n\nPROFESSIONAL SUMMARY\nNALA Certified Paralegal (CP) with 5 years of commercial litigation and corporate contract-operations experience supporting partner-led law firms and in-house legal counsel. Proficient in Relativity eDiscovery, Westlaw, Ironclad CLM, and federal/state e-filing—delivering airtight deadline control and organized case execution.\n\nLEGAL SKILLS & PLATFORMS\nPractice Areas: Commercial Litigation, Employment Law Basics, NDA/MSA/DPA Contract Review, Corporate Governance\nTools: Relativity, Westlaw, LexisNexis, Clio, iManage, Ironclad CLM, DocuSign, Adobe Acrobat Pro, Excel\nCore Duties: E-Filing, Deposition & Medical Summaries, Discovery Requests, Privilege Logs, Trial Binders, Witness Coordination\n\nEXPERIENCE\nSenior Paralegal | Mercer & Hall LLP | Chicago, IL | 04/2023 - Present\n- Coordinate discovery, pleadings, motions, and state/federal e-filings across 35+ active commercial litigation cases supporting 4 partners.\n- Organize and code 45,000+ documents in Relativity for privilege/production review, lowering external review spend by 28%.\n- Draft deposition digests, chronologies, and trial exhibit indices ahead of 6 major jury and arbitration hearings.\n- Maintain automated court-deadline docketing calendars with zero missed statutory deadlines.\n\nCorporate Legal Assistant / Paralegal | NorthPoint Medical Devices | Evanston, IL | 07/2021 - 03/2023\n- Reviewed and routed 180+ annual NDAs, MSAs, and supplier addenda inside Ironclad CLM, accelerating turnaround from 8 business days to 3.\n- Supported annual corporate entity filings, board resolutions, and audit compliance trackers across 9 US states.\n\nEDUCATION\nB.A. in Political Science (Minor: Legal Studies) | University of Illinois Urbana-Champaign | 05/2021\nABA-Approved Paralegal Certificate | Loyola University Chicago | 2021\n\nCREDENTIALS\nCertified Paralegal (CP - NALA) | Active Notary Public",
+  "sectionTips": [
+    { "heading": "Never Breach Client Confidentiality", "tip": "Never name confidential parties, sealed settlements, or sensitive facts in resume bullets—use anonymized matter counts and types." },
+    { "heading": "State Exact Practice Areas", "tip": "Recruiters hire narrowly (immigration, IP, family, PI, real estate, litigation, corporate)—name yours in the very first line." },
+    { "heading": "List Legal Tech Clearly", "tip": "Relativity, Clio, NetDocuments, iManage, Westlaw, and Ironclad are core ATS screening keywords." }
+  ],
+  "relatedCountries": [
+    { "label": "US Resume Format", "slug": "united-states-cv-format" },
+    { "label": "UK CV Format", "slug": "united-kingdom-cv-format" },
+    { "label": "Canada Resume Format", "slug": "canada-cv-format" },
+    { "label": "Ireland CV Format", "slug": "ireland-cv-format" }
+  ],
+  "faqs": [
+    { "q": "Is a Paralegal Certificate required?", "a": "Not always by law in every jurisdiction, yet ABA-approved certificates, NALA CP, or CILEX (UK) sharply raise interview rates and starting pay." },
+    { "q": "Should paralegals include billable hours?", "a": "If you worked at a firm with billable targets, citing annual billable hour attainment (e.g., 1,550+ hrs/yr at 98% realization) is a strong credibility signal." }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "role": "Financial Analyst",
+  "industry": "Finance & Accounting",
+  "experienceLevel": "Mid-Level (2-5 Years)",
+  "title": "Financial Analyst Resume Example, FP&A/SQL Keywords & Guide",
+  "description": "ATS-ready Financial Analyst (FP&A) resume example featuring 3-statement modeling, DCF, variance analysis, Excel/SQL/Power BI keywords, CFA/FMVA certs, and bullet rewrites.",
+  "lastUpdated": "December 2026",
+  "overview": "FP&A and corporate finance hiring managers scan directly for technical modeling rigor, budget scale, forecast accuracy, and executive storytelling. Show exactly how your Excel, SQL, or BI models guided pricing, headcount, or margin decisions—rather than repeating 'created monthly spreadsheets'.",
+  "recommendedFormat": "Reverse-Chronological (Impact & Modeling)",
+  "idealLength": "1 page",
+  "topKeywords": ["FP&A", "Financial Modeling", "3-Statement Modeling", "Variance Analysis", "Budgeting & Forecasting", "Unit Economics", "DCF Valuation", "SQL", "Power BI", "Tableau", "Excel (VBA/Power Query)", "Scenario Analysis", "KPI Dashboards", "Executive Presentations", "Cash Flow Forecasting", "Board Reporting", "Anaplan / Adaptive Planning", "Margin Optimization"],
+  "certifications": [
+    "CFA Level I / II / Charterholder",
+    "Financial Modeling & Valuation Analyst (FMVA - CFI)",
+    "Certified Management Accountant (CMA)"
+  ],
+  "bulletComparisons": [
+    {
+      "weak": "Built monthly financial models and tracked company spending in Excel.",
+      "strong": "Owned rolling 18-month 3-statement forecast across a $48M revenue business, narrowing quarterly EBITDA forecast variance from 7.2% to 2.1%.",
+      "why": "Specifies model scope, dollar scale, and measurable forecasting precision."
+    },
+    {
+      "weak": "Made slide decks for leadership meetings each quarter.",
+      "strong": "Prepared executive board variance packs and pricing-sensitivity scenarios, guiding a tier adjustment that expanded gross margin by 310 bps.",
+      "why": "Links presentation work straight to profitability impact."
+    },
+    {
+      "weak": "Pulled data from accounting software and built reports.",
+      "strong": "Automated SQL + Power Query feeds uniting NetSuite and Salesforce ARR data, cutting weekly FP&A reporting prep from 11 hours to 90 minutes.",
+      "why": "Proves technical automation skills that scale finance teams."
+    }
+  ],
+  "sampleResume": "DEVON BROOKS, CFA Level I\nNew York, NY | +1 (555) 207-6194 | devon.brooks@example.com | linkedin.com/in/devonbrooks-fin\n\nPROFESSIONAL SUMMARY\nAnalytical Financial Analyst with 3+ years of corporate FP&A and commercial SaaS finance experience supporting $48M+ revenue operations. Builds driver-based 3-statement models, cash flow forecasts, and automated SQL/Power BI reporting that tighten forecast accuracy and inform pricing and hiring decisions.\n\nFINANCE & TECHNICAL SKILLS\nModeling & Strategy: 3-Statement Financial Modeling, Rolling Forecasts, Variance Analysis, Unit Economics (CAC/LTV), Pricing Scenarios, Cash Flow Planning\nTools: Advanced Excel (XLOOKUP, INDEX/MATCH, Power Query, VBA), SQL, Power BI, Workday Adaptive Planning, NetSuite, Salesforce\nReporting: Executive Board Packs, Departmental P&Ls, Headcount Planning\n\nEXPERIENCE\nFinancial Analyst (FP&A) | Velocity Cloud Inc. | New York, NY | 02/2024 - Present\n- Own driver-based 18-month 3-statement and headcount model for a $48M ARR organization, tightening quarterly EBITDA variance from 7.2% to 2.1%.\n- Modeled usage-tier pricing elasticity across 1,400 enterprise accounts, backing a pricing update that lifted gross margin by 310 bps.\n- Automated NetSuite-to-Power BI variance reporting using SQL and Power Query, saving 9.5 hours of manual spreadsheet updates weekly.\n- Partner with Engineering, Sales, and Marketing VPs on monthly OpEx reviews across $32M annual spend.\n\nJunior Financial Analyst | Hudson Commercial Group | Jersey City, NJ | 06/2022 - 01/2024\n- Prepared monthly cash flow forecasts, AR aging trackers, and debt-covenant compliance schedules for executive leadership.\n- Evaluated 14 capital-equipment lease proposals using NPV/IRR models, steering $420K in financing savings.\n\nEDUCATION\nB.S. in Finance & Economics | Rutgers University | 05/2022\n\nCERTIFICATIONS\nCFA Level I Passed | FMVA Certificate (Corporate Finance Institute)",
+  "sectionTips": [
+    { "heading": "Keep Strictly to 1 Crisp Page", "tip": "Finance recruiters strongly prefer a dense, cleanly aligned 1-page resume for analyst and senior-analyst levels." },
+    { "heading": "Name Planning Software Explicitly", "tip": "Anaplan, Adaptive Planning, Pigment, Planful, and Hyperion are high-value ATS keywords across mid-to-large FP&A teams." },
+    { "heading": "Lead With Basis Points & Accuracy", "tip": "Margins (bps), variance % drops, revenue ($M), and hours saved via automation show mature business judgment." }
+  ],
+  "relatedCountries": [
+    { "label": "US Resume Format", "slug": "united-states-cv-format" },
+    { "label": "UK CV Format", "slug": "united-kingdom-cv-format" },
+    { "label": "Switzerland CV Format", "slug": "switzerland-cv-format" },
+    { "label": "Singapore Resume Format", "slug": "singapore-cv-format" }
+  ],
+  "faqs": [
+    { "q": "Does stating CFA Level I Passed help?", "a": "Yes—be accurate with exact level status (e.g., CFA Level I Passed or Level II Candidate) per CFA Institute guidelines." },
+    { "q": "Is SQL required for modern Financial Analyst jobs?", "a": "Increasingly yes at SaaS, fintech, and enterprise firms; listing real SQL/Power Query automation separates you sharply from Excel-only peers." }
+  ]
+}

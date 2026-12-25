@@ -1,0 +1,50 @@
+{
+  "role": "Supply Chain Coordinator",
+  "industry": "Operations & Logistics",
+  "experienceLevel": "Mid-Level (2-5 Years)",
+  "title": "Supply Chain Coordinator Resume Example & Logistics Keywords",
+  "description": "ATS-friendly Supply Chain & Logistics Coordinator resume sample with ERP/SAP, freight scheduling, inventory accuracy, OTIF metrics, Incoterms, and bullet rewrites.",
+  "lastUpdated": "December 2026",
+  "overview": "Logistics and supply chain recruiters measure reliability in hard percentages: On-Time In-Full (OTIF) delivery rates, inventory accuracy, freight spend savings, lead-time compression, and customs clearance accuracy. Replace passive 'tracked shipments' wording with shipment volumes, SKU counts, Incoterms, and ERP tools.",
+  "recommendedFormat": "Reverse-Chronological (KPI & ERP Focus)",
+  "idealLength": "1-2 pages",
+  "topKeywords": ["Supply Chain Management", "Inventory Control", "OTIF (On-Time In-Full)", "Purchase Orders (PO)", "SAP ERP", "Oracle NetSuite", "WMS (Warehouse Management)", "Freight Forwarding", "Incoterms 2020", "Customs Documentation", "Bill of Lading (BOL)", "Vendor Coordination", "Demand Planning", "Lead-Time Reduction", "3PL Management", "Excel (VLOOKUP/Pivot)", "Cost Optimization", "Safety Stock"],
+  "certifications": [
+    "APICS Certified Supply Chain Professional (CSCP) or CPIM",
+    "Lean Six Sigma Yellow / Green Belt",
+    "FIATA / Customs & Incoterms Compliance Certificate"
+  ],
+  "bulletComparisons": [
+    {
+      "weak": "Tracked deliveries and emailed suppliers about late orders.",
+      "strong": "Coordinated 140+ monthly ocean, air, and LTL freight shipments across 18 Asian and European suppliers, raising OTIF delivery performance from 86% to 95.4%.",
+      "why": "Shows mode diversity, monthly volume, international scope, and concrete OTIF gain."
+    },
+    {
+      "weak": "Updated stock spreadsheets and entered purchase orders in SAP.",
+      "strong": "Managed SAP purchase orders and safety-stock triggers for 650+ active SKUs, reducing stockout backorders by 31% while lowering excess holding inventory by $140K.",
+      "why": "Balances service-level improvement with working-capital savings."
+    },
+    {
+      "weak": "Helped solve customs delays and carrier billing problems.",
+      "strong": "Audited commercial invoices, HS codes, and freight bills of lading prior to dispatch, cutting customs hold penalties by 78% and reclaiming $28K in carrier overcharges.",
+      "why": "Turns routine paperwork review into measurable compliance and cash recovery."
+    }
+  ],
+  "sampleResume": "MATEO SILVA\nRotterdam, Netherlands | +31 6 5550 8421 | mateo.silva@example.com | linkedin.com/in/mateosilva-scm\n\nPROFESSIONAL SUMMARY\nDetail-driven Supply Chain Coordinator with 4 years of end-to-end import/export logistics, purchase order execution, and 3PL inventory coordination across Europe and APAC. Experienced in SAP S/4HANA, Incoterms 2020, customs documentation, and Excel planning with a record of elevating OTIF rates while trimming freight and holding costs.\n\nCORE SKILLS & SYSTEMS\nLogistics: Ocean/Air/Road Freight, 3PL Management, Incoterms 2020, Customs Invoices, HS Codes, BOL, Claims & Freight Audits\nInventory & Planning: Purchase Orders (POs), Safety Stock, Demand Forecasting, Supplier SLA Tracking, Backorder Mitigation\nSoftware: SAP S/4HANA, NetSuite, Manhattan WMS, Power BI, Advanced Excel (XLOOKUP, Pivot Tables)\nLanguages: English (C1), Spanish (Native), Dutch (B1)\n\nEXPERIENCE\nSupply Chain Coordinator | NordPort Consumer Goods | Rotterdam, Netherlands | 03/2024 - Present\n- Coordinate 140+ monthly inbound and outbound shipments across 18 suppliers and 3 regional 3PL warehouses, lifting OTIF delivery from 86% to 95.4%.\n- Manage SAP PO lifecycle and safety-stock thresholds across 650+ SKUs, cutting stockouts by 31% and trimming excess inventory value by EUR 128K.\n- Pre-audit packing lists, HS codes, and bills of lading ahead of arrival, slashing customs hold delays by 78%.\n- Reconcile carrier invoices against contracted lane tariffs, recovering EUR 26K in duplicate surcharges annually.\n\nLogistics Assistant | Iberian Freight Partners | Valencia, Spain | 06/2022 - 02/2024\n- Scheduled dock appointments and tracked container ETAs for 60+ monthly FCL/LCL bookings with real-time customer exception alerts.\n- Built weekly Excel delay trackers identifying top 3 recurring carrier bottlenecks for quarterly QBR negotiations.\n\nEDUCATION\nB.Sc. in International Business & Logistics | Erasmus University Rotterdam | 05/2022",
+  "sectionTips": [
+    { "heading": "Specify Transport Modes & Regions", "tip": "State FCL/LCL ocean, air, rail, or LTL road plus exact trade corridors (e.g., APAC-EU, US-Mexico nearshore)." },
+    { "heading": "Lead With OTIF & Inventory Numbers", "tip": "Operations managers instantly recognize SKU counts, PO volumes, freight savings, and stockout reductions." },
+    { "heading": "Mention Exact ERP / WMS Names", "tip": "List SAP, Oracle, NetSuite, CargoWise, or Manhattan WMS rather than vague 'logistics software'." }
+  ],
+  "relatedCountries": [
+    { "label": "Netherlands CV Format", "slug": "netherlands-cv-format" },
+    { "label": "Germany Lebenslauf", "slug": "germany-cv-format" },
+    { "label": "Singapore Resume Format", "slug": "singapore-cv-format" },
+    { "label": "UAE CV Format", "slug": "uae-cv-format" }
+  ],
+  "faqs": [
+    { "q": "Does Incoterms knowledge really help pass ATS filters?", "a": "Yes—explicitly mentioning Incoterms 2020, HS codes, customs clearance, or FOB/DDP/CIF signals practical international freight readiness." },
+    { "q": "Is a Supply Chain certificate worth pursuing?", "a": "APICS CSCP or CPIM carries strong global credibility when moving from coordinator into planner or Supply Chain Manager roles." }
+  ]
+}

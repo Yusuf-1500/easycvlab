@@ -1,0 +1,51 @@
+{
+  "role": "Pharmacist",
+  "industry": "Healthcare",
+  "experienceLevel": "Licensed Pharmacist (2-6 Years)",
+  "title": "Pharmacist Resume Example, Clinical & Dispensing Keywords",
+  "description": "ATS-ready Pharmacist resume sample with active license placement, MTM, immunization, inventory/audit accuracy, EHR/dispensing systems, and strong patient-safety bullets.",
+  "lastUpdated": "December 2026",
+  "overview": "Hospital and retail pharmacy hiring managers look first for active board licensure, immunization/clinical certifications, dispensing volume capacity, and zero-error safety compliance. Show measurable outcomes across prescription accuracy, medication therapy management (MTM), immunization throughput, and controlled-substance auditing.",
+  "recommendedFormat": "Reverse-Chronological (Licensure First)",
+  "idealLength": "1-2 pages",
+  "topKeywords": ["Prescription Verification", "Medication Therapy Management (MTM)", "Patient Counseling", "Drug Interaction Screening", "Immunizations & Vaccines", "Controlled Substance Compliance", "DEA / Regulatory Audits", "Sterile Compounding (USP 797)", "Epic Willow", "PioneerRx", "EnterpriseRx", "Inventory Control", "Formulary Management", "Antibiotic Stewardship", "HIPAA Compliance", "Prior Authorizations", "Clinical Interventions", "Pharmacovigilance"],
+  "certifications": [
+    "Active State / National Pharmacist License (e.g., PharmD / RPh / GPhC)",
+    "APhA Immunization Delivery Certification",
+    "Basic Life Support (BLS) / CPR",
+    "Board Certified Pharmacotherapy Specialist (BCPS - hospital track)"
+  ],
+  "bulletComparisons": [
+    {
+      "weak": "Checked prescriptions, filled orders, and answered patient questions.",
+      "strong": "Verified 280+ daily retail prescriptions in PioneerRx with 99.98% dispensing accuracy while delivering structured counseling on drug interactions and adherence.",
+      "why": "Specifies software platform, shift throughput, safety precision, and counseling depth."
+    },
+    {
+      "weak": "Gave flu and travel vaccines to walk-in customers.",
+      "strong": "Administered 1,400+ seasonal influenza, COVID-19, and shingles immunizations in one year, exceeding clinic vaccination targets by 22% with zero adverse-event errors.",
+      "why": "Quantifies clinical service growth and patient-safety reliability."
+    },
+    {
+      "weak": "Checked pharmacy stock and ordered expiring medicines.",
+      "strong": "Audited Schedule II-V controlled-substance logs and automated reorder par levels, reducing annual expired drug shrink by $24K and passing board inspections cleanly.",
+      "why": "Combines strict legal compliance with direct margin protection."
+    }
+  ],
+  "sampleResume": "SARA AL-MANSOUR, PharmD, RPh\nToronto, ON / London, UK (Example: Boston, MA) | +1 (555) 603-8824 | sara.almansour@example.com\nActive Pharmacist License (Good Standing) | APhA Immunization Certified | BLS/CPR\n\nPROFESSIONAL SUMMARY\nPatient-centered Pharmacist (PharmD, RPh) with 4+ years of high-volume community and ambulatory-care experience. Experienced in prescription verification, Medication Therapy Management (MTM), immunization clinics, controlled-substance audits, and interdisciplinary prescribing coordination.\n\nLICENSES & CERTIFICATIONS\n- Registered Pharmacist (RPh) - Active State License (No disciplinary actions)\n- APhA Pharmacy-Based Immunization Delivery Certification\n- Basic Life Support (BLS), American Heart Association\n\nCLINICAL & SYSTEMS SKILLS\nPractice: Final Prescription Verification, MTM Reviews, Drug-Drug Interaction Screening, Patient Counseling, Immunizations, Prior Authorizations, Compounding Basics\nCompliance & Tech: Controlled Substance Reconciliation, HIPAA, Board Inspection Readiness, PioneerRx, EnterpriseRx, Epic Willow (Rotation)\n\nPROFESSIONAL EXPERIENCE\nStaff Pharmacist | Harborview Community Pharmacy | Boston, MA | 05/2023 - Present\n- Verify 260-310 prescriptions per shift in PioneerRx with 99.98% accuracy across chronic disease, pediatric, and specialty regimens.\n- Complete 35+ monthly MTM Comprehensive Medication Reviews (CMRs), resolving therapy duplications and raising patient adherence scores by 14%.\n- Administered 1,400+ annual vaccines (flu, shingles, RSV, travel) with zero cold-chain or documentation errors.\n- Reconcile Schedule II-V perpetual inventory weekly and optimize par levels, cutting expired stock waste by $24K/year.\n\nPharmacy Intern / Graduate Resident | Metro General Outpatient | Boston, MA | 06/2021 - 04/2023\n- Supported discharge medication reconciliation with physicians and nurses, flagging dosing adjustments for renal-impaired patients.\n- Drafted patient-friendly inhaler and anticoagulation counseling guides adopted across 3 clinic branches.\n\nEDUCATION\nDoctor of Pharmacy (PharmD) | Northeastern University | 05/2021",
+  "sectionTips": [
+    { "heading": "Split Retail vs. Hospital Keywords", "tip": "Use USP 797/800, Epic Willow, and antimicrobial stewardship for hospital roles; emphasize MTM, immunization counts, and CMRs for community pharmacy." },
+    { "heading": "Avoid Printing License Numbers Publicly", "tip": "State Active License + Jurisdiction and provide the exact registration number inside the employer's secure portal." },
+    { "heading": "Highlight Tech & Technician Leadership", "tip": "Note how many pharmacy technicians you supervised per shift to signal calm workflow management." }
+  ],
+  "relatedCountries": [
+    { "label": "US Resume Format", "slug": "united-states-cv-format" },
+    { "label": "UK CV Format", "slug": "united-kingdom-cv-format" },
+    { "label": "Canada Resume Format", "slug": "canada-cv-format" },
+    { "label": "Saudi Arabia CV Format", "slug": "saudi-arabia-cv-format" }
+  ],
+  "faqs": [
+    { "q": "Should new PharmD grads include APPE rotations?", "a": "Yes—summarize your 4-6 most relevant clinical rotations with site type, EMR/dispensing platform, and key clinical interventions performed." },
+    { "q": "Do international pharmacists need local registration status listed?", "a": "Yes—clearly note active exam or licensing progress (e.g., PEBC, NAPLEX, GPhC OSPAP, or SCFHS) so recruiters understand immediate vs. future eligibility." }
+  ]
+}

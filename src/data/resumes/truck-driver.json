@@ -1,0 +1,51 @@
+{
+  "role": "Truck Driver (CDL / HGV)",
+  "industry": "Transportation & Logistics",
+  "experienceLevel": "Experienced Driver (2-10+ Years)",
+  "title": "Truck Driver Resume Example (CDL / HGV), Safety & Keywords",
+  "description": "ATS-friendly Truck Driver resume example featuring CDL Class A / HGV C+E license details, DOT/ELD compliance, spotless safety mileage, endorsements, and bullet rewrites.",
+  "lastUpdated": "December 2026",
+  "overview": "Fleet dispatchers and safety directors decide in five seconds whether to call a driver: active license class, clean driving record (MVR), endorsements (HazMat, Tanker, Doubles/Triples), accident-free miles, and strict ELD/hours-of-service compliance. Keep your resume clear, concise, and free of filler.",
+  "recommendedFormat": "Reverse-Chronological (License & Safety Record First)",
+  "idealLength": "1 page",
+  "topKeywords": ["CDL Class A", "HGV Class 1 (C+E)", "Clean MVR / Driving Record", "DOT Compliance", "ELD / Logbooks", "Hours of Service (HOS)", "Pre-Trip & Post-Trip Inspections", "Freight Securement", "Bill of Lading (BOL)", "Dry Van / Reefer / Flatbed", "HazMat Endorsement", "Tanker Endorsement", "Defensive Driving", "Route Optimization", "GPS / Telematics", "Cross-Border Freight", "On-Time Delivery", "Load Planning"],
+  "certifications": [
+    "CDL Class A (US) / HGV C+E + Driver CPC (UK/EU) / MC-HC (AU)",
+    "Active Medical Examiner Card (DOT Med Card)",
+    "Endorsements: HazMat (H/X), Tanker (N), Doubles/Triples (T), TWIC Card",
+    "Forklift / Pallet Jack Operator Card (optional advantage)"
+  ],
+  "bulletComparisons": [
+    {
+      "weak": "Drove a semi-truck delivering goods to stores on time.",
+      "strong": "Operated 53-foot dry van and reefer tractor-trailers across 480,000+ accident-free regional miles over 4 years with a 99.1% on-time delivery record.",
+      "why": "Specifies equipment type, verified safety mileage, tenure, and dispatch reliability."
+    },
+    {
+      "weak": "Filled out logbooks and inspected the truck before leaving.",
+      "strong": "Completed thorough daily pre- and post-trip DOT inspections and ELD Hours-of-Service logs (Samsara) with zero out-of-service violations across 14 roadside checks.",
+      "why": "Proves fleet safety and clean CSA/inspection history directly."
+    },
+    {
+      "weak": "Unloaded cargo and handed paperwork to warehouse staff.",
+      "strong": "Managed cargo securement, seal checks, temperature logs, and signed BOL/POD paperwork cleanly, recording zero freight damage claims in 2025.",
+      "why": "Shows professionalism and protects carrier insurance/claims metrics."
+    }
+  ],
+  "sampleResume": "CARLOS MENDEZ\nDallas, TX | +1 (555) 311-6482 | carlos.mendez@example.com\nCDL Class A (Clean MVR) | Tanker & HazMat (X) Endorsements | Active DOT Medical Card\n\nSUMMARY\nDependable CDL Class A Driver with 6 years and 720,000+ accident-free miles operating regional and OTR dry van, reefer, and flatbed loads across the US. Known for strict DOT/ELD compliance, thorough pre-trip inspections, zero freight-damage claims, and courteous receiver communication.\n\nLICENSES, ENDORSEMENTS & SAFETY\n- Commercial Driver License (CDL) Class A - Active, Texas (No points / Clean MVR)\n- Endorsements: HazMat & Tanker Combination (X) | Active TWIC Card\n- DOT Medical Examiner Certificate - Current | Zero Preventable Accidents (6 yrs)\n\nEQUIPMENT & OPERATIONS\nTrailers: 53' Dry Van, Refrigerated (Reefer), 48' Flatbed (Straps, Chains, Tarping)\nSystems: Samsara & KeepTruckin ELD, Manual 10/13-Speed & Automatic Transmissions, GPS Routing, BOL/POD Documentation, Pallet Jack\n\nDRIVING EXPERIENCE\nRegional Class A Driver | LoneStar Freight Lines | Dallas, TX | 03/2023 - Present\n- Safely haul 53' dry van and temperature-controlled reefer loads across TX, OK, LA, and NM, logging 340,000+ accident-free miles.\n- Sustain 99.1% on-time appointment rate across distribution centers and retail docks.\n- Maintain spotless Samsara ELD Hours-of-Service logs and pass 100% of roadside DOT inspections (zero OOS violations).\n- Verify seal integrity, reefer setpoint logs, and signed Bills of Lading with zero cargo-loss claims.\n\nOTR Flatbed & Dry Van Driver | Sunbelt Transport LLC | San Antonio, TX | 06/2020 - 02/2023\n- Completed 380,000+ interstate miles covering building materials, palletized retail freight, and time-critical loads.\n- Executed secure strapping, chaining, and load-balance checks complying fully with FMCSA cargo-securement rules.\n\nTRAINING\nCommercial Truck Driving Program (160 Hours) | Alamo Freight Academy | 2020",
+  "sectionTips": [
+    { "heading": "Put License Class & Endorsements at Line 1", "tip": "Dispatchers filter strictly by CDL A/B, HGV C+E/C, Driver CPC, HazMat, Tanker, or automatic-only restriction." },
+    { "heading": "Print Clean Mileage & Inspection Record", "tip": "Even approximate verified accident-free miles and clean DOT/DVSA inspection counts beat vague adjectives every time." },
+    { "heading": "Never Include SSN or Full License ID", "tip": "Keep sensitive driver license numbers and SSNs strictly for the employer's secure onboarding background portal." }
+  ],
+  "relatedCountries": [
+    { "label": "US Resume Format", "slug": "united-states-cv-format" },
+    { "label": "Canada Resume Format", "slug": "canada-cv-format" },
+    { "label": "UK CV Format", "slug": "united-kingdom-cv-format" },
+    { "label": "Germany Lebenslauf", "slug": "germany-cv-format" }
+  ],
+  "faqs": [
+    { "q": "Does a truck driver resume need to be longer than 1 page?", "a": "One clean page is ideal and fastest for fleet managers to read—include the past 5-10 years of driving roles and equipment types." },
+    { "q": "Should I note manual vs. automatic transmission?", "a": "Yes—many carriers operate automatic fleets today, yet confirming no manual restriction expands heavy-haul, flatbed, and regional options immediately." }
+  ]
+}

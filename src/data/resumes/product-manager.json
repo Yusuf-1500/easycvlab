@@ -1,0 +1,51 @@
+{
+  "role": "Product Manager",
+  "industry": "Product & Design",
+  "experienceLevel": "Mid to Senior (4-7 Years)",
+  "title": "Product Manager Resume Example, Roadmap & KPI Keywords",
+  "description": "ATS-ready Product Manager resume sample with ARR, retention, activation, PRD, Agile discovery keywords, CSPO/Pragmatic certs, and before/after impact bullets.",
+  "lastUpdated": "December 2026",
+  "overview": "Product leadership teams screen resumes for commercial judgment and prioritization rigor—not feature lists shipped. Strong Product Manager resumes prove how you uncovered real customer pain, defined measurable KPIs, aligned engineering and design through trade-offs, and moved activation, retention, or revenue.",
+  "recommendedFormat": "Reverse-Chronological (Outcome Metrics Led)",
+  "idealLength": "1 page (2 for director/VP)",
+  "topKeywords": ["Product Strategy", "Product Roadmap", "Product Discovery", "PRD / Spec Writing", "User Interviews", "A/B Testing", "Prioritization (RICE/ICE)", "Agile / Scrum", "Backlog Management", "Go-To-Market (GTM)", "Retention & Churn", "Activation Rate", "SQL", "Amplitude / Mixpanel", "Jira / Linear", "OKRs", "Stakeholder Alignment", "Pricing & Packaging"],
+  "certifications": [
+    "Certified Scrum Product Owner (CSPO)",
+    "Pragmatic Institute Certified (PMC)",
+    "Reforge Product Strategy / Growth Series",
+    "Professional Scrum Product Owner (PSPO I/II)"
+  ],
+  "bulletComparisons": [
+    {
+      "weak": "Owned the product roadmap and wrote Jira tickets for the engineering team.",
+      "strong": "Prioritized Q1-Q4 B2B onboarding roadmap using RICE scoring and 30+ customer calls, lifting 14-day workspace activation from 41% to 58% and driving $1.1M incremental ARR.",
+      "why": "Connects discovery method, stakeholder rigor, activation lift, and concrete revenue."
+    },
+    {
+      "weak": "Ran A/B tests and tracked product usage metrics.",
+      "strong": "Designed 12 self-serve upgrade experiments in Amplitude and SQL, increasing free-to-paid conversion by 26% while keeping support ticket spikes under 2%.",
+      "why": "Demonstrates analytical fluency balanced against operational guardrails."
+    },
+    {
+      "weak": "Worked with sales and marketing to launch new features.",
+      "strong": "Led go-to-market launch for a tiered enterprise permissions module across 3 squads, securing 18 renewals worth $640K ARR within 60 days of release.",
+      "why": "Proves cross-functional launch ownership directly tied to retention."
+    }
+  ],
+  "sampleResume": "LIAM CHEN\nSan Francisco, CA | +1 (555) 488-2019 | liam.chen@example.com | linkedin.com/in/liamchen-pm\n\nPROFESSIONAL SUMMARY\nOutcome-driven Product Manager with 5 years of experience owning B2B SaaS growth, onboarding, and platform workflows across cross-functional engineering squads. Combines SQL/Amplitude analytics, structured customer discovery, and disciplined GTM execution to accelerate activation, retention, and expansion revenue.\n\nCORE COMPETENCIES & TOOLS\nProduct: Roadmap & Strategy, RICE Prioritization, PRDs, User Discovery, Pricing & Packaging, Go-To-Market (GTM), OKRs\nAnalytics & Tech: SQL, Amplitude, Mixpanel, Looker, A/B Experimentation, API Concepts, Figma\nExecution: Agile / Scrum, Jira, Linear, Notion, Cross-Functional Squad Leadership\n\nWORK EXPERIENCE\nSenior Product Manager | LedgerFlow SaaS | San Francisco, CA | 03/2024 - Present\n- Own onboarding and self-serve monetization roadmap for a 10-person squad serving 6,500+ SMB finance accounts.\n- Conducted 35+ discovery interviews and funnel SQL audits to rebuild initial bank-sync flow, raising 14-day activation from 41% to 58%.\n- Launched 12 pricing and paywall A/B tests via Amplitude, lifting free-to-paid conversion by 26% (+$1.1M incremental ARR).\n- Led cross-functional GTM rollout for enterprise audit-trail permissions, enabling 18 renewals totaling $640K ARR in Q1.\n\nProduct Manager | SignalStack | Austin, TX | 06/2021 - 02/2024\n- Managed backlog, PRDs, and sprint goals for reporting APIs used by 1,200 enterprise customers.\n- Deprecated 4 low-usage legacy widgets after cohort analysis, cutting engineering maintenance load by 22%.\n\nEDUCATION\nB.S. in Industrial Engineering | UC Berkeley | 05/2021\n\nCERTIFICATIONS\nCertified Scrum Product Owner (CSPO)",
+  "sectionTips": [
+    { "heading": "Show What You Said No To", "tip": "Mentioning deprecated features or cut scope signals real strategic prioritization—not just taking stakeholder orders." },
+    { "heading": "Highlight Analytical Depth", "tip": "Naming SQL, Amplitude, Mixpanel, or Looker explicitly reassures teams you validate assumptions independently." },
+    { "heading": "Pair Every Launch With Adoption", "tip": "Never stop at 'launched feature X'—state activation %, usage lift, churn drop, or revenue impact." }
+  ],
+  "relatedCountries": [
+    { "label": "US Resume Format", "slug": "united-states-cv-format" },
+    { "label": "UK CV Format", "slug": "united-kingdom-cv-format" },
+    { "label": "Canada Resume Format", "slug": "canada-cv-format" },
+    { "label": "Singapore Resume Format", "slug": "singapore-cv-format" }
+  ],
+  "faqs": [
+    { "q": "How do Associate Product Managers prove impact without ARR ownership?", "a": "Highlight leading product metrics: task completion rate, onboarding drop-off reduction, bug backlog turnaround, NPS shifts, or experiment win rates." },
+    { "q": "Should a Product Manager know how to code?", "a": "Coding is rarely mandatory outside deeply technical developer-platform PM roles, though SQL literacy and API/architecture comfort are strong differentiators." }
+  ]
+}
