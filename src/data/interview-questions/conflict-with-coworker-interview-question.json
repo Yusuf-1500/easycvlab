@@ -1,0 +1,39 @@
+{
+  "topic": "Conflict With a Coworker",
+  "category": "Behavioral & Teamwork",
+  "difficulty": "Challenging",
+  "title": "How to Answer 'Tell Me About a Conflict With a Coworker'",
+  "description": "Tell a mature, blame-free conflict resolution story using STAR—showing empathy, calm data-driven dialogue, and a stronger working relationship afterward.",
+  "lastUpdated": "December 2026",
+  "overview": "Disagreements happen on every healthy team. Interviewers are NOT looking for workplace drama or proof you 'won' an argument—they want to hear whether you listen calmly, separate ego from the shared goal, address tension privately, and leave the relationship stronger.",
+  "whatTheyTest": [
+    "Emotional maturity and absence of finger-pointing or gossip.",
+    "Direct, respectful private communication instead of escalating immediately.",
+    "Focus on shared team outcomes and clear process fixes."
+  ],
+  "answerFramework": [
+    { "step": "Situation (Neutral Framing)", "tip": "Describe a real work disagreement (priorities, timeline, quality) without painting the coworker as a villain." },
+    { "step": "Task (Shared Goal)", "tip": "Clarify the common business target you both needed to protect." },
+    { "step": "Action (Listen + Align)", "tip": "Show you met 1:1 privately, asked questions to understand their constraint, and proposed a data-backed compromise." },
+    { "step": "Result (Outcome + Relationship)", "tip": "Highlight the measurable fix AND how smoothly you collaborated afterward." }
+  ],
+  "sampleAnswers": [
+    {
+      "label": "Competing Priorities / Metric Disagreement",
+      "answer": "Last year, our finance lead and operations manager disagreed strongly on how to report late-shipment penalties - finance wanted invoice-date figures while ops tracked dispatch dates, causing weekly meeting friction. My goal was getting leadership one trustworthy dashboard without sidelining either team. I set up a short 1:1 call with each stakeholder first to understand what decisions they relied on, then brought both into a 20-minute review showing side-by-side SQL numbers. We agreed on a single primary SLA view with an optional accounting toggle tab. The tension disappeared, weekly reporting disputes ended, and the two leads still co-review that dashboard smoothly every Monday."
+    }
+  ],
+  "redFlags": [
+    "Claiming 'I get along with everyone and never have disagreements'.",
+    "Insulting a former manager or teammate ('they were lazy and clueless').",
+    "Running straight to HR or VP before even having one calm private conversation."
+  ],
+  "questionsToAskBack": [
+    "How does this team normally resolve priority trade-offs across departments?",
+    "Are decisions documented openly so teams stay aligned?"
+  ],
+  "faqs": [
+    { "q": "Should I pick a serious personal fight or a work disagreement?", "a": "Always choose a constructive professional disagreement over timelines, scope, or technical approach—never messy personal gossip." },
+    { "q": "What if I was actually in the wrong?", "a": "Owning your mistake honestly and sharing how you adjusted shows exceptional maturity—just keep the story concise and forward-looking." }
+  ]
+}

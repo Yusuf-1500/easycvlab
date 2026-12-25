@@ -1,0 +1,51 @@
+{
+  "role": "DevOps Engineer",
+  "industry": "Technology",
+  "experienceLevel": "Mid to Senior (3-6 Years)",
+  "title": "DevOps Engineer Resume Example, Kubernetes/IaC Keywords",
+  "description": "ATS-friendly DevOps & SRE resume sample featuring Terraform, Kubernetes, AWS/GCP, GitHub Actions CI/CD, observability, uptime SLAs, and cloud cost-saving bullets.",
+  "lastUpdated": "December 2026",
+  "overview": "Platform and SRE leads scan DevOps resumes for concrete infrastructure reliability: deployment frequency, change-failure rate, uptime SLAs, Infrastructure as Code (Terraform) coverage, and measurable cloud spend reductions. Replace generic 'managed AWS servers' lines with cluster scale, automation hours saved, and incident MTTR gains.",
+  "recommendedFormat": "Reverse-Chronological (Cloud Stack & Certs High)",
+  "idealLength": "1-2 pages",
+  "topKeywords": ["AWS", "GCP", "Kubernetes", "Docker", "Terraform", "GitHub Actions", "GitLab CI/CD", "Helm", "ArgoCD", "Prometheus", "Grafana", "Datadog", "Linux", "Bash / Python", "Ansible", "VPC & Networking", "IAM / Security", "SRE & SLOs"],
+  "certifications": [
+    "AWS Certified DevOps Engineer - Professional or Solutions Architect",
+    "Certified Kubernetes Administrator (CKA)",
+    "HashiCorp Certified: Terraform Associate",
+    "Google Cloud Professional Cloud DevOps Engineer"
+  ],
+  "bulletComparisons": [
+    {
+      "weak": "Managed AWS infrastructure and helped developers deploy code.",
+      "strong": "Migrated 22 production microservices to AWS EKS (Kubernetes) managed with Terraform and Helm, lifting uptime to 99.97% while cutting EC2/RDS spend by 26%.",
+      "why": "Specifies container platform, IaC tooling, service count, uptime SLA, and cost reduction."
+    },
+    {
+      "weak": "Built CI/CD pipelines and monitored server alerts.",
+      "strong": "Standardized GitHub Actions and ArgoCD GitOps deployments across 6 engineering squads, shrinking lead time from commit to production from 90 minutes to 11 minutes.",
+      "why": "Connects tooling directly to DORA deployment velocity across multiple teams."
+    },
+    {
+      "weak": "Fixed outages and improved logs for the ops team.",
+      "strong": "Deployed Prometheus, Grafana, and OpenTelemetry SLO alerts with automated runbooks, slashing mean time to recovery (MTTR) from 52 minutes to 14 minutes.",
+      "why": "Quantifies reliability engineering maturity with before/after incident speed."
+    }
+  ],
+  "sampleResume": "EMRE KAYA, CKA\nBerlin, Germany | +49 170 555 0176 | emre.kaya@example.com | linkedin.com/in/emrekaya-devops | github.com/ekaya-infra\n\nPROFESSIONAL SUMMARY\nCKA-certified DevOps Engineer with 5 years of experience automating AWS and Kubernetes platforms with Terraform, GitOps (ArgoCD), and modern observability stacks. Focused on raising developer shipping velocity, defending 99.95%+ SLO uptime, and eliminating idle cloud expenditure.\n\nTECHNICAL STACK\nCloud & Orchestration: AWS (EKS, RDS, VPC, IAM, S3, CloudFront), Kubernetes, Docker, Helm, Linux (Ubuntu/Debian)\nIaC & CI/CD: Terraform, Ansible, GitHub Actions, GitLab CI, ArgoCD (GitOps)\nObservability & Code: Prometheus, Grafana, Loki, OpenTelemetry, Datadog, Python, Bash, Go Basics, PostgreSQL\n\nEXPERIENCE\nSenior DevOps Engineer | FreightGrid Cloud | Berlin, Germany | 03/2024 - Present\n- Migrated 22 customer-facing microservices onto multi-AZ AWS EKS clusters codified in reusable Terraform modules, achieving 99.97% uptime.\n- Right-sized compute nodes via Karpenter and Savings Plans, cutting monthly AWS spend by EUR 18,500 (26%).\n- Rolled out GitHub Actions + ArgoCD pipelines across 6 squads, reducing average deploy time from 90 minutes to 11 minutes and change-failure rate by 40%.\n- Built Prometheus/Grafana SLO dashboards and alert routing that shortened incident MTTR from 52 minutes to 14 minutes.\n\nDevOps / Systems Engineer | NordBank Digital | Frankfurt, Germany | 06/2021 - 02/2024\n- Automated Linux patching, secret rotation (Vault), and backup restoration drills across 140+ production hosts for BaFin audit readiness.\n- Containerized legacy CI runners in Docker, trimming build queue waits by 58%.\n\nEDUCATION\nB.Sc. in Computer Engineering | TU Berlin | 05/2021\n\nCERTIFICATIONS\nCertified Kubernetes Administrator (CKA) | AWS Certified Solutions Architect - Associate | HashiCorp Terraform Associate",
+  "sectionTips": [
+    { "heading": "Highlight FinOps Savings", "tip": "Calling out exact monthly or annual AWS/GCP/Azure cost reductions immediately wins engineering VP attention." },
+    { "heading": "List DORA Metrics", "tip": "Deployment frequency, lead time, MTTR, and change-failure rate prove real SRE rigor beyond script tinkering." },
+    { "heading": "Feature Active Certs Prominently", "tip": "CKA, Terraform Associate, and AWS/GCP/Azure certifications remain top recruiter filter queries." }
+  ],
+  "relatedCountries": [
+    { "label": "Germany Lebenslauf", "slug": "germany-cv-format" },
+    { "label": "US Resume Format", "slug": "united-states-cv-format" },
+    { "label": "UK CV Format", "slug": "united-kingdom-cv-format" },
+    { "label": "Netherlands CV Format", "slug": "netherlands-cv-format" }
+  ],
+  "faqs": [
+    { "q": "Should a DevOps resume include scripting languages?", "a": "Yes—explicitly list Bash, Python, Go, or YAML/HCL alongside IaC and CI tools so recruiters gauge automation depth." },
+    { "q": "Is a public GitHub helpful for senior DevOps roles?", "a": "Optional, though pinning 1-2 clean Terraform module templates or Helm chart repos provides concrete code-quality proof." }
+  ]
+}

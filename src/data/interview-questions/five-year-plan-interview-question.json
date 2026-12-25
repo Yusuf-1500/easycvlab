@@ -1,0 +1,42 @@
+{
+  "topic": "Where Do You See Yourself in 5 Years?",
+  "category": "Career Vision",
+  "difficulty": "Common",
+  "title": "How to Answer 'Where Do You See Yourself in 5 Years?'",
+  "description": "Give a grounded, ambitious answer emphasizing skill mastery, deeper impact, and realistic growth paths aligned with the company—without sounding unrealistic or scripted.",
+  "lastUpdated": "December 2026",
+  "overview": "Interviewers rarely expect a rigid 5-year prophecy. They want to confirm two practical things: you are genuinely motivated to grow in this discipline (not treating the role as a 4-month placeholder), and your ambitions match opportunities the team can actually support.",
+  "whatTheyTest": [
+    "Retention likelihood—are you invested in this field for the next couple of years?",
+    "Self-awareness vs. demanding a VP title in 12 months.",
+    "How naturally you link personal learning to real business contribution."
+  ],
+  "answerFramework": [
+    { "step": "Years 1-2: Master & Deliver", "tip": "Focus first on excelling in the exact role being hired for and earning trust." },
+    { "step": "Years 3-4: Deepen Scope & Mentor", "tip": "Name technical mastery, project ownership, or mentoring junior peers." },
+    { "step": "Year 5: Flexible Leadership / Craft Track", "tip": "Keep it realistic—leave space to grow as either a senior specialist or team lead." }
+  ],
+  "sampleAnswers": [
+    {
+      "label": "Balanced Individual Contributor / Specialist Track",
+      "answer": "In the first couple of years, my main focus is becoming deeply reliable in this role - mastering your systems, building trust with stakeholders, and delivering consistent wins. Looking three to five years out, I would love to grow into a senior technical owner who helps shape architecture decisions, mentors newer teammates, and tackles larger cross-team problems, ideally right here as the team scales."
+    },
+    {
+      "label": "Aspiring Team Lead Track",
+      "answer": "Over the next two years, I want to excel on the ground and learn what makes your top performers successful. Longer term, I enjoy coaching peers and streamlining workflows, so in five years I see myself stepping into a lead or management seat where I can help grow a small team while staying hands-on with customer outcomes."
+    }
+  ],
+  "redFlags": [
+    "Joking 'Sitting in your chair!' (often reads awkward or pushy).",
+    "Saying 'I want to start my own competing startup next year'.",
+    "Admitting 'Honestly, I have no clue - just applying anywhere right now'."
+  ],
+  "questionsToAskBack": [
+    "What do strong performers from this role typically move into after 2 or 3 years?",
+    "Does the company offer both senior individual-contributor and management growth tracks?"
+  ],
+  "faqs": [
+    { "q": "Is it okay to prefer staying a technical specialist instead of a manager?", "a": "Yes—many companies actively value Senior/Staff IC experts who deepen technical quality without needing direct reports." },
+    { "q": "How long should this answer be?", "a": "Keep it crisp around 45 to 60 seconds so it feels grounded and thoughtful." }
+  ]
+}

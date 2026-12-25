@@ -1,0 +1,51 @@
+{
+  "role": "Business Analyst",
+  "industry": "Operations & Management",
+  "experienceLevel": "Mid-Level (3-5 Years)",
+  "title": "Business Analyst Resume Example, Requirements & SQL Keywords",
+  "description": "ATS-ready Business Analyst resume sample covering BRD/FRD specs, process mapping (BPMN), stakeholder workshops, UAT, Jira, SQL, CBAP/CCBA certs, and metric bullets.",
+  "lastUpdated": "December 2026",
+  "overview": "Business Analysts bridge executive goals and technical delivery. Hiring leads check whether you can run structured discovery workshops, translate messy stakeholder requests into unambiguous BRDs/user stories, validate data in SQL, and lead User Acceptance Testing (UAT) cleanly to go-live.",
+  "recommendedFormat": "Reverse-Chronological (Delivery & Process Impact)",
+  "idealLength": "1-2 pages",
+  "topKeywords": ["Requirements Gathering", "BRD / FRD", "User Stories", "Acceptance Criteria", "Process Mapping (BPMN)", "Gap Analysis", "Stakeholder Management", "User Acceptance Testing (UAT)", "SQL", "Jira / Confluence", "Visio / Lucidchart", "Power BI", "Excel Modeling", "Agile / Scrum", "Change Management", "Root Cause Analysis", "ERP Implementation", "ROI Analysis"],
+  "certifications": [
+    "IIBA Certification of Capability in Business Analysis (CCBA) or CBAP",
+    "IIBA Entry Certificate in Business Analysis (ECBA)",
+    "PMI Professional in Business Analysis (PMI-PBA)",
+    "Certified Scrum Product Owner (CSPO)"
+  ],
+  "bulletComparisons": [
+    {
+      "weak": "Gathered business requirements and wrote documents for developers.",
+      "strong": "Facilitated 16 stakeholder workshops across finance and ops to draft BRDs and 85+ Jira user stories for a CRM migration, cutting post-launch change requests by 42%.",
+      "why": "Shows workshop leadership, exact artifact volume, and downstream rework savings."
+    },
+    {
+      "weak": "Tested new software updates before customers used them.",
+      "strong": "Led UAT test scripts and defect triage with 14 business SMEs ahead of an ERP billing rollout, clearing 100% of critical blockers 5 days pre-launch.",
+      "why": "Quantifies coordination scale and zero-defect release discipline."
+    },
+    {
+      "weak": "Looked at process problems and recommended improvements.",
+      "strong": "Mapped as-is vs. to-be BPMN claims workflows and audited bottlenecks in SQL, shortening average approval turnaround from 9 business days to 3.5 days.",
+      "why": "Pairs formal analysis method with hard cycle-time compression."
+    }
+  ],
+  "sampleResume": "ANIKA DESAI, CCBA\nToronto, ON | +1 (555) 412-9038 | anika.desai@example.com | linkedin.com/in/anikadesai-ba\n\nPROFESSIONAL SUMMARY\nCCBA-certified Business Analyst with 4+ years translating complex insurance, banking, and SaaS workflows into crisp functional specifications, BPMN process maps, and measurable system launches. Combines stakeholder workshop facilitation, SQL data validation, and disciplined UAT leadership.\n\nCORE SKILLS & TOOLS\nAnalysis: Requirements Elicitation, BRD/FRD, User Stories, BPMN 2.0 Process Mapping, Gap Analysis, UAT Planning, ROI & Cost-Benefit Modeling\nTools: Jira, Confluence, Lucidchart, SQL (PostgreSQL/SQL Server), Power BI, Advanced Excel, Salesforce, ServiceNow\nMethodologies: Agile Scrum, Waterfall, Change Management\n\nEXPERIENCE\nBusiness Analyst | NorthStar Insurance Group | Toronto, ON | 04/2024 - Present\n- Lead requirements discovery and functional design across claims automation and CRM modernization initiatives valued at CAD 1.8M.\n- Facilitated 16 cross-department workshops producing BRDs and 85+ Jira user stories with clear acceptance criteria, cutting scope-change rework by 42%.\n- Mapped as-is/to-be BPMN workflows and analyzed SLA logs in SQL, trimming policy-approval turnaround from 9 business days to 3.5.\n- Coordinated UAT scripts and defect triage across 14 business testers, resolving 100% of severity-1 defects 5 days prior to go-live.\n\nJunior Business Analyst | MapleTech Services | Waterloo, ON | 06/2022 - 03/2024\n- Maintained weekly Power BI executive KPI packs tracking support volume, billing disputes, and renewal trends.\n- Documented standard operating procedures for 3 client onboarding teams, cutting new-hire training duration by 25%.\n\nEDUCATION\nB.Sc. in Management Information Systems | McMaster University | 05/2022\n\nCERTIFICATIONS\nCCBA (IIBA) - Active | SQL Fundamentals",
+  "sectionTips": [
+    { "heading": "Separate IT vs. Commercial BA Focus", "tip": "State clearly whether your experience covers ERP/CRM software delivery, financial analysis, or operational process engineering." },
+    { "heading": "Show SQL & Diagramming Fluency", "tip": "Pairing BPMN/Lucidchart with practical SQL validation immediately elevates your technical credibility." },
+    { "heading": "Quantify Rework Avoided", "tip": "Mention fewer change requests, faster approvals, cost savings, or UAT defect closure rates." }
+  ],
+  "relatedCountries": [
+    { "label": "Canada Resume Format", "slug": "canada-cv-format" },
+    { "label": "UK CV Format", "slug": "united-kingdom-cv-format" },
+    { "label": "Australia Resume Format", "slug": "australia-cv-format" },
+    { "label": "India Resume Format", "slug": "india-cv-format" }
+  ],
+  "faqs": [
+    { "q": "Do Business Analysts need CBAP or ECBA?", "a": "ECBA helps entry-level candidates show commitment; CCBA and CBAP carry strong weight for mid-to-senior consulting, banking, and enterprise IT roles." },
+    { "q": "What makes a Business Analyst resume different from a Data Analyst resume?", "a": "Data Analysts emphasize querying, modeling, and dashboards; Business Analysts focus on stakeholder workshops, requirements specs, process mapping, and UAT delivery." }
+  ]
+}

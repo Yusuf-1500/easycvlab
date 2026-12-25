@@ -1,0 +1,37 @@
+{
+  "scenario": "Internal Promotion / Transfer",
+  "category": "Internal Growth",
+  "targetAudience": "Current employees applying for a promotion or lateral department move inside their own company.",
+  "title": "Internal Transfer & Promotion Cover Letter Example",
+  "description": "Write a sharp internal application letter leveraging your company track record, cross-team context, and zero-ramp value without sounding entitled.",
+  "lastUpdated": "December 2026",
+  "idealLength": "180 - 250 words",
+  "overview": "Internal candidates have a massive edge—cultural fit and company context are already proven. The common trap is assuming the hiring manager already knows your results. Treat your internal letter respectfully like a real application: cite concrete numbers inside the company, show why this next step serves company goals, and mention a smooth handoff for your current team.",
+  "subjectLine": "Internal Application: [Target Role Title] - [Your Name]",
+  "structure": [
+    { "part": "Respectful Role Interest", "purpose": "Name your current team/tenure and clear enthusiasm for the open internal position." },
+    { "part": "Internal Proof Points", "purpose": "Cite 2 concrete metrics you delivered inside the company that map straight to the new team." },
+    { "part": "Zero-Ramp + Handoff", "purpose": "Note how fast you can contribute plus willingness to document a smooth transition from your current desk." },
+    { "part": "Polite Close", "purpose": "Invite an informal catch-up or formal panel interview." }
+  ],
+  "sampleLetter": "Dear [Hiring Manager Name],\n\nI am writing to apply for the Senior Data Analyst opening on the Revenue Operations team. Over the past two years in Customer Support Operations here at [Company Name], I have partnered closely with your team on ticket-trend dashboards and churn tagging - and stepping into this role feels like the natural next way to scale that impact.\n\nIn my current position, I built automated SQL and Looker Studio trackers covering 14,000 monthly support cases, cutting manual spreadsheet reporting by 10 hours per week and helping flag two onboarding steps linked to early downgrades. Because I already understand our CRM data model, billing tiers, and internal stakeholders, I could contribute meaningfully without a multi-month ramp-up.\n\nI have already spoken constructively with my current manager regarding timing and am committed to documenting all existing dashboards so my team experiences a smooth transition.\n\nThank you for considering my application. I would love to grab 20 minutes this week to discuss how my operational context can support your Q2 goals.\n\nBest regards,\n[Your Full Name]\n[Internal Email] | [Current Role & Team]",
+  "dos": [
+    "Give concrete internal KPIs even if the manager already recognizes your name.",
+    "Signal respect for your current manager and commit to a clean transition.",
+    "Keep it tighter than an external cover letter (180-250 words)."
+  ],
+  "donts": [
+    "Never complain about your current manager or say 'I am bored on my current team'.",
+    "Do not assume you automatically deserve the job solely because of tenure.",
+    "Avoid submitting a rushed 2-sentence Slack message instead of a thoughtful note."
+  ],
+  "relatedTools": [
+    { "label": "Cover Letter Generator", "href": "/tools/cover-letter-generator" },
+    { "label": "Job Offer Comparator", "href": "/tools/job-offer-comparator" },
+    { "label": "STAR Interview Builder", "href": "/tools/star-interview-builder" }
+  ],
+  "faqs": [
+    { "q": "Should I tell my current manager before applying internally?", "a": "Follow your company's HR policy. In healthy workplaces, giving your manager a calm heads-up before submitting avoids awkward surprises." },
+    { "q": "Do I still need to update my CV for an internal role?", "a": "Yes—submit an updated resume featuring recent company achievements written in the language of the target department." }
+  ]
+}

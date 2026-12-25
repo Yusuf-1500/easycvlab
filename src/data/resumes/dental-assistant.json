@@ -1,0 +1,51 @@
+{
+  "role": "Dental Assistant",
+  "industry": "Healthcare",
+  "experienceLevel": "Entry to Experienced (1-5 Years)",
+  "title": "Dental Assistant Resume Example, X-Ray & Chairside Keywords",
+  "description": "ATS-friendly Dental Assistant resume sample covering four-handed chairside assisting, digital radiography, sterilization (OSHA/CDC), Dentrix/Eaglesoft, and certifications.",
+  "lastUpdated": "December 2026",
+  "overview": "Dental practice managers hire assistants who keep rooms turning smoothly on time, calm anxious patients, maintain airtight sterilization protocols, and handle charting/imaging software accurately. Place active radiography, CPR/BLS, and CDA/RDA certifications right beneath your header.",
+  "recommendedFormat": "Reverse-Chronological (Certifications & Software First)",
+  "idealLength": "1 page",
+  "topKeywords": ["Four-Handed Dentistry", "Chairside Assisting", "Digital Radiography (X-Ray)", "Infection Control", "Autoclave Sterilization", "OSHA / HIPAA Compliance", "Dentrix", "Eaglesoft", "Open Dental", "Dental Charting", "Crown & Bridge Prep", "Alginate Impressions", "iTero Digital Scanner", "Patient Education", "Room Turnover", "Instrument Trays", "Vitals Monitoring", "Appointment Scheduling"],
+  "certifications": [
+    "Certified Dental Assistant (CDA - DANB) or Registered Dental Assistant (RDA)",
+    "Radiation Health and Safety (RHS / X-Ray License)",
+    "Basic Life Support (BLS) / CPR Certified",
+    "Infection Control (ICE) Certificate"
+  ],
+  "bulletComparisons": [
+    {
+      "weak": "Helped the dentist during appointments and cleaned treatment rooms.",
+      "strong": "Provided four-handed chairside assisting for 18-22 daily restorative, endodontic, and crown procedures while maintaining 7-minute sterile room turnover across 4 operatories.",
+      "why": "Includes daily patient volume, procedure mix, turnover speed, and room count."
+    },
+    {
+      "weak": "Took X-rays and wrote notes in the computer.",
+      "strong": "Captured diagnostic bitewing, PA, and panoramic digital X-rays plus iTero scans with a 97% first-pass clarity rate and charted accurate SOAP notes in Dentrix.",
+      "why": "Names exact imaging tools, quality rate, and dental PMS software."
+    },
+    {
+      "weak": "Cleaned instruments and ordered supplies.",
+      "strong": "Executed CDC/OSHA spore-test sterilization protocols and tracked weekly supply par levels, achieving 100% compliance during annual audits and reducing rush-order costs by 18%.",
+      "why": "Combines strict patient-safety compliance with clinic cost control."
+    }
+  ],
+  "sampleResume": "MAYA LOPEZ, CDA, RHS\nAustin, TX | +1 (555) 390-7712 | maya.lopez@example.com\nCertified Dental Assistant (CDA) | X-Ray (RHS) & BLS Certified\n\nPROFESSIONAL SUMMARY\nWarm, organized Certified Dental Assistant (CDA) with 4 years of general and restorative chairside experience supporting fast-paced multi-operatory clinics. Proficient in Dentrix, iTero digital scanning, four-handed dentistry, digital radiography, and strict OSHA/CDC sterilization standards.\n\nCERTIFICATIONS & LICENSES\n- Certified Dental Assistant (CDA - DANB) & Texas RDA Registration (Active)\n- Dental Radiography (X-Ray) Certification | Nitrous Oxide Monitoring\n- BLS / CPR Certification (American Heart Association)\n\nCLINICAL & SOFTWARE SKILLS\nChairside: Restorative, Crown & Bridge, Root Canal Prep, Extractions, Temporary Crowns, Alginate Impressions, iTero 3D Scans\nImaging & Compliance: Digital Bitewing/PA/Panoramic X-Rays, Autoclave & Spore Testing, OSHA/CDC Infection Control, HIPAA, Vitals\nSoftware: Dentrix, Eaglesoft, Dexis Imaging, Electronic Charting, Recall Scheduling\n\nEXPERIENCE\nLead Dental Assistant | Oakwood Family Dentistry | Austin, TX | 04/2024 - Present\n- Assist 2 dentists across 18-22 daily appointments (fillings, crowns, implants, root canals) with calm chairside anticipation.\n- Maintain 7-minute sterile turnover across 4 operatories and log weekly biological spore testing with 100% OSHA/CDC compliance.\n- Capture digital X-rays in Dexis and intraoral iTero scans (97% retake-free rate) while educating patients clearly on post-op care.\n- Manage back-office supply ordering and vendor comparison, trimming rush shipping expenses by 18%.\n\nDental Assistant | Riverbend Dental Care | San Marcos, TX | 07/2022 - 03/2024\n- Prepared custom trays, poured diagnostic stone models, and assisted front desk with Dentrix follow-up scheduling.\n- Greeted anxious pediatric and adult patients reassuringly, supporting a 4.9-star clinic review rating.\n\nEDUCATION\nDental Assisting Diploma (CODA-Accredited) | Austin Community College | 05/2022",
+  "sectionTips": [
+    { "heading": "Put Software Names Upfront", "tip": "Practices switch slowly between Dentrix, Eaglesoft, Open Dental, and Carestream—listing your exact PMS speeds callbacks." },
+    { "heading": "Include Specialty Experience", "tip": "Clarify general dentistry vs. ortho, perio, pedo, or oral surgery so offices hire directly for their chair needs." },
+    { "heading": "Keep Strictly to 1 Page", "tip": "Office managers scan applications between patients; one crisp page listing licenses first wins every time." }
+  ],
+  "relatedCountries": [
+    { "label": "US Resume Format", "slug": "united-states-cv-format" },
+    { "label": "Canada Resume Format", "slug": "canada-cv-format" },
+    { "label": "Australia Resume Format", "slug": "australia-cv-format" },
+    { "label": "Ireland CV Format", "slug": "ireland-cv-format" }
+  ],
+  "faqs": [
+    { "q": "Do I need a formal dental assisting degree to apply?", "a": "Requirements vary by state and country—many offices hire entry-level assistants trained on the job, though accredited diplomas plus X-ray/CPR certifications unlock better pay immediately." },
+    { "q": "Should I include front-desk billing experience?", "a": "Yes—cross-trained assistants comfortable answering phones, checking insurance eligibility, and scheduling recalls are prized in smaller clinics." }
+  ]
+}

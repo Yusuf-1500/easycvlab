@@ -1,0 +1,29 @@
+{
+  "scenario": "Accepting a Job Offer",
+  "stage": "Offer & Closing",
+  "timing": "Promptly after reviewing final signed terms",
+  "title": "Job Offer Acceptance Email Templates (Clear & Professional)",
+  "description": "Accept a job offer cleanly in writing while reconfirming final base salary, agreed start date, remote/hybrid terms, and onboarding next steps.",
+  "lastUpdated": "December 2026",
+  "overview": "Once negotiations wrap and the final written contract matches what you agreed to, respond promptly with a warm, structured acceptance note. Confirming start date, title, and headline terms protects clarity for both you and HR onboarding—and wait until you receive written confirmation before giving notice at your current job.",
+  "subjectOptions": [
+    "Formal Acceptance: [Role Title] Offer - [Your Name]",
+    "Excited to accept the [Role Title] offer!",
+    "Signed Offer Letter - [Your Name], [Role Title]"
+  ],
+  "sampleEmail": "Hi [Hiring Manager or Recruiter Name],\n\nThank you very much for sending over the formal written offer. I am delighted to officially accept the [Role Title] position at [Company Name]!\n\nTo confirm our key details:\n- Annual Base Salary: [Agreed Figure]\n- Target Start Date: [Agreed Start Date]\n- Work Arrangement: [e.g., Hybrid 2 days/week in London / Fully Remote]\n\nI have signed and attached the offer paperwork [or: completed the e-signature link]. Please let me know if there are any onboarding forms, equipment choices, or pre-start readings I should complete beforehand.\n\nI really enjoyed meeting everyone during the process and look forward to getting started on [Start Date]!\n\nWarm regards,\n[Your Name]\n[Phone Number]",
+  "customizationTips": [
+    "Wait until the final written agreement is countersigned/confirmed before submitting your resignation notice.",
+    "Double-check start date math against your current contract using our Notice Period Calculator.",
+    "Keep the tone warm, concise, and professional—you are making your first impression as a teammate."
+  ],
+  "avoidPhrases": [
+    "Accepting verbally while refusing to read the full contract clauses.",
+    "Resigning immediately from your current employer before getting the new offer in writing.",
+    "Sending casual slang with zero mention of the confirmed start date."
+  ],
+  "faqs": [
+    { "q": "Should I accept an offer before negotiating start date?", "a": "No—confirm notice period math first so your start date inside the written contract is realistic and stress-free." },
+    { "q": "Who should I CC on the acceptance email?", "a": "Reply to the recruiter/HR sender and CC the hiring manager if they were actively involved in your final offer thread." }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "scenario": "Student Internship",
+  "category": "Early Career",
+  "targetAudience": "University students and recent trainees applying for summer, semester, or co-op internships.",
+  "title": "Internship Cover Letter Example (Curiosity + Project Proof)",
+  "description": "Stand out in competitive internship pools with a concise letter spotlighting relevant coursework, hands-on club/personal projects, exact availability dates, and initiative.",
+  "lastUpdated": "December 2026",
+  "idealLength": "180 - 250 words",
+  "overview": "Internship coordinators know you are still learning—they want reliability, genuine curiosity for the craft, and proof you actually build things outside required lectures. Stating your exact academic window (start/end dates or hours/week) removes scheduling friction immediately.",
+  "subjectLine": "[Season/Year] [Role] Internship Application - [Your Name] ([University])",
+  "structure": [
+    { "part": "Program & Availability", "purpose": "Name the degree, graduation year, target internship term, and exact availability window." },
+    { "part": "Hands-On Project Highlight", "purpose": "Describe one lab, class capstone, GitHub repo, or student-club deliverable you completed." },
+    { "part": "Why This Team", "purpose": "Mention one specific product, engineering blog post, or department mission you want to learn inside." },
+    { "part": "Eager, Professional Close", "purpose": "Link portfolio/GitHub cleanly and thank the team for reviewing." }
+  ],
+  "sampleLetter": "Dear [Hiring Manager or University Recruiting Team],\n\nI am a third-year B.Sc. Computer Science student at [University] (graduating June 2027), writing to apply for the Summer 2027 Software Engineering Internship at [Company Name]. I am available full-time from May 18 through August 21 and am eager to contribute to production code alongside an experienced team.\n\nOutside lectures, I built an open-source campus transit tracker in TypeScript and React that currently serves 650 weekly students. While developing it, I learned how to design reliable REST endpoints, write automated unit tests, and ship small bug fixes quickly based on real user feedback. I also serve as a peer lab tutor for first-year Python students, sharpening how I explain technical trade-offs clearly.\n\nI follow [Company Name]'s engineering articles closely - particularly your recent migration toward lighter frontend bundles - and would love the opportunity to bring curiosity, steady coding habits, and thoughtful questions to your internship cohort.\n\nThank you for your time. My resume and GitHub links are attached below.\n\nBest regards,\n[Your Full Name]\n[Your Email] | [GitHub / Portfolio URL] | [Phone]",
+  "dos": [
+    "State exact available start/end dates and full-time vs. part-time working hours.",
+    "Include clickable links to GitHub, Behance, Notion case studies, or student club output.",
+    "Show specific curiosity about what the company builds, not generic flattery."
+  ],
+  "donts": [
+    "Do not write five paragraphs summarizing every class listed on your transcript.",
+    "Avoid waiting until the final sentence to mention your graduation year or term.",
+    "Do not copy an AI-sounding letter packed with 'I am thrilled to leverage synergies'."
+  ],
+  "relatedTools": [
+    { "label": "Global GPA Converter", "href": "/tools/global-gpa-converter" },
+    { "label": "Cover Letter Generator", "href": "/tools/cover-letter-generator" },
+    { "label": "CV Readability Checker", "href": "/tools/cv-readability-checker" }
+  ],
+  "faqs": [
+    { "q": "Should I include my GPA in an internship cover letter?", "a": "Only briefly if notably strong or requested by the program; otherwise put it neatly in your resume Education section and spend the letter on real projects." },
+    { "q": "What if I do not have a technical side project yet?", "a": "Highlight a group class assignment where you owned research, analysis, documentation, or coordination—focus strictly on what you personally delivered." }
+  ]
+}

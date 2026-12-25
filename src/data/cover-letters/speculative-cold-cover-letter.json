@@ -1,0 +1,36 @@
+{
+  "scenario": "Cold Outreach (No Open Role)",
+  "category": "Networking",
+  "targetAudience": "Professionals pitching a hiring manager directly at a dream company before a job posting goes live.",
+  "title": "Speculative / Cold Cover Letter Example (Short & Direct)",
+  "description": "Pitch a company directly with zero open listings using a respectful 120-to-170-word note leading with one concrete value observation rather than asking for favors.",
+  "lastUpdated": "December 2026",
+  "idealLength": "120 - 170 words",
+  "overview": "Busy founders and department heads delete 5-paragraph speculative essays immediately. The secret to cold outreach is radical brevity: name one smart detail you noticed about their business, drop one verified result proving you solve that exact problem, and make a tiny low-friction ask (15-minute intro or keeping you in mind).",
+  "subjectLine": "Quick idea re: [Specific Priority] - [Your Name] ([Role])",
+  "structure": [
+    { "part": "Specific Observation", "purpose": "Open in 1 sentence referencing a real launch, expansion, or product shift - proving this is not spam." },
+    { "part": "Single Best Proof Point", "purpose": "Share one quantifiable win directly tied to what they are building." },
+    { "part": "Low-Friction Ask", "purpose": "Ask for a short 10-15 minute chat or permission to share a quick sample idea." }
+  ],
+  "sampleLetter": "Hi [Name],\n\nI saw that [Company Name] is expanding its B2B self-serve onboarding across European accounts this quarter - congratulations on the launch.\n\nI am a UX Designer who recently led a similar B2B onboarding overhaul across 18 usability sessions, cutting setup time from 24 minutes to 9 and lifting 14-day activation by 21%. Knowing how messy multi-language flows get during expansion, I wanted to introduce myself directly in case your product team plans to add design capacity soon.\n\nMy portfolio (3 short case studies) is linked below. If it looks relevant, would you be open to a quick 15-minute intro sometime next week? No problem at all if hiring is paused right now - happy to stay connected either way.\n\nBest,\n[Your Name]\n[Portfolio / LinkedIn URL] | [Email]",
+  "dos": [
+    "Keep the entire cold note readable on one phone screen (under 170 words).",
+    "Attach zero heavy 5 MB portfolios - use a clean fast link instead.",
+    "Give the reader an easy, polite 'no pressure' exit."
+  ],
+  "donts": [
+    "Never send identical mass blasts to 40 contacts at the same firm.",
+    "Avoid begging for a job or asking for an hour-long coffee chat in email #1.",
+    "Do not write vague compliments like 'I have always admired your innovative culture'."
+  ],
+  "relatedTools": [
+    { "label": "Email Signature & QR vCard", "href": "/tools/email-signature-vcard" },
+    { "label": "Kanban Application Tracker", "href": "/tools/job-application-tracker" },
+    { "label": "Cover Letter Generator", "href": "/tools/cover-letter-generator" }
+  ],
+  "faqs": [
+    { "q": "Should I attach my CV on the first cold outreach email?", "a": "Linking your LinkedIn/portfolio cleanly is lighter and avoids spam filters; attach a compact PDF only if pitching explicitly for an advertised opening or when they reply." },
+    { "q": "When should I follow up on a cold email?", "a": "Send at most one short, polite bump 7 to 10 days later; if silent after that, move gracefully onward." }
+  ]
+}

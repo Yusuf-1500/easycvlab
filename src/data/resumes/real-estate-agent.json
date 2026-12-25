@@ -1,0 +1,50 @@
+{
+  "role": "Real Estate Agent",
+  "industry": "Sales & Growth",
+  "experienceLevel": "Licensed Agent (2-7 Years)",
+  "title": "Real Estate Agent Resume Example, Volume & MLS Keywords",
+  "description": "ATS-friendly Real Estate Agent / Realtor resume sample featuring closed sales volume, transaction counts, MLS/CRM tools, contract negotiation, and client-referral metrics.",
+  "lastUpdated": "December 2026",
+  "overview": "Brokerages and luxury property teams evaluate agents on verifiable production: closed sales volume, units sold, average days on market (DOM), list-to-sale ratio, referral share, and active licensing. Pair clean metrics with CRM follow-up discipline and sharp local market expertise.",
+  "recommendedFormat": "Reverse-Chronological (License & Production High)",
+  "idealLength": "1 page (2 max team lead)",
+  "topKeywords": ["Residential Real Estate", "Buyer & Seller Representation", "MLS (Multiple Listing Service)", "CMA (Comparative Market Analysis)", "Contract Negotiation", "Listing Presentations", "Open Houses", "Lead Qualification", "Follow Up Boss / Salesforce", "DocuSign / Dotloop", "Escrow & Closing Coordination", "Days on Market (DOM)", "List-to-Sale Ratio", "Client Referrals", "Property Marketing", "Fair Housing Compliance", "Investment Properties", "Leasing"],
+  "certifications": [
+    "Active Real Estate Salesperson / Broker License (State/Provincial)",
+    "RERA Broker Registration (Dubai / UAE) or ARLA/NAEA (UK)",
+    "Accredited Buyer Representative (ABR) or Senior Real Estate Specialist"
+  ],
+  "bulletComparisons": [
+    {
+      "weak": "Helped clients buy and sell houses and ran weekend open houses.",
+      "strong": "Closed $14.2M in residential transaction volume across 26 buyer and seller sides in 2025, averaging 19 days on market vs. the 34-day neighborhood benchmark.",
+      "why": "Gives annual dollar volume, unit count, and clear speed-to-close advantage."
+    },
+    {
+      "weak": "Posted listings online and negotiated deals with other agents.",
+      "strong": "Executed CMA pricing strategy, staging, and multi-offer negotiations achieving a 102.4% average list-to-sale ratio across 14 seller listings.",
+      "why": "Shows pricing rigor and negotiation value delivered directly to sellers."
+    },
+    {
+      "weak": "Followed up with past buyers and renters.",
+      "strong": "Built automated Follow Up Boss nurture sequences and quarterly home-equity check-ins, generating 48% of annual business from repeat clients and referrals.",
+      "why": "Signals sustainable CRM-driven pipeline rather than pure cold luck."
+    }
+  ],
+  "sampleResume": "DANIEL ALVAREZ\nMiami, FL | +1 (555) 780-4421 | daniel.alvarez@example.com | linkedin.com/in/danielalvarez-re\nActive Florida Real Estate Sales Associate License | Bilingual: English & Spanish\n\nPROFESSIONAL SUMMARY\nTop-producing bilingual Real Estate Agent with 5 years closing residential condos, single-family homes, and investor rentals across South Florida. Combines sharp CMA valuation, digital listing marketing, calm multi-offer negotiation, and CRM follow-up to generate $14M+ annual volume with 48% repeat and referral business.\n\nCORE SKILLS & TOOLS\nAdvisory & Closing: Buyer/Seller Representation, CMA Pricing, Listing Presentations, Multi-Offer Negotiation, Escrow & Inspection Coordination, Fair Housing Compliance\nTech & Marketing: MLS, Follow Up Boss CRM, Dotloop, DocuSign, Zillow/Realtor Lead Systems, Canva, Meta Ads, Virtual Walkthroughs\nLanguages: English (Fluent), Spanish (Native)\n\nPRODUCTION EXPERIENCE\nLicensed Real Estate Agent | Biscayne Bay Realty Group | Miami, FL | 02/2023 - Present\n- Closed $14.2M in residential volume (26 transactions) in 2025, ranking top 10% among 65 brokerage agents.\n- Averaged 19 days on market (vs. 34-day local average) and 102.4% list-to-sale price ratio across 14 seller listings.\n- Automated quarterly market-value emails and post-close check-ins in Follow Up Boss, driving 48% of closed sides from referrals and repeat clients.\n- Coordinated inspections, appraisals, HOA docs, and title deadlines smoothly with lenders and attorneys to protect on-time closings.\n\nLeasing & Sales Associate | Coral Gables Property Partners | Miami, FL | 06/2021 - 01/2023\n- Completed 42 annual residential leases and 8 first-time buyer purchases while maintaining a 4.9-star client review rating.\n- Converted 28% of open-house and portal inquiries into scheduled buyer consultations via structured same-day follow-up.\n\nEDUCATION & LICENSING\nB.S. in Marketing | Florida International University | 05/2021\nFlorida Real Estate Sales Associate License (Active, Good Standing)",
+  "sectionTips": [
+    { "heading": "Lead With Verified Production Numbers", "tip": "Closed volume, transaction sides, average deal size, and DOM beat personality buzzwords for brokerages and property teams." },
+    { "heading": "Note Neighborhood & Segment Focus", "tip": "Specify luxury condos, off-plan developments, commercial leasing, or first-time single-family homes." },
+    { "heading": "Highlight Bilingual Reach", "tip": "International property hubs (Miami, Dubai, Toronto, London, Costa del Sol) reward bilingual client communication heavily." }
+  ],
+  "relatedCountries": [
+    { "label": "US Resume Format", "slug": "united-states-cv-format" },
+    { "label": "UAE CV Format", "slug": "uae-cv-format" },
+    { "label": "Canada Resume Format", "slug": "canada-cv-format" },
+    { "label": "Spain CV Format", "slug": "spain-cv-format" }
+  ],
+  "faqs": [
+    { "q": "What should newly licensed agents emphasize?", "a": "Highlight prior sales, hospitality, customer service, local neighborhood fluency, CRM discipline, and marketing/social content skills alongside your active license." },
+    { "q": "Should I include my license ID number publicly?", "a": "State Active License + Jurisdiction (plus RERA/BRN status where relevant) and provide your license number on formal brokerage onboarding documents." }
+  ]
+}

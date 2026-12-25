@@ -1,0 +1,42 @@
+{
+  "topic": "Why Are You Leaving Your Job?",
+  "category": "Motivation & Transitions",
+  "difficulty": "Common",
+  "title": "How to Answer 'Why Are You Leaving Your Current Job?'",
+  "description": "Frame your career move, layoff, or relocation calmly and positively—focused on growth pulling you forward rather than complaints pushing you away.",
+  "lastUpdated": "December 2026",
+  "overview": "Whenever a candidate bashes their current boss, interviewers quietly wonder: 'Will they talk about us like that next year?' Keep your exit reason strictly brief, honest, neutral, and 80% focused on what draws you toward THIS new role.",
+  "whatTheyTest": [
+    "Discretion and professionalism when talking about current/past employers.",
+    "Clear career intent (running TOWARD growth vs. impulsively escaping).",
+    "Alignment with what this role realistically offers (scope, pace, hybrid model)."
+  ],
+  "answerFramework": [
+    { "step": "1-Line Gratitude & Context (10 sec)", "tip": "Acknowledge what you genuinely learned at your current or last company." },
+    { "step": "Neutral Pivot Reason (15 sec)", "tip": "State clearly what changed (growth ceiling, restructuring, relocation, desire for deeper scope)." },
+    { "step": "Forward Pull (25 sec)", "tip": "Explain explicitly why THIS team and problem excite your next chapter." }
+  ],
+  "sampleAnswers": [
+    {
+      "label": "Seeking Growth / Bigger Scope",
+      "answer": "I have learned a great deal at my current company and really appreciate the team I worked with over the past three years. At this point, our structure is fairly flat and I am ready to take on larger cross-functional analytics ownership than my current seat can realistically offer. When I saw your opening combining SQL automation directly with product-strategy partners, it felt like the exact step forward I have been building toward."
+    },
+    {
+      "label": "After a Company Restructuring / Layoff",
+      "answer": "My previous role ended as part of a broader restructuring earlier this year when the company closed its regional office. I stayed through the handover to wrap up our documentation cleanly, and now I am excited to join a stable product team where I can apply the API and CI/CD reliability work I shipped there."
+    }
+  ],
+  "redFlags": [
+    "Venting bitterly about a toxic manager, coworkers, or low pay.",
+    "Sounding unsure ('I just feel like changing things up randomly').",
+    "Contradicting dates or reasons already stated publicly on LinkedIn."
+  ],
+  "questionsToAskBack": [
+    "What realistic growth paths exist here over the next 18 to 24 months?",
+    "Is this opening a newly created role or a backfill?"
+  ],
+  "faqs": [
+    { "q": "What if I truly left because of a bad manager?", "a": "Translate it neutrally into a constructive preference: e.g., 'I am looking for a team with clearer goal alignment, regular feedback, and collaborative ownership.'" },
+    { "q": "How honest should I be about a short 6-month stint?", "a": "Be truthful and concise—mentioning a scope mismatch or restructuring calmly earns far more trust than trying to dance around dates." }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "scenario": "Asking for a Raise",
+  "stage": "Current Role Growth",
+  "timing": "Ahead of annual review or after a major win",
+  "title": "How to Ask for a Raise via Email (Evidence-Based Script)",
+  "description": "Request a compensation review calmly and professionally using quantified wins, added scope, and researched market benchmarks rather than personal expenses.",
+  "lastUpdated": "December 2026",
+  "overview": "The strongest raise requests never happen as an ambush during a tense Slack chat. Send a concise note requesting a dedicated 20-minute review meeting, briefly previewing 2-3 verified contributions delivered since your last pay adjustment and your excitement for the team's roadmap ahead.",
+  "subjectOptions": [
+    "Request for compensation & growth review meeting",
+    "Quick chat ahead of annual review - [Your Name]",
+    "Discussion on role scope & compensation alignment"
+  ],
+  "sampleEmail": "Hi [Manager Name],\n\nI hope your week is going well. As we approach [review cycle / my one-year mark], I would love to schedule 20-30 minutes together to discuss my recent contributions, expanded responsibilities, and aligning my compensation with current market benchmarks.\n\nOver the past year, a few highlights I am proud of include:\n- [Win 1 with number, e.g., automated weekly reporting saving 12 hrs/week]\n- [Win 2 with number, e.g., cut customer escalation backlog by 28%]\n- [Added scope, e.g., mentored 2 new hires / took ownership of X client accounts]\n\nI genuinely enjoy working on this team and am excited about [upcoming project]. Let me know what time next week works best to talk this through.\n\nBest regards,\n[Your Name]",
+  "customizationTips": [
+    "Use this email to book the conversation—save detailed salary target numbers and printouts for the live meeting or follow-up recap.",
+    "Anchor strictly to business value and market data, not rising rent or personal bills.",
+    "If budget is frozen right now, ask calmly what measurable goals plus review date unlock the adjustment in 6 months."
+  ],
+  "avoidPhrases": [
+    "I know Dave makes more than me so it is unfair.",
+    "My expenses went up so I need a 15% raise.",
+    "Give me a raise or I quit on Friday."
+  ],
+  "faqs": [
+    { "q": "What is the best time of year to ask for a raise?", "a": "Start the conversation 6 to 8 weeks BEFORE formal annual budgets lock, or right after shipping a clear high-visibility project." },
+    { "q": "How do I prep my target number?", "a": "Use current local salary surveys plus our Salary to Hourly Converter to calculate both annual and monthly impact before your meeting." }
+  ]
+}

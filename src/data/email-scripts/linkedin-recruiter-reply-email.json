@@ -1,0 +1,29 @@
+{
+  "scenario": "Replying to a Recruiter",
+  "stage": "Early Outreach",
+  "timing": "Within 24 - 48 hours",
+  "title": "How to Reply to Recruiter Outreach (Interested or Not Now)",
+  "description": "Respond smoothly to LinkedIn or email recruiters - whether booking a discovery call, clarifying pay/remote rules first, or declining kindly while keeping the door open.",
+  "lastUpdated": "December 2026",
+  "overview": "Smart replies to recruiter outreach save hours of mismatched calls. Ask cleanly about salary band, remote/hybrid policy, and role scope upfront when you are curious—or decline in 3 polite sentences when timing is off so recruiters remember you for better-fit openings next year.",
+  "subjectOptions": [
+    "Re: [Role Title] opportunity at [Company Name]",
+    "Thanks for reaching out - [Role Title]",
+    "Re: Quick chat about [Role Title]"
+  ],
+  "sampleEmail": "Hi [Recruiter Name],\n\nThank you for reaching out about the [Role Title] opportunity at [Company Name] - it sounds closely aligned with my background in [core skill/domain].\n\nBefore we lock in a call, could you briefly share the approved salary range, remote/hybrid policy, and whether the role focuses more on [Focus A] or [Focus B]? If those align, I would be happy to jump on a 15-minute intro this week.\n\n(Alternative if NOT looking right now:\nThank you for thinking of me! I am happy in my current role and not exploring moves right now, though I would love to stay connected here for future senior openings down the road.)\n\nBest regards,\n[Your Name]\n[LinkedIn URL]",
+  "customizationTips": [
+    "Delete the unused parenthetical alternative before sending!",
+    "Asking politely for the salary range saves both sides from wasting a 30-minute call on an out-of-band offer.",
+    "Always run unfamiliar recruiter messages through our Job Scam & Red-Flag Scanner if anything feels rushed or off-platform."
+  ],
+  "avoidPhrases": [
+    "Sure, call me anytime without knowing the role, company, or pay band.",
+    "Rude one-word rejections like 'Not interested'.",
+    "Sending bank or ID info before verifying the recruiter works at the official domain."
+  ],
+  "faqs": [
+    { "q": "Is it rude to ask for the salary range in reply #1?", "a": "Not at all. Experienced recruiters prefer aligning on compensation bands and location policy upfront rather than surprising candidates after 4 interviews." },
+    { "q": "What if a recruiter writes from a personal Gmail or Telegram?", "a": "Pause immediately and verify the listing on the company's official careers page—check our Job Scam Scanner for common red flags." }
+  ]
+}

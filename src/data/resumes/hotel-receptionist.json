@@ -1,0 +1,51 @@
+{
+  "role": "Hotel Receptionist",
+  "industry": "Hospitality & Culinary",
+  "experienceLevel": "Entry to Mid-Level (1-5 Years)",
+  "title": "Hotel Receptionist Resume Example, Opera PMS & Guest Keywords",
+  "description": "ATS-friendly Hotel Receptionist & Front Desk resume example featuring Opera PMS, check-in volume, upselling revenue, multilingual fluency, and guest-recovery bullets.",
+  "lastUpdated": "December 2026",
+  "overview": "Front-office managers look for calm hospitality polish, rapid Opera/PMS accuracy, multilingual communication, and commercial upselling instincts. Showing daily check-in volume, guest-review scores, night-audit reliability, and room-upgrade revenue turns a routine desk role into a standout CV.",
+  "recommendedFormat": "Reverse-Chronological (Languages & PMS High)",
+  "idealLength": "1-2 pages",
+  "topKeywords": ["Front Desk Operations", "Oracle Opera PMS", "Check-In / Check-Out", "Room Upselling", "Guest Relations", "Complaint Resolution", "Night Audit", "Booking.com / OTA Extranets", "Multi-Line Phone Systems", "Concierge Support", "POS & Billing", "Credit Card Pre-Auth", "Shift Handovers", "VIP Guest Handling", "Occupancy Optimization", "Foreign Exchange", "Health & Fire Safety", "Multilingual Communication"],
+  "certifications": [
+    "Hospitality / Hotel Management Diploma or Certificate",
+    "First Aid / CPR & Fire Warden Safety Training",
+    "Oracle Opera Cloud PMS Operational Training",
+    "Food Hygiene / Allergen Basics (for small boutique properties)"
+  ],
+  "bulletComparisons": [
+    {
+      "weak": "Welcomed guests, checked them in, and answered questions at the front desk.",
+      "strong": "Managed check-ins and check-outs for 90+ daily international guests inside a 180-room 4-star hotel using Opera PMS, sustaining a 9.2/10 Booking.com cleanliness and service rating.",
+      "why": "Includes hotel tier, room count, daily throughput, PMS software, and verified guest review score."
+    },
+    {
+      "weak": "Tried to sell better rooms to arriving guests.",
+      "strong": "Upsold suite upgrades, early check-ins, and breakfast packages at arrival, generating EUR 29,000+ in incremental annual front-desk revenue.",
+      "why": "Demonstrates measurable commercial value directly on the desk."
+    },
+    {
+      "weak": "Helped unhappy guests when rooms were not ready.",
+      "strong": "De-escalated late-room and billing complaints calmly under peak occupancy, resolving 94% on first contact without manager escalation or negative review spillover.",
+      "why": "Proves emotional composure and brand-reputation protection."
+    }
+  ],
+  "sampleResume": "SOFIA COSTA\nLisbon, Portugal | +351 910 555 014 | sofia.costa@example.com | linkedin.com/in/sofiacosta-hosp\n\nPROFESSIONAL SUMMARY\nWarm, multilingual Hotel Receptionist (Portuguese, English C1, Spanish B2) with 3+ years of front-office experience across 4-star city and boutique properties. Skilled in Oracle Opera PMS, smooth high-volume check-ins, calm complaint recovery, and room upselling that drives both guest satisfaction and ancillary revenue.\n\nLANGUAGES & SYSTEMS\nLanguages: Portuguese (Native), English (C1 Fluent), Spanish (B2), French (A2 Basic)\nHospitality Tech: Oracle Opera Cloud PMS, Mews, Booking.com / Expedia Extranets, SiteMinder, POS Terminals, Excel\nCore Skills: Check-In/Out, VIP Arrival Prep, Night Audit Support, Billing & Folios, Upselling, Concierge Recommendations, Cash Handling\n\nEXPERIENCE\nFront Desk Receptionist | Atlantic Grand Hotel (4-Star, 180 Rooms) | Lisbon, Portugal | 04/2024 - Present\n- Process 80-110 daily arrivals and departures in Oracle Opera PMS across leisure, group, and corporate bookings with accurate billing and ID compliance.\n- Generated EUR 29,400 in annual ancillary revenue by offering tailored suite upgrades, late check-outs, and breakfast add-ons.\n- Resolve room, noise, and OTA billing disputes calmly on first contact (94% resolution rate), supporting a 9.2/10 guest-service score.\n- Coordinate daily shift handovers with housekeeping, maintenance, and concierge teams during 95%+ peak summer occupancy.\n\nJunior Receptionist | Bairro Boutique Suites (32 Rooms) | Porto, Portugal | 06/2022 - 03/2024\n- Handled direct email/phone reservations, restaurant bookings, airport transfers, and balanced daily cash/card float reconciliations with zero discrepancies.\n- Created a curated local dining and transit welcome guide downloaded by 1,200+ guests per season.\n\nEDUCATION\nB.A. in Tourism & Hospitality Management | Polytechnic Institute of Lisbon | 05/2022\n\nCERTIFICATIONS\nFirst Aid & Hotel Fire Safety Warden Training",
+  "sectionTips": [
+    { "heading": "Feature Languages Right Under Your Name", "tip": "Hotels in global cities filter immediately for fluent English plus local and European/Asian guest languages." },
+    { "heading": "Note Star Rating & Room Count", "tip": "Working a 20-key boutique inn vs. a 400-room business conference hotel involves distinct pace and PMS workflows." },
+    { "heading": "Check Regional Photo Norms", "tip": "Use our Country CV Checklist—a neat portrait is sometimes welcomed in Europe/UAE hotels, yet avoided in UK, US, and Australia." }
+  ],
+  "relatedCountries": [
+    { "label": "Portugal CV Format", "slug": "portugal-cv-format" },
+    { "label": "UAE CV Format", "slug": "uae-cv-format" },
+    { "label": "Spain CV Format", "slug": "spain-cv-format" },
+    { "label": "Switzerland CV Format", "slug": "switzerland-cv-format" }
+  ],
+  "faqs": [
+    { "q": "Should hotel receptionists list shift flexibility?", "a": "Yes—noting openness to rotating morning, evening, weekend, or night-audit shifts helps front-office managers schedule interviews faster." },
+    { "q": "Does retail or cafe experience help for a first hotel job?", "a": "Definitely—emphasize POS accuracy, dealing gracefully with busy queues, calming frustrated guests, and multilingual service." }
+  ]
+}
