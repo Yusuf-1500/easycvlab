@@ -1,0 +1,74 @@
+# EasyCVLab.com Master Roadmap ($0 Stack + AdSense & SEO Compliant)
+
+## Core Rules
+- Hosting & CDN: Cloudflare Pages ($0, static HTML output, unlimited static bandwidth)
+- Framework: Astro 5 + Tailwind CSS v4 + client-side JS/WASM only (zero backend DB, zero AI API bills)
+- Privacy Guarantee: User files, resumes, letters, and tracker data never leave the browser
+- AdSense / SEO Safety: Every tool page includes 400-700 words of original guide, transparent formulas, and FAQs; zero scraped job listings; zero thin or duplicate pages; clear "informational estimate / not legal or financial advice" disclaimers on calculators.
+
+## 10 Independent Growth Tracks
+1. File & PDF Application Lab (pdfjs-dist, pdf-lib): Real PDF ATS Parser Simulator, Application Dossier Merger & Reorderer, PDF text extractor.
+2. Visual & Photo Lab (HTML5 Canvas): Country CV Photo Cropper (Germany, Japan 3x4, Schengen, US/CA ratios), QR vCard (.vcf) & HTML Email Signature Generator.
+3. Global Compensation & Offer Decision Engine: Offer A vs Offer B Comparator, Freelance Minimum Rate Calculator, Job Search Cash Runway Planner, Salary-to-Hourly Converter.
+4. International Education & Academic Converters: Global GPA Converter (US 4.0, UK Honours, German Bavarian 1.0-4.0, France /20, India CGPA/%, ECTS).
+5. Safety & Job Posting Intelligence: Job Posting Red-Flag & Scam Scanner, Bias/Inclusive Language Check, Resume PII Redactor.
+6. Local-First Mini Apps (localStorage + CSV/JSON): Kanban Job Application Tracker, Printable 1-Page Interview Prep Sheet.
+7. Interview & Remote Communication Lab: STAR Answer Builder, Voice Pace & Filler Word Timer (Web Speech/MediaRecorder with fallback), Remote Interview Timezone Overlap Planner.
+8. Country CV Standards Hub: 30-40+ Country Guides, Interactive Country Compliance Checklist, Side-by-Side Country Comparator.
+9. Profession Silos: 30-100+ Role Resume Examples, ATS Keyword Dictionaries, Weak-vs-Strong Bullet Rewrites, Interview Q&A.
+10. Career Email & Scenario Script Library: Raise request, offer negotiation, thank-you, gap explanation, reference request, resignation scripts.
+
+## Execution Phases
+
+### Phase 1-2 (COMPLETED)
+- [x] Astro 5 + Tailwind v4 + Sitemap + Cloudflare _headers + robots.txt
+- [x] 5 E-E-A-T / Legal pages (About, Editorial Policy, Contact, Privacy, Terms)
+- [x] Content Collections schema (countries, resumes)
+- [x] 6 foundational tools (ATS Keyword Matcher, Action Verb Finder, Summary Generator, CV Readability Checker, Salary Converter, Resignation Generator)
+- [x] Initial 5 Country CV Guides + 5 Profession Resume Examples (25 pages total)
+
+### Phase 3: UX & Design System Backbone (NEXT)
+- [ ] Install Pagefind static instant search (Ctrl+K modal + hero search bar)
+- [ ] Upgrade header to clean 5-item navigation + categorized Tools menu
+- [ ] Redesign Homepage as an actionable Launchpad (Hero Search + Quick Chips + Tabbed Tool Grid + Country Grid + Trust Strip)
+- [ ] Create shared ToolLayout.astro (standard 5-layer zero-friction tool template + Next-Step workflow bar)
+- [ ] Create CLS-safe AdSlot.astro placeholder component (activated only after AdSense approval)
+- [ ] Add sticky desktop Table of Contents (TOC) to Country and Resume guide templates
+
+### Phase 4: File, PDF & Photo Lab (Tracks 1-2)
+- [ ] Real PDF "What ATS Sees" Simulator (pdfjs-dist client-side extraction + layout warning check)
+- [ ] Application Dossier PDF/JPG Merger & Page Reorderer (pdf-lib, max-size indicator for DE/CH/EU)
+- [ ] Country CV Photo Cropper & Size Guide (Canvas, mm/px presets for DE, JP, EU, US/CA)
+- [ ] HTML Email Signature + QR vCard (.vcf) Generator
+
+### Phase 5: Decision, Finance & Academic Calculators (Tracks 3-4, High CPC)
+- [ ] Job Offer Comparator (Offer A vs Offer B: base, bonus, commute, remote savings, PTO, real hourly value)
+- [ ] Freelance Minimum Hourly/Day Rate Calculator (unpaid leave, tax estimate, non-billable hours)
+- [ ] Job Search Cash Runway Planner (savings, severance, monthly essentials)
+- [ ] Global GPA Converter (US 4.0, UK, German Modified Bavarian Formula, France /20, India CGPA/%, ECTS)
+
+### Phase 6: Safety, Local-First Mini Apps & Interview Lab (Tracks 5-7)
+- [ ] Job Posting Red-Flag & Scam Scanner (pattern rules: upfront fee scams, Telegram/WhatsApp red flags, unrealistic experience traps)
+- [ ] Kanban Job Application Tracker (localStorage columns + search + CSV/JSON import & export)
+- [ ] STAR Interview Answer Builder + Speaking Pace Timer
+- [ ] Remote Interview Timezone Overlap Planner + copyable meeting proposal text
+- [ ] Printable 1-Page Interview Cheat Sheet (@media print)
+
+### Phase 7: High-Volume SEO Content Silos (Tracks 8-10)
+- [ ] Expand Countries from 5 to 30+ (batch 1: +10 markets; batch 2: +15 markets)
+- [ ] Interactive Country CV Compliance Checklist + Side-by-Side Country Comparator
+- [ ] Expand Resume Examples from 5 to 30+ professions
+- [ ] Launch /cover-letters, /email-scripts, and /interview-questions Content Collections silos
+- [ ] Target milestone: 120+ unique, cross-linked static pages
+
+### Phase 8: Production Launch, Cloudflare & AdSense
+- [ ] Push repository to GitHub and connect Cloudflare Pages to easycvlab.com
+- [ ] Configure Cloudflare Email Routing (hello@easycvlab.com -> personal inbox)
+- [ ] Submit sitemap-index.xml to Google Search Console & Bing Webmaster Tools
+- [ ] Verify Core Web Vitals (95-100 mobile/desktop, CLS = 0)
+- [ ] Apply for Google AdSense + enable Google CMP (GDPR/EEA consent)
+
+### Phase 9: International Multi-Language Expansion (Post-AdSense)
+- [ ] Identify top-performing pages/tools from Search Console data
+- [ ] Add localized subdirectories (/es/, /de/, /tr/, /pt/) with proper hreflang tags
+- [ ] Scale toward 300+ pages
