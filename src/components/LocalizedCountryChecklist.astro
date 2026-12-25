@@ -1,0 +1,385 @@
+---
+import ToolLayout from '../layouts/ToolLayout.astro';
+import { getCollection } from 'astro:content';
+import { SITE } from '../data/site';
+import { getToolPageHref, getToolPageMessages } from '../i18n/toolPages';
+import type { Locale } from '../i18n/config';
+import type { CountryChecklistMessages } from '../i18n/toolPagesTypes';
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const m = getToolPageMessages<CountryChecklistMessages>('country-cv-checklist', locale);
+const isDefault = locale === 'en';
+const pageUrl = isDefault
+  ? `${SITE.url}/tools/country-cv-checklist/`
+  : `${SITE.url}/${locale}/tools/country-cv-checklist/`;
+
+const countries = (await getCollection('countries'))
+  .map((c) => ({
+    slug: c.id,
+    country: c.data.country,
+    displayName: m.workspace.countryNames[c.id] ?? c.data.country,
+    region: c.data.region,
+    preferredTerm: c.data.preferredTerm,
+    standardLength: c.data.standardLength,
+    photoRule: c.data.photoRule,
+    paperSize: c.data.paperSize,
+    dateFormat: c.data.dateFormat,
+    quickRules: c.data.quickRules,
+  }))
+  .sort((a, b) => a.displayName.localeCompare(b.displayName, locale));
+
+const totalCountries = String(countries.length);
+const withCount = (s: string) => s.replaceAll('{count}', totalCountries);
+
+const schema = {
+  '@context': 'https://schema.org',
+  '@type': 'SoftwareApplication',
+  name: m.meta.schemaName,
+  applicationCategory: 'BusinessApplication',
+  operatingSystem: 'Any (Web Browser)',
+  inLanguage: locale,
+  offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
+  url: pageUrl,
+  description: withCount(m.meta.schemaDescription),
+};
+
+const nextSteps = m.nextSteps.map((s) => ({
+  title: s.title,
+  desc: withCount(s.desc),
+  href: getToolPageHref(s.key, locale),
+}));
+
+const atsHref = getToolPageHref('pdf-ats-simulator', locale);
+const cmpHref = getToolPageHref('country-cv-comparator', locale);
+
+const splitOne = (text: string, token: string): [string, string] | null => {
+  const idx = text.indexOf(token);
+  if (idx === -1) return null;
+  return [text.slice(0, idx), text.slice(idx + token.length)];
+};
+
+const clientI18n = {
+  isDefault,
+  countTemplate: m.workspace.countTemplate,
+  headingTemplate: m.workspace.headingTemplate,
+  statDocName: m.workspace.statDocName,
+  statLength: m.workspace.statLength,
+  statPhoto: m.workspace.statPhoto,
+  statPaperDates: m.workspace.statPaperDates,
+  basePaperLabel: m.workspace.basePaperLabel,
+  basePaperNote: m.workspace.basePaperNote,
+  baseDateLabel: m.workspace.baseDateLabel,
+  baseDateNote: m.workspace.baseDateNote,
+  baseLengthLabel: m.workspace.baseLengthLabel,
+  baseLengthNote: m.workspace.baseLengthNote,
+  statusLabels: m.workspace.statusLabels,
+  countryNames: m.workspace.countryNames,
+};
+---
+
+<ToolLayout
+  lang={locale}
+  title={withCount(m.meta.title)}
+  description={withCount(m.meta.description)}
+  heading={m.meta.heading}
+  summary={withCount(m.meta.summary)}
+  breadcrumbLabel={m.meta.breadcrumbLabel}
+  privacyNote={withCount(m.meta.privacyNote)}
+  nextStepHeading={m.meta.nextStepHeading}
+  nextSteps={nextSteps}
+  schema={schema}
+>
+  <div slot="workspace" class="space-y-6">
+    <div class="flex flex-col gap-4 rounded-2xl border border-slate-200 bg-white p-6 shadow-xs md:flex-row md:items-end md:justify-between">
+      <div class="flex-1">
+        <label for="cc-select" class="block text-xs font-bold uppercase tracking-wider text-slate-700">
+          {withCount(m.workspace.selectLabel)}
+        </label>
+        <select
+          id="cc-select"
+          class="mt-1.5 w-full rounded-lg border border-slate-300 bg-white px-3 py-2.5 text-sm font-semibold text-slate-900 focus:border-blue-500 focus:outline-none md:max-w-sm"
+        >
+          {countries.map((c) => (
+            <option value={c.slug}>{c.displayName} ({c.region})</option>
+          ))}
+        </select>
+      </div>
+      <div class="w-full md:w-64">
+        <div class="flex items-center justify-between text-xs font-bold text-slate-700">
+          <span>{m.workspace.readinessLabel}</span>
+          <span id="cc-score" dir="ltr" class="text-blue-600">0%</span>
+        </div>
+        <div class="mt-1.5 h-2.5 w-full overflow-hidden rounded-full bg-slate-100">
+          <div id="cc-bar" class="h-full rounded-full bg-blue-600 transition-all duration-300" style="width: 0%"></div>
+        </div>
+        <p id="cc-count" class="mt-1 text-[11px] text-slate-500">0 / 0</p>
+      </div>
+    </div>
+
+    {!isDefault && (
+      <p class="rounded-xl border border-amber-200 bg-amber-50/70 px-4 py-2.5 text-xs leading-relaxed text-amber-900">
+        {m.workspace.dataNotice}
+      </p>
+    )}
+
+    <div id="cc-snapshot" class="grid gap-3 sm:grid-cols-2 lg:grid-cols-4"></div>
+
+    <div class="rounded-2xl border border-slate-200 bg-white p-6 shadow-xs">
+      <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-100 pb-4">
+        <h2 id="cc-heading" class="text-lg font-bold text-slate-900">{m.workspace.headingDefault}</h2>
+        <div class="flex items-center gap-3">
+          <button
+            id="cc-reset"
+            type="button"
+            class="cursor-pointer rounded-md border border-slate-200 px-3 py-1 text-xs font-semibold text-slate-600 hover:bg-slate-50 transition"
+          >
+            {m.workspace.resetBtn}
+          </button>
+          <a id="cc-guide-link" href="/countries/" class="text-xs font-semibold text-blue-600 hover:underline">
+            {m.workspace.guideLinkText}
+          </a>
+        </div>
+      </div>
+      <div id="cc-list" class="mt-4 space-y-3"></div>
+    </div>
+  </div>
+
+  <div slot="guide" class="space-y-8">
+    <section>
+      <h2 class="text-2xl font-bold text-slate-900">{m.guide.whyHeading}</h2>
+      <p class="mt-2">{m.guide.whyBody}</p>
+    </section>
+
+    <section>
+      <h2 class="text-2xl font-bold text-slate-900">{m.guide.rulesHeading}</h2>
+      <ul class="mt-3 list-disc space-y-2 ps-5">
+        {m.guide.rules.map((r) => {
+          const parts = splitOne(r.body, '{tool}');
+          return (
+            <li>
+              <strong>{r.lead}</strong>{' '}
+              {parts ? (
+                <>
+                  {parts[0]}
+                  <a href={atsHref} class="font-semibold text-blue-600 underline">{m.guide.atsToolText}</a>
+                  {parts[1]}
+                </>
+              ) : (
+                r.body
+              )}
+            </li>
+          );
+        })}
+      </ul>
+    </section>
+
+    <section>
+      <h2 class="text-2xl font-bold text-slate-900">{m.guide.faqHeading}</h2>
+      <div class="mt-4 space-y-3">
+        {m.guide.faqs.map((faq) => {
+          const parts = splitOne(faq.a, '{tool}');
+          return (
+            <details class="rounded-xl border border-slate-200 bg-white p-4">
+              <summary class="cursor-pointer font-bold text-slate-900">{faq.q}</summary>
+              <p class="mt-2 text-sm text-slate-600">
+                {parts ? (
+                  <>
+                    {parts[0]}
+                    <a href={cmpHref} class="font-semibold text-blue-600 underline">{m.guide.comparatorToolText}</a>
+                    {parts[1]}
+                  </>
+                ) : (
+                  faq.a
+                )}
+              </p>
+            </details>
+          );
+        })}
+      </div>
+    </section>
+  </div>
+
+  <script type="application/json" id="country-checklist-data" set:html={JSON.stringify(countries).replaceAll('<', '\\u003c')} />
+  <script type="application/json" id="cc-i18n" set:html={JSON.stringify(clientI18n).replaceAll('<', '\\u003c')} />
+
+  <script>
+    interface Rule { label: string; status: string; note: string; }
+    interface CountryInfo {
+      slug: string;
+      country: string;
+      displayName: string;
+      region: string;
+      preferredTerm: string;
+      standardLength: string;
+      photoRule: string;
+      paperSize: string;
+      dateFormat: string;
+      quickRules: Rule[];
+    }
+    interface ChecklistI18n {
+      isDefault: boolean;
+      countTemplate: string;
+      headingTemplate: string;
+      statDocName: string;
+      statLength: string;
+      statPhoto: string;
+      statPaperDates: string;
+      basePaperLabel: string;
+      basePaperNote: string;
+      baseDateLabel: string;
+      baseDateNote: string;
+      baseLengthLabel: string;
+      baseLengthNote: string;
+      statusLabels: Record<string, string>;
+      countryNames: Record<string, string>;
+    }
+
+    const raw = document.getElementById('country-checklist-data')?.textContent ?? '[]';
+    const data: CountryInfo[] = JSON.parse(raw);
+    const i18n = JSON.parse(document.getElementById('cc-i18n')?.textContent ?? '{}') as ChecklistI18n;
+
+    const selectEl = document.getElementById('cc-select') as HTMLSelectElement;
+    const snapEl = document.getElementById('cc-snapshot') as HTMLDivElement;
+    const headingEl = document.getElementById('cc-heading') as HTMLHeadingElement;
+    const guideLinkEl = document.getElementById('cc-guide-link') as HTMLAnchorElement;
+    const listEl = document.getElementById('cc-list') as HTMLDivElement;
+    const scoreEl = document.getElementById('cc-score') as HTMLSpanElement;
+    const barEl = document.getElementById('cc-bar') as HTMLDivElement;
+    const countEl = document.getElementById('cc-count') as HTMLParagraphElement;
+    const resetBtn = document.getElementById('cc-reset') as HTMLButtonElement;
+
+    let currentChecks: HTMLInputElement[] = [];
+
+    const getStatusLabel = (status: string) => i18n.statusLabels?.[status] ?? status;
+
+    const updateProgress = () => {
+      const total = currentChecks.length;
+      const done = currentChecks.filter((c) => c.checked).length;
+      const pct = total ? Math.round((done / total) * 100) : 0;
+      scoreEl.textContent = `${pct}%`;
+      barEl.style.width = `${pct}%`;
+      barEl.className = `h-full rounded-full transition-all duration-300 ${
+        pct === 100 ? 'bg-emerald-500' : pct >= 50 ? 'bg-blue-600' : 'bg-amber-500'
+      }`;
+      countEl.textContent = i18n.countTemplate
+        .replaceAll('{done}', String(done))
+        .replaceAll('{total}', String(total));
+    };
+
+    const renderCountry = () => {
+      const item = data.find((c) => c.slug === selectEl.value) ?? data[0];
+      if (!item) return;
+
+      const name = i18n.countryNames?.[item.slug] ?? item.displayName ?? item.country;
+      headingEl.textContent = i18n.headingTemplate.replaceAll('{country}', name);
+      guideLinkEl.href = `/countries/${item.slug}/`;
+
+      snapEl.replaceChildren();
+      const stats = [
+        { k: i18n.statDocName, v: item.preferredTerm },
+        { k: i18n.statLength, v: item.standardLength },
+        { k: i18n.statPhoto, v: item.photoRule },
+        { k: i18n.statPaperDates, v: `${item.paperSize} | ${item.dateFormat}` },
+      ];
+      stats.forEach((st) => {
+        const card = document.createElement('div');
+        card.className = 'rounded-xl border border-slate-200 bg-slate-50 p-4';
+        const l = document.createElement('p');
+        l.className = 'text-[11px] font-bold uppercase tracking-wider text-slate-500';
+        l.textContent = st.k;
+        const v = document.createElement('p');
+        if (!i18n.isDefault) v.dir = 'ltr';
+        v.className = 'mt-1 text-start text-sm font-bold text-slate-900';
+        v.textContent = st.v;
+        card.appendChild(l);
+        card.appendChild(v);
+        snapEl.appendChild(card);
+      });
+
+      const items: Array<{ label: string; status: string; note: string; isLocalBase?: boolean }> = [
+        {
+          label: i18n.basePaperLabel.replaceAll('{paper}', item.paperSize),
+          status: 'Required',
+          note: i18n.basePaperNote,
+          isLocalBase: true,
+        },
+        {
+          label: i18n.baseDateLabel.replaceAll('{date}', item.dateFormat),
+          status: 'Required',
+          note: i18n.baseDateNote,
+          isLocalBase: true,
+        },
+        {
+          label: i18n.baseLengthLabel.replaceAll('{length}', item.standardLength),
+          status: 'Required',
+          note: i18n.baseLengthNote,
+          isLocalBase: true,
+        },
+        ...item.quickRules,
+      ];
+
+      listEl.replaceChildren();
+      currentChecks = [];
+
+      items.forEach((rule) => {
+        const label = document.createElement('label');
+        label.className = 'flex cursor-pointer items-start gap-3 rounded-lg border border-slate-200 p-4 hover:bg-slate-50 transition';
+
+        const cb = document.createElement('input');
+        cb.type = 'checkbox';
+        cb.className = 'mt-1 h-4 w-4 shrink-0 rounded border-slate-300 text-blue-600';
+        cb.addEventListener('change', updateProgress);
+        currentChecks.push(cb);
+
+        const body = document.createElement('div');
+        body.className = 'flex-1';
+
+        const top = document.createElement('div');
+        top.className = 'flex flex-wrap items-center gap-2';
+
+        const title = document.createElement('span');
+        if (!i18n.isDefault && !rule.isLocalBase) title.dir = 'ltr';
+        title.className = 'text-start text-sm font-bold text-slate-900';
+        title.textContent = rule.label;
+
+        const badge = document.createElement('span');
+        const cls =
+          rule.status === 'Required'
+            ? 'bg-blue-50 text-blue-700 ring-blue-200'
+            : rule.status === 'Avoid'
+            ? 'bg-rose-50 text-rose-700 ring-rose-200'
+            : 'bg-slate-100 text-slate-700 ring-slate-200';
+        badge.className = `rounded-md px-2 py-0.5 text-[11px] font-semibold ring-1 ${cls}`;
+        badge.textContent = getStatusLabel(rule.status);
+
+        top.appendChild(title);
+        top.appendChild(badge);
+
+        const note = document.createElement('p');
+        if (!i18n.isDefault && !rule.isLocalBase) note.dir = 'ltr';
+        note.className = 'mt-1 text-start text-xs leading-relaxed text-slate-600';
+        note.textContent = rule.note;
+
+        body.appendChild(top);
+        body.appendChild(note);
+        label.appendChild(cb);
+        label.appendChild(body);
+        listEl.appendChild(label);
+      });
+
+      updateProgress();
+    };
+
+    selectEl.addEventListener('change', renderCountry);
+    resetBtn.addEventListener('click', () => {
+      currentChecks.forEach((c) => { c.checked = false; });
+      updateProgress();
+    });
+
+    renderCountry();
+  </script>
+</ToolLayout>

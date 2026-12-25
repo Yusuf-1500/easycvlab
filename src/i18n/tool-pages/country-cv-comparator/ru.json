@@ -1,0 +1,132 @@
+{
+  "code": "ru",
+  "slug": "country-cv-comparator",
+  "meta": {
+    "title": "Сравнение CV по странам — {count} рынков рядом",
+    "description": "Сравните стандарты CV и resume в {count} странах рядом: фото, длина, формат бумаги, даты, приватность и главные сайты поиска работы.",
+    "heading": "Сравнение форматов CV по странам",
+    "summary": "Подаётесь сразу в несколько стран? Выберите любые два из {count} мировых рынков и мгновенно увидите совпадения и отличия, которые нужно учесть.",
+    "breadcrumbLabel": "Сравнение стран",
+    "privacyNote": "Охватывает {count} проверенных гидов — мгновенное сравнение",
+    "nextStepHeading": "Рекомендуемый следующий шаг",
+    "schemaName": "Сравнение форматов CV по странам",
+    "schemaDescription": "Сравнительная таблица стандартов CV для {count} стран: фото, длина, размер листа, даты, защита данных и ведущие job-порталы."
+  },
+  "nextSteps": [
+    {
+      "key": "country-cv-checklist",
+      "title": "Чеклист CV по стране",
+      "desc": "Отметьте каждое правило интерактивно для всех {count} рынков перед отправкой."
+    },
+    {
+      "key": "cv-photo-cropper",
+      "title": "Обрезка фото для CV",
+      "desc": "Подгоните фото под DE (45x60 мм), JP (30x40 мм), ЕС (35x45 мм) или LinkedIn."
+    },
+    {
+      "key": "pdf-dossier-merger",
+      "title": "Объединение пакета документов PDF",
+      "desc": "Соберите CV, сопроводительное письмо и дипломы в один PDF."
+    }
+  ],
+  "workspace": {
+    "countryALabel": "Страна A (Текущий формат)",
+    "countryBLabel": "Страна B (Целевой рынок)",
+    "swapBtn": "Поменять A ↔ B",
+    "quickPairsLabel": "Быстрые пары:",
+    "quickPairs": {
+      "usDe": "США vs Германия",
+      "ukJp": "Великобритания vs Япония",
+      "caAu": "Канада vs Австралия",
+      "aeSa": "ОАЭ vs Саудовская Аравия",
+      "inPl": "Индия vs Польша",
+      "brPt": "Бразилия vs Португалия"
+    },
+    "statTotalLabel": "Сравниваемых полей",
+    "statDiffLabel": "Отличий к правке",
+    "statSameLabel": "Совпадающих норм",
+    "thStandard": "Стандарт",
+    "thCountryA": "Страна A",
+    "thCountryB": "Страна B",
+    "thStatus": "Статус",
+    "fields": {
+      "region": "Регион",
+      "docName": "Название документа",
+      "length": "Стандартная длина",
+      "photo": "Правило фото",
+      "paper": "Размер бумаги",
+      "date": "Формат дат",
+      "personal": "Личные данные"
+    },
+    "badgeMatch": "Совпадает",
+    "badgeAdjust": "Изменить",
+    "tagA": "Страна A",
+    "tagB": "Страна B",
+    "cardHeadingTemplate": "Главное: {country}",
+    "notesHeading": "Ключевые требования",
+    "portalsTemplate": "Топ порталы: {list}",
+    "guideBtnTemplate": "Открыть гид: {country} (EN) →",
+    "dataNotice": "Примечание: интерфейс и названия стран на русском языке; значения внутри таблицы, обзоры и полные гиды по странам пока отображаются на английском (EN).",
+    "statusLabels": {
+      "Required": "Обязательно",
+      "Avoid": "Избегать",
+      "Optional": "По желанию",
+      "Recommended": "Рекомендуется",
+      "Conditional": "Условно",
+      "Varies": "Зависит"
+    },
+    "countryNames": {
+      "australia-cv-format": "Австралия",
+      "austria-cv-format": "Австрия",
+      "belgium-cv-format": "Бельгия",
+      "brazil-cv-format": "Бразилия",
+      "canada-cv-format": "Канада",
+      "denmark-cv-format": "Дания",
+      "finland-cv-format": "Финляндия",
+      "france-cv-format": "Франция",
+      "germany-cv-format": "Германия",
+      "india-cv-format": "Индия",
+      "ireland-cv-format": "Ирландия",
+      "italy-cv-format": "Италия",
+      "japan-cv-format": "Япония",
+      "mexico-cv-format": "Мексика",
+      "netherlands-cv-format": "Нидерланды",
+      "new-zealand-cv-format": "Новая Зеландия",
+      "norway-cv-format": "Норвегия",
+      "poland-cv-format": "Польша",
+      "portugal-cv-format": "Португалия",
+      "saudi-arabia-cv-format": "Саудовская Аравия",
+      "singapore-cv-format": "Сингапур",
+      "south-africa-cv-format": "ЮАР",
+      "south-korea-cv-format": "Южная Корея",
+      "spain-cv-format": "Испания",
+      "sweden-cv-format": "Швеция",
+      "switzerland-cv-format": "Швейцария",
+      "turkey-cv-format": "Турция",
+      "uae-cv-format": "ОАЭ",
+      "united-kingdom-cv-format": "Великобритания",
+      "united-states-cv-format": "США"
+    }
+  },
+  "guide": {
+    "trapsHeading": "4 главные ловушки при отправке одного CV в разные страны",
+    "traps": [
+      {
+        "lead": "Фото и демография:",
+        "body": "Фото в США, Великобритании, Канаде, Ирландии, Австралии, Бразилии или ЮАР противоречит антидискриминационным нормам, тогда как в японском Rirekisho отсутствие снимка считается недочётом."
+      },
+      {
+        "lead": "Согласие на обработку данных в Европе:",
+        "body": "В Польше (RODO) и Италии (GDPR) при внутренних откликах по-прежнему часто ждут явную формулировку согласия."
+      },
+      {
+        "lead": "Размер бумаги:",
+        "body": "Северная Америка и Мексика используют US Letter (8.5 x 11 дюймов), почти весь остальной мир — A4 (210 x 297 мм)."
+      },
+      {
+        "lead": "Номера удостоверений и налоговых ID:",
+        "body": "Никогда не переносите PESEL, CPF, CURP, BSN, T.C. Kimlik No, NRIC или SA ID в отклики."
+      }
+    ]
+  }
+}

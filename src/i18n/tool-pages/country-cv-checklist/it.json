@@ -1,0 +1,124 @@
+{
+  "code": "it",
+  "slug": "country-cv-checklist",
+  "meta": {
+    "title": "Checklist CV per Paese - {count} Mercati Globali",
+    "description": "Seleziona uno dei {count} paesi per ottenere una checklist interattiva pre-invio su foto, lunghezza, formato pagina, date e riservatezza dei dati.",
+    "heading": "Checklist di Conformità CV per Paese",
+    "summary": "Scegli uno dei nostri {count} mercati globali e spunta ogni requisito regionale — foto, formato carta, lunghezza, date e codici protetti — prima dell'invio.",
+    "breadcrumbLabel": "Checklist CV per Paese",
+    "privacyNote": "Copre tutte le {count} guide paese verificate - controllo locale immediato",
+    "nextStepHeading": "Prossimo passo consigliato",
+    "schemaName": "Checklist di Conformità CV per Paese",
+    "schemaDescription": "Checklist interattiva pre-invio per {count} paesi su regole foto, formato carta, date, lunghezza e dati personali."
+  },
+  "nextSteps": [
+    {
+      "key": "country-cv-comparator",
+      "title": "Comparatore CV per paese",
+      "desc": "Confronta 2 dei {count} mercati fianco a fianco prima di adattare il tuo curriculum."
+    },
+    {
+      "key": "pdf-ats-simulator",
+      "title": "Simulatore ATS PDF",
+      "desc": "Verifica localmente ordine di lettura ed estrazione dei contatti nel PDF finale."
+    },
+    {
+      "key": "cv-photo-cropper",
+      "title": "Ritaglio foto CV per paese",
+      "desc": "Ridimensiona il ritratto ai formati Germania, Giappone 3x4 cm, UE 35x45 mm o LinkedIn."
+    }
+  ],
+  "workspace": {
+    "selectLabel": "Paese obiettivo ({count} mercati disponibili)",
+    "readinessLabel": "Livello di preparazione",
+    "countTemplate": "{done} di {total} voci spuntate",
+    "headingTemplate": "Checklist pre-invio: {country}",
+    "headingDefault": "Checklist pre-invio",
+    "resetBtn": "Azzera caselle",
+    "guideLinkText": "Leggi la guida completa (EN) →",
+    "dataNotice": "Nota: L'interfaccia e i nomi dei paesi sono in italiano; le descrizioni dettagliate delle regole e le guide collegate sono attualmente in inglese (EN).",
+    "statDocName": "Nome documento",
+    "statLength": "Lunghezza ideale",
+    "statPhoto": "Regola foto",
+    "statPaperDates": "Carta e date",
+    "basePaperLabel": "Formato pagina impostato su {paper}",
+    "basePaperNote": "Controlla i margini e l'allineamento del PDF prima di inviare.",
+    "baseDateLabel": "Formato data coerente ({date})",
+    "baseDateNote": "Usa lo stesso stile di data per ogni esperienza e titolo di studio.",
+    "baseLengthLabel": "Lunghezza in linea con il mercato ({length})",
+    "baseLengthNote": "Rimuovi parti superflue o riassumi i ruoli più datati su una riga.",
+    "statusLabels": {
+      "Required": "Obbligatorio",
+      "Avoid": "Evitare",
+      "Optional": "Facoltativo",
+      "Recommended": "Consigliato",
+      "Conditional": "Condizionale",
+      "Varies": "Variabile"
+    },
+    "countryNames": {
+      "australia-cv-format": "Australia",
+      "austria-cv-format": "Austria",
+      "belgium-cv-format": "Belgio",
+      "brazil-cv-format": "Brasile",
+      "canada-cv-format": "Canada",
+      "denmark-cv-format": "Danimarca",
+      "finland-cv-format": "Finlandia",
+      "france-cv-format": "Francia",
+      "germany-cv-format": "Germania",
+      "india-cv-format": "India",
+      "ireland-cv-format": "Irlanda",
+      "italy-cv-format": "Italia",
+      "japan-cv-format": "Giappone",
+      "mexico-cv-format": "Messico",
+      "netherlands-cv-format": "Paesi Bassi",
+      "new-zealand-cv-format": "Nuova Zelanda",
+      "norway-cv-format": "Norvegia",
+      "poland-cv-format": "Polonia",
+      "portugal-cv-format": "Portogallo",
+      "saudi-arabia-cv-format": "Arabia Saudita",
+      "singapore-cv-format": "Singapore",
+      "south-africa-cv-format": "Sudafrica",
+      "south-korea-cv-format": "Corea del Sud",
+      "spain-cv-format": "Spagna",
+      "sweden-cv-format": "Svezia",
+      "switzerland-cv-format": "Svizzera",
+      "turkey-cv-format": "Turchia",
+      "uae-cv-format": "Emirati Arabi Uniti",
+      "united-kingdom-cv-format": "Regno Unito",
+      "united-states-cv-format": "Stati Uniti"
+    }
+  },
+  "guide": {
+    "whyHeading": "Perché un unico modello di CV fallisce a livello globale",
+    "whyBody": "Riutilizzare lo stesso documento oltre confine può escludere silenziosamente ottimi candidati. Una foto, la data di nascita o un codice fiscale abituali in un mercato possono violare norme antidiscriminazione o sulla privacy in un altro (come POPIA in Sudafrica, LGPD in Brasile o le clausole GDPR in Polonia e Italia).",
+    "rulesHeading": "Tre regole rapide per qualsiasi mercato",
+    "rules": [
+      {
+        "lead": "Adatta il formato carta:",
+        "body": "Nord America e Messico usano US Letter (8.5 x 11 in); Europa, Asia-Pacifico, Medio Oriente, Africa e Sud America usano quasi sempre A4 (210 x 297 mm)."
+      },
+      {
+        "lead": "Rimuovi i codici identificativi:",
+        "body": "Elimina sempre Codice Fiscale, SSN, SIN, PPS, NRIC, BSN, CPR, PESEL, CPF, CURP, T.C. Kimlik No, Iqama o SA ID dai CV inviati."
+      },
+      {
+        "lead": "Verifica l'estrazione del testo:",
+        "body": "Dopo aver spuntato ogni casella, testa il PDF esportato nel nostro {tool} per confermare l'ordine di lettura."
+      }
+    ],
+    "atsToolText": "Simulatore ATS PDF",
+    "faqHeading": "Domande frequenti",
+    "faqs": [
+      {
+        "q": "Devo spuntare il 100% delle caselle prima di candidarmi?",
+        "a": "Dai priorità alle voci Obbligatorio ed Evitare. Gli elementi facoltativi (come la foto in Germania o il preavviso a Singapore/Emirati) dipendono dal tipo di azienda e dall'annuncio."
+      },
+      {
+        "q": "Posso confrontare due paesi fianco a fianco?",
+        "a": "Sì — apri il {tool} per individuare subito le differenze tra regole foto, lunghezza, formato carta e privacy."
+      }
+    ],
+    "comparatorToolText": "Comparatore CV per paese"
+  }
+}

@@ -1,0 +1,132 @@
+{
+  "code": "ar",
+  "slug": "country-cv-comparator",
+  "meta": {
+    "title": "مقارن السيرة الذاتية حسب الدولة - مقارنة {count} سوق عمل",
+    "description": "قارن قواعد السيرة الذاتية والريزوميه في {count} دولة جنباً إلى جنب: الصورة، الطول، مقاس الورق، التاريخ، الخصوصية وأهم منصات التوظيف.",
+    "heading": "مقارن تنسيق السيرة الذاتية حسب الدولة",
+    "summary": "هل تتقدّم لوظائف في أكثر من دولة؟ اختر أي سوقين من أسواقنا الـ {count} لترى فوراً أوجه التطابق والتعديلات المطلوبة قبل الإرسال.",
+    "breadcrumbLabel": "مقارن الدول",
+    "privacyNote": "يغطي جميع أدلة الدول الـ {count} الموثقة — مقارنة محلية فورية",
+    "nextStepHeading": "الخطوة التالية المقترحة",
+    "schemaName": "مقارن تنسيق السيرة الذاتية حسب الدولة",
+    "schemaDescription": "مقارنة جانبية لمعايير السيرة الذاتية عبر {count} دولة تشمل قواعد الصورة، الطول، مقاس الورق، التواريخ، الخصوصية وأشهر مواقع التوظيف."
+  },
+  "nextSteps": [
+    {
+      "key": "country-cv-checklist",
+      "title": "قائمة تحقق السيرة الذاتية حسب الدولة",
+      "desc": "حدّد كل قاعدة تفاعلياً عبر {count} سوقاً قبل إرسال طلبك."
+    },
+    {
+      "key": "cv-photo-cropper",
+      "title": "أداة قص صورة السيرة الذاتية",
+      "desc": "اضبط الصور الشخصية لمقاسات ألمانيا (45×60 مم)، اليابان (30×40 مم)، أوروبا (35×45 مم) أو LinkedIn."
+    },
+    {
+      "key": "pdf-dossier-merger",
+      "title": "دامج ملفات التقديم PDF",
+      "desc": "ادمج السيرة الذاتية وخطاب التقديم والشهادات في ملف PDF واحد."
+    }
+  ],
+  "workspace": {
+    "countryALabel": "الدولة A (التنسيق الحالي)",
+    "countryBLabel": "الدولة B (السوق المستهدف)",
+    "swapBtn": "تبديل A ↔ B",
+    "quickPairsLabel": "أزواج سريعة:",
+    "quickPairs": {
+      "usDe": "أمريكا مقابل ألمانيا",
+      "ukJp": "بريطانيا مقابل اليابان",
+      "caAu": "كندا مقابل أستراليا",
+      "aeSa": "الإمارات مقابل السعودية",
+      "inPl": "الهند مقابل بولندا",
+      "brPt": "البرازيل مقابل البرتغال"
+    },
+    "statTotalLabel": "الحقول المقارنة",
+    "statDiffLabel": "فروقات تحتاج تعديلاً",
+    "statSameLabel": "معايير متطابقة",
+    "thStandard": "المعيار",
+    "thCountryA": "الدولة A",
+    "thCountryB": "الدولة B",
+    "thStatus": "الحالة",
+    "fields": {
+      "region": "المنطقة",
+      "docName": "اسم المستند",
+      "length": "الطول القياسي",
+      "photo": "قاعدة الصورة",
+      "paper": "مقاس الورق",
+      "date": "تنسيق التاريخ",
+      "personal": "البيانات الشخصية"
+    },
+    "badgeMatch": "متطابق",
+    "badgeAdjust": "يُعدّل",
+    "tagA": "الدولة A",
+    "tagB": "الدولة B",
+    "cardHeadingTemplate": "أبرز النقاط: {country}",
+    "notesHeading": "ملاحظات التوافق الأساسية",
+    "portalsTemplate": "أشهر البوابات: {list}",
+    "guideBtnTemplate": "افتح دليل {country} (EN) ←",
+    "dataNotice": "ملاحظة: تمت ترجمة الواجهة وأسماء الدول إلى العربية؛ أما تفاصيل الجدول وملخصات القواعد والأدلة الكاملة فمتوفرة حالياً باللغة الإنجليزية (EN).",
+    "statusLabels": {
+      "Required": "مطلوب",
+      "Avoid": "تجنّب",
+      "Optional": "اختياري",
+      "Recommended": "موصى به",
+      "Conditional": "مشروط",
+      "Varies": "يختلف"
+    },
+    "countryNames": {
+      "australia-cv-format": "أستراليا",
+      "austria-cv-format": "النمسا",
+      "belgium-cv-format": "بلجيكا",
+      "brazil-cv-format": "البرازيل",
+      "canada-cv-format": "كندا",
+      "denmark-cv-format": "الدنمارك",
+      "finland-cv-format": "فنلندا",
+      "france-cv-format": "فرنسا",
+      "germany-cv-format": "ألمانيا",
+      "india-cv-format": "الهند",
+      "ireland-cv-format": "أيرلندا",
+      "italy-cv-format": "إيطاليا",
+      "japan-cv-format": "اليابان",
+      "mexico-cv-format": "المكسيك",
+      "netherlands-cv-format": "هولندا",
+      "new-zealand-cv-format": "نيوزيلندا",
+      "norway-cv-format": "النرويج",
+      "poland-cv-format": "بولندا",
+      "portugal-cv-format": "البرتغال",
+      "saudi-arabia-cv-format": "المملكة العربية السعودية",
+      "singapore-cv-format": "سنغافورة",
+      "south-africa-cv-format": "جنوب أفريقيا",
+      "south-korea-cv-format": "كوريا الجنوبية",
+      "spain-cv-format": "إسبانيا",
+      "sweden-cv-format": "السويد",
+      "switzerland-cv-format": "سويسرا",
+      "turkey-cv-format": "تركيا",
+      "uae-cv-format": "الإمارات",
+      "united-kingdom-cv-format": "المملكة المتحدة",
+      "united-states-cv-format": "الولايات المتحدة"
+    }
+  },
+  "guide": {
+    "trapsHeading": "أبرز 4 أخطاء عند استخدام نفس السيرة الذاتية عبر الدول",
+    "traps": [
+      {
+        "lead": "الصور والبيانات الديموغرافية:",
+        "body": "ترك صورة شخصية في الولايات المتحدة أو بريطانيا أو كندا أو أستراليا أو البرازيل أو جنوب أفريقيا يخالف سياسات منع التحيّز، بينما يُعد غيابها في السيرة اليابانية التقليدية (Rirekisho) نقصاً."
+      },
+      {
+        "lead": "بنود الموافقة في أوروبا:",
+        "body": "غالباً ما تشترط الطلبات المحلية في بولندا (RODO) وإيطاليا (GDPR) جملة موافقة صريحة على معالجة البيانات."
+      },
+      {
+        "lead": "مقاس الورق:",
+        "body": "أمريكا الشمالية والمكسيك تطبع على US Letter (8.5×11 بوصة)؛ بينما تعتمد بقية الدول تقريباً A4 (210×297 مم)."
+      },
+      {
+        "lead": "أرقام الهوية الوطنية:",
+        "body": "لا تترك أبداً أرقام الهوية أو الإقامة مثل PESEL أو CPF أو CURP أو BSN أو T.C. Kimlik No أو NRIC أو Iqama داخل طلبات العمل."
+      }
+    ]
+  }
+}

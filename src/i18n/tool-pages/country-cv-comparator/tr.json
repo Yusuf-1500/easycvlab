@@ -1,0 +1,132 @@
+{
+  "code": "tr",
+  "slug": "country-cv-comparator",
+  "meta": {
+    "title": "Ülke CV Karşılaştırıcı - {count} İş Pazarını Yan Yana Kıyasla",
+    "description": "{count} ülke arasında CV ve resume kurallarını yan yana karşılaştırın: fotoğraf, sayfa uzunluğu, kağıt boyutu, tarih formatı, gizlilik ve iş portalları.",
+    "heading": "Ülke CV Formatı Karşılaştırıcı",
+    "summary": "Birden fazla ülkeye mi başvuruyorsunuz? {count} küresel pazardan herhangi ikisini seçerek hangi kuralların eşleştiğini ve neleri değiştirmeniz gerektiğini anında görün.",
+    "breadcrumbLabel": "Ülke Karşılaştırıcı",
+    "privacyNote": "{count} doğrulanmış ülke rehberini kapsar - anında yerel fark analizi",
+    "nextStepHeading": "Önerilen Sonraki Adım",
+    "schemaName": "Ülke CV Formatı Karşılaştırıcı",
+    "schemaDescription": "{count} ülke için fotoğraf, uzunluk, kağıt boyutu, tarih formatı, gizlilik ve kariyer portallarını yan yana karşılaştıran araç."
+  },
+  "nextSteps": [
+    {
+      "key": "country-cv-checklist",
+      "title": "Ülke CV Kontrol Listesi",
+      "desc": "Göndermeden önce {count} pazardaki her kuralı etkileşimli olarak işaretleyin."
+    },
+    {
+      "key": "cv-photo-cropper",
+      "title": "CV Fotoğraf Kırpma Aracı",
+      "desc": "Fotoğrafları DE (45x60 mm), JP (30x40 mm), AB (35x45 mm) veya LinkedIn boyutuna kırpın."
+    },
+    {
+      "key": "pdf-dossier-merger",
+      "title": "Başvuru Dosyası PDF Birleştirici",
+      "desc": "CV, ön yazı ve diplomalarınızı tek bir portal uyumlu PDF'te birleştirin."
+    }
+  ],
+  "workspace": {
+    "countryALabel": "Ülke A (Mevcut Format)",
+    "countryBLabel": "Ülke B (Hedef Pazar)",
+    "swapBtn": "A ↔ B Değiştir",
+    "quickPairsLabel": "Hızlı Eşleşmeler:",
+    "quickPairs": {
+      "usDe": "ABD vs Almanya",
+      "ukJp": "İngiltere vs Japonya",
+      "caAu": "Kanada vs Avustralya",
+      "aeSa": "BAE vs Suudi Arabistan",
+      "inPl": "Hindistan vs Polonya",
+      "brPt": "Brezilya vs Portekiz"
+    },
+    "statTotalLabel": "Karşılaştırılan Alan",
+    "statDiffLabel": "Düzenlenecek Farklar",
+    "statSameLabel": "Uyumlu Kurallar",
+    "thStandard": "Standart",
+    "thCountryA": "Ülke A",
+    "thCountryB": "Ülke B",
+    "thStatus": "Durum",
+    "fields": {
+      "region": "Bölge",
+      "docName": "Belge Adı",
+      "length": "Standart Uzunluk",
+      "photo": "Fotoğraf Kuralı",
+      "paper": "Kağıt Boyutu",
+      "date": "Tarih Formatı",
+      "personal": "Kişisel Bilgiler"
+    },
+    "badgeMatch": "Uyumlu",
+    "badgeAdjust": "Düzenle",
+    "tagA": "Ülke A",
+    "tagB": "Ülke B",
+    "cardHeadingTemplate": "{country} Öne Çıkanlar",
+    "notesHeading": "Temel Uyum Notları",
+    "portalsTemplate": "Öne Çıkan Portallar: {list}",
+    "guideBtnTemplate": "{country} Rehberini Aç (EN) →",
+    "dataNotice": "Not: Arayüz ve ülke adları Türkçedir; tablo hücrelerindeki ülke kural değerleri, özet metinler ve tam rehberler şu an İngilizce (EN) olarak gösterilir.",
+    "statusLabels": {
+      "Required": "Zorunlu",
+      "Avoid": "Kaçının",
+      "Optional": "İsteğe Bağlı",
+      "Recommended": "Önerilir",
+      "Conditional": "Koşullu",
+      "Varies": "Değişken"
+    },
+    "countryNames": {
+      "australia-cv-format": "Avustralya",
+      "austria-cv-format": "Avusturya",
+      "belgium-cv-format": "Belçika",
+      "brazil-cv-format": "Brezilya",
+      "canada-cv-format": "Kanada",
+      "denmark-cv-format": "Danimarka",
+      "finland-cv-format": "Finlandiya",
+      "france-cv-format": "Fransa",
+      "germany-cv-format": "Almanya",
+      "india-cv-format": "Hindistan",
+      "ireland-cv-format": "İrlanda",
+      "italy-cv-format": "İtalya",
+      "japan-cv-format": "Japonya",
+      "mexico-cv-format": "Meksika",
+      "netherlands-cv-format": "Hollanda",
+      "new-zealand-cv-format": "Yeni Zelanda",
+      "norway-cv-format": "Norveç",
+      "poland-cv-format": "Polonya",
+      "portugal-cv-format": "Portekiz",
+      "saudi-arabia-cv-format": "Suudi Arabistan",
+      "singapore-cv-format": "Singapur",
+      "south-africa-cv-format": "Güney Afrika",
+      "south-korea-cv-format": "Güney Kore",
+      "spain-cv-format": "İspanya",
+      "sweden-cv-format": "İsveç",
+      "switzerland-cv-format": "İsviçre",
+      "turkey-cv-format": "Türkiye",
+      "uae-cv-format": "BAE",
+      "united-kingdom-cv-format": "Birleşik Krallık",
+      "united-states-cv-format": "ABD"
+    }
+  },
+  "guide": {
+    "trapsHeading": "Aynı CV'yi Farklı Ülkelerde Kullanırken 4 Yaygın Tuzak",
+    "traps": [
+      {
+        "lead": "Fotoğraf ve Demografik Alanlar:",
+        "body": "ABD, İngiltere, Kanada, İrlanda, Avustralya, Yeni Zelanda, Brezilya ve Güney Afrika'da fotoğraf bırakmak ayrımcılık karşıtı beklentilere aykırıdır; Japonya'daki geleneksel Rirekisho'da ise fotoğraf eksikliği belgenin tamamlanmadığı izlenimini verebilir."
+      },
+      {
+        "lead": "Avrupa'da Onay Metinleri:",
+        "body": "Polonya (RODO) ve İtalya (GDPR alt bilgisi) başvurularında açık veri işleme rıza cümlesi hâlâ sıkça beklenir."
+      },
+      {
+        "lead": "Kağıt Boyutu:",
+        "body": "Kuzey Amerika ve Meksika US Letter (8.5 x 11 inç) kullanır; dünyanın neredeyse kalan tamamı A4 (210 x 297 mm) kullanır."
+      },
+      {
+        "lead": "Hassas Kimlik Numaraları:",
+        "body": "T.C. Kimlik No, PESEL, CPF, CURP, BSN, NRIC veya SA ID numaralarını hiçbir başvuruya taşımayın."
+      }
+    ]
+  }
+}

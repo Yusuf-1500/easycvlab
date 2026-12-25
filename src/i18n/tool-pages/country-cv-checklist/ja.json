@@ -1,0 +1,124 @@
+{
+  "code": "ja",
+  "slug": "country-cv-checklist",
+  "meta": {
+    "title": "国別CVチェックリスト - 世界{count}市場対応",
+    "description": "世界{count}か国から応募先を選び、証明写真・ページ数・用紙サイズ・日付形式・個人情報の扱いを提出前にチェックできるインタラクティブ診断。",
+    "heading": "国別CVコンプライアンス・チェックリスト",
+    "summary": "対象となる{count}市場から国を選び、応募前に写真マナー・用紙サイズ・長さ・日付形式・記載を避けるべきID番号をひとつずつ確認しましょう。",
+    "breadcrumbLabel": "国別CVチェックリスト",
+    "privacyNote": "検証済み{count}か国ガイド対応 — ブラウザ内で即時チェック",
+    "nextStepHeading": "次におすすめのステップ",
+    "schemaName": "国別CVコンプライアンス・チェックリスト",
+    "schemaDescription": "世界{count}か国の写真ルール・用紙サイズ・日付形式・ページ数・個人情報規範を提出前に確認するインタラクティブツール。"
+  },
+  "nextSteps": [
+    {
+      "key": "country-cv-comparator",
+      "title": "国別CVフォーマット比較ツール",
+      "desc": "レジュメを調整する前に{count}市場から2か国を選んで横並び比較します。"
+    },
+    {
+      "key": "pdf-ats-simulator",
+      "title": "PDF ATSシミュレーター",
+      "desc": "完成したPDFを読み込み、読み取り順と連絡先抽出をローカル検証します。"
+    },
+    {
+      "key": "cv-photo-cropper",
+      "title": "国別CV証明写真トリミング",
+      "desc": "ドイツ・日本（3×4cm）・EU（35×45mm）・LinkedIn正方形サイズへ簡単に切り抜きます。"
+    }
+  ],
+  "workspace": {
+    "selectLabel": "応募先の国（{count}市場から選択）",
+    "readinessLabel": "準備完了スコア",
+    "countTemplate": "{total}件中 {done}件チェック済",
+    "headingTemplate": "{country} 提出前チェックリスト",
+    "headingDefault": "提出前チェックリスト",
+    "resetBtn": "チェックをリセット",
+    "guideLinkText": "詳細ガイドを読む (EN) →",
+    "dataNotice": "ご注意：UIと国名は日本語化されていますが、各ルールの詳細説明文およびリンク先の国別ガイド本文は現在英語（EN）で提供されています。",
+    "statDocName": "書類の呼び名",
+    "statLength": "標準的な長さ",
+    "statPhoto": "写真ルール",
+    "statPaperDates": "用紙・日付",
+    "basePaperLabel": "用紙サイズを {paper} に設定",
+    "basePaperNote": "送信前に余白とPDF出力時のページ崩れを確認しましょう。",
+    "baseDateLabel": "日付形式を統一（{date}）",
+    "baseDateNote": "すべての職歴・学歴で同じ日付表記を使用してください。",
+    "baseLengthLabel": "ページ数を現地の目安に合わせる（{length}）",
+    "baseLengthNote": "冗長な表現を削るか、古い職歴を1行に要約してください。",
+    "statusLabels": {
+      "Required": "必須",
+      "Avoid": "避ける",
+      "Optional": "任意",
+      "Recommended": "推奨",
+      "Conditional": "条件付き",
+      "Varies": "場合による"
+    },
+    "countryNames": {
+      "australia-cv-format": "オーストラリア",
+      "austria-cv-format": "オーストリア",
+      "belgium-cv-format": "ベルギー",
+      "brazil-cv-format": "ブラジル",
+      "canada-cv-format": "カナダ",
+      "denmark-cv-format": "デンマーク",
+      "finland-cv-format": "フィンランド",
+      "france-cv-format": "フランス",
+      "germany-cv-format": "ドイツ",
+      "india-cv-format": "インド",
+      "ireland-cv-format": "アイルランド",
+      "italy-cv-format": "イタリア",
+      "japan-cv-format": "日本",
+      "mexico-cv-format": "メキシコ",
+      "netherlands-cv-format": "オランダ",
+      "new-zealand-cv-format": "ニュージーランド",
+      "norway-cv-format": "ノルウェー",
+      "poland-cv-format": "ポーランド",
+      "portugal-cv-format": "ポルトガル",
+      "saudi-arabia-cv-format": "サウジアラビア",
+      "singapore-cv-format": "シンガポール",
+      "south-africa-cv-format": "南アフリカ",
+      "south-korea-cv-format": "韓国",
+      "spain-cv-format": "スペイン",
+      "sweden-cv-format": "スウェーデン",
+      "switzerland-cv-format": "スイス",
+      "turkey-cv-format": "トルコ",
+      "uae-cv-format": "アラブ首長国連邦",
+      "united-kingdom-cv-format": "イギリス",
+      "united-states-cv-format": "アメリカ"
+    }
+  },
+  "guide": {
+    "whyHeading": "1つの共通テンプレートが海外応募で通用しない理由",
+    "whyBody": "同じCVをそのまま他国へ送ると、優秀な候補者でも気づかぬうちに不採用になりかねません。ある国で一般的な証明写真・生年月日・税務番号が、別の国では差別禁止法やデータ保護法（南アフリカのPOPIA、ブラジルのLGPD、ポーランドやイタリアのGDPR同意条項など）に抵触することがあります。",
+    "rulesHeading": "どの市場にも通じる3つの基本ルール",
+    "rules": [
+      {
+        "lead": "用紙サイズを合わせる：",
+        "body": "北米とメキシコはUS Letter（8.5×11インチ）、日本・欧州・アジア太平洋・中東・アフリカ・南米はほぼA4（210×297mm）が標準です。"
+      },
+      {
+        "lead": "公的ID番号は載せない：",
+        "body": "SSN、SIN、PPS、NRIC、BSN、CPR、PESEL、CPF、CURP、マイナンバー等の個人番号は提出前に必ず削除してください。"
+      },
+      {
+        "lead": "テキスト抽出を確認する：",
+        "body": "全項目にチェックを入れたら、出力したPDFを{tool}でテストして選択可能な読み取り順を確かめましょう。"
+      }
+    ],
+    "atsToolText": "PDF ATSシミュレーター",
+    "faqHeading": "よくある質問",
+    "faqs": [
+      {
+        "q": "応募前に100%チェックする必要がありますか？",
+        "a": "まずは「必須」と「避ける」の項目をすべて優先してください。「任意」項目（ドイツの写真やシンガポール/UAEの退職予告期間など）は企業や求人内容によって異なります。"
+      },
+      {
+        "q": "2か国を並べて比較できますか？",
+        "a": "はい。{tool}を開くと、写真ルール・ページ数・用紙サイズ・個人情報規範の違いを一目で比較できます。"
+      }
+    ],
+    "comparatorToolText": "国別CVフォーマット比較ツール"
+  }
+}

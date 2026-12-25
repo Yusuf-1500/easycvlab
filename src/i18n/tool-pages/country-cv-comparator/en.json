@@ -1,0 +1,132 @@
+{
+  "code": "en",
+  "slug": "country-cv-comparator",
+  "meta": {
+    "title": "Country CV Comparator - Compare {count} Job Markets Side by Side",
+    "description": "Compare CV vs resume rules across {count} countries side by side: photo etiquette, length, paper size, date format, privacy IDs, and major job boards.",
+    "heading": "Country CV Format Comparator",
+    "summary": "Applying to more than one country? Pick any two of our {count} global markets to instantly spot what matches and what you must adjust before hitting send.",
+    "breadcrumbLabel": "Country Comparator",
+    "privacyNote": "Covers all {count} verified country guides - instant local diff",
+    "nextStepHeading": "Suggested Next Step",
+    "schemaName": "Country CV Format Comparator",
+    "schemaDescription": "Side-by-side CV standard comparator across {count} countries covering photo etiquette, page length, paper sizing, date formats, privacy norms, and top job boards."
+  },
+  "nextSteps": [
+    {
+      "key": "country-cv-checklist",
+      "title": "Country CV Compliance Checklist",
+      "desc": "Tick off every rule interactively across all {count} markets before sending."
+    },
+    {
+      "key": "cv-photo-cropper",
+      "title": "Country CV Photo Cropper",
+      "desc": "Crop headshots to DE (45x60 mm), JP (30x40 mm), EU (35x45 mm), or LinkedIn square."
+    },
+    {
+      "key": "pdf-dossier-merger",
+      "title": "Application Dossier Merger",
+      "desc": "Merge your CV, cover letter, and diplomas into one single portal-ready PDF."
+    }
+  ],
+  "workspace": {
+    "countryALabel": "Country A (Current Format)",
+    "countryBLabel": "Country B (Target Market)",
+    "swapBtn": "Swap A ↔ B",
+    "quickPairsLabel": "Quick Pairs:",
+    "quickPairs": {
+      "usDe": "US vs Germany",
+      "ukJp": "UK vs Japan",
+      "caAu": "Canada vs Australia",
+      "aeSa": "UAE vs Saudi Arabia",
+      "inPl": "India vs Poland",
+      "brPt": "Brazil vs Portugal"
+    },
+    "statTotalLabel": "Core Fields Compared",
+    "statDiffLabel": "Differences to Adjust",
+    "statSameLabel": "Matching Norms",
+    "thStandard": "Standard",
+    "thCountryA": "Country A",
+    "thCountryB": "Country B",
+    "thStatus": "Status",
+    "fields": {
+      "region": "Region",
+      "docName": "Document Name",
+      "length": "Standard Length",
+      "photo": "Photo Norm",
+      "paper": "Paper Size",
+      "date": "Date Format",
+      "personal": "Personal Details"
+    },
+    "badgeMatch": "Match",
+    "badgeAdjust": "Adjust",
+    "tagA": "Country A",
+    "tagB": "Country B",
+    "cardHeadingTemplate": "{country} Highlights",
+    "notesHeading": "Key Compliance Notes",
+    "portalsTemplate": "Top Portals: {list}",
+    "guideBtnTemplate": "Open Full {country} Guide →",
+    "dataNotice": "Detailed country overviews, compliance rules, and full guides are verified in English.",
+    "statusLabels": {
+      "Required": "Required",
+      "Avoid": "Avoid",
+      "Optional": "Optional",
+      "Recommended": "Recommended",
+      "Conditional": "Conditional",
+      "Varies": "Varies"
+    },
+    "countryNames": {
+      "australia-cv-format": "Australia",
+      "austria-cv-format": "Austria",
+      "belgium-cv-format": "Belgium",
+      "brazil-cv-format": "Brazil",
+      "canada-cv-format": "Canada",
+      "denmark-cv-format": "Denmark",
+      "finland-cv-format": "Finland",
+      "france-cv-format": "France",
+      "germany-cv-format": "Germany",
+      "india-cv-format": "India",
+      "ireland-cv-format": "Ireland",
+      "italy-cv-format": "Italy",
+      "japan-cv-format": "Japan",
+      "mexico-cv-format": "Mexico",
+      "netherlands-cv-format": "Netherlands",
+      "new-zealand-cv-format": "New Zealand",
+      "norway-cv-format": "Norway",
+      "poland-cv-format": "Poland",
+      "portugal-cv-format": "Portugal",
+      "saudi-arabia-cv-format": "Saudi Arabia",
+      "singapore-cv-format": "Singapore",
+      "south-africa-cv-format": "South Africa",
+      "south-korea-cv-format": "South Korea",
+      "spain-cv-format": "Spain",
+      "sweden-cv-format": "Sweden",
+      "switzerland-cv-format": "Switzerland",
+      "turkey-cv-format": "Turkey",
+      "uae-cv-format": "UAE",
+      "united-kingdom-cv-format": "United Kingdom",
+      "united-states-cv-format": "United States"
+    }
+  },
+  "guide": {
+    "trapsHeading": "The 4 Fastest Traps When Reusing One CV Across Borders",
+    "traps": [
+      {
+        "lead": "Photos & Demographic Fields:",
+        "body": "Leaving a headshot on a US, UK, Canadian, Irish, Australian, New Zealand, Brazilian, or South African CV violates strong anti-bias expectations — while removing it from a traditional Japanese Rirekisho may leave the form looking incomplete."
+      },
+      {
+        "lead": "Consent Clauses in Europe:",
+        "body": "Domestic applications in Poland (RODO) and Italy (GDPR footer) still frequently expect an explicit data-processing consent sentence."
+      },
+      {
+        "lead": "Paper Sizing:",
+        "body": "North America and Mexico print on US Letter (8.5 x 11 in); nearly everywhere else uses A4 (210 x 297 mm). Exporting the wrong size shifts page breaks awkwardly."
+      },
+      {
+        "lead": "Sensitive National IDs:",
+        "body": "Never carry over PESEL, CPF, CURP, personnummer, BSN, T.C. Kimlik No, NRIC, or SA ID numbers — always strip government IDs before sending applications."
+      }
+    ]
+  }
+}

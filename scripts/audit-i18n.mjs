@@ -21,6 +21,8 @@ const LOCALIZED_TOOL_SLUGS = [
   'pdf-dossier-merger',
   'freelance-rate-calculator',
   'resignation-letter-generator',
+  'country-cv-checklist',
+  'country-cv-comparator',
 ];
 const ORIGIN = 'https://www.easycvlab.com';
 
@@ -380,6 +382,51 @@ for (const slug of LOCALIZED_TOOL_SLUGS) {
         if (!imm.includes(tok)) {
           errors.push(`[PLACEHOLDER] tool-pages/${slug}/${f} workspace.bodies.immediate icinde ${tok} olmali`);
         }
+      }
+    }
+    if (slug === 'country-cv-checklist') {
+      for (const k of ['title', 'description', 'summary', 'privacyNote', 'schemaDescription']) {
+        if (!parsed.meta?.[k]?.includes('{count}')) {
+          errors.push(`[PLACEHOLDER] tool-pages/${slug}/${f} meta.${k} icinde {count} olmali`);
+        }
+      }
+      if (!parsed.nextSteps?.[0]?.desc?.includes('{count}')) {
+        errors.push(`[PLACEHOLDER] tool-pages/${slug}/${f} nextSteps[0].desc icinde {count} olmali`);
+      }
+      const w = parsed.workspace ?? {};
+      if (!w.selectLabel?.includes('{count}')) errors.push(`[PLACEHOLDER] tool-pages/${slug}/${f} selectLabel icinde {count} olmali`);
+      if (!w.countTemplate?.includes('{done}') || !w.countTemplate?.includes('{total}')) {
+        errors.push(`[PLACEHOLDER] tool-pages/${slug}/${f} countTemplate icinde {done}/{total} olmali`);
+      }
+      if (!w.headingTemplate?.includes('{country}')) errors.push(`[PLACEHOLDER] tool-pages/${slug}/${f} headingTemplate icinde {country} olmali`);
+      if (!w.basePaperLabel?.includes('{paper}')) errors.push(`[PLACEHOLDER] tool-pages/${slug}/${f} basePaperLabel icinde {paper} olmali`);
+      if (!w.baseDateLabel?.includes('{date}')) errors.push(`[PLACEHOLDER] tool-pages/${slug}/${f} baseDateLabel icinde {date} olmali`);
+      if (!w.baseLengthLabel?.includes('{length}')) errors.push(`[PLACEHOLDER] tool-pages/${slug}/${f} baseLengthLabel icinde {length} olmali`);
+      if (Object.keys(w.countryNames ?? {}).length !== 30) {
+        errors.push(`[ULKE SAYI] tool-pages/${slug}/${f} countryNames icinde 30 ulke olmali`);
+      }
+      if (!parsed.guide?.rules?.[2]?.body?.includes('{tool}')) {
+        errors.push(`[PLACEHOLDER] tool-pages/${slug}/${f} guide.rules[2].body icinde {tool} olmali`);
+      }
+      if (!parsed.guide?.faqs?.[1]?.a?.includes('{tool}')) {
+        errors.push(`[PLACEHOLDER] tool-pages/${slug}/${f} guide.faqs[1].a icinde {tool} olmali`);
+      }
+    }
+    if (slug === 'country-cv-comparator') {
+      for (const k of ['title', 'description', 'summary', 'privacyNote', 'schemaDescription']) {
+        if (!parsed.meta?.[k]?.includes('{count}')) {
+          errors.push(`[PLACEHOLDER] tool-pages/${slug}/${f} meta.${k} icinde {count} olmali`);
+        }
+      }
+      if (!parsed.nextSteps?.[0]?.desc?.includes('{count}')) {
+        errors.push(`[PLACEHOLDER] tool-pages/${slug}/${f} nextSteps[0].desc icinde {count} olmali`);
+      }
+      const w = parsed.workspace ?? {};
+      if (!w.cardHeadingTemplate?.includes('{country}')) errors.push(`[PLACEHOLDER] tool-pages/${slug}/${f} cardHeadingTemplate icinde {country} olmali`);
+      if (!w.portalsTemplate?.includes('{list}')) errors.push(`[PLACEHOLDER] tool-pages/${slug}/${f} portalsTemplate icinde {list} olmali`);
+      if (!w.guideBtnTemplate?.includes('{country}')) errors.push(`[PLACEHOLDER] tool-pages/${slug}/${f} guideBtnTemplate icinde {country} olmali`);
+      if (Object.keys(w.countryNames ?? {}).length !== 30) {
+        errors.push(`[ULKE SAYI] tool-pages/${slug}/${f} countryNames icinde 30 ulke olmali`);
       }
     }
   });

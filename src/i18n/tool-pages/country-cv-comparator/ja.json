@@ -1,0 +1,132 @@
+{
+  "code": "ja",
+  "slug": "country-cv-comparator",
+  "meta": {
+    "title": "国別CV比較ツール - 世界{count}市場を横並び比較",
+    "description": "世界{count}か国のCV・レジュメ基準を横並び比較：証明写真・長さ・用紙サイズ・日付形式・個人情報規範・主要求人サイト。",
+    "heading": "国別CVフォーマット比較ツール",
+    "summary": "複数国へ応募予定ですか？{count}市場から2か国を選ぶだけで、一致するルールと調整すべき違いがひと目で分かります。",
+    "breadcrumbLabel": "国別比較ツール",
+    "privacyNote": "検証済み{count}か国ガイド対応 — ローカル即時比較",
+    "nextStepHeading": "次におすすめのステップ",
+    "schemaName": "国別CVフォーマット比較ツール",
+    "schemaDescription": "世界{count}か国の証明写真・ページ数・用紙サイズ・日付形式・プライバシー規範・主要求人サイトを横並び比較する無料ツール。"
+  },
+  "nextSteps": [
+    {
+      "key": "country-cv-checklist",
+      "title": "国別CVチェックリスト",
+      "desc": "送信前に全{count}市場のルールをインタラクティブにチェックします。"
+    },
+    {
+      "key": "cv-photo-cropper",
+      "title": "国別CV証明写真トリミング",
+      "desc": "ドイツ（45×60mm）・日本（30×40mm）・EU（35×45mm）・LinkedIn正方形へ切り抜き。"
+    },
+    {
+      "key": "pdf-dossier-merger",
+      "title": "応募書類PDF結合ツール",
+      "desc": "CV・カバーレター・学位記を1つの提出用PDFにまとめます。"
+    }
+  ],
+  "workspace": {
+    "countryALabel": "国 A（現在の形式）",
+    "countryBLabel": "国 B（応募先市場）",
+    "swapBtn": "A ↔ B 入替",
+    "quickPairsLabel": "よく使う比較：",
+    "quickPairs": {
+      "usDe": "アメリカ vs ドイツ",
+      "ukJp": "イギリス vs 日本",
+      "caAu": "カナダ vs オーストラリア",
+      "aeSa": "UAE vs サウジアラビア",
+      "inPl": "インド vs ポーランド",
+      "brPt": "ブラジル vs ポルトガル"
+    },
+    "statTotalLabel": "比較項目数",
+    "statDiffLabel": "調整が必要な違い",
+    "statSameLabel": "一致する基準",
+    "thStandard": "項目",
+    "thCountryA": "国 A",
+    "thCountryB": "国 B",
+    "thStatus": "判定",
+    "fields": {
+      "region": "地域",
+      "docName": "書類名称",
+      "length": "標準の長さ",
+      "photo": "写真ルール",
+      "paper": "用紙サイズ",
+      "date": "日付形式",
+      "personal": "個人情報"
+    },
+    "badgeMatch": "一致",
+    "badgeAdjust": "要調整",
+    "tagA": "国 A",
+    "tagB": "国 B",
+    "cardHeadingTemplate": "{country} の重要ポイント",
+    "notesHeading": "主なコンプライアンス事項",
+    "portalsTemplate": "主要求人サイト: {list}",
+    "guideBtnTemplate": "{country} ガイドを開く (EN) →",
+    "dataNotice": "ご注意：UIと国名は日本語化されていますが、比較表の詳細データ・概要文・リンク先ガイド本文は現在英語（EN）で表示されます。",
+    "statusLabels": {
+      "Required": "必須",
+      "Avoid": "避ける",
+      "Optional": "任意",
+      "Recommended": "推奨",
+      "Conditional": "条件付き",
+      "Varies": "場合による"
+    },
+    "countryNames": {
+      "australia-cv-format": "オーストラリア",
+      "austria-cv-format": "オーストリア",
+      "belgium-cv-format": "ベルギー",
+      "brazil-cv-format": "ブラジル",
+      "canada-cv-format": "カナダ",
+      "denmark-cv-format": "デンマーク",
+      "finland-cv-format": "フィンランド",
+      "france-cv-format": "フランス",
+      "germany-cv-format": "ドイツ",
+      "india-cv-format": "インド",
+      "ireland-cv-format": "アイルランド",
+      "italy-cv-format": "イタリア",
+      "japan-cv-format": "日本",
+      "mexico-cv-format": "メキシコ",
+      "netherlands-cv-format": "オランダ",
+      "new-zealand-cv-format": "ニュージーランド",
+      "norway-cv-format": "ノルウェー",
+      "poland-cv-format": "ポーランド",
+      "portugal-cv-format": "ポルトガル",
+      "saudi-arabia-cv-format": "サウジアラビア",
+      "singapore-cv-format": "シンガポール",
+      "south-africa-cv-format": "南アフリカ",
+      "south-korea-cv-format": "韓国",
+      "spain-cv-format": "スペイン",
+      "sweden-cv-format": "スウェーデン",
+      "switzerland-cv-format": "スイス",
+      "turkey-cv-format": "トルコ",
+      "uae-cv-format": "アラブ首長国連邦",
+      "united-kingdom-cv-format": "イギリス",
+      "united-states-cv-format": "アメリカ"
+    }
+  },
+  "guide": {
+    "trapsHeading": "同じCVを他国へ流用する際によくある4つの落とし穴",
+    "traps": [
+      {
+        "lead": "証明写真と属性情報：",
+        "body": "アメリカ・イギリス・カナダ・アイルランド・オーストラリア・ブラジル・南アフリカでは写真添付がバイアス防止方針に反しますが、日本の履歴書で省くと未完成に見える場合があります。"
+      },
+      {
+        "lead": "欧州の個人情報同意文：",
+        "body": "ポーランド（RODO）やイタリア（GDPR）の国内求人では、現在も明示的なデータ処理同意文が求められることが多いです。"
+      },
+      {
+        "lead": "用紙サイズ：",
+        "body": "北米とメキシコはUS Letter（8.5×11インチ）、その他ほぼすべての国はA4（210×297mm）です。"
+      },
+      {
+        "lead": "公的ID番号：",
+        "body": "PESEL・CPF・CURP・BSN・T.C. Kimlik No・NRIC・SA IDなどの公的番号は応募書類から必ず削除してください。"
+      }
+    ]
+  }
+}

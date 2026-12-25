@@ -13,6 +13,8 @@ export const LOCALIZED_TOOL_SLUGS: LocalizedToolSlug[] = [
   'pdf-dossier-merger',
   'freelance-rate-calculator',
   'resignation-letter-generator',
+  'country-cv-checklist',
+  'country-cv-comparator',
 ];
 
 const toolPageModules = import.meta.glob<{ default?: unknown }>(

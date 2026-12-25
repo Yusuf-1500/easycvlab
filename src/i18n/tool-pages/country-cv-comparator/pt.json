@@ -1,0 +1,132 @@
+{
+  "code": "pt",
+  "slug": "country-cv-comparator",
+  "meta": {
+    "title": "Comparador de CV por País - {count} Mercados Lado a Lado",
+    "description": "Compare regras de CV e resume em {count} países lado a lado: foto, extensão, tamanho de papel, formato de data, privacidade e portais de vagas.",
+    "heading": "Comparador de Formato de CV por País",
+    "summary": "Candidatando-se em mais de um país? Escolha dois de nossos {count} mercados globais para identificar o que combina e o que ajustar antes de enviar.",
+    "breadcrumbLabel": "Comparador de Países",
+    "privacyNote": "Cobre os {count} guias verificados - comparação local imediata",
+    "nextStepHeading": "Próximo passo sugerido",
+    "schemaName": "Comparador de Formato de CV por País",
+    "schemaDescription": "Comparador lateral de normas de CV em {count} países cobrindo foto, tamanho, papel, datas, privacidade e portais."
+  },
+  "nextSteps": [
+    {
+      "key": "country-cv-checklist",
+      "title": "Checklist de CV por país",
+      "desc": "Marque cada regra de forma interativa nos {count} mercados antes do envio."
+    },
+    {
+      "key": "cv-photo-cropper",
+      "title": "Recortador de foto para CV",
+      "desc": "Ajuste fotos para DE (45x60 mm), JP (30x40 mm), UE (35x45 mm) ou LinkedIn."
+    },
+    {
+      "key": "pdf-dossier-merger",
+      "title": "Unificador de dossiê PDF",
+      "desc": "Junte currículo, carta e diplomas em um único PDF."
+    }
+  ],
+  "workspace": {
+    "countryALabel": "País A (Formato atual)",
+    "countryBLabel": "País B (Mercado alvo)",
+    "swapBtn": "Trocar A ↔ B",
+    "quickPairsLabel": "Pares rápidos:",
+    "quickPairs": {
+      "usDe": "EUA vs Alemanha",
+      "ukJp": "Reino Unido vs Japão",
+      "caAu": "Canadá vs Austrália",
+      "aeSa": "EAU vs Arábia Saudita",
+      "inPl": "Índia vs Polônia",
+      "brPt": "Brasil vs Portugal"
+    },
+    "statTotalLabel": "Campos comparados",
+    "statDiffLabel": "Diferenças a ajustar",
+    "statSameLabel": "Normas compatíveis",
+    "thStandard": "Padrão",
+    "thCountryA": "País A",
+    "thCountryB": "País B",
+    "thStatus": "Status",
+    "fields": {
+      "region": "Região",
+      "docName": "Nome do documento",
+      "length": "Tamanho padrão",
+      "photo": "Regra de foto",
+      "paper": "Tamanho do papel",
+      "date": "Formato de data",
+      "personal": "Dados pessoais"
+    },
+    "badgeMatch": "Igual",
+    "badgeAdjust": "Ajustar",
+    "tagA": "País A",
+    "tagB": "País B",
+    "cardHeadingTemplate": "Destaques de {country}",
+    "notesHeading": "Notas principais de conformidade",
+    "portalsTemplate": "Principais portais: {list}",
+    "guideBtnTemplate": "Abrir guia de {country} (EN) →",
+    "dataNotice": "Nota: A interface e os nomes de países estão em português; os detalhes da tabela e os guias completos estão atualmente em inglês (EN).",
+    "statusLabels": {
+      "Required": "Obrigatório",
+      "Avoid": "Evitar",
+      "Optional": "Opcional",
+      "Recommended": "Recomendado",
+      "Conditional": "Condicional",
+      "Varies": "Variável"
+    },
+    "countryNames": {
+      "australia-cv-format": "Austrália",
+      "austria-cv-format": "Áustria",
+      "belgium-cv-format": "Bélgica",
+      "brazil-cv-format": "Brasil",
+      "canada-cv-format": "Canadá",
+      "denmark-cv-format": "Dinamarca",
+      "finland-cv-format": "Finlândia",
+      "france-cv-format": "França",
+      "germany-cv-format": "Alemanha",
+      "india-cv-format": "Índia",
+      "ireland-cv-format": "Irlanda",
+      "italy-cv-format": "Itália",
+      "japan-cv-format": "Japão",
+      "mexico-cv-format": "México",
+      "netherlands-cv-format": "Países Baixos",
+      "new-zealand-cv-format": "Nova Zelândia",
+      "norway-cv-format": "Noruega",
+      "poland-cv-format": "Polônia",
+      "portugal-cv-format": "Portugal",
+      "saudi-arabia-cv-format": "Arábia Saudita",
+      "singapore-cv-format": "Singapura",
+      "south-africa-cv-format": "África do Sul",
+      "south-korea-cv-format": "Coreia do Sul",
+      "spain-cv-format": "Espanha",
+      "sweden-cv-format": "Suécia",
+      "switzerland-cv-format": "Suíça",
+      "turkey-cv-format": "Turquia",
+      "uae-cv-format": "EAU",
+      "united-kingdom-cv-format": "Reino Unido",
+      "united-states-cv-format": "Estados Unidos"
+    }
+  },
+  "guide": {
+    "trapsHeading": "As 4 armadilhas mais comuns ao reutilizar um currículo",
+    "traps": [
+      {
+        "lead": "Fotos e dados demográficos:",
+        "body": "Manter foto nos EUA, Reino Unido, Canadá, Austrália, Brasil ou África do Sul fere normas contra viés, enquanto no Rirekisho japonês ela costuma ser obrigatória."
+      },
+      {
+        "lead": "Cláusulas de consentimento na Europa:",
+        "body": "Polônia (RODO) e Itália (GDPR) ainda costumam exigir consentimento explícito para tratamento de dados."
+      },
+      {
+        "lead": "Tamanho do papel:",
+        "body": "América do Norte e México usam US Letter (8.5 x 11 in); quase o restante do mundo usa A4 (210 x 297 mm)."
+      },
+      {
+        "lead": "Documentos nacionais:",
+        "body": "Nunca mantenha CPF, PESEL, CURP, BSN, T.C. Kimlik No, NRIC ou SA ID em candidaturas."
+      }
+    ]
+  }
+}

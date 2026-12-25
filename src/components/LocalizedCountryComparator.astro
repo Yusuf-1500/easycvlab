@@ -1,0 +1,392 @@
+---
+import ToolLayout from '../layouts/ToolLayout.astro';
+import { getCollection } from 'astro:content';
+import { SITE } from '../data/site';
+import { getToolPageHref, getToolPageMessages } from '../i18n/toolPages';
+import type { Locale } from '../i18n/config';
+import type { CountryComparatorMessages } from '../i18n/toolPagesTypes';
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const m = getToolPageMessages<CountryComparatorMessages>('country-cv-comparator', locale);
+const isDefault = locale === 'en';
+const pageUrl = isDefault
+  ? `${SITE.url}/tools/country-cv-comparator/`
+  : `${SITE.url}/${locale}/tools/country-cv-comparator/`;
+
+const countries = (await getCollection('countries'))
+  .map((c) => ({
+    slug: c.id,
+    country: c.data.country,
+    displayName: m.workspace.countryNames[c.id] ?? c.data.country,
+    region: c.data.region,
+    preferredTerm: c.data.preferredTerm,
+    standardLength: c.data.standardLength,
+    photoRule: c.data.photoRule,
+    personalDetails: c.data.personalDetails,
+    paperSize: c.data.paperSize,
+    dateFormat: c.data.dateFormat,
+    overview: c.data.overview,
+    quickRules: c.data.quickRules,
+    jobBoards: c.data.jobBoards,
+  }))
+  .sort((a, b) => a.displayName.localeCompare(b.displayName, locale));
+
+const totalCountries = String(countries.length);
+const withCount = (s: string) => s.replaceAll('{count}', totalCountries);
+
+const schema = {
+  '@context': 'https://schema.org',
+  '@type': 'SoftwareApplication',
+  name: m.meta.schemaName,
+  applicationCategory: 'BusinessApplication',
+  operatingSystem: 'Any (Web Browser)',
+  inLanguage: locale,
+  offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
+  url: pageUrl,
+  description: withCount(m.meta.schemaDescription),
+};
+
+const nextSteps = m.nextSteps.map((s) => ({
+  title: s.title,
+  desc: withCount(s.desc),
+  href: getToolPageHref(s.key, locale),
+}));
+
+const clientI18n = {
+  isDefault,
+  fields: m.workspace.fields,
+  badgeMatch: m.workspace.badgeMatch,
+  badgeAdjust: m.workspace.badgeAdjust,
+  tagA: m.workspace.tagA,
+  tagB: m.workspace.tagB,
+  cardHeadingTemplate: m.workspace.cardHeadingTemplate,
+  notesHeading: m.workspace.notesHeading,
+  portalsTemplate: m.workspace.portalsTemplate,
+  guideBtnTemplate: m.workspace.guideBtnTemplate,
+  statusLabels: m.workspace.statusLabels,
+  countryNames: m.workspace.countryNames,
+};
+---
+
+<ToolLayout
+  lang={locale}
+  title={withCount(m.meta.title)}
+  description={withCount(m.meta.description)}
+  heading={m.meta.heading}
+  summary={withCount(m.meta.summary)}
+  breadcrumbLabel={m.meta.breadcrumbLabel}
+  privacyNote={withCount(m.meta.privacyNote)}
+  nextStepHeading={m.meta.nextStepHeading}
+  nextSteps={nextSteps}
+  schema={schema}
+>
+  <div slot="workspace" class="space-y-6">
+    <div class="rounded-2xl border border-slate-200 bg-white p-6 shadow-xs space-y-4">
+      <div class="grid gap-4 md:grid-cols-[minmax(0,1fr)_auto_minmax(0,1fr)] md:items-end">
+        <div>
+          <label for="cm-a" class="block text-xs font-bold uppercase tracking-wider text-blue-700">{m.workspace.countryALabel}</label>
+          <select id="cm-a" class="mt-1.5 w-full rounded-lg border border-slate-300 bg-white px-3 py-2.5 text-sm font-semibold text-slate-900">
+            {countries.map((c) => (
+              <option value={c.slug}>{c.displayName} ({c.region})</option>
+            ))}
+          </select>
+        </div>
+
+        <button
+          id="cm-swap"
+          type="button"
+          class="cursor-pointer self-center rounded-lg border border-slate-300 bg-slate-50 px-4 py-2 text-xs font-bold text-slate-700 hover:bg-blue-50 hover:border-blue-300 hover:text-blue-700 transition md:mb-0.5"
+        >
+          {m.workspace.swapBtn}
+        </button>
+
+        <div>
+          <label for="cm-b" class="block text-xs font-bold uppercase tracking-wider text-emerald-700">{m.workspace.countryBLabel}</label>
+          <select id="cm-b" class="mt-1.5 w-full rounded-lg border border-slate-300 bg-white px-3 py-2.5 text-sm font-semibold text-slate-900">
+            {countries.map((c) => (
+              <option value={c.slug}>{c.displayName} ({c.region})</option>
+            ))}
+          </select>
+        </div>
+      </div>
+
+      <div class="flex flex-wrap items-center gap-2 border-t border-slate-100 pt-3">
+        <span class="text-[11px] font-bold uppercase tracking-wider text-slate-400">{m.workspace.quickPairsLabel}</span>
+        <button type="button" data-a="united-states-cv-format" data-b="germany-cv-format" class="cm-pair cursor-pointer rounded-full border border-slate-200 bg-slate-50 px-3 py-1 text-[11px] font-semibold text-slate-700 hover:border-blue-300 hover:bg-blue-50">{m.workspace.quickPairs.usDe}</button>
+        <button type="button" data-a="united-kingdom-cv-format" data-b="japan-cv-format" class="cm-pair cursor-pointer rounded-full border border-slate-200 bg-slate-50 px-3 py-1 text-[11px] font-semibold text-slate-700 hover:border-blue-300 hover:bg-blue-50">{m.workspace.quickPairs.ukJp}</button>
+        <button type="button" data-a="canada-cv-format" data-b="australia-cv-format" class="cm-pair cursor-pointer rounded-full border border-slate-200 bg-slate-50 px-3 py-1 text-[11px] font-semibold text-slate-700 hover:border-blue-300 hover:bg-blue-50">{m.workspace.quickPairs.caAu}</button>
+        <button type="button" data-a="uae-cv-format" data-b="saudi-arabia-cv-format" class="cm-pair cursor-pointer rounded-full border border-slate-200 bg-slate-50 px-3 py-1 text-[11px] font-semibold text-slate-700 hover:border-blue-300 hover:bg-blue-50">{m.workspace.quickPairs.aeSa}</button>
+        <button type="button" data-a="india-cv-format" data-b="poland-cv-format" class="cm-pair cursor-pointer rounded-full border border-slate-200 bg-slate-50 px-3 py-1 text-[11px] font-semibold text-slate-700 hover:border-blue-300 hover:bg-blue-50">{m.workspace.quickPairs.inPl}</button>
+        <button type="button" data-a="brazil-cv-format" data-b="portugal-cv-format" class="cm-pair cursor-pointer rounded-full border border-slate-200 bg-slate-50 px-3 py-1 text-[11px] font-semibold text-slate-700 hover:border-blue-300 hover:bg-blue-50">{m.workspace.quickPairs.brPt}</button>
+      </div>
+    </div>
+
+    {!isDefault && (
+      <p class="rounded-xl border border-amber-200 bg-amber-50/70 px-4 py-2.5 text-xs leading-relaxed text-amber-900">
+        {m.workspace.dataNotice}
+      </p>
+    )}
+
+    <div class="grid gap-4 sm:grid-cols-3">
+      <div class="rounded-xl border border-slate-200 bg-white p-4 shadow-xs">
+        <p class="text-[11px] font-bold uppercase tracking-wider text-slate-500">{m.workspace.statTotalLabel}</p>
+        <p id="cm-stat-total" dir="ltr" class="mt-1 inline-block text-2xl font-extrabold text-slate-900">7</p>
+      </div>
+      <div class="rounded-xl border border-amber-200 bg-amber-50/50 p-4 shadow-xs">
+        <p class="text-[11px] font-bold uppercase tracking-wider text-amber-700">{m.workspace.statDiffLabel}</p>
+        <p id="cm-stat-diff" dir="ltr" class="mt-1 inline-block text-2xl font-extrabold text-amber-800">0</p>
+      </div>
+      <div class="rounded-xl border border-emerald-200 bg-emerald-50/50 p-4 shadow-xs">
+        <p class="text-[11px] font-bold uppercase tracking-wider text-emerald-700">{m.workspace.statSameLabel}</p>
+        <p id="cm-stat-same" dir="ltr" class="mt-1 inline-block text-2xl font-extrabold text-emerald-800">0</p>
+      </div>
+    </div>
+
+    <div class="overflow-x-auto rounded-2xl border border-slate-200 bg-white shadow-xs">
+      <table class="w-full min-w-[680px] text-start text-sm">
+        <thead class="border-b border-slate-200 bg-slate-50 text-xs uppercase tracking-wider text-slate-600">
+          <tr>
+            <th class="px-5 py-3.5 text-start font-bold">{m.workspace.thStandard}</th>
+            <th id="cm-th-a" class="px-5 py-3.5 text-start font-bold text-blue-700">{m.workspace.thCountryA}</th>
+            <th id="cm-th-b" class="px-5 py-3.5 text-start font-bold text-emerald-700">{m.workspace.thCountryB}</th>
+            <th class="px-5 py-3.5 text-start font-bold">{m.workspace.thStatus}</th>
+          </tr>
+        </thead>
+        <tbody id="cm-rows" class="divide-y divide-slate-100"></tbody>
+      </table>
+    </div>
+
+    <div id="cm-cards" class="grid gap-6 md:grid-cols-2"></div>
+  </div>
+
+  <div slot="guide" class="space-y-8">
+    <section>
+      <h2 class="text-2xl font-bold text-slate-900">{m.guide.trapsHeading}</h2>
+      <ul class="mt-3 list-disc space-y-2 ps-5">
+        {m.guide.traps.map((t) => (
+          <li><strong>{t.lead}</strong> {t.body}</li>
+        ))}
+      </ul>
+    </section>
+  </div>
+
+  <script type="application/json" id="cmp-data" set:html={JSON.stringify(countries).replaceAll('<', '\\u003c')} />
+  <script type="application/json" id="cm-i18n" set:html={JSON.stringify(clientI18n).replaceAll('<', '\\u003c')} />
+
+  <script>
+    interface Rule { label: string; status: string; note: string; }
+    interface Board { name: string; focus: string; }
+    interface CountryRec {
+      slug: string;
+      country: string;
+      displayName: string;
+      region: string;
+      preferredTerm: string;
+      standardLength: string;
+      photoRule: string;
+      personalDetails: string;
+      paperSize: string;
+      dateFormat: string;
+      overview: string;
+      quickRules: Rule[];
+      jobBoards: Board[];
+    }
+    interface ComparatorI18n {
+      isDefault: boolean;
+      fields: {
+        region: string;
+        docName: string;
+        length: string;
+        photo: string;
+        paper: string;
+        date: string;
+        personal: string;
+      };
+      badgeMatch: string;
+      badgeAdjust: string;
+      tagA: string;
+      tagB: string;
+      cardHeadingTemplate: string;
+      notesHeading: string;
+      portalsTemplate: string;
+      guideBtnTemplate: string;
+      statusLabels: Record<string, string>;
+      countryNames: Record<string, string>;
+    }
+
+    const raw = document.getElementById('cmp-data')?.textContent ?? '[]';
+    const items: CountryRec[] = JSON.parse(raw);
+    const i18n = JSON.parse(document.getElementById('cm-i18n')?.textContent ?? '{}') as ComparatorI18n;
+
+    const aEl = document.getElementById('cm-a') as HTMLSelectElement;
+    const bEl = document.getElementById('cm-b') as HTMLSelectElement;
+    const swapBtn = document.getElementById('cm-swap') as HTMLButtonElement;
+    const thA = document.getElementById('cm-th-a') as HTMLTableCellElement;
+    const thB = document.getElementById('cm-th-b') as HTMLTableCellElement;
+    const rowsEl = document.getElementById('cm-rows') as HTMLTableSectionElement;
+    const cardsEl = document.getElementById('cm-cards') as HTMLDivElement;
+    const statDiff = document.getElementById('cm-stat-diff') as HTMLParagraphElement;
+    const statSame = document.getElementById('cm-stat-same') as HTMLParagraphElement;
+    const statTotal = document.getElementById('cm-stat-total') as HTMLParagraphElement;
+
+    aEl.value = 'united-states-cv-format';
+    bEl.value = 'germany-cv-format';
+
+    const norm = (s: string) => s.toLowerCase().replace(/[^a-z0-9]/g, '');
+    const getName = (rec: CountryRec) => i18n.countryNames?.[rec.slug] ?? rec.displayName ?? rec.country;
+    const getStatusLabel = (status: string) => i18n.statusLabels?.[status] ?? status;
+
+    const render = () => {
+      const a = items.find((c) => c.slug === aEl.value) ?? items[0];
+      const b = items.find((c) => c.slug === bEl.value) ?? items[1] ?? items[0];
+      if (!a || !b) return;
+
+      const nameA = getName(a);
+      const nameB = getName(b);
+      thA.textContent = nameA;
+      thB.textContent = nameB;
+
+      const fields: Array<{ label: string; va: string; vb: string }> = [
+        { label: i18n.fields.region, va: a.region, vb: b.region },
+        { label: i18n.fields.docName, va: a.preferredTerm, vb: b.preferredTerm },
+        { label: i18n.fields.length, va: a.standardLength, vb: b.standardLength },
+        { label: i18n.fields.photo, va: a.photoRule, vb: b.photoRule },
+        { label: i18n.fields.paper, va: a.paperSize, vb: b.paperSize },
+        { label: i18n.fields.date, va: a.dateFormat, vb: b.dateFormat },
+        { label: i18n.fields.personal, va: a.personalDetails, vb: b.personalDetails },
+      ];
+
+      let diffCount = 0;
+      let sameCount = 0;
+      rowsEl.replaceChildren();
+
+      fields.forEach((f) => {
+        const isSame = norm(f.va) === norm(f.vb);
+        if (isSame) sameCount++;
+        else diffCount++;
+
+        const tr = document.createElement('tr');
+        tr.className = isSame ? '' : 'bg-amber-50/30';
+
+        const tdL = document.createElement('td');
+        tdL.className = 'px-5 py-3.5 text-start font-bold text-slate-900';
+        tdL.textContent = f.label;
+
+        const tdA = document.createElement('td');
+        if (!i18n.isDefault) tdA.dir = 'ltr';
+        tdA.className = 'px-5 py-3.5 text-start text-slate-700';
+        tdA.textContent = f.va;
+
+        const tdB = document.createElement('td');
+        if (!i18n.isDefault) tdB.dir = 'ltr';
+        tdB.className = 'px-5 py-3.5 text-start text-slate-700';
+        tdB.textContent = f.vb;
+
+        const tdS = document.createElement('td');
+        tdS.className = 'px-5 py-3.5 text-start';
+        const badge = document.createElement('span');
+        badge.className = `inline-flex rounded-md px-2 py-0.5 text-[11px] font-bold ring-1 ${
+          isSame ? 'bg-emerald-50 text-emerald-700 ring-emerald-200' : 'bg-amber-50 text-amber-800 ring-amber-200'
+        }`;
+        badge.textContent = isSame ? i18n.badgeMatch : i18n.badgeAdjust;
+        tdS.appendChild(badge);
+
+        tr.appendChild(tdL);
+        tr.appendChild(tdA);
+        tr.appendChild(tdB);
+        tr.appendChild(tdS);
+        rowsEl.appendChild(tr);
+      });
+
+      statTotal.textContent = String(fields.length);
+      statDiff.textContent = String(diffCount);
+      statSame.textContent = String(sameCount);
+
+      cardsEl.replaceChildren();
+      [
+        { rec: a, display: nameA, accent: 'border-blue-200', badgeCls: 'bg-blue-50 text-blue-700', tag: i18n.tagA },
+        { rec: b, display: nameB, accent: 'border-emerald-200', badgeCls: 'bg-emerald-50 text-emerald-700', tag: i18n.tagB },
+      ].forEach(({ rec, display, accent, badgeCls, tag }) => {
+        const card = document.createElement('article');
+        card.className = `flex flex-col rounded-2xl border ${accent} bg-white p-6 shadow-xs`;
+
+        const top = document.createElement('div');
+        top.className = 'flex items-center justify-between gap-2';
+        const h = document.createElement('h2');
+        h.className = 'text-lg font-extrabold text-slate-900';
+        h.textContent = i18n.cardHeadingTemplate.replaceAll('{country}', display);
+        const tg = document.createElement('span');
+        tg.className = `rounded px-2 py-0.5 text-[10px] font-bold ${badgeCls}`;
+        tg.textContent = tag;
+        top.appendChild(h);
+        top.appendChild(tg);
+
+        const ov = document.createElement('p');
+        if (!i18n.isDefault) ov.dir = 'ltr';
+        ov.className = 'mt-2 text-start text-xs leading-relaxed text-slate-600';
+        ov.textContent = rec.overview;
+
+        const rulesTitle = document.createElement('p');
+        rulesTitle.className = 'mt-4 text-[11px] font-bold uppercase tracking-wider text-slate-500';
+        rulesTitle.textContent = i18n.notesHeading;
+
+        const ul = document.createElement('ul');
+        if (!i18n.isDefault) ul.dir = 'ltr';
+        ul.className = 'mt-2 space-y-1.5 text-start text-xs text-slate-700';
+        rec.quickRules.slice(0, 4).forEach((r) => {
+          const li = document.createElement('li');
+          const bld = document.createElement('strong');
+          bld.textContent = `[${getStatusLabel(r.status)}] ${r.label}: `;
+          li.appendChild(bld);
+          li.appendChild(document.createTextNode(r.note));
+          ul.appendChild(li);
+        });
+
+        const boardLine = document.createElement('p');
+        if (!i18n.isDefault) boardLine.dir = 'ltr';
+        boardLine.className = 'mt-4 text-start text-[11px] text-slate-500';
+        boardLine.textContent = i18n.portalsTemplate.replaceAll(
+          '{list}',
+          rec.jobBoards.map((j) => j.name).join(' | ')
+        );
+
+        const link = document.createElement('a');
+        link.href = `/countries/${rec.slug}/`;
+        link.className = 'mt-4 inline-flex w-fit items-center rounded-lg bg-slate-900 px-3.5 py-2 text-xs font-semibold text-white hover:bg-slate-800 transition';
+        link.textContent = i18n.guideBtnTemplate.replaceAll('{country}', display);
+
+        card.appendChild(top);
+        card.appendChild(ov);
+        card.appendChild(rulesTitle);
+        card.appendChild(ul);
+        card.appendChild(boardLine);
+        card.appendChild(link);
+        cardsEl.appendChild(card);
+      });
+    };
+
+    aEl.addEventListener('change', render);
+    bEl.addEventListener('change', render);
+    swapBtn.addEventListener('click', () => {
+      const tmp = aEl.value;
+      aEl.value = bEl.value;
+      bEl.value = tmp;
+      render();
+    });
+
+    document.querySelectorAll('.cm-pair').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const el = btn as HTMLButtonElement;
+        if (el.dataset.a) aEl.value = el.dataset.a;
+        if (el.dataset.b) bEl.value = el.dataset.b;
+        render();
+      });
+    });
+
+    render();
+  </script>
+</ToolLayout>

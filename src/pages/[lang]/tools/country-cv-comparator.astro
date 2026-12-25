@@ -1,0 +1,20 @@
+---
+import LocalizedCountryComparator from '../../../components/LocalizedCountryComparator.astro';
+import { getNonDefaultToolPageLocales } from '../../../i18n/toolPages';
+import type { Locale } from '../../../i18n/config';
+
+export function getStaticPaths() {
+  return getNonDefaultToolPageLocales('country-cv-comparator').map((lang) => ({
+    params: { lang },
+    props: { locale: lang },
+  }));
+}
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+---
+
+<LocalizedCountryComparator locale={locale} />

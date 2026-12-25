@@ -1,0 +1,124 @@
+{
+  "code": "tr",
+  "slug": "country-cv-checklist",
+  "meta": {
+    "title": "Ülke Bazlı CV Kontrol Listesi - {count} Küresel Pazar",
+    "description": "{count} ülke için fotoğraf kuralları, sayfa uzunluğu, kağıt boyutu, tarih formatı ve kişisel bilgi standartlarını içeren etkileşimli CV kontrol listesi.",
+    "heading": "Ülke Bazlı CV Uyum Kontrol Listesi",
+    "summary": "{count} küresel pazardan birini seçin ve başvuruyu göndermeden önce fotoğraf, kağıt boyutu, uzunluk, tarih formatı ve kişisel kimlik kurallarını tek tek işaretleyin.",
+    "breadcrumbLabel": "Ülke CV Kontrol Listesi",
+    "privacyNote": "{count} doğrulanmış ülke rehberini kapsar - anında yerel kontrol",
+    "nextStepHeading": "Önerilen Sonraki Adım",
+    "schemaName": "Ülke Bazlı CV Uyum Kontrol Listesi",
+    "schemaDescription": "{count} ülke için fotoğraf, kağıt boyutu, tarih formatı, uzunluk ve gizlilik standartlarını kapsayan etkileşimli başvuru öncesi kontrol listesi."
+  },
+  "nextSteps": [
+    {
+      "key": "country-cv-comparator",
+      "title": "Ülke CV Karşılaştırıcı",
+      "desc": "Özgeçmişinizi uyarlamadan önce {count} pazardan ikisini yan yana karşılaştırın."
+    },
+    {
+      "key": "pdf-ats-simulator",
+      "title": "PDF ATS Simülatörü",
+      "desc": "Hazır PDF dosyanızı yükleyip okuma sırasını ve iletişim çıkarımını kontrol edin."
+    },
+    {
+      "key": "cv-photo-cropper",
+      "title": "CV Fotoğraf Kırpma Aracı",
+      "desc": "Portrenizi Almanya, Japonya 3x4 cm, AB 35x45 mm veya LinkedIn kare ölçülerine hazırlayın."
+    }
+  ],
+  "workspace": {
+    "selectLabel": "Hedef Ülke ({count} Pazar Mevcut)",
+    "readinessLabel": "Hazırlık Puanı",
+    "countTemplate": "{done} / {total} madde işaretlendi",
+    "headingTemplate": "{country} Başvuru Öncesi Kontrol Listesi",
+    "headingDefault": "Başvuru Öncesi Kontrol Listesi",
+    "resetBtn": "Kutuları Sıfırla",
+    "guideLinkText": "Tam Rehberi Oku (EN) →",
+    "dataNotice": "Not: Ülke adları ve arayüz Türkçeleştirilmiştir; detaylı ülke kural açıklamaları ve bağlı tam rehberler şu an İngilizce (EN) sunulmaktad?r.",
+    "statDocName": "Belge Adı",
+    "statLength": "Hedef Uzunluk",
+    "statPhoto": "Fotoğraf Kuralı",
+    "statPaperDates": "Kağıt ve Tarih",
+    "basePaperLabel": "Kağıt boyutu {paper} olarak ayarlandı",
+    "basePaperNote": "Göndermeden önce kenar boşluklarını ve PDF çıktı hizasını kontrol edin.",
+    "baseDateLabel": "Tutarlı tarih formatı ({date})",
+    "baseDateNote": "Tüm iş ve eğitim kayıtlarında aynı tarih biçimini kullanın.",
+    "baseLengthLabel": "Uzunluk yerel hedefle uyumlu ({length})",
+    "baseLengthNote": "Gereksiz dolguyu silin veya eski rolleri tek satırda özetleyin.",
+    "statusLabels": {
+      "Required": "Zorunlu",
+      "Avoid": "Kaçının",
+      "Optional": "İsteğe Bağlı",
+      "Recommended": "Önerilir",
+      "Conditional": "Koşullu",
+      "Varies": "Değişken"
+    },
+    "countryNames": {
+      "australia-cv-format": "Avustralya",
+      "austria-cv-format": "Avusturya",
+      "belgium-cv-format": "Belçika",
+      "brazil-cv-format": "Brezilya",
+      "canada-cv-format": "Kanada",
+      "denmark-cv-format": "Danimarka",
+      "finland-cv-format": "Finlandiya",
+      "france-cv-format": "Fransa",
+      "germany-cv-format": "Almanya",
+      "india-cv-format": "Hindistan",
+      "ireland-cv-format": "İrlanda",
+      "italy-cv-format": "İtalya",
+      "japan-cv-format": "Japonya",
+      "mexico-cv-format": "Meksika",
+      "netherlands-cv-format": "Hollanda",
+      "new-zealand-cv-format": "Yeni Zelanda",
+      "norway-cv-format": "Norveç",
+      "poland-cv-format": "Polonya",
+      "portugal-cv-format": "Portekiz",
+      "saudi-arabia-cv-format": "Suudi Arabistan",
+      "singapore-cv-format": "Singapur",
+      "south-africa-cv-format": "Güney Afrika",
+      "south-korea-cv-format": "Güney Kore",
+      "spain-cv-format": "İspanya",
+      "sweden-cv-format": "İsveç",
+      "switzerland-cv-format": "İsviçre",
+      "turkey-cv-format": "Türkiye",
+      "uae-cv-format": "BAE",
+      "united-kingdom-cv-format": "Birleşik Krallık",
+      "united-states-cv-format": "ABD"
+    }
+  },
+  "guide": {
+    "whyHeading": "Tek Bir Evrensel CV Şablonu Neden Başarısız Olur?",
+    "whyBody": "Aynı belgeyi farklı ülkelere göndermek güçlü adayları sessizce eleyebilir. Bir pazarda normal sayılan fotoğraf, doğum tarihi veya vergi numarası başka bir ülkede ayrımcılık karşıtı ya da veri gizliliği kurallarını (Güney Afrika POPIA, Brezilya LGPD, Polonya ve İtalya GDPR onay metinleri gibi) ihlal edebilir.",
+    "rulesHeading": "Her Pazar İçin Üç Hızlı Kural",
+    "rules": [
+      {
+        "lead": "Kağıt boyutunu eşleştirin:",
+        "body": "Kuzey Amerika ve Meksika US Letter (8.5 x 11 inç) kullanır; Avrupa, Türkiye, Asya-Pasifik, Orta Doğu, Afrika ve Güney Amerika neredeyse tamamen A4 (210 x 297 mm) kullanır."
+      },
+      {
+        "lead": "Açık CV'lere kimlik numarası yazmayın:",
+        "body": "T.C. Kimlik No, SSN, SIN, PPS, NRIC, BSN, CPR, PESEL, CPF, CURP, Iqama veya SA ID numaralarını başvurudan önce mutlaka silin."
+      },
+      {
+        "lead": "Metin okunabilirliğini doğrulayın:",
+        "body": "Tüm kutuları işaretledikten sonra dışa aktarılan PDF'i {tool} aracımızla tarayıp okuma sırasını onaylayın."
+      }
+    ],
+    "atsToolText": "PDF ATS Simülatörü",
+    "faqHeading": "Sıkça Sorulan Sorular",
+    "faqs": [
+      {
+        "q": "Başvurmadan önce kutuların %100'ünü işaretlemem gerekir mi?",
+        "a": "Önce tüm Zorunlu ve Kaçının maddelerine odaklanın. İsteğe bağlı maddeler (Almanya'da fotoğraf veya Singapur/BAE'de ihbar süresi gibi) işveren türüne ve ilana göre değişir."
+      },
+      {
+        "q": "İki ülkeyi yan yana karşılaştırabilir miyim?",
+        "a": "Evet — fotoğraf, uzunluk, kağıt boyutu ve gizlilik farklarını görmek için {tool} aracını açabilirsiniz."
+      }
+    ],
+    "comparatorToolText": "Ülke CV Karşılaştırıcı"
+  }
+}

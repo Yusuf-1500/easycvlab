@@ -9,7 +9,9 @@ export type LocalizedToolSlug =
   | 'cv-readability-checker'
   | 'pdf-dossier-merger'
   | 'freelance-rate-calculator'
-  | 'resignation-letter-generator';
+  | 'resignation-letter-generator'
+  | 'country-cv-checklist'
+  | 'country-cv-comparator';
 
 export interface PhotoCropperPresetText {
   optionLabel: string;
@@ -813,5 +815,138 @@ export interface ResignationLetterMessages {
     notices: { lead: string; body: string }[];
     leaveOutHeading: string;
     leaveOutBody: string;
+  };
+}
+
+export interface CountryChecklistMessages {
+  code: string;
+  slug: 'country-cv-checklist';
+  meta: {
+    title: string;
+    description: string;
+    heading: string;
+    summary: string;
+    breadcrumbLabel: string;
+    privacyNote: string;
+    nextStepHeading: string;
+    schemaName: string;
+    schemaDescription: string;
+  };
+  nextSteps: {
+    key: 'country-cv-comparator' | 'pdf-ats-simulator' | 'cv-photo-cropper';
+    title: string;
+    desc: string;
+  }[];
+  workspace: {
+    selectLabel: string;
+    readinessLabel: string;
+    countTemplate: string;
+    headingTemplate: string;
+    headingDefault: string;
+    resetBtn: string;
+    guideLinkText: string;
+    dataNotice: string;
+    statDocName: string;
+    statLength: string;
+    statPhoto: string;
+    statPaperDates: string;
+    basePaperLabel: string;
+    basePaperNote: string;
+    baseDateLabel: string;
+    baseDateNote: string;
+    baseLengthLabel: string;
+    baseLengthNote: string;
+    statusLabels: {
+      Required: string;
+      Avoid: string;
+      Optional: string;
+      Recommended: string;
+      Conditional: string;
+      Varies: string;
+    };
+    countryNames: Record<string, string>;
+  };
+  guide: {
+    whyHeading: string;
+    whyBody: string;
+    rulesHeading: string;
+    rules: { lead: string; body: string }[];
+    atsToolText: string;
+    faqHeading: string;
+    faqs: { q: string; a: string }[];
+    comparatorToolText: string;
+  };
+}
+
+export interface CountryComparatorMessages {
+  code: string;
+  slug: 'country-cv-comparator';
+  meta: {
+    title: string;
+    description: string;
+    heading: string;
+    summary: string;
+    breadcrumbLabel: string;
+    privacyNote: string;
+    nextStepHeading: string;
+    schemaName: string;
+    schemaDescription: string;
+  };
+  nextSteps: {
+    key: 'country-cv-checklist' | 'cv-photo-cropper' | 'pdf-dossier-merger';
+    title: string;
+    desc: string;
+  }[];
+  workspace: {
+    countryALabel: string;
+    countryBLabel: string;
+    swapBtn: string;
+    quickPairsLabel: string;
+    quickPairs: {
+      usDe: string;
+      ukJp: string;
+      caAu: string;
+      aeSa: string;
+      inPl: string;
+      brPt: string;
+    };
+    statTotalLabel: string;
+    statDiffLabel: string;
+    statSameLabel: string;
+    thStandard: string;
+    thCountryA: string;
+    thCountryB: string;
+    thStatus: string;
+    fields: {
+      region: string;
+      docName: string;
+      length: string;
+      photo: string;
+      paper: string;
+      date: string;
+      personal: string;
+    };
+    badgeMatch: string;
+    badgeAdjust: string;
+    tagA: string;
+    tagB: string;
+    cardHeadingTemplate: string;
+    notesHeading: string;
+    portalsTemplate: string;
+    guideBtnTemplate: string;
+    dataNotice: string;
+    statusLabels: {
+      Required: string;
+      Avoid: string;
+      Optional: string;
+      Recommended: string;
+      Conditional: string;
+      Varies: string;
+    };
+    countryNames: Record<string, string>;
+  };
+  guide: {
+    trapsHeading: string;
+    traps: { lead: string; body: string }[];
   };
 }
