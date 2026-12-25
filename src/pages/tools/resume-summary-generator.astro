@@ -1,0 +1,254 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+
+const schema = {
+  '@context': 'https://schema.org',
+  '@type': 'SoftwareApplication',
+  name: 'Resume Summary Generator',
+  applicationCategory: 'BusinessApplication',
+  operatingSystem: 'Any (Web Browser)',
+  offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
+  url: 'https://easycvlab.com/tools/resume-summary-generator',
+  description: 'Free browser-based resume summary and personal profile generator creating 3 tailored variations with instant copy.',
+};
+---
+
+<BaseLayout
+  title="Free Resume Summary Generator — 3 Tailored Profile Options"
+  description="Generate a punchy resume summary or UK/EU personal profile in seconds. Enter your role, years of experience, top skills, and achievement—zero sign-up or uploads."
+  schema={schema}
+>
+  <section class="border-b border-slate-200 bg-white">
+    <div class="mx-auto max-w-6xl px-4 py-10 sm:px-6">
+      <nav class="text-xs font-medium text-slate-500">
+        <a href="/" class="hover:text-blue-600">Home</a>
+        <span class="mx-2">/</span>
+        <a href="/tools" class="hover:text-blue-600">Free Tools</a>
+        <span class="mx-2">/</span>
+        <span class="text-slate-800">Resume Summary Generator</span>
+      </nav>
+      <h1 class="mt-3 text-3xl font-extrabold tracking-tight text-slate-900 sm:text-4xl">
+        Resume Summary Generator
+      </h1>
+      <p class="mt-2 max-w-3xl text-slate-600">
+        Create 3 clear, recruiter-ready opening summaries tailored to your experience level and region. Customize any line with your exact numbers before pasting onto your CV.
+      </p>
+    </div>
+  </section>
+
+  <section class="mx-auto max-w-6xl px-4 py-10 sm:px-6">
+    <div class="grid gap-8 lg:grid-cols-12">
+      <form id="sum-form" class="space-y-4 rounded-xl border border-slate-200 bg-white p-6 shadow-xs lg:col-span-5">
+        <div>
+          <label for="s-role" class="block text-xs font-bold uppercase tracking-wider text-slate-700">Target Job Title</label>
+          <input id="s-role" type="text" placeholder="e.g. Data Analyst" class="mt-1.5 w-full rounded-lg border border-slate-300 px-3 py-2 text-sm focus:border-blue-500 focus:outline-none" />
+        </div>
+
+        <div class="grid gap-4 sm:grid-cols-2">
+          <div>
+            <label for="s-level" class="block text-xs font-bold text-slate-700">Experience Level</label>
+            <select id="s-level" class="mt-1 w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm focus:border-blue-500 focus:outline-none">
+              <option value="entry">Entry-Level / Graduate</option>
+              <option value="early">Early-Career (1-3 yrs)</option>
+              <option value="mid" selected>Mid-Level (4-7 yrs)</option>
+              <option value="senior">Senior / Lead (8+ yrs)</option>
+              <option value="pivot">Career Changer</option>
+            </select>
+          </div>
+          <div>
+            <label for="s-years" class="block text-xs font-bold text-slate-700">Years of Experience</label>
+            <input id="s-years" type="text" placeholder="e.g. 4+" class="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2 text-sm focus:border-blue-500 focus:outline-none" />
+          </div>
+        </div>
+
+        <div>
+          <label for="s-skills" class="block text-xs font-bold text-slate-700">Top 2-4 Skills or Tools (comma-separated)</label>
+          <input id="s-skills" type="text" placeholder="e.g. SQL, Power BI, Python, KPI reporting" class="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2 text-sm focus:border-blue-500 focus:outline-none" />
+        </div>
+
+        <div>
+          <label for="s-impact" class="block text-xs font-bold text-slate-700">Key Achievement or Outcome</label>
+          <input id="s-impact" type="text" placeholder="e.g. cutting weekly reporting time by 12 hours" class="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2 text-sm focus:border-blue-500 focus:outline-none" />
+        </div>
+
+        <div>
+          <label for="s-style" class="block text-xs font-bold text-slate-700">Regional Heading &amp; Spelling Style</label>
+          <select id="s-style" class="mt-1 w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm focus:border-blue-500 focus:outline-none">
+            <option value="us">US / Canada — Professional Summary</option>
+            <option value="uk">UK / Europe — Personal Profile</option>
+          </select>
+        </div>
+
+        <div class="flex flex-wrap gap-2 pt-2">
+          <button id="s-generate" type="button" class="cursor-pointer rounded-lg bg-blue-600 px-5 py-2.5 text-sm font-semibold text-white hover:bg-blue-700 transition">
+            Generate 3 Options
+          </button>
+          <button id="s-sample" type="button" class="cursor-pointer rounded-lg border border-slate-300 bg-white px-4 py-2.5 text-sm font-semibold text-slate-700 hover:bg-slate-50 transition">
+            Load Sample
+          </button>
+        </div>
+      </form>
+
+      <div id="s-output" class="space-y-4 lg:col-span-7"></div>
+    </div>
+
+    <article class="mt-14 max-w-3xl space-y-6 text-slate-700 leading-relaxed">
+      <section>
+        <h2 class="text-2xl font-bold text-slate-900">What Makes a Strong Resume Summary?</h2>
+        <p class="mt-2">
+          Hiring managers skim the top third of your CV first. The strongest summaries stay between <strong>2 and 4 lines (35 to 60 words)</strong> and answer three quick questions: <em>Who are you professionally? What exact tools or skills do you bring? What measurable result proves you can deliver?</em>
+        </p>
+      </section>
+      <section>
+        <h2 class="text-2xl font-bold text-slate-900">Summary vs. Personal Profile</h2>
+        <ul class="mt-2 list-disc space-y-1.5 pl-5">
+          <li><strong>United States &amp; Canada:</strong> Use the heading <em>Professional Summary</em> with crisp metric-led phrasing and zero first-person pronouns.</li>
+          <li><strong>United Kingdom &amp; Ireland:</strong> Use the heading <em>Personal Profile</em> in grounded British English (<em>organised, analysed, specialised</em>).</li>
+          <li><strong>Check it next:</strong> Run your full CV draft through our <a href="/tools/cv-readability-checker" class="font-semibold text-blue-600 underline">CV Readability Checker</a> or match job terms inside the <a href="/tools/ats-keyword-matcher" class="font-semibold text-blue-600 underline">ATS Keyword Matcher</a>.</li>
+        </ul>
+      </section>
+    </article>
+  </section>
+
+  <script>
+    const roleEl = document.getElementById('s-role') as HTMLInputElement;
+    const levelEl = document.getElementById('s-level') as HTMLSelectElement;
+    const yearsEl = document.getElementById('s-years') as HTMLInputElement;
+    const skillsEl = document.getElementById('s-skills') as HTMLInputElement;
+    const impactEl = document.getElementById('s-impact') as HTMLInputElement;
+    const styleEl = document.getElementById('s-style') as HTMLSelectElement;
+    const genBtn = document.getElementById('s-generate') as HTMLButtonElement;
+    const sampleBtn = document.getElementById('s-sample') as HTMLButtonElement;
+    const outEl = document.getElementById('s-output') as HTMLDivElement;
+
+    const formatSkills = (raw: string): string => {
+      const items = raw.split(',').map((s) => s.trim()).filter(Boolean);
+      if (items.length === 0) return 'core industry tools and cross-functional workflows';
+      if (items.length === 1) return items[0];
+      if (items.length === 2) return `${items[0]} and ${items[1]}`;
+      return `${items.slice(0, -1).join(', ')}, and ${items[items.length - 1]}`;
+    };
+
+    const generateOptions = () => {
+      const role = roleEl.value.trim() || '[Target Job Title]';
+      const level = levelEl.value;
+      const years = yearsEl.value.trim();
+      const skillsText = formatSkills(skillsEl.value);
+      const impact = impactEl.value.trim().replace(/\.$/, '');
+      const style = styleEl.value;
+      const heading = style === 'uk' ? 'PERSONAL PROFILE' : 'PROFESSIONAL SUMMARY';
+      const spFocused = style === 'uk' ? 'specialising in' : 'specializing in';
+      const spOptimise = style === 'uk' ? 'optimising' : 'optimizing';
+      const spOrganised = style === 'uk' ? 'Well-organised' : 'Well-organized';
+
+      let introYears = '';
+      if (level === 'entry') introYears = 'Recent graduate and aspiring';
+      else if (level === 'pivot') introYears = 'Transitioning professional targeting';
+      else if (level === 'senior') introYears = `Senior`;
+      else introYears = 'Detail-oriented';
+
+      const expPhrase =
+        level === 'entry'
+          ? 'with hands-on academic and project experience in'
+          : level === 'pivot'
+          ? `with transferable background${years ? ` (${years} years)` : ''} and practical training in`
+          : `with ${years || (level === 'senior' ? '8+' : level === 'early' ? '2+' : '4+')} years of experience in`;
+
+      const winSentence1 = impact
+        ? `Known for ${impact}.`
+        : 'Committed to delivering measurable quality, accuracy, and reliable team execution.';
+      const winSentence2 = impact
+        ? `Track record includes ${impact} while partnering smoothly with stakeholders.`
+        : 'Experienced collaborating with cross-functional teams to meet tight operational deadlines.';
+      const winSentence3 = impact
+        ? `Delivered results including ${impact}.`
+        : 'Ready to contribute immediately with practical technical fluency and disciplined execution.';
+
+      const cards = [
+        {
+          label: 'Option 1 — Results-Driven',
+          badge: 'Best for US/Tech ATS',
+          text: `${introYears} ${role} ${expPhrase} ${skillsText}. ${winSentence1}`,
+        },
+        {
+          label: 'Option 2 — Balanced & Stakeholder-Focused',
+          badge: 'Best for Corporate Roles',
+          text: `${role} ${spFocused} ${skillsText}, bringing ${years ? `${years} years of ` : ''}practical background ${spOptimise} workflows and quality standards. ${winSentence2}`,
+        },
+        {
+          label: 'Option 3 — Short & Punchy (2 Lines)',
+          badge: 'Best for 1-Page CVs',
+          text: `${spOrganised} ${role} skilled in ${skillsText}. ${winSentence3}`,
+        },
+      ];
+
+      outEl.replaceChildren();
+      for (const item of cards) {
+        const card = document.createElement('article');
+        card.className = 'rounded-xl border border-slate-200 bg-white p-6 shadow-xs';
+
+        const top = document.createElement('div');
+        top.className = 'flex flex-wrap items-center justify-between gap-2';
+
+        const left = document.createElement('div');
+        const label = document.createElement('h2');
+        label.className = 'text-base font-bold text-slate-900';
+        label.textContent = item.label;
+        const badge = document.createElement('span');
+        badge.className = 'mt-1 inline-block rounded-md bg-blue-50 px-2 py-0.5 text-[11px] font-semibold text-blue-700';
+        badge.textContent = item.badge;
+        left.appendChild(label);
+        left.appendChild(badge);
+
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'cursor-pointer rounded-lg border border-slate-300 bg-white px-3.5 py-1.5 text-xs font-semibold text-slate-700 hover:bg-blue-50 hover:border-blue-300 hover:text-blue-700 transition';
+        btn.textContent = 'Copy Text';
+        btn.addEventListener('click', () => {
+          navigator.clipboard?.writeText(item.text);
+          btn.textContent = 'Copied!';
+          setTimeout(() => { btn.textContent = 'Copy Text'; }, 1200);
+        });
+
+        top.appendChild(left);
+        top.appendChild(btn);
+
+        const headLine = document.createElement('p');
+        headLine.className = 'mt-4 text-[11px] font-bold tracking-wider text-slate-400';
+        headLine.textContent = heading;
+
+        const body = document.createElement('p');
+        body.className = 'mt-1 text-sm leading-relaxed text-slate-800';
+        body.textContent = item.text;
+
+        const wc = item.text.split(/\s+/).filter(Boolean).length;
+        const meta = document.createElement('p');
+        meta.className = 'mt-3 text-xs text-slate-500';
+        meta.textContent = `${wc} words`;
+
+        card.appendChild(top);
+        card.appendChild(headLine);
+        card.appendChild(body);
+        card.appendChild(meta);
+        outEl.appendChild(card);
+      }
+    };
+
+    genBtn.addEventListener('click', generateOptions);
+    sampleBtn.addEventListener('click', () => {
+      roleEl.value = 'Project Manager';
+      levelEl.value = 'mid';
+      yearsEl.value = '5+';
+      skillsEl.value = 'Agile, Jira, stakeholder management, budget control';
+      impactEl.value = 'delivering $1.2M software rollouts 2 weeks early and 6% under budget';
+      generateOptions();
+    });
+
+    [roleEl, levelEl, yearsEl, skillsEl, impactEl, styleEl].forEach((el) => {
+      el.addEventListener('input', generateOptions);
+      el.addEventListener('change', generateOptions);
+    });
+
+    generateOptions();
+  </script>
+</BaseLayout>

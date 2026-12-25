@@ -1,0 +1,218 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+
+const schema = {
+  '@context': 'https://schema.org',
+  '@type': 'SoftwareApplication',
+  name: 'Salary to Hourly Converter',
+  applicationCategory: 'FinanceApplication',
+  operatingSystem: 'Any (Web Browser)',
+  offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
+  url: 'https://easycvlab.com/tools/salary-to-hourly-converter',
+  description: 'Global pay converter turning annual, monthly, bi-weekly, semi-monthly, weekly, daily, and hourly compensation into a clean breakdown across 8 currencies.',
+};
+---
+
+<BaseLayout
+  title="Salary to Hourly Converter — Annual, Monthly & Take-Home Estimator"
+  description="Convert annual salary to hourly, daily, weekly, bi-weekly, semi-monthly, and monthly pay across USD, GBP, EUR, CAD, AUD, JPY, CHF, and TRY."
+  schema={schema}
+>
+  <section class="border-b border-slate-200 bg-white">
+    <div class="mx-auto max-w-6xl px-4 py-10 sm:px-6">
+      <nav class="text-xs font-medium text-slate-500">
+        <a href="/" class="hover:text-blue-600">Home</a>
+        <span class="mx-2">/</span>
+        <a href="/tools" class="hover:text-blue-600">Free Tools</a>
+        <span class="mx-2">/</span>
+        <span class="text-slate-800">Salary to Hourly Converter</span>
+      </nav>
+      <h1 class="mt-3 text-3xl font-extrabold tracking-tight text-slate-900 sm:text-4xl">
+        Salary to Hourly Converter
+      </h1>
+      <p class="mt-2 max-w-3xl text-slate-600">
+        Enter any job offer figure—annual salary, monthly retainer, or hourly rate—to compare every pay period side by side before negotiating or accepting.
+      </p>
+    </div>
+  </section>
+
+  <section class="mx-auto max-w-6xl px-4 py-10 sm:px-6">
+    <div class="grid gap-8 lg:grid-cols-12">
+      <form id="sal-form" class="space-y-4 rounded-xl border border-slate-200 bg-white p-6 shadow-xs lg:col-span-5">
+        <div class="grid gap-4 sm:grid-cols-2">
+          <div>
+            <label for="sal-currency" class="block text-xs font-bold uppercase tracking-wider text-slate-700">Currency</label>
+            <select id="sal-currency" class="mt-1.5 w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm focus:border-blue-500 focus:outline-none">
+              <option value="USD">USD ($)</option>
+              <option value="EUR">EUR (€)</option>
+              <option value="GBP">GBP (£)</option>
+              <option value="CAD">CAD (CA$)</option>
+              <option value="AUD">AUD (A$)</option>
+              <option value="CHF">CHF</option>
+              <option value="JPY">JPY (¥)</option>
+              <option value="TRY">TRY (₺)</option>
+            </select>
+          </div>
+          <div>
+            <label for="sal-period" class="block text-xs font-bold uppercase tracking-wider text-slate-700">Input Pay Period</label>
+            <select id="sal-period" class="mt-1.5 w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm focus:border-blue-500 focus:outline-none">
+              <option value="annual" selected>Annual Salary</option>
+              <option value="monthly">Monthly Pay</option>
+              <option value="biweekly">Bi-weekly (26/yr)</option>
+              <option value="semimonthly">Semi-monthly (24/yr)</option>
+              <option value="weekly">Weekly Pay</option>
+              <option value="daily">Daily Rate</option>
+              <option value="hourly">Hourly Rate</option>
+            </select>
+          </div>
+        </div>
+
+        <div>
+          <label for="sal-amount" class="block text-xs font-bold uppercase tracking-wider text-slate-700">Gross Amount</label>
+          <input id="sal-amount" type="number" min="0" step="any" value="65000" class="mt-1.5 w-full rounded-lg border border-slate-300 px-3 py-2.5 text-lg font-bold text-slate-900 focus:border-blue-500 focus:outline-none" />
+        </div>
+
+        <div class="grid gap-4 sm:grid-cols-3">
+          <div>
+            <label for="sal-hours" class="block text-xs font-bold text-slate-700">Hours / Week</label>
+            <input id="sal-hours" type="number" min="1" max="100" step="0.5" value="40" class="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2 text-sm focus:border-blue-500 focus:outline-none" />
+          </div>
+          <div>
+            <label for="sal-days" class="block text-xs font-bold text-slate-700">Days / Week</label>
+            <input id="sal-days" type="number" min="1" max="7" step="0.5" value="5" class="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2 text-sm focus:border-blue-500 focus:outline-none" />
+          </div>
+          <div>
+            <label for="sal-weeks" class="block text-xs font-bold text-slate-700">Paid Weeks / Yr</label>
+            <input id="sal-weeks" type="number" min="1" max="52" step="1" value="52" class="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2 text-sm focus:border-blue-500 focus:outline-none" />
+          </div>
+        </div>
+
+        <div class="border-t border-slate-100 pt-4">
+          <div class="flex items-center justify-between text-xs font-bold text-slate-700">
+            <label for="sal-tax">Optional Estimated Tax Rate (%)</label>
+            <span id="sal-tax-label" class="text-blue-600">0%</span>
+          </div>
+          <input id="sal-tax" type="range" min="0" max="60" step="1" value="0" class="mt-2 w-full accent-blue-600" />
+          <p class="mt-1 text-[11px] text-slate-500">Manual flat estimate only—does not model country-specific tax brackets, deductions, or social contributions.</p>
+        </div>
+      </form>
+
+      <div class="space-y-4 lg:col-span-7">
+        <div id="sal-results" class="grid gap-4 sm:grid-cols-2"></div>
+        <div id="sal-formula-note" class="rounded-xl border border-slate-200 bg-slate-50 p-4 text-xs text-slate-600"></div>
+      </div>
+    </div>
+
+    <article class="mt-14 max-w-3xl space-y-6 text-slate-700 leading-relaxed">
+      <section>
+        <h2 class="text-2xl font-bold text-slate-900">Bi-Weekly vs. Semi-Monthly Paychecks</h2>
+        <p class="mt-2">
+          Many job seekers confuse these two schedules. <strong>Bi-weekly pay</strong> happens every two weeks, resulting in <strong>26 paychecks per year</strong> (two months each year have three paydays). <strong>Semi-monthly pay</strong> happens twice per month (typically the 1st and 15th), resulting in <strong>24 slightly larger paychecks per year</strong>.
+        </p>
+      </section>
+      <section>
+        <h2 class="text-2xl font-bold text-slate-900">Comparing Freelance Hourly Rates vs. Full-Time Salary</h2>
+        <p class="mt-2">
+          Contractors rarely get paid for all 52 weeks. Try lowering <em>Paid Weeks / Yr</em> from 52 to 48 to reflect unpaid vacation and public holidays, and remember that freelance rates also need to cover self-funded health insurance, pension contributions, software, and taxes.
+        </p>
+      </section>
+    </article>
+  </section>
+
+  <script>
+    const curEl = document.getElementById('sal-currency') as HTMLSelectElement;
+    const perEl = document.getElementById('sal-period') as HTMLSelectElement;
+    const amtEl = document.getElementById('sal-amount') as HTMLInputElement;
+    const hrsEl = document.getElementById('sal-hours') as HTMLInputElement;
+    const daysEl = document.getElementById('sal-days') as HTMLInputElement;
+    const wksEl = document.getElementById('sal-weeks') as HTMLInputElement;
+    const taxEl = document.getElementById('sal-tax') as HTMLInputElement;
+    const taxLbl = document.getElementById('sal-tax-label') as HTMLSpanElement;
+    const resEl = document.getElementById('sal-results') as HTMLDivElement;
+    const noteEl = document.getElementById('sal-formula-note') as HTMLDivElement;
+
+    const fmt = (value: number, currency: string) => {
+      const decimals = currency === 'JPY' ? 0 : 2;
+      return new Intl.NumberFormat('en-US', {
+        style: 'currency',
+        currency,
+        minimumFractionDigits: decimals,
+        maximumFractionDigits: decimals,
+      }).format(value);
+    };
+
+    const calculate = () => {
+      const currency = curEl.value;
+      const period = perEl.value;
+      const amount = Math.max(0, Number(amtEl.value) || 0);
+      const hoursPerWeek = Math.max(1, Number(hrsEl.value) || 40);
+      const daysPerWeek = Math.max(1, Number(daysEl.value) || 5);
+      const weeksPerYear = Math.max(1, Math.min(52, Number(wksEl.value) || 52));
+      const taxRate = Math.max(0, Math.min(60, Number(taxEl.value) || 0));
+
+      taxLbl.textContent = `${taxRate}%`;
+
+      const hoursPerYear = hoursPerWeek * weeksPerYear;
+      const daysPerYear = daysPerWeek * weeksPerYear;
+
+      let annual = amount;
+      if (period === 'monthly') annual = amount * 12;
+      else if (period === 'biweekly') annual = amount * 26;
+      else if (period === 'semimonthly') annual = amount * 24;
+      else if (period === 'weekly') annual = amount * weeksPerYear;
+      else if (period === 'daily') annual = amount * daysPerYear;
+      else if (period === 'hourly') annual = amount * hoursPerYear;
+
+      const netFactor = 1 - taxRate / 100;
+      const netAnnual = annual * netFactor;
+
+      const rows = [
+        { key: 'annual', label: 'Annual', gross: annual, net: netAnnual },
+        { key: 'monthly', label: 'Monthly (12/yr)', gross: annual / 12, net: netAnnual / 12 },
+        { key: 'semimonthly', label: 'Semi-monthly (24/yr)', gross: annual / 24, net: netAnnual / 24 },
+        { key: 'biweekly', label: 'Bi-weekly (26/yr)', gross: annual / 26, net: netAnnual / 26 },
+        { key: 'weekly', label: `Weekly (${weeksPerYear}/yr)`, gross: annual / weeksPerYear, net: netAnnual / weeksPerYear },
+        { key: 'daily', label: `Daily (${daysPerYear} days)`, gross: annual / daysPerYear, net: netAnnual / daysPerYear },
+        { key: 'hourly', label: `Hourly (${hoursPerYear} hrs)`, gross: annual / hoursPerYear, net: netAnnual / hoursPerYear },
+      ];
+
+      resEl.replaceChildren();
+      for (const row of rows) {
+        const card = document.createElement('div');
+        const isActive = row.key === period;
+        card.className = `rounded-xl border p-5 shadow-xs ${
+          isActive ? 'border-blue-400 bg-blue-50/50' : 'border-slate-200 bg-white'
+        }`;
+
+        const lbl = document.createElement('p');
+        lbl.className = 'text-xs font-bold uppercase tracking-wider text-slate-500';
+        lbl.textContent = row.label;
+
+        const gross = document.createElement('p');
+        gross.className = 'mt-2 text-2xl font-extrabold text-slate-900';
+        gross.textContent = fmt(row.gross, currency);
+
+        card.appendChild(lbl);
+        card.appendChild(gross);
+
+        if (taxRate > 0) {
+          const netLine = document.createElement('p');
+          netLine.className = 'mt-1.5 text-xs font-semibold text-emerald-700';
+          netLine.textContent = `Est. take-home: ${fmt(row.net, currency)}`;
+          card.appendChild(netLine);
+        }
+
+        resEl.appendChild(card);
+      }
+
+      noteEl.textContent = `Basis: ${hoursPerWeek} hrs/week × ${weeksPerYear} paid weeks = ${hoursPerYear.toLocaleString('en-US')} total hours/year (${daysPerYear} working days/year).`;
+    };
+
+    [curEl, perEl, amtEl, hrsEl, daysEl, wksEl, taxEl].forEach((el) => {
+      el.addEventListener('input', calculate);
+      el.addEventListener('change', calculate);
+    });
+
+    calculate();
+  </script>
+</BaseLayout>
