@@ -1,0 +1,157 @@
+{
+  "meta": {
+    "code": "tr",
+    "nativeName": "Türkçe",
+    "ogLocale": "tr_TR",
+    "dir": "ltr",
+    "siteTitle": "EasyCVLab - Küresel CV Standartları, Örnekler ve Ücretsiz Kariyer Araçları",
+    "siteDescription": "PDF ATS Simülatörü, fotoğraf kırpıcı, QR vCard ve 30 ülke CV rehberi dahil 23 ücretsiz, gizlilik odaklı tarayıcı içi kariyer aracı."
+  },
+  "nav": {
+    "tools": "Araçlar",
+    "countries": "Ülkeler",
+    "examples": "Örnekler",
+    "guides": "Rehberler",
+    "about": "Hakkımızda",
+    "search": "Ara",
+    "menu": "Menü",
+    "viewAllTools": "Tüm 23 Aracı Gör",
+    "localNote": "Tüm araçlar tarayıcınızda yerel çalışır - 0₺, yükleme yok",
+    "languageLabel": "Dil seç"
+  },
+  "footer": {
+    "tagline": "Ücretsiz ve gizlilik odaklı kariyer laboratuvarı: uluslararası CV kuralları, özgeçmiş örnekleri ve tarayıcı içi iş arama araçları.",
+    "knowledgeBase": "Bilgi Merkezi",
+    "popularTools": "Popüler Araçlar",
+    "trustLegal": "Güven ve Yasal",
+    "links": {
+      "countries": "Ülke CV Standartları",
+      "examples": "CV Örnekleri",
+      "coverLetters": "Ön Yazı Laboratuvarı",
+      "emailScripts": "E-posta Şablonları",
+      "interviewQa": "Mülakat Soruları",
+      "guides": "Kariyer ve ATS Rehberleri",
+      "allTools": "Tüm 23 Ücretsiz Araç",
+      "about": "EasyCVLab Hakkında",
+      "editorialPolicy": "Editoryal Politika",
+      "contact": "İletişim",
+      "privacy": "Gizlilik Politikası",
+      "terms": "Kullanım Şartları"
+    },
+    "rights": "© {year} EasyCVLab.com. Tüm hakları saklıdır."
+  },
+  "home": {
+    "badge": "%100 Ücretsiz ve Gizlilik Odaklı Kariyer Laboratuvarı",
+    "heroTitle": "Küresel CV Standartları ve 23 Tarayıcı İçi Kariyer Aracı",
+    "heroSubtitle": "Ülke bazlı CV kurallarını inceleyin, PDF özgeçmişinizin ATS tarafından nasıl okunduğunu test edin, fotoğraf kırpın ve mülakatlara ücretsiz hazırlanın.",
+    "ctaPrimary": "23 Aracı Keşfet",
+    "ctaSecondary": "30 Ülke CV Rehberi",
+    "toolLanguageNotice": "Not: İnteraktif araç ekranları ve detaylı rehberler yerelleştirme tamamlanana kadar İngilizce (EN etiketiyle) açılır.",
+    "enBadge": "EN",
+    "trustPoints": [
+      "Sunucuya dosya yüklenmez - veriler cihazınızda kalır",
+      "Üyelik yok, abonelik yok, tamamen ücretsiz",
+      "30 küresel iş piyasası için doğrulanmış kurallar"
+    ],
+    "featuredTitle": "En Popüler Tarayıcı Araçları",
+    "featuredSubtitle": "Uluslararası iş başvuruları için hızlı ve gizli yardımcılar.",
+    "openTool": "Aracı Aç",
+    "featuredTools": [
+      {
+        "key": "pdf-ats-simulator",
+        "title": "PDF ATS Ayrıştırma Simülatörü",
+        "desc": "PDF CV'nizin görsel düzenini ATS botlarının okuduğu ham metinle yan yana karşılaştırın."
+      },
+      {
+        "key": "ats-keyword-matcher",
+        "title": "ATS Anahtar Kelime Eşleştirici",
+        "desc": "Özgeçmişinizi iş ilanıyla kıyaslayarak uyum skorunu ve eksik yetkinlikleri görün."
+      },
+      {
+        "key": "cv-photo-cropper",
+        "title": "Ülke CV Fotoğraf Kırpıcı",
+        "desc": "Fotoğrafınızı Almanya, Japonya 3x4 cm, AB/BAE 35x45 mm ve LinkedIn ölçülerine kırpın."
+      },
+      {
+        "key": "job-offer-comparator",
+        "title": "İş Teklifi Karşılaştırıcı",
+        "desc": "Prim, izin, uzaktan çalışma tasarrufu ve yol süresiyle iki teklifi saatlik değere göre kıyaslayın."
+      },
+      {
+        "key": "job-scam-scanner",
+        "title": "Sahte İlan ve Risk Tarayıcı",
+        "desc": "İlanlardaki ön ödeme tuzaklarını, Telegram dolandırıcılıklarını ve riskli ifadeleri tespit edin."
+      },
+      {
+        "key": "job-application-tracker",
+        "title": "Kanban Başvuru Takipçisi",
+        "desc": "Başvurularınızı CSV ve JSON yedekleme desteğiyle gizli biçimde aşama aşama takip edin."
+      }
+    ],
+    "librariesTitle": "Açık Kariyer Bilgi Merkezi",
+    "librariesSubtitle": "Hazır şablonlar, örnek özgeçmişler ve ülkeye özel biçimlendirme rehberleri.",
+    "openLibrary": "Merkezi Aç",
+    "libraries": [
+      {
+        "key": "countries",
+        "countLabel": "30 Ülke",
+        "title": "Ülke CV Rehberleri",
+        "desc": "Fotoğraf kuralı, sayfa sayısı, kâğıt boyutu, KVKK/GDPR ve resmi iş portalları."
+      },
+      {
+        "key": "resume-examples",
+        "countLabel": "30 Meslek",
+        "title": "CV Örnekleri",
+        "desc": "ATS anahtar kelimeleri, sertifikalar, zayıf/güçlü madde kıyasları ve kopyalanabilir metinler."
+      },
+      {
+        "key": "cover-letters",
+        "countLabel": "8 Senaryo",
+        "title": "Ön Yazı Laboratuvarı",
+        "desc": "Kariyer değişikliği, boşluk açıklaması, yeni mezun, uzaktan çalışma ve taşınma şablonları."
+      },
+      {
+        "key": "email-scripts",
+        "countLabel": "8 Şablon",
+        "title": "E-posta Scriptleri",
+        "desc": "Mülakat teşekkürü, maaş pazarlığı, başvuru takip ve referans isteme e-postaları."
+      },
+      {
+        "key": "interview-questions",
+        "countLabel": "8 Rehber",
+        "title": "Mülakat Soruları",
+        "desc": "Yanıt çerçeveleri, seviye bazlı örnek cevaplar ve mülakatçıya sorulacak sorular."
+      }
+    ],
+    "stepsTitle": "EasyCVLab ile 3 Adımda Hazırlanın",
+    "steps": [
+      {
+        "title": "1. Hedef Ülke Kurallarını Doğrulayın",
+        "desc": "Fotoğraf, A4 veya Letter boyutu, kişisel bilgiler ve ideal sayfa sayısını kontrol edin."
+      },
+      {
+        "title": "2. CV'nizi Yerel Olarak Test Edin",
+        "desc": "Kişisel verilerinizi yüklemeden ATS Simülatörü ve kelime eşleştirici ile tarayın."
+      },
+      {
+        "title": "3. Güvenle Başvurun ve Takip Edin",
+        "desc": "Ön yazı, e-posta şablonları, mülakat rehberleri ve Kanban takipçiyle süreci yönetin."
+      }
+    ],
+    "faqTitle": "Sıkça Sorulan Sorular",
+    "faqs": [
+      {
+        "q": "Tüm EasyCVLab araçları gerçekten ücretsiz mi?",
+        "a": "Evet. Tüm araçlar, ülke rehberleri, örnekler ve şablonlar üyelik gerektirmeden tamamen ücretsizdir."
+      },
+      {
+        "q": "PDF özgeçmişim veya fotoğrafım sunucuya yükleniyor mu?",
+        "a": "Hayır. PDF okuma, birleştirme, fotoğraf kırpma ve başvuru takibi doğrudan tarayıcınızda çalışır."
+      },
+      {
+        "q": "Şu anda hangi diller destekleniyor?",
+        "a": "Genel merkez sayfaları 11 dilde yayında; interaktif araç ekranları aşamalı olarak yerelleştiriliyor."
+      }
+    ]
+  }
+}

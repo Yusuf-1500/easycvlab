@@ -1,0 +1,157 @@
+{
+  "meta": {
+    "code": "en",
+    "nativeName": "English",
+    "ogLocale": "en_US",
+    "dir": "ltr",
+    "siteTitle": "EasyCVLab - Global CV Standards, Resume Examples & Free Career Tools",
+    "siteDescription": "Free privacy-first career lab featuring 23 browser-based tools including PDF ATS Simulator, Photo Cropper, QR vCard, and 30 country CV guides."
+  },
+  "nav": {
+    "tools": "Tools",
+    "countries": "Countries",
+    "examples": "Examples",
+    "guides": "Guides",
+    "about": "About",
+    "search": "Search",
+    "menu": "Menu",
+    "viewAllTools": "View All 23 Tools",
+    "localNote": "All tools run locally in your browser - $0, zero uploads",
+    "languageLabel": "Select language"
+  },
+  "footer": {
+    "tagline": "Free, privacy-first career research lab: international CV standards, resume examples, and browser-based job search utilities.",
+    "knowledgeBase": "Knowledge Base",
+    "popularTools": "Popular Tools",
+    "trustLegal": "Trust & Legal",
+    "links": {
+      "countries": "Country CV Standards",
+      "examples": "Resume Examples",
+      "coverLetters": "Cover Letter Lab",
+      "emailScripts": "Email Scripts",
+      "interviewQa": "Interview Q&A",
+      "guides": "Career & ATS Guides",
+      "allTools": "All 23 Free Tools",
+      "about": "About EasyCVLab",
+      "editorialPolicy": "Editorial Policy",
+      "contact": "Contact Us",
+      "privacy": "Privacy Policy",
+      "terms": "Terms of Service"
+    },
+    "rights": "(c) {year} EasyCVLab.com. All rights reserved."
+  },
+  "home": {
+    "badge": "100% Free & Privacy-First Career Lab",
+    "heroTitle": "Global CV Standards & 23 Browser-Based Career Tools",
+    "heroSubtitle": "Check country CV rules, test how ATS parses your PDF, crop passport-spec headshots, and prepare interviews locally in your browser with zero sign-up.",
+    "ctaPrimary": "Explore All 23 Tools",
+    "ctaSecondary": "30 Country CV Guides",
+    "toolLanguageNotice": "Note: Interactive tool workspaces and full guides currently open in English (marked EN) while localized editions roll out.",
+    "enBadge": "EN",
+    "trustPoints": [
+      "Zero server uploads - files stay on your device",
+      "No account, no subscription, $0 forever",
+      "Verified standards across 30 global job markets"
+    ],
+    "featuredTitle": "Most Popular Browser Tools",
+    "featuredSubtitle": "Fast, private utilities built for real international job applications.",
+    "openTool": "Open Tool",
+    "featuredTools": [
+      {
+        "key": "pdf-ats-simulator",
+        "title": "PDF ATS Parser Simulator",
+        "desc": "Compare your visual PDF layout side by side against the raw text ATS bots actually extract."
+      },
+      {
+        "key": "ats-keyword-matcher",
+        "title": "ATS Keyword Matcher",
+        "desc": "Match your resume against a job description to see coverage score and missing hard skills."
+      },
+      {
+        "key": "cv-photo-cropper",
+        "title": "Country CV Photo Cropper",
+        "desc": "Crop portraits locally to Germany, Japan 3x4 cm, EU/UAE 35x45 mm, and LinkedIn sizes."
+      },
+      {
+        "key": "job-offer-comparator",
+        "title": "Job Offer Comparator",
+        "desc": "Compare two offers on real hourly value including bonus, PTO, remote savings, and commute."
+      },
+      {
+        "key": "job-scam-scanner",
+        "title": "Job Scam & Red-Flag Scanner",
+        "desc": "Check postings for upfront-fee traps, Telegram hiring scams, and risky culture phrases."
+      },
+      {
+        "key": "job-application-tracker",
+        "title": "Kanban Application Tracker",
+        "desc": "Track saved, applied, interview, and offer stages privately with CSV and JSON backup."
+      }
+    ],
+    "librariesTitle": "Open Career Knowledge Base",
+    "librariesSubtitle": "Structured playbooks, real templates, and country-specific formatting guides.",
+    "openLibrary": "Open Hub",
+    "libraries": [
+      {
+        "key": "countries",
+        "countLabel": "30 Markets",
+        "title": "Country CV Guides",
+        "desc": "Photo rules, length norms, paper size, personal data laws, and top job boards worldwide."
+      },
+      {
+        "key": "resume-examples",
+        "countLabel": "30 Roles",
+        "title": "Resume Examples",
+        "desc": "ATS keywords, valued certifications, weak-vs-strong bullet rewrites, and copyable samples."
+      },
+      {
+        "key": "cover-letters",
+        "countLabel": "8 Scenarios",
+        "title": "Cover Letter Lab",
+        "desc": "Templates for career changes, gaps, entry-level, remote applications, and relocation."
+      },
+      {
+        "key": "email-scripts",
+        "countLabel": "8 Scripts",
+        "title": "Email Scripts Lab",
+        "desc": "Copy-ready thank-you notes, salary counter-offers, follow-ups, and reference requests."
+      },
+      {
+        "key": "interview-questions",
+        "countLabel": "8 Guides",
+        "title": "Interview Q&A Lab",
+        "desc": "Answer frameworks, multi-level sample responses, red flags, and smart questions to ask back."
+      }
+    ],
+    "stepsTitle": "How to Use EasyCVLab in 3 Simple Steps",
+    "steps": [
+      {
+        "title": "1. Check Your Target Country Rules",
+        "desc": "Confirm whether a photo, A4 or US Letter paper, personal details, and 1-2 page length apply."
+      },
+      {
+        "title": "2. Audit Your CV Locally",
+        "desc": "Run your draft through the PDF ATS Simulator and Keyword Matcher without uploading private data."
+      },
+      {
+        "title": "3. Apply & Track With Confidence",
+        "desc": "Use cover letters, email scripts, interview Q&A, and the local Kanban tracker until offer day."
+      }
+    ],
+    "faqTitle": "Frequently Asked Questions",
+    "faqs": [
+      {
+        "q": "Are all EasyCVLab tools really free?",
+        "a": "Yes. Every tool, country guide, resume example, and script is free with no sign-up or paywall."
+      },
+      {
+        "q": "Are my PDF resumes or photos uploaded to a server?",
+        "a": "No. PDF parsing, dossier merging, photo cropping, and tracking run directly inside your browser."
+      },
+      {
+        "q": "Which languages are available right now?",
+        "a": "Global overview hubs are available across 11 languages, with full interactive tool interfaces rolling out in phases."
+      }
+    ]
+  }
+}

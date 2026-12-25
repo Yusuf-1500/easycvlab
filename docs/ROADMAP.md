@@ -78,7 +78,7 @@
 - [x] SVG favicon added to public/favicon.svg and BaseLayout.astro
 - [x] Yandex Webmaster verification file active in public/
 
-### Phase 9: Multi-Language Expansion (TR, ES, DE) (NEXT)
-- [ ] Configure Astro i18n routing (/tr/, /es/, /de/) with hreflang tags
-- [ ] Localize core UI shell (BaseLayout, navigation, search labels)
-- [ ] Launch high-traffic core tools and top country guides in Turkish first (/tr/)
+### Phase 9: Multi-Language Expansion (11 Languages) (9A DONE)
+- [x] Configure Astro i18n routing for 11 languages (en, tr, es, de, fr, pt, it, pl, ru, ar RTL, ja) with reciprocal hreflang & x-default
+- [x] Localize core UI shell (BaseLayout, header/footer, LanguageSwitcher, RTL support, scripts/audit-i18n.mjs)
+- [ ] Phase 9B: Localize top interactive tools & core guides across active languages

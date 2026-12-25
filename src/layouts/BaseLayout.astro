@@ -1,47 +1,65 @@
 ---
 import '../styles/global.css';
 import SearchModal from '../components/SearchModal.astro';
+import LanguageSwitcher from '../components/LanguageSwitcher.astro';
 import { SITE, TOOL_CATALOG, TOOL_CATEGORIES } from '../data/site';
+import { LOCALE_META, type Locale } from '../i18n/config';
+import { getMessages } from '../i18n/index';
+import { getAlternatesForPath, getLocaleFromPath } from '../i18n/routes';
 
 interface Props {
   title: string;
   description: string;
   schema?: Record<string, unknown>;
+  lang?: Locale;
 }
 
-const { title, description, schema } = Astro.props;
+const { title, description, schema, lang } = Astro.props;
+const currentLocale: Locale = lang ?? getLocaleFromPath(Astro.url.pathname);
+const localeMeta = LOCALE_META[currentLocale];
+const msg = getMessages(currentLocale);
+
 const canonicalURL = new URL(Astro.url.pathname, Astro.site ?? SITE.url);
 const fullTitle = title.includes(SITE.name) ? title : `${title} | ${SITE.name}`;
+const alternates = getAlternatesForPath(Astro.url.pathname, SITE.url);
+const homeHref = currentLocale === 'en' ? '/' : `/${currentLocale}/`;
+const year = new Date().getFullYear();
+const copyrightText = msg.footer.rights.replace('{year}', String(year));
 
 const defaultSchema = {
   '@context': 'https://schema.org',
   '@type': 'WebSite',
   name: SITE.name,
-  url: SITE.url,
-  description: 'Free global CV standards, job-specific resume examples, interview prep, and privacy-first browser career tools.',
+  url: currentLocale === 'en' ? SITE.url : canonicalURL.toString(),
+  inLanguage: currentLocale,
+  description,
 };
 ---
 
 <!doctype html>
-<html lang="en">
+<html lang={currentLocale} dir={localeMeta.dir}>
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>{fullTitle}</title>
     <meta name="description" content={description} />
     <link rel="canonical" href={canonicalURL.toString()} />
+    {alternates.map((alt) => (
+      <link rel="alternate" hreflang={alt.hreflang} href={alt.href} />
+    ))}
     <meta property="og:type" content="website" />
+    <meta property="og:locale" content={localeMeta.ogLocale} />
     <meta property="og:title" content={fullTitle} />
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonicalURL.toString()} />
     <meta name="twitter:card" content="summary_large_image" />
     <script type="application/ld+json" set:html={JSON.stringify(schema ?? defaultSchema)} />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-</head>
+  </head>
   <body class="min-h-screen flex flex-col">
     <header data-pagefind-ignore class="sticky top-0 z-40 border-b border-slate-200 bg-white/95 backdrop-blur">
       <div class="mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 py-3.5 sm:px-6">
-        <a href="/" class="flex shrink-0 items-center gap-2 text-xl font-extrabold tracking-tight text-slate-900">
+        <a href={homeHref} class="flex shrink-0 items-center gap-2 text-xl font-extrabold tracking-tight text-slate-900">
           <span class="inline-flex h-8 w-8 items-center justify-center rounded-lg bg-blue-600 text-xs font-bold text-white">CV</span>
           <span>EasyCV<span class="text-blue-600">Lab</span></span>
         </a>
@@ -49,12 +67,12 @@ const defaultSchema = {
         <nav class="hidden items-center gap-5 text-sm font-medium text-slate-700 md:flex" aria-label="Primary navigation">
           <details id="tools-megamenu" class="relative">
             <summary class="flex cursor-pointer list-none items-center gap-1 rounded-lg px-2 py-1.5 font-semibold text-blue-600 hover:bg-blue-50 transition">
-              <span>Tools</span>
+              <span>{msg.nav.tools}</span>
               <svg class="h-3.5 w-3.5" viewBox="0 0 20 20" fill="currentColor">
                 <path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 0 1 1.06.02L10 11.168l3.71-3.938a.75.75 0 1 1 1.08 1.04l-4.25 4.5a.75.75 0 0 1-1.08 0l-4.25-4.5a.75.75 0 0 1 .02-1.06Z" clip-rule="evenodd" />
               </svg>
             </summary>
-            <div class="absolute left-0 mt-3 w-[680px] max-w-[92vw] max-h-[78vh] overflow-y-auto rounded-2xl border border-slate-200 bg-white p-5 shadow-xl">
+            <div class="absolute start-0 mt-3 w-[680px] max-w-[92vw] max-h-[78vh] overflow-y-auto rounded-2xl border border-slate-200 bg-white p-5 shadow-xl">
               <div class="grid gap-5 sm:grid-cols-2">
                 {TOOL_CATEGORIES.map((cat) => (
                   <div>
@@ -73,46 +91,48 @@ const defaultSchema = {
                 ))}
               </div>
               <div class="mt-4 flex items-center justify-between border-t border-slate-100 pt-3">
-                <span class="text-[11px] text-slate-500">All tools run locally in your browser - $0, zero uploads</span>
-                <a href="/tools" class="text-xs font-bold text-blue-600 hover:underline">View All {TOOL_CATALOG.length} Tools &rarr;</a>
+                <span class="text-[11px] text-slate-500">{msg.nav.localNote}</span>
+                <a href="/tools" class="text-xs font-bold text-blue-600 hover:underline">{msg.nav.viewAllTools} &rarr;</a>
               </div>
             </div>
           </details>
 
-          <a href="/countries" class="hover:text-blue-600 transition">Countries</a>
-          <a href="/resume-examples" class="hover:text-blue-600 transition">Examples</a>
-          <a href="/guides" class="hover:text-blue-600 transition">Guides</a>
-          <a href="/about" class="hover:text-blue-600 transition">About</a>
+          <a href="/countries" class="hover:text-blue-600 transition">{msg.nav.countries}</a>
+          <a href="/resume-examples" class="hover:text-blue-600 transition">{msg.nav.examples}</a>
+          <a href="/guides" class="hover:text-blue-600 transition">{msg.nav.guides}</a>
+          <a href="/about" class="hover:text-blue-600 transition">{msg.nav.about}</a>
         </nav>
 
         <div class="flex items-center gap-2">
+          <LanguageSwitcher currentLocale={currentLocale} pathname={Astro.url.pathname} />
+
           <button
             type="button"
             data-open-search
             class="flex cursor-pointer items-center gap-2 rounded-lg border border-slate-200 bg-slate-50 px-3 py-2 text-xs font-medium text-slate-500 hover:border-blue-300 hover:bg-white hover:text-slate-800 transition"
-            aria-label="Open site search"
+            aria-label={msg.nav.search}
           >
             <svg class="h-4 w-4 text-slate-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
               <circle cx="11" cy="11" r="8"></circle>
               <path d="m21 21-4.3-4.3"></path>
             </svg>
-            <span class="hidden sm:inline">Search</span>
+            <span class="hidden sm:inline">{msg.nav.search}</span>
             <kbd class="hidden rounded border border-slate-200 bg-white px-1.5 py-0.5 text-[10px] font-semibold text-slate-400 lg:inline">Ctrl+K</kbd>
           </button>
 
           <details id="mobile-menu" class="relative md:hidden">
             <summary class="cursor-pointer list-none rounded-lg border border-slate-200 px-3 py-2 text-xs font-semibold text-slate-700">
-              Menu
+              {msg.nav.menu}
             </summary>
-            <div class="absolute right-0 mt-2 w-56 rounded-xl border border-slate-200 bg-white p-2 shadow-lg">
-              <a href="/tools" class="block rounded-lg px-3 py-2 text-sm font-semibold text-blue-600 hover:bg-blue-50">All {TOOL_CATALOG.length} Tools</a>
-              <a href="/countries" class="block rounded-lg px-3 py-2 text-sm text-slate-700 hover:bg-slate-50">Country Guides</a>
-              <a href="/resume-examples" class="block rounded-lg px-3 py-2 text-sm text-slate-700 hover:bg-slate-50">Resume Examples</a>
-              <a href="/guides" class="block rounded-lg px-3 py-2 text-sm text-slate-700 hover:bg-slate-50">Guides</a>
+            <div class="absolute end-0 mt-2 w-56 rounded-xl border border-slate-200 bg-white p-2 shadow-lg">
+              <a href="/tools" class="block rounded-lg px-3 py-2 text-sm font-semibold text-blue-600 hover:bg-blue-50">{msg.nav.viewAllTools}</a>
+              <a href="/countries" class="block rounded-lg px-3 py-2 text-sm text-slate-700 hover:bg-slate-50">{msg.nav.countries}</a>
+              <a href="/resume-examples" class="block rounded-lg px-3 py-2 text-sm text-slate-700 hover:bg-slate-50">{msg.nav.examples}</a>
+              <a href="/guides" class="block rounded-lg px-3 py-2 text-sm text-slate-700 hover:bg-slate-50">{msg.nav.guides}</a>
               <div class="my-1 border-t border-slate-100"></div>
-              <a href="/about" class="block rounded-lg px-3 py-2 text-xs text-slate-600 hover:bg-slate-50">About</a>
-              <a href="/editorial-policy" class="block rounded-lg px-3 py-2 text-xs text-slate-600 hover:bg-slate-50">Editorial Policy</a>
-              <a href="/contact" class="block rounded-lg px-3 py-2 text-xs text-slate-600 hover:bg-slate-50">Contact</a>
+              <a href="/about" class="block rounded-lg px-3 py-2 text-xs text-slate-600 hover:bg-slate-50">{msg.footer.links.about}</a>
+              <a href="/editorial-policy" class="block rounded-lg px-3 py-2 text-xs text-slate-600 hover:bg-slate-50">{msg.footer.links.editorialPolicy}</a>
+              <a href="/contact" class="block rounded-lg px-3 py-2 text-xs text-slate-600 hover:bg-slate-50">{msg.footer.links.contact}</a>
             </div>
           </details>
         </div>
@@ -128,23 +148,23 @@ const defaultSchema = {
         <div>
           <p class="text-lg font-bold text-slate-900">EasyCV<span class="text-blue-600">Lab</span></p>
           <p class="mt-2 text-sm leading-relaxed text-slate-600">
-            Free, privacy-first career research lab: international CV standards, resume examples, and browser-based job search utilities.
+            {msg.footer.tagline}
           </p>
         </div>
         <div>
-          <p class="text-sm font-semibold uppercase tracking-wider text-slate-900">Knowledge Base</p>
+          <p class="text-sm font-semibold uppercase tracking-wider text-slate-900">{msg.footer.knowledgeBase}</p>
           <ul class="mt-3 space-y-2 text-sm text-slate-600">
-            <li><a href="/countries" class="hover:text-blue-600">Country CV Standards</a></li>
-            <li><a href="/resume-examples" class="hover:text-blue-600">Resume Examples</a></li>
-            <li><a href="/cover-letters" class="hover:text-blue-600">Cover Letter Lab</a></li>
-            <li><a href="/email-scripts" class="hover:text-blue-600">Email Scripts</a></li>
-            <li><a href="/interview-questions" class="hover:text-blue-600">Interview Q&amp;A</a></li>
-            <li><a href="/guides" class="hover:text-blue-600">Career &amp; ATS Guides</a></li>
-            <li><a href="/tools" class="hover:text-blue-600">All {TOOL_CATALOG.length} Free Tools</a></li>
+            <li><a href="/countries" class="hover:text-blue-600">{msg.footer.links.countries}</a></li>
+            <li><a href="/resume-examples" class="hover:text-blue-600">{msg.footer.links.examples}</a></li>
+            <li><a href="/cover-letters" class="hover:text-blue-600">{msg.footer.links.coverLetters}</a></li>
+            <li><a href="/email-scripts" class="hover:text-blue-600">{msg.footer.links.emailScripts}</a></li>
+            <li><a href="/interview-questions" class="hover:text-blue-600">{msg.footer.links.interviewQa}</a></li>
+            <li><a href="/guides" class="hover:text-blue-600">{msg.footer.links.guides}</a></li>
+            <li><a href="/tools" class="hover:text-blue-600">{msg.footer.links.allTools}</a></li>
           </ul>
         </div>
         <div>
-          <p class="text-sm font-semibold uppercase tracking-wider text-slate-900">Popular Tools</p>
+          <p class="text-sm font-semibold uppercase tracking-wider text-slate-900">{msg.footer.popularTools}</p>
           <ul class="mt-3 space-y-2 text-sm text-slate-600">
             <li><a href="/tools/ats-keyword-matcher" class="hover:text-blue-600">ATS Keyword Matcher</a></li>
             <li><a href="/tools/country-cv-checklist" class="hover:text-blue-600">Country CV Checklist</a></li>
@@ -154,18 +174,18 @@ const defaultSchema = {
           </ul>
         </div>
         <div>
-          <p class="text-sm font-semibold uppercase tracking-wider text-slate-900">Trust &amp; Legal</p>
+          <p class="text-sm font-semibold uppercase tracking-wider text-slate-900">{msg.footer.trustLegal}</p>
           <ul class="mt-3 space-y-2 text-sm text-slate-600">
-            <li><a href="/about" class="hover:text-blue-600">About EasyCVLab</a></li>
-            <li><a href="/editorial-policy" class="hover:text-blue-600">Editorial Policy</a></li>
-            <li><a href="/contact" class="hover:text-blue-600">Contact Us</a></li>
-            <li><a href="/privacy-policy" class="hover:text-blue-600">Privacy Policy</a></li>
-            <li><a href="/terms" class="hover:text-blue-600">Terms of Service</a></li>
+            <li><a href="/about" class="hover:text-blue-600">{msg.footer.links.about}</a></li>
+            <li><a href="/editorial-policy" class="hover:text-blue-600">{msg.footer.links.editorialPolicy}</a></li>
+            <li><a href="/contact" class="hover:text-blue-600">{msg.footer.links.contact}</a></li>
+            <li><a href="/privacy-policy" class="hover:text-blue-600">{msg.footer.links.privacy}</a></li>
+            <li><a href="/terms" class="hover:text-blue-600">{msg.footer.links.terms}</a></li>
           </ul>
         </div>
       </div>
       <div class="border-t border-slate-100 py-5 text-center text-xs text-slate-500">
-        &copy; {new Date().getFullYear()} EasyCVLab.com. All rights reserved.
+        {copyrightText}
       </div>
     </footer>
 
@@ -174,16 +194,19 @@ const defaultSchema = {
     <script>
       const mega = document.getElementById('tools-megamenu') as HTMLDetailsElement | null;
       const mob = document.getElementById('mobile-menu') as HTMLDetailsElement | null;
+      const langMenu = document.getElementById('lang-switcher') as HTMLDetailsElement | null;
 
       document.addEventListener('click', (e) => {
         const target = e.target as Node;
         if (mega?.open && !mega.contains(target)) mega.open = false;
         if (mob?.open && !mob.contains(target)) mob.open = false;
+        if (langMenu?.open && !langMenu.contains(target)) langMenu.open = false;
       });
       window.addEventListener('keydown', (e) => {
         if (e.key === 'Escape') {
           if (mega?.open) mega.open = false;
           if (mob?.open) mob.open = false;
+          if (langMenu?.open) langMenu.open = false;
         }
       });
     </script>

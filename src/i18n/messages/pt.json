@@ -1,0 +1,157 @@
+{
+  "meta": {
+    "code": "pt",
+    "nativeName": "Português",
+    "ogLocale": "pt_BR",
+    "dir": "ltr",
+    "siteTitle": "EasyCVLab - Padrões Globais de CV, Exemplos e Ferramentas Grátis",
+    "siteDescription": "Laboratório de carreira gratuito e privado com 23 ferramentas no navegador: simulador ATS PDF, recorte de foto, vCard QR e 30 guias por país."
+  },
+  "nav": {
+    "tools": "Ferramentas",
+    "countries": "Países",
+    "examples": "Exemplos",
+    "guides": "Guias",
+    "about": "Sobre",
+    "search": "Buscar",
+    "menu": "Menu",
+    "viewAllTools": "Ver as 23 ferramentas",
+    "localNote": "Todas as ferramentas rodam no navegador - grátis e sem upload",
+    "languageLabel": "Selecionar idioma"
+  },
+  "footer": {
+    "tagline": "Laboratório de carreira gratuito e focado em privacidade: normas internacionais de currículo, exemplos e utilitários direto no navegador.",
+    "knowledgeBase": "Base de conhecimento",
+    "popularTools": "Ferramentas populares",
+    "trustLegal": "Confiança e legal",
+    "links": {
+      "countries": "Padrões de CV por país",
+      "examples": "Exemplos de currículo",
+      "coverLetters": "Cartas de apresentação",
+      "emailScripts": "Modelos de e-mail",
+      "interviewQa": "Perguntas de entrevista",
+      "guides": "Guias de carreira e ATS",
+      "allTools": "As 23 ferramentas grátis",
+      "about": "Sobre o EasyCVLab",
+      "editorialPolicy": "Política editorial",
+      "contact": "Contato",
+      "privacy": "Privacidade",
+      "terms": "Termos de uso"
+    },
+    "rights": "© {year} EasyCVLab.com. Todos os direitos reservados."
+  },
+  "home": {
+    "badge": "Laboratório de carreira 100% grátis e privado",
+    "heroTitle": "Padrões Globais de Currículo e 23 Ferramentas no Navegador",
+    "heroSubtitle": "Confira regras de CV por país, teste como robôs ATS leem seu PDF, recorte fotos nos tamanhos oficiais e prepare entrevistas sem criar conta.",
+    "ctaPrimary": "Explorar as 23 ferramentas",
+    "ctaSecondary": "30 guias de CV por país",
+    "toolLanguageNotice": "Nota: As ferramentas interativas e os guias completos abrem atualmente em inglês (selo EN) enquanto novas traduções são lançadas.",
+    "enBadge": "EN",
+    "trustPoints": [
+      "Sem envio para servidores - arquivos ficam no seu dispositivo",
+      "Sem cadastro nem assinatura, gratuito para sempre",
+      "Padrões verificados em 30 mercados de trabalho"
+    ],
+    "featuredTitle": "Ferramentas mais populares",
+    "featuredSubtitle": "Utilitários rápidos e privados para candidaturas internacionais.",
+    "openTool": "Abrir ferramenta",
+    "featuredTools": [
+      {
+        "key": "pdf-ats-simulator",
+        "title": "Simulador de leitura ATS PDF",
+        "desc": "Compare o visual do seu PDF lado a lado com o texto bruto extraído por sistemas ATS."
+      },
+      {
+        "key": "ats-keyword-matcher",
+        "title": "Comparador de palavras-chave ATS",
+        "desc": "Compare seu currículo com a vaga para ver pontuação de aderência e competências faltantes."
+      },
+      {
+        "key": "cv-photo-cropper",
+        "title": "Recorte de foto para CV",
+        "desc": "Recorte retratos nos formatos Alemanha, Japão 3x4 cm, UE/EAU 35x45 mm e LinkedIn."
+      },
+      {
+        "key": "job-offer-comparator",
+        "title": "Comparador de propostas",
+        "desc": "Compare duas ofertas por valor real/hora incluindo bônus, férias, remoto e deslocamento."
+      },
+      {
+        "key": "job-scam-scanner",
+        "title": "Scanner de vagas suspeitas",
+        "desc": "Identifique cobranças antecipadas, golpes no Telegram e sinais de alerta em anúncios."
+      },
+      {
+        "key": "job-application-tracker",
+        "title": "Rastreador Kanban de vagas",
+        "desc": "Organize suas candidaturas com privacidade e backup local em CSV e JSON."
+      }
+    ],
+    "librariesTitle": "Biblioteca aberta de carreira",
+    "librariesSubtitle": "Guias práticos, modelos reais e formatação adaptada para cada país.",
+    "openLibrary": "Abrir central",
+    "libraries": [
+      {
+        "key": "countries",
+        "countLabel": "30 países",
+        "title": "Guias de CV por país",
+        "desc": "Foto, tamanho ideal, folha A4/Carta, leis de privacidade e portais de vagas oficiais."
+      },
+      {
+        "key": "resume-examples",
+        "countLabel": "30 profissões",
+        "title": "Exemplos de currículo",
+        "desc": "Palavras-chave ATS, certificações, melhorias antes/depois e modelos copiáveis."
+      },
+      {
+        "key": "cover-letters",
+        "countLabel": "8 cenários",
+        "title": "Cartas de apresentação",
+        "desc": "Modelos para mudança de área, pausas, primeiro emprego, remoto e mudança de país."
+      },
+      {
+        "key": "email-scripts",
+        "countLabel": "8 modelos",
+        "title": "Roteiros de e-mail",
+        "desc": "Agradecimento pós-entrevista, contraproposta salarial, acompanhamento e referências."
+      },
+      {
+        "key": "interview-questions",
+        "countLabel": "8 guias",
+        "title": "Perguntas de entrevista",
+        "desc": "Estruturas de resposta, exemplos prontos, erros comuns e boas perguntas ao recrutador."
+      }
+    ],
+    "stepsTitle": "Como usar o EasyCVLab em 3 passos",
+    "steps": [
+      {
+        "title": "1. Confira as regras do país desejado",
+        "desc": "Veja se deve incluir foto, papel A4 ou Carta, dados pessoais e número de páginas."
+      },
+      {
+        "title": "2. Revise seu CV localmente",
+        "desc": "Analise o arquivo no simulador ATS e no comparador sem enviar dados privados."
+      },
+      {
+        "title": "3. Candidate-se e acompanhe",
+        "desc": "Use cartas, modelos de e-mail, guias de entrevista e o Kanban até receber sua oferta."
+      }
+    ],
+    "faqTitle": "Perguntas frequentes",
+    "faqs": [
+      {
+        "q": "Todas as ferramentas do EasyCVLab são realmente grátis?",
+        "a": "Sim. Todas as ferramentas, guias, exemplos e roteiros são gratuitos e sem login."
+      },
+      {
+        "q": "Meus currículos PDF ou fotos vão para algum servidor?",
+        "a": "Não. Leitura de PDF, junção de documentos, recorte de foto e acompanhamento rodam no navegador."
+      },
+      {
+        "q": "Quais idiomas estão disponíveis agora?",
+        "a": "As centrais principais estão em 11 idiomas, e as interfaces completas avançam por fases."
+      }
+    ]
+  }
+}

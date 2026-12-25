@@ -6,7 +6,8 @@
   "scripts": {
     "dev": "astro dev",
     "build": "astro build && pagefind --site dist",
-    "preview": "astro preview"
+    "preview": "astro preview",
+    "audit:i18n": "node scripts/audit-i18n.mjs"
   },
   "keywords": [],
   "author": "",

@@ -1,0 +1,157 @@
+{
+  "meta": {
+    "code": "ja",
+    "nativeName": "日本語",
+    "ogLocale": "ja_JP",
+    "dir": "ltr",
+    "siteTitle": "EasyCVLab - 世界の履歴書・CV基準、例文、無料キャリアツール",
+    "siteDescription": "プライバシー重視の無料キャリアラボ。PDF ATSシミュレーター、証明写真トリミング、QR vCardなど23のブラウザ完結ツールと30か国のCVガイドを提供。"
+  },
+  "nav": {
+    "tools": "ツール",
+    "countries": "国別ガイド",
+    "examples": "職種例文",
+    "guides": "ガイド",
+    "about": "概要",
+    "search": "検索",
+    "menu": "メニュー",
+    "viewAllTools": "全23ツールを見る",
+    "localNote": "全ツールがブラウザ内で完結・無料・サーバー送信なし",
+    "languageLabel": "言語を選択"
+  },
+  "footer": {
+    "tagline": "プライバシー重視の無料キャリアラボ。世界各国のCV・履歴書基準、職種別サンプル、ブラウザ完結の転職支援ツールを公開しています。",
+    "knowledgeBase": "ナレッジベース",
+    "popularTools": "人気ツール",
+    "trustLegal": "運営・規約",
+    "links": {
+      "countries": "国別CVスタンダード",
+      "examples": "職務経歴書・CV例文",
+      "coverLetters": "カバーレター例",
+      "emailScripts": "英語メールテンプレート",
+      "interviewQa": "面接対策Q&A",
+      "guides": "キャリア・ATSガイド",
+      "allTools": "全23の無料ツール",
+      "about": "EasyCVLabについて",
+      "editorialPolicy": "編集ポリシー",
+      "contact": "お問い合わせ",
+      "privacy": "プライバシーポリシー",
+      "terms": "利用規約"
+    },
+    "rights": "© {year} EasyCVLab.com. All rights reserved."
+  },
+  "home": {
+    "badge": "100%無料・プライバシー重視のキャリアラボ",
+    "heroTitle": "世界のCV・履歴書基準と23のブラウザ完結ツール",
+    "heroSubtitle": "30か国の履歴書ルール確認、PDFのATS解析テスト、証明写真のサイズ調整、面接準備まで登録不要・サーバー送信なしで利用できます。",
+    "ctaPrimary": "全23ツールを見る",
+    "ctaSecondary": "30か国のCVガイド",
+    "toolLanguageNotice": "※現在、各ツール画面や詳細ガイドは英語（EN表示）で開きます。順次ローカライズ対応を進めています。",
+    "enBadge": "EN",
+    "trustPoints": [
+      "サーバー送信ゼロ・ファイルは端末内で処理",
+      "アカウント登録・課金なし、ずっと無料",
+      "世界30市場の応募ルールを確認済み"
+    ],
+    "featuredTitle": "人気のブラウザツール",
+    "featuredSubtitle": "海外転職や外資系応募に役立つ高速・安全なユーティリティ。",
+    "openTool": "ツールを開く",
+    "featuredTools": [
+      {
+        "key": "pdf-ats-simulator",
+        "title": "PDF ATS解析シミュレーター",
+        "desc": "PDFの見た目と、ATS（採用管理システム）が読み取る生テキストを左右に並べて比較します。"
+      },
+      {
+        "key": "ats-keyword-matcher",
+        "title": "ATSキーワード照合ツール",
+        "desc": "求人票とレジュメを比較し、一致率や不足している専門スキルをすぐ確認できます。"
+      },
+      {
+        "key": "cv-photo-cropper",
+        "title": "国別CV証明写真トリミング",
+        "desc": "日本の履歴書3×4cm、ドイツ、EU・UAEの35×45mm、LinkedIn用にローカルで切り抜けます。"
+      },
+      {
+        "key": "job-offer-comparator",
+        "title": "オファー条件比較ツール",
+        "desc": "賞与、休暇、リモート節約分、通勤時間まで含めた実質時給で2つの内定を比較します。"
+      },
+      {
+        "key": "job-scam-scanner",
+        "title": "危険求人・詐欺スキャナー",
+        "desc": "事前請求やTelegram誘導など、不審な求人票や危険な表現をチェックします。"
+      },
+      {
+        "key": "job-application-tracker",
+        "title": "カンバン応募管理ボード",
+        "desc": "保存・応募・面接・内定の進捗をローカル管理し、CSV/JSONでバックアップできます。"
+      }
+    ],
+    "librariesTitle": "オープンキャリアライブラリ",
+    "librariesSubtitle": "実践的なテンプレート、職種別サンプル、国ごとの書式ガイド。",
+    "openLibrary": "一覧を見る",
+    "libraries": [
+      {
+        "key": "countries",
+        "countLabel": "30か国",
+        "title": "国別CVガイド",
+        "desc": "写真の要否、ページ数、用紙サイズ、個人情報規定、主要求人サイトを網羅。"
+      },
+      {
+        "key": "resume-examples",
+        "countLabel": "30職種",
+        "title": "レジュメ例文",
+        "desc": "ATSキーワード、評価される資格、実績文の改善例、コピー可能なサンプル。"
+      },
+      {
+        "key": "cover-letters",
+        "countLabel": "8シナリオ",
+        "title": "カバーレター例",
+        "desc": "キャリアチェンジ、ブランク説明、未経験、フルリモート、海外移住向け構成。"
+      },
+      {
+        "key": "email-scripts",
+        "countLabel": "8テンプレ",
+        "title": "メール例文集",
+        "desc": "面接後のお礼、年収交渉、フォローアップ、リファレンス依頼の定型文。"
+      },
+      {
+        "key": "interview-questions",
+        "countLabel": "8ガイド",
+        "title": "面接Q&A対策",
+        "desc": "回答フレームワーク、レベル別例文、NGポイント、逆質問リスト。"
+      }
+    ],
+    "stepsTitle": "EasyCVLabの3ステップ活用法",
+    "steps": [
+      {
+        "title": "1. 応募先の国別ルールを確認",
+        "desc": "証明写真、A4またはレターサイズ、個人情報の記載可否、推奨ページ数を把握します。"
+      },
+      {
+        "title": "2. 端末内でレジュメを診断",
+        "desc": "個人情報をアップロードせず、ATSシミュレーターとキーワード照合で精度を確認します。"
+      },
+      {
+        "title": "3. 自信を持って応募・進捗管理",
+        "desc": "カバーレター、メール例文、面接ガイド、カンバンボードで内定まで一括管理します。"
+      }
+    ],
+    "faqTitle": "よくある質問",
+    "faqs": [
+      {
+        "q": "EasyCVLabのツールはすべて無料ですか？",
+        "a": "はい。すべてのツール、国別ガイド、職種例文、テンプレートは登録不要で無料です。"
+      },
+      {
+        "q": "PDF履歴書や写真はサーバーに送信されますか？",
+        "a": "いいえ。PDF解析、結合、写真トリミング、応募管理はすべてお使いのブラウザ内で動作します。"
+      },
+      {
+        "q": "現在どの言語に対応していますか？",
+        "a": "トップハブページは11言語に対応しており、各ツール画面も段階的に多言語化しています。"
+      }
+    ]
+  }
+}

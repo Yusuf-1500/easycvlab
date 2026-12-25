@@ -1,0 +1,51 @@
+---
+import { ACTIVE_LOCALES, getMessages } from '../i18n/index';
+import { getSwitchUrl } from '../i18n/routes';
+import type { Locale } from '../i18n/config';
+
+interface Props {
+  currentLocale: Locale;
+  pathname: string;
+}
+
+const { currentLocale, pathname } = Astro.props;
+const currentMsg = getMessages(currentLocale);
+---
+
+{ACTIVE_LOCALES.length > 1 && (
+  <details id="lang-switcher" class="relative">
+    <summary
+      class="flex cursor-pointer list-none items-center gap-1.5 rounded-lg border border-slate-200 bg-white px-2.5 py-2 text-xs font-semibold uppercase text-slate-700 hover:border-blue-300 hover:text-blue-700 transition"
+      aria-label={currentMsg.nav.languageLabel}
+    >
+      <svg class="h-3.5 w-3.5 text-slate-500" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+        <circle cx="12" cy="12" r="10"></circle>
+        <path d="M2 12h20"></path>
+        <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10Z"></path>
+      </svg>
+      <span>{currentLocale}</span>
+    </summary>
+    <div class="absolute end-0 z-50 mt-2 w-48 max-h-80 overflow-y-auto rounded-xl border border-slate-200 bg-white p-1.5 shadow-xl">
+      {ACTIVE_LOCALES.map((loc) => {
+        const lm = getMessages(loc);
+        const active = loc === currentLocale;
+        return (
+          <a
+            href={getSwitchUrl(pathname, loc)}
+            hreflang={loc}
+            lang={loc}
+            aria-current={active ? 'true' : undefined}
+            class={`flex items-center justify-between rounded-lg px-3 py-2 text-xs transition ${
+              active
+                ? 'bg-blue-50 font-bold text-blue-700'
+                : 'font-medium text-slate-700 hover:bg-slate-50 hover:text-slate-900'
+            }`}
+          >
+            <span>{lm.meta.nativeName}</span>
+            <span class="text-[10px] font-semibold uppercase text-slate-400">{loc}</span>
+          </a>
+        );
+      })}
+    </div>
+  </details>
+)}

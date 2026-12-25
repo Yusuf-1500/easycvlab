@@ -1,0 +1,157 @@
+{
+  "meta": {
+    "code": "de",
+    "nativeName": "Deutsch",
+    "ogLocale": "de_DE",
+    "dir": "ltr",
+    "siteTitle": "EasyCVLab - Globale Lebenslauf-Standards, Beispiele & Gratis-Tools",
+    "siteDescription": "Kostenloses Karriere-Labor mit 23 Browser-Tools: PDF-ATS-Simulator, Bewerbungsfoto-Zuschnitt, QR-vCard und 30 Länder-Leitfäden für deinen Lebenslauf."
+  },
+  "nav": {
+    "tools": "Tools",
+    "countries": "Länder",
+    "examples": "Beispiele",
+    "guides": "Ratgeber",
+    "about": "Über uns",
+    "search": "Suche",
+    "menu": "Menü",
+    "viewAllTools": "Alle 23 Tools ansehen",
+    "localNote": "Alle Tools laufen lokal im Browser - kostenlos & ohne Upload",
+    "languageLabel": "Sprache wählen"
+  },
+  "footer": {
+    "tagline": "Kostenloses, datenschutzfreundliches Karriere-Labor: internationale CV-Standards, Lebenslauf-Beispiele und Browser-Tools.",
+    "knowledgeBase": "Wissensbereich",
+    "popularTools": "Beliebte Tools",
+    "trustLegal": "Vertrauen & Rechtliches",
+    "links": {
+      "countries": "CV-Standards nach Land",
+      "examples": "Lebenslauf-Beispiele",
+      "coverLetters": "Anschreiben-Labor",
+      "emailScripts": "E-Mail-Vorlagen",
+      "interviewQa": "Interviewfragen",
+      "guides": "Karriere- & ATS-Ratgeber",
+      "allTools": "Alle 23 Gratis-Tools",
+      "about": "Über EasyCVLab",
+      "editorialPolicy": "Redaktionsrichtlinien",
+      "contact": "Kontakt",
+      "privacy": "Datenschutz",
+      "terms": "Nutzungsbedingungen"
+    },
+    "rights": "© {year} EasyCVLab.com. Alle Rechte vorbehalten."
+  },
+  "home": {
+    "badge": "100% kostenloses & privates Karriere-Labor",
+    "heroTitle": "Globale Lebenslauf-Standards & 23 Browser-Karriere-Tools",
+    "heroSubtitle": "Prüfe Länder-Regeln, teste wie ATS-Systeme dein PDF auslesen, schneide Bewerbungsfotos passgenau zu und bereite Vorstellungsgespräche lokal vor.",
+    "ctaPrimary": "Alle 23 Tools öffnen",
+    "ctaSecondary": "30 Länder-Ratgeber",
+    "toolLanguageNotice": "Hinweis: Interaktive Tools und ausführliche Leitfäden öffnen sich aktuell auf Englisch (EN-Hinweis), während weitere Übersetzungen folgen.",
+    "enBadge": "EN",
+    "trustPoints": [
+      "Kein Server-Upload - Dateien bleiben auf deinem Gerät",
+      "Ohne Anmeldung, ohne Abo, dauerhaft kostenlos",
+      "Geprüfte Standards für 30 internationale Arbeitsmärkte"
+    ],
+    "featuredTitle": "Beliebteste Browser-Tools",
+    "featuredSubtitle": "Schnelle, private Werkzeuge für internationale Bewerbungen.",
+    "openTool": "Tool öffnen",
+    "featuredTools": [
+      {
+        "key": "pdf-ats-simulator",
+        "title": "PDF-ATS-Parser-Simulator",
+        "desc": "Vergleiche dein visuelles PDF-Layout direkt mit dem Rohtext, den ATS-Bots tatsächlich auslesen."
+      },
+      {
+        "key": "ats-keyword-matcher",
+        "title": "ATS-Keyword-Abgleich",
+        "desc": "Vergleiche deinen Lebenslauf mit der Stellenanzeige für Trefferquote und fehlende Begriffe."
+      },
+      {
+        "key": "cv-photo-cropper",
+        "title": "Bewerbungsfoto-Zuschnitt",
+        "desc": "Schneide Porträts lokal auf Deutschland (45x60 mm), Japan (3x4 cm), EU (35x45 mm) und LinkedIn zu."
+      },
+      {
+        "key": "job-offer-comparator",
+        "title": "Jobangebots-Vergleich",
+        "desc": "Vergleiche zwei Angebote nach echtem Stundenwert inklusive Bonus, Urlaub, Remote und Pendelzeit."
+      },
+      {
+        "key": "job-scam-scanner",
+        "title": "Fake-Job- & Risiko-Scanner",
+        "desc": "Erkenne Vorkasse-Fallen, Telegram-Betrug und kritische Formulierungen in Stellenanzeigen."
+      },
+      {
+        "key": "job-application-tracker",
+        "title": "Kanban-Bewerbungstracker",
+        "desc": "Verwalte Bewerbungsphasen privat im Browser mit CSV- und JSON-Sicherung."
+      }
+    ],
+    "librariesTitle": "Offene Karriere-Bibliothek",
+    "librariesSubtitle": "Strukturierte Leitfäden, Vorlagen und länderspezifische Formatierungsregeln.",
+    "openLibrary": "Bereich öffnen",
+    "libraries": [
+      {
+        "key": "countries",
+        "countLabel": "30 Länder",
+        "title": "Länder-CV-Leitfäden",
+        "desc": "Foto-Normen, Seitenlänge, Papierformat, Datenschutz und wichtige Jobportale weltweit."
+      },
+      {
+        "key": "resume-examples",
+        "countLabel": "30 Berufe",
+        "title": "Lebenslauf-Beispiele",
+        "desc": "ATS-Keywords, gefragte Zertifikate, Vorher/Nachher-Formulierungen und Textmuster."
+      },
+      {
+        "key": "cover-letters",
+        "countLabel": "8 Szenarien",
+        "title": "Anschreiben-Labor",
+        "desc": "Vorlagen für Quereinstieg, Lücken im Lebenslauf, Berufseinstieg, Remote und Umzug."
+      },
+      {
+        "key": "email-scripts",
+        "countLabel": "8 Vorlagen",
+        "title": "E-Mail-Skripte",
+        "desc": "Dankesmail, Gehaltsverhandlung, Nachfassen und Referenzanfragen direkt kopierbar."
+      },
+      {
+        "key": "interview-questions",
+        "countLabel": "8 Guides",
+        "title": "Interviewfragen",
+        "desc": "Antwortstrukturen, Beispielantworten, Stolperfallen und kluge Rückfragen."
+      }
+    ],
+    "stepsTitle": "In 3 einfachen Schritten bewerben",
+    "steps": [
+      {
+        "title": "1. Regeln des Ziellandes prüfen",
+        "desc": "Kläre Foto, DIN A4 oder US Letter, persönliche Angaben und ideale Seitenzahl."
+      },
+      {
+        "title": "2. Lebenslauf lokal testen",
+        "desc": "Prüfe dein PDF im ATS-Simulator und Keyword-Matcher ohne Daten hochzuladen."
+      },
+      {
+        "title": "3. Gezielt bewerben & verfolgen",
+        "desc": "Nutze Anschreiben, E-Mail-Skripte, Interview-Guides und das Kanban-Board bis zur Zusage."
+      }
+    ],
+    "faqTitle": "Häufige Fragen",
+    "faqs": [
+      {
+        "q": "Sind alle EasyCVLab-Tools wirklich kostenlos?",
+        "a": "Ja. Alle Tools, Länder-Guides, Beispiele und Vorlagen sind ohne Konto kostenlos nutzbar."
+      },
+      {
+        "q": "Werden meine PDF-Dateien oder Fotos hochgeladen?",
+        "a": "Nein. PDF-Prüfung, Zusammenfügen, Fotozuschnitt und Tracking laufen direkt im Browser."
+      },
+      {
+        "q": "Welche Sprachen sind derzeit verfügbar?",
+        "a": "Die Übersichtsseiten stehen in 11 Sprachen bereit; die interaktiven Tools folgen schrittweise."
+      }
+    ]
+  }
+}

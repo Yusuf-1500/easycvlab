@@ -1,0 +1,157 @@
+{
+  "meta": {
+    "code": "it",
+    "nativeName": "Italiano",
+    "ogLocale": "it_IT",
+    "dir": "ltr",
+    "siteTitle": "EasyCVLab - Standard CV Globali, Esempi e Strumenti Gratuiti",
+    "siteDescription": "Laboratorio carriera gratuito e privato con 23 strumenti nel browser: simulatore ATS PDF, ritaglio foto, QR vCard e 30 guide CV per paese."
+  },
+  "nav": {
+    "tools": "Strumenti",
+    "countries": "Paesi",
+    "examples": "Esempi",
+    "guides": "Guide",
+    "about": "Chi siamo",
+    "search": "Cerca",
+    "menu": "Menu",
+    "viewAllTools": "Vedi tutti i 23 strumenti",
+    "localNote": "Tutti gli strumenti girano nel browser - gratis e senza caricamenti",
+    "languageLabel": "Seleziona lingua"
+  },
+  "footer": {
+    "tagline": "Laboratorio carriera gratuito e attento alla privacy: standard CV internazionali, esempi e utilità direttamente nel browser.",
+    "knowledgeBase": "Risorse",
+    "popularTools": "Strumenti popolari",
+    "trustLegal": "Trasparenza e legale",
+    "links": {
+      "countries": "Standard CV per paese",
+      "examples": "Esempi di CV",
+      "coverLetters": "Lettere di presentazione",
+      "emailScripts": "Modelli e-mail",
+      "interviewQa": "Domande di colloquio",
+      "guides": "Guide carriera e ATS",
+      "allTools": "Tutti i 23 strumenti gratis",
+      "about": "Informazioni su EasyCVLab",
+      "editorialPolicy": "Politica editoriale",
+      "contact": "Contatti",
+      "privacy": "Privacy Policy",
+      "terms": "Termini di servizio"
+    },
+    "rights": "© {year} EasyCVLab.com. Tutti i diritti riservati."
+  },
+  "home": {
+    "badge": "Laboratorio carriera 100% gratuito e privato",
+    "heroTitle": "Standard CV Globali e 23 Strumenti nel Browser",
+    "heroSubtitle": "Controlla le regole CV per paese, verifica come i sistemi ATS leggono il tuo PDF, ritaglia la foto in formato ufficiale e prepara i colloqui senza registrarti.",
+    "ctaPrimary": "Esplora i 23 strumenti",
+    "ctaSecondary": "30 guide CV per paese",
+    "toolLanguageNotice": "Nota: Gli strumenti interattivi e le guide complete si aprono attualmente in inglese (badge EN) mentre prosegue la traduzione.",
+    "enBadge": "EN",
+    "trustPoints": [
+      "Nessun upload sul server - i file restano sul tuo dispositivo",
+      "Nessun account né abbonamento, gratis per sempre",
+      "Standard verificati per 30 mercati del lavoro"
+    ],
+    "featuredTitle": "Strumenti browser più popolari",
+    "featuredSubtitle": "Utilità rapide e private per candidature internazionali.",
+    "openTool": "Apri strumento",
+    "featuredTools": [
+      {
+        "key": "pdf-ats-simulator",
+        "title": "Simulatore parser ATS PDF",
+        "desc": "Confronta il layout visivo del PDF con il testo grezzo estratto dai software ATS."
+      },
+      {
+        "key": "ats-keyword-matcher",
+        "title": "Verifica parole chiave ATS",
+        "desc": "Confronta il CV con l'annuncio per punteggio di affinità e competenze mancanti."
+      },
+      {
+        "key": "cv-photo-cropper",
+        "title": "Ritaglio foto CV per paese",
+        "desc": "Ritaglia ritratti nei formati Germania, Giappone 3x4 cm, UE/EAU 35x45 mm e LinkedIn."
+      },
+      {
+        "key": "job-offer-comparator",
+        "title": "Comparatore offerte di lavoro",
+        "desc": "Confronta due proposte sul valore orario reale tra bonus, ferie, remoto e tragitti."
+      },
+      {
+        "key": "job-scam-scanner",
+        "title": "Scanner annunci sospetti",
+        "desc": "Individua pagamenti anticipati, truffe su Telegram e frasi a rischio negli annunci."
+      },
+      {
+        "key": "job-application-tracker",
+        "title": "Tracker candidature Kanban",
+        "desc": "Gestisci le fasi di candidatura in privato con backup locale in CSV e JSON."
+      }
+    ],
+    "librariesTitle": "Libreria carriera aperta",
+    "librariesSubtitle": "Guide strutturate, modelli pronti e formattazioni specifiche per ogni paese.",
+    "openLibrary": "Apri sezione",
+    "libraries": [
+      {
+        "key": "countries",
+        "countLabel": "30 Paesi",
+        "title": "Guide CV per paese",
+        "desc": "Foto, lunghezza, formato carta, privacy e portali lavoro ufficiali nel mondo."
+      },
+      {
+        "key": "resume-examples",
+        "countLabel": "30 Ruoli",
+        "title": "Esempi di CV",
+        "desc": "Parole chiave ATS, certificazioni richieste, punti prima/dopo e bozze copiabili."
+      },
+      {
+        "key": "cover-letters",
+        "countLabel": "8 Scenari",
+        "title": "Lettere di presentazione",
+        "desc": "Modelli per cambio carriera, pause, neolaureati, lavoro remoto e trasferimento."
+      },
+      {
+        "key": "email-scripts",
+        "countLabel": "8 Modelli",
+        "title": "Script e-mail",
+        "desc": "Ringraziamento post-colloquio, controproposta salariale, follow-up e referenze."
+      },
+      {
+        "key": "interview-questions",
+        "countLabel": "8 Guide",
+        "title": "Domande di colloquio",
+        "desc": "Schemi di risposta, esempi pratici, errori comuni e domande per il selezionatore."
+      }
+    ],
+    "stepsTitle": "Come usare EasyCVLab in 3 passaggi",
+    "steps": [
+      {
+        "title": "1. Controlla le regole del paese target",
+        "desc": "Verifica uso della foto, formato A4 o Letter, dati personali e lunghezza ideale."
+      },
+      {
+        "title": "2. Analizza il CV in locale",
+        "desc": "Controlla il file nel simulatore ATS e nel matcher senza caricare dati sensibili."
+      },
+      {
+        "title": "3. Candidati e monitora i progressi",
+        "desc": "Usa lettere, script e-mail, guide colloquio e bacheca Kanban fino all'offerta."
+      }
+    ],
+    "faqTitle": "Domande frequenti",
+    "faqs": [
+      {
+        "q": "Tutti gli strumenti EasyCVLab sono davvero gratuiti?",
+        "a": "Sì. Ogni strumento, guida per paese, esempio e modello è gratis senza registrazione."
+      },
+      {
+        "q": "I miei PDF o foto vengono caricati su un server?",
+        "a": "No. Analisi PDF, unione file, ritaglio foto e tracker funzionano nel tuo browser."
+      },
+      {
+        "q": "Quali lingue sono disponibili ora?",
+        "a": "Le pagine principali sono disponibili in 11 lingue; gli strumenti completi seguono a fasi."
+      }
+    ]
+  }
+}
