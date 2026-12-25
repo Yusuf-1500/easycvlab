@@ -1,0 +1,51 @@
+{
+  "country": "Ireland",
+  "region": "Europe",
+  "title": "Irish CV Format Guide: 2-Page A4 Rules & Cover Letters",
+  "description": "Learn Ireland's CV standards: strict no-photo norms, omitting DOB and PPS numbers, 2-page A4 structure, British-style English, and right-to-work clarity.",
+  "preferredTerm": "CV",
+  "standardLength": "2 pages (1 early career)",
+  "photoRule": "Avoid (Strong Norm)",
+  "personalDetails": "Name, Town/County, Phone (+353), Email, LinkedIn; Work Auth if relevant",
+  "paperSize": "A4 (210 x 297 mm)",
+  "dateFormat": "MM/YYYY",
+  "lastUpdated": "December 2026",
+  "overview": "Irish CV standards closely align with the United Kingdom: a clean 2-page reverse-chronological A4 document written in British/Irish English, focused on achievements rather than personal demographics. Under Irish equality norms and EURES guidance, leave off photos, dates of birth, marital status, and PPS numbers.",
+  "quickRules": [
+    { "label": "Headshot / Photo", "status": "Avoid", "note": "Do not add a photo unless an application form explicitly asks for one." },
+    { "label": "DOB, Marital Status & PPS Number", "status": "Avoid", "note": "Protected or sensitive details—never include age, family status, religion, or your Personal Public Service (PPS) number." },
+    { "label": "Personal Profile (3-4 lines)", "status": "Required", "note": "Open with a focused pitch summarizing experience, domain strengths, and measurable outcomes." },
+    { "label": "Right to Work / Stamp Status", "status": "Optional", "note": "Helpful if relocating or holding Stamp 1G/Critical Skills eligibility so HR sees sponsorship status upfront." },
+    { "label": "PDF + Editable .docx Copy", "status": "Optional", "note": "Send selectable-text PDF directly to employers and keep a clean .docx master copy for Irish recruitment agencies." },
+    { "label": "Referee Contacts on CV", "status": "Avoid", "note": "Do not publish referee phone numbers directly; provide them later upon request." }
+  ],
+  "sectionOrder": [
+    { "step": "Contact Header", "detail": "Full name, target title, town/county, phone with country code, email, LinkedIn, and short work-rights line if relevant." },
+    { "step": "Personal Profile", "detail": "3 to 4 crisp sentences focused on results, domain background, and target position." },
+    { "step": "Core Skills Block", "detail": "6 to 8 grouped skill lines mirrored directly to essential criteria in the job posting." },
+    { "step": "Professional Experience", "detail": "Reverse-chronological list with MM/YYYY dates, short role scope, and 3-5 quantified bullets." },
+    { "step": "Education & Qualifications", "detail": "Degree, institution, honours classification (e.g., First-Class, 2:1, NFQ level), and active bodies like ACCA, PMP, or CIPD." }
+  ],
+  "culturalTips": [
+    "Always match the essential criteria listed in Irish public-sector and healthcare job specifications.",
+    "Include a tailored one-page cover letter addressed to a named contact whenever possible—JobsIreland recommends pairing one with your CV.",
+    "Use grounded Irish/British English spellings (analysed, organised, programme) consistently.",
+    "Keep formatting crisp and single-column so ATS platforms parse headings without scrambling."
+  ],
+  "commonMistakes": [
+    "Including a headshot, date of birth, marital status, or PPS number.",
+    "Sending a US-style 1-page resume filled with vague objective fluff instead of evidence.",
+    "Stretching a corporate CV beyond 2 A4 pages.",
+    "Exporting a resume as a flat image PDF that ATS software cannot read."
+  ],
+  "jobBoards": [
+    { "name": "JobsIreland & EURES", "focus": "Public employment service listings and EU mobility roles across Ireland." },
+    { "name": "LinkedIn Ireland", "focus": "Major hub for Dublin/Cork multinational tech, pharma, finance, and SaaS employers." },
+    { "name": "Indeed Ireland", "focus": "Wide national coverage across healthcare, retail, logistics, and corporate jobs." }
+  ],
+  "faqs": [
+    { "q": "Should I send a cover letter with my Irish CV?", "a": "Yes when the advert accepts one. Keep it to one concise page tailored to the specific employer and address it to a named hiring contact where possible." },
+    { "q": "Is 2 pages standard in Ireland?", "a": "Yes—two full A4 pages for experienced professionals, and one clean page for graduates or candidates with under 3 years of experience." },
+    { "q": "Why should I keep a Word (.docx) copy ready?", "a": "Irish recruitment agencies frequently reformat candidate CVs onto their own submission template, so having a clean .docx saves time." }
+  ]
+}

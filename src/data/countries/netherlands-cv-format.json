@@ -1,0 +1,51 @@
+{
+  "country": "Netherlands",
+  "region": "Europe",
+  "title": "Dutch CV Format Guide: Netherlands Rules, Direct Tone & CEFR",
+  "description": "How to format a CV for the Netherlands: direct factual tone, 1-2 A4 pages, optional photo rules, CEFR language levels, work permits, and avoiding BSN numbers.",
+  "preferredTerm": "CV",
+  "standardLength": "1-2 pages",
+  "photoRule": "Optional (Declining Norm)",
+  "personalDetails": "Name, City, Phone (+31), Email, LinkedIn, Work authorization if non-EU",
+  "paperSize": "A4 (210 x 297 mm)",
+  "dateFormat": "MM/YYYY",
+  "lastUpdated": "December 2026",
+  "overview": "Dutch employers value directness, brevity, and verifiable facts over sales hype. A Netherlands CV typically spans 1 to 2 clean A4 pages, lists work experience in reverse-chronological order with month/year dates, and avoids exaggerated adjectives. Photos, birth dates, and nationality are optional and increasingly omitted—never include your BSN citizen service number.",
+  "quickRules": [
+    { "label": "Headshot / Photo", "status": "Optional", "note": "Less common than in Germany and entirely optional. Omitting it keeps layouts clean for ATS parsing." },
+    { "label": "BSN / ID Numbers", "status": "Avoid", "note": "Never print your Dutch BSN (citizen service number), passport number, or marital status on your CV." },
+    { "label": "Date of Birth & Nationality", "status": "Optional", "note": "Not required and increasingly dropped. Non-EU applicants should state work authorization status briefly instead." },
+    { "label": "CEFR Language Levels", "status": "Required", "note": "Specify exact Dutch and English proficiency (e.g., Dutch B1, English C1) rather than vague labels." },
+    { "label": "Factual, Non-Inflated Tone", "status": "Required", "note": "Replace buzzword stacks (proactive team player) with plain quantified metrics." },
+    { "label": "Motivatiebrief (Cover Letter)", "status": "Optional", "note": "Often expected outside tech; keep it concise, direct, and under one page." }
+  ],
+  "sectionOrder": [
+    { "step": "Contact Header", "detail": "Full name, city and country (no full postal address needed), phone, email, LinkedIn, and short work-permit line if non-EU/EEA." },
+    { "step": "Personal Profile (Profiel)", "detail": "3-4 factual lines summarizing domain, years of experience, core specialization, and target contribution." },
+    { "step": "Work Experience", "detail": "Reverse-chronological list with MM/YYYY dates, employer, city, and quantified bullet achievements." },
+    { "step": "Education", "detail": "Degrees, institutions, graduation years, and Dutch equivalency notes where useful (WO/HBO)." },
+    { "step": "Skills & Languages", "detail": "Hard tools/software followed by languages clearly labeled with CEFR tiers (A1-C2)." }
+  ],
+  "culturalTips": [
+    "Follow the posting language: English adverts welcome English CVs (common in Amsterdam/Eindhoven tech); Dutch adverts generally expect Dutch.",
+    "If you are actively learning Dutch, list your current CEFR level and note that classes are in progress—recruiters appreciate transparency.",
+    "Avoid overly promotional US-style superlatives like transformational visionary; let clear numbers speak.",
+    "Keep formatting single-column on A4 with selectable PDF text."
+  ],
+  "commonMistakes": [
+    "Sending a 3-page CV when the Dutch market strongly prefers 1-2 crisp pages.",
+    "Printing a BSN number, full street address, or marital status on the header.",
+    "Using cliché adjective lists in the profile without concrete results.",
+    "Forgetting to mention EU/non-EU work authorization when applying from abroad."
+  ],
+  "jobBoards": [
+    { "name": "Werk.nl (UWV)", "focus": "Official government job board run by the Dutch Employee Insurance Agency (UWV)." },
+    { "name": "Nationale Vacaturebank", "focus": "Established generalist board covering mid-to-senior Dutch office and corporate roles." },
+    { "name": "LinkedIn & Indeed Netherlands", "focus": "Primary channels for international, English-speaking, and technology careers." }
+  ],
+  "faqs": [
+    { "q": "Do I need to speak Dutch to work in the Netherlands?", "a": "Many multinational and tech roles operate in English. Client-facing, healthcare, education, and local SME positions normally require Dutch fluency—check the job ad language." },
+    { "q": "Is a photo expected on a Dutch CV?", "a": "No. Photos are optional and declining in popularity; clean photo-free single-column CVs parse better in ATS tools." },
+    { "q": "How long should my Netherlands CV be?", "a": "One page for early-career professionals and two full pages maximum for experienced specialists." }
+  ]
+}

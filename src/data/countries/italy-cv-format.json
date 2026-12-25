@@ -1,0 +1,51 @@
+{
+  "country": "Italy",
+  "region": "Europe",
+  "title": "Italy CV Format Guide: Europass, GDPR Line & Photo Norms",
+  "description": "Navigate Italian CV standards: when to use Europass vs a modern 1-2 page CV, optional photo norms, GDPR privacy authorization notes, and Cliclavoro tips.",
+  "preferredTerm": "CV (Curriculum Vitae)",
+  "standardLength": "1-2 pages",
+  "photoRule": "Optional (Common Locally)",
+  "personalDetails": "Name, City, Phone (+39), Email, LinkedIn; optional portrait and GDPR line",
+  "paperSize": "A4 (210 x 297 mm)",
+  "dateFormat": "MM/YYYY (or DD/MM/YYYY)",
+  "lastUpdated": "December 2026",
+  "overview": "Italy stands out in Europe for two distinct CV conventions: public institutions, universities, and many traditional Italian firms frequently welcome the EU Europass CV format, and Italian CVs routinely include a short GDPR privacy-consent footer authorizing recruiters to process personal data. For startups and multinationals in Milan, Rome, or Turin, a sleek 1-to-2 page ATS CV is preferred.",
+  "quickRules": [
+    { "label": "GDPR Data-Processing Footer", "status": "Required", "note": "Traditional Italian HR expects a brief footer line authorizing personal data processing under EU GDPR (Regolamento UE 2016/679)." },
+    { "label": "Professional Photo", "status": "Optional", "note": "Commonly included on Italian and Europass CVs (clean portrait, business attire), though optional at international firms." },
+    { "label": "Europass When Requested", "status": "Optional", "note": "Widely accepted for public administration, academic, and EU mobility postings; avoid Europass if a creative/tech firm prefers a concise modern CV." },
+    { "label": "Language Proficiency (CEFR)", "status": "Required", "note": "Show Italian and English levels clearly using CEFR (A1-C2) or Madrelingua." },
+    { "label": "Codice Fiscale / Full Address", "status": "Avoid", "note": "Keep privacy tight: city and province suffice—never print your tax ID code (Codice Fiscale) on initial applications." },
+    { "label": "Reverse-Chronological Order", "status": "Required", "note": "List most recent job or degree first with clear month/year dates." }
+  ],
+  "sectionOrder": [
+    { "step": "Header & Contact Info", "detail": "Full name, city/province, phone (+39), email, LinkedIn, and optional business headshot." },
+    { "step": "Brief Profile Summary", "detail": "2-3 clear sentences framing your profession, strengths, and target position." },
+    { "step": "Esperienza Lavorativa", "detail": "Reverse-chronological roles with MM/YYYY dates, employer, city, and quantified bullet achievements." },
+    { "step": "Istruzione e Formazione", "detail": "University degrees (Laurea Triennale / Magistrale), graduation marks if strong and recent, and professional certifications." },
+    { "step": "Competenze, Lingue & GDPR Note", "detail": "Hard tools, CEFR languages, and a concise GDPR data-consent footer statement." }
+  ],
+  "culturalTips": [
+    "Include the standard Italian GDPR authorization sentence in the footer when sending CVs to local Italian HR departments.",
+    "Match the job posting language (Italian for domestic roles, English for global hubs in Milan and remote firms).",
+    "Highlight tangible metrics rather than copying generic job descriptions.",
+    "Keep file size light and export as a clean selectable-text A4 PDF."
+  ],
+  "commonMistakes": [
+    "Forgetting the GDPR processing-consent note when applying to traditional Italian firms.",
+    "Using an overly long 4-page Europass export for a junior private-sector role.",
+    "Printing your Codice Fiscale or full home street address on public job boards.",
+    "Submitting blurry or informal photographs."
+  ],
+  "jobBoards": [
+    { "name": "Cliclavoro (cliclavoro.gov.it)", "focus": "Italy's official Ministry of Labour portal offering public employment guidance, training, and vacancies." },
+    { "name": "EURES Italy", "focus": "EU job mobility portal connected with national public employment centres." },
+    { "name": "LinkedIn Italy & Indeed", "focus": "Primary private-sector boards for corporate, engineering, fashion, and tech roles." }
+  ],
+  "faqs": [
+    { "q": "Should I use the Europass CV format in Italy?", "a": "Europass works well for public institutions, universities, healthcare, and EU programs. For private companies and tech startups, a crisp 1-2 page modern single-column CV is usually stronger." },
+    { "q": "Why do Italian CVs include a privacy consent line?", "a": "Historically Italian employers requested explicit consent under data-protection rules (now aligned with EU GDPR 2016/679) to store and review candidate CVs legally." },
+    { "q": "Is a photo mandatory on an Italian CV?", "a": "No—it is optional, though a clean head-and-shoulders business portrait remains common practice in Italy." }
+  ]
+}

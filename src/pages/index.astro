@@ -7,18 +7,18 @@ const resumeCount = (await getCollection('resumes')).length;
 
 const hubs = [
   {
-    badge: '6 Tools Live',
+    badge: '10 Tools Live',
     title: 'Browser-Based Career Tools',
-    desc: 'ATS keyword matcher, action verb finder, summary generator, CV readability checker, salary converter, and resignation letter builder—100% local and free.',
+    desc: 'ATS matcher, cover letter builder, country compliance checklist, STAR interview builder, notice period calculator, salary converter, and more - 100% local.',
     href: '/tools',
-    cta: 'Open All 6 Tools',
+    cta: 'Open All 10 Tools',
   },
   {
     badge: `${countryCount} Guides Live`,
     title: 'Country CV Formats',
-    desc: 'Photo rules, page length, personal details, paper sizes, and hiring etiquette for international job markets.',
+    desc: 'Photo rules, page length, personal details, paper sizes, and hiring etiquette across North America, Europe, Middle East, and Asia-Pacific.',
     href: '/countries',
-    cta: 'Browse Country Guides',
+    cta: `Browse ${countryCount} Countries`,
   },
   {
     badge: `${resumeCount} Examples Live`,
@@ -28,26 +28,30 @@ const hubs = [
     cta: 'View Resume Examples',
   },
   {
-    badge: 'Coming Soon',
+    badge: 'Tool Live / Hub Next',
     title: 'Cover Letter & Email Lab',
-    desc: 'Copy-ready outreach scripts, career-change letters, follow-up emails, and professional negotiation templates.',
+    desc: 'Use our live Cover Letter Generator now while we expand into 50+ scenario-specific scripts and follow-up email templates.',
+    href: '/tools/cover-letter-generator',
+    cta: 'Open Cover Letter Tool',
   },
   {
-    badge: 'Coming Soon',
+    badge: 'Tool Live / Hub Next',
     title: 'Interview Preparation Lab',
-    desc: 'Technical and behavioral interview questions with STAR answer frameworks and salary negotiation scripts.',
+    desc: 'Structure your answers in our live STAR Builder while we publish technical and behavioral question guides by profession.',
+    href: '/tools/star-interview-builder',
+    cta: 'Open STAR Builder',
   },
   {
-    badge: 'Coming Soon',
+    badge: 'Coming Next',
     title: 'ATS & Career Strategy Guides',
-    desc: 'Evidence-based playbooks on applicant tracking systems, employment gaps, remote applications, and career pivots.',
+    desc: 'Evidence-based playbooks on applicant tracking systems, employment gaps, remote applications, and salary negotiation.',
   },
 ];
 ---
 
 <BaseLayout
-  title="EasyCVLab — Global CV Standards, Resume Examples & Free Career Tools"
-  description="Free international CV format guides, ATS-tested resume examples, interview prep, and privacy-first browser career tools for job seekers worldwide."
+  title="EasyCVLab - Global CV Standards, Resume Examples & Free Career Tools"
+  description="Free international CV format guides, ATS-tested resume examples, interview prep, and 10 privacy-first browser career tools for job seekers worldwide."
 >
   <section class="border-b border-slate-200 bg-white">
     <div class="mx-auto max-w-6xl px-4 py-16 sm:px-6 lg:py-24">
@@ -58,17 +62,17 @@ const hubs = [
         Practical CV standards, resume guides, and free job-search tools for every country.
       </h1>
       <p class="mt-5 max-w-2xl text-lg leading-relaxed text-slate-600">
-        EasyCVLab helps job seekers navigate international hiring norms without paywalls or sign-up traps. Explore country-specific CV rules, role-based examples, and client-side career utilities.
+        Explore {countryCount} international CV standards, {resumeCount} profession resume guides, and 10 privacy-first browser utilities with zero paywalls or sign-up traps.
       </p>
       <div class="mt-8 flex flex-wrap gap-3">
         <a href="/countries" class="rounded-lg bg-blue-600 px-5 py-3 text-sm font-semibold text-white shadow-sm hover:bg-blue-700 transition">
-          Explore Country Standards
+          Explore {countryCount} Countries
+        </a>
+        <a href="/tools" class="rounded-lg border border-blue-200 bg-blue-50 px-5 py-3 text-sm font-semibold text-blue-700 hover:bg-blue-100 transition">
+          All 10 Free Tools
         </a>
         <a href="/resume-examples" class="rounded-lg border border-slate-300 bg-white px-5 py-3 text-sm font-semibold text-slate-700 hover:bg-slate-50 transition">
           Resume Examples
-        </a>
-        <a href="/tools" class="rounded-lg border border-blue-200 bg-blue-50 px-5 py-3 text-sm font-semibold text-blue-700 hover:bg-blue-100 transition">
-          6 Free Career Tools
         </a>
       </div>
     </div>

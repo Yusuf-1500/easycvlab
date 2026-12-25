@@ -1,0 +1,51 @@
+{
+  "country": "United Arab Emirates",
+  "region": "Middle East",
+  "title": "UAE & Dubai CV Format Guide: Photo, Visa & Gulf Standards",
+  "description": "What UAE and Dubai recruiters expect on a CV: headshot photo norms, nationality and visa status lines, notice period, 1-2 page length, and what to leave off.",
+  "preferredTerm": "CV",
+  "standardLength": "1-2 pages",
+  "photoRule": "Optional (Widely Expected)",
+  "personalDetails": "Name, City, Phone (+971), Email, Nationality, Visa Status, Notice Period, Optional Photo",
+  "paperSize": "A4 (210 x 297 mm)",
+  "dateFormat": "DD/MM/YYYY or MM/YYYY",
+  "lastUpdated": "December 2026",
+  "overview": "Hiring in Dubai, Abu Dhabi, and the wider UAE brings together applicants from over 150 countries. Because employers manage visa quotas and fast start dates, local Gulf CV conventions differ sharply from US/UK rules: a clean professional headshot, nationality, current residency/visa status, and notice period are commonly listed near the top, unless a Western multinational requests a photo-free ATS resume.",
+  "quickRules": [
+    { "label": "Professional Headshot", "status": "Optional", "note": "Widely expected by Gulf and regional employers: recent head-and-shoulders business photo on a plain background. Skip only when a Western multinational asks for blind screening." },
+    { "label": "Nationality & Visa Status", "status": "Required", "note": "State nationality and residency status briefly (e.g., UAE Resident Visa, Visit Visa, or Applying from abroad) because recruiters filter databases by sponsorship needs." },
+    { "label": "Notice Period / Availability", "status": "Required", "note": "Add a crisp line such as Immediate joiner or 30-day notice so fast-moving hiring teams know when you can start." },
+    { "label": "Languages Spoken", "status": "Required", "note": "List English and Arabic (if spoken) plus additional languages with realistic fluency levels (Native, Fluent, Intermediate)." },
+    { "label": "Expected Salary on CV", "status": "Avoid", "note": "Keep salary expectations off the CV itself; share your range only when explicitly asked in an application form or screening call." },
+    { "label": "Passport Numbers / ID Copies", "status": "Avoid", "note": "Never print passport numbers, Emirates ID numbers, or attach certificate scans on an initial CV submission." }
+  ],
+  "sectionOrder": [
+    { "step": "Header & Personal Block", "detail": "Full name matching your passport, city/country, phone with country code, email, LinkedIn, plus concise lines for Nationality, Visa Status, Notice Period, and optional portrait." },
+    { "step": "Professional Summary (2-4 lines)", "detail": "Concise snapshot naming your role, regional/international scope, core skills, and quantified impact." },
+    { "step": "Key Skills & Software", "detail": "Bullet grid of ATS-matched hard skills, ERP/CRM platforms, and regulatory standards." },
+    { "step": "Work Experience (Reverse-Chronological)", "detail": "Role, company, city/country, month/year dates, and 3-5 outcome-led bullets with metrics." },
+    { "step": "Education, Certifications & Languages", "detail": "Highest qualification first, active professional certifications, and clear language proficiency list." }
+  ],
+  "culturalTips": [
+    "Use your exact legal passport name so HR onboarding documents match later without delays.",
+    "State planned relocation dates clearly if applying from abroad (e.g., Relocating to Dubai in early 2027) rather than vague willingness phrases.",
+    "Highlight cross-cultural or GCC/international market experience prominently.",
+    "Keep formatting crisp and ATS-readable: single column, standard headings, selectable-text PDF."
+  ],
+  "commonMistakes": [
+    "Using selfies, cropped event photos, or heavy filters as a CV headshot.",
+    "Omitting visa status and notice period when already inside the UAE.",
+    "Sending a bloated 4-page CV instead of editing down to 1-2 focused pages.",
+    "Listing expected salary directly inside the resume body."
+  ],
+  "jobBoards": [
+    { "name": "Bayt.com", "focus": "Major Middle East and UAE job board spanning corporate, engineering, hospitality, and finance." },
+    { "name": "LinkedIn UAE", "focus": "Dominant channel for multinational, tech, consulting, and executive roles in Dubai and Abu Dhabi." },
+    { "name": "Indeed UAE", "focus": "Broad aggregator capturing direct employer postings across Emirates." }
+  ],
+  "faqs": [
+    { "q": "Do I always need a photo on a Dubai CV?", "a": "Regional companies commonly expect a clean professional portrait. If applying to a US/UK-headquartered global firm that explicitly discourages photos, follow their blind-screening norm." },
+    { "q": "How long should a UAE CV be?", "a": "One page suits fresh graduates and junior staff; two focused pages is the consensus standard for experienced professionals." },
+    { "q": "Should I include my marital status on a UAE CV?", "a": "Generally leave it out unless relevant to specific family-housing benefits later at offer stage." }
+  ]
+}

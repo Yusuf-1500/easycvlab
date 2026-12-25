@@ -1,0 +1,51 @@
+{
+  "country": "Spain",
+  "region": "Europe",
+  "title": "Spain CV Format Guide: Photo Norms, Length & Hiring Tips",
+  "description": "Learn Spanish CV conventions: 1-2 page A4 layout, traditional photo norms vs modern ATS startups, language levels (CEFR), and official Empleate job board tips.",
+  "preferredTerm": "CV (Curriculum Vitae)",
+  "standardLength": "1-2 pages",
+  "photoRule": "Optional (Traditionally Common)",
+  "personalDetails": "Name, City, Phone (+34), Email, LinkedIn; optional portrait",
+  "paperSize": "A4 (210 x 297 mm)",
+  "dateFormat": "MM/YYYY (or DD/MM/YYYY)",
+  "lastUpdated": "December 2026",
+  "overview": "Spanish CVs balance clean structure with concise 1-to-2 page A4 length. Traditional Spanish companies and local SMEs still routinely expect a friendly, professional portrait photo in the top corner, while international corporations and tech hubs in Madrid, Barcelona, and Valencia increasingly welcome photo-free ATS resumes.",
+  "quickRules": [
+    { "label": "Professional Photo", "status": "Optional", "note": "Traditionally common at local Spanish employers (neutral background, smart attire). Optional and often omitted at international tech firms." },
+    { "label": "DNI / NIE / Full Address", "status": "Avoid", "note": "For data privacy, list only your city and province (e.g., Madrid, Spain)—never print DNI/NIE ID numbers on public CVs." },
+    { "label": "Length (1-2 Pages)", "status": "Required", "note": "One page suits early career; two focused A4 pages maximum for experienced professionals." },
+    { "label": "Language Levels (CEFR)", "status": "Required", "note": "Specify exact Spanish, English, and regional languages (Catalan, Basque, Galician) with CEFR tiers (A1-C2)." },
+    { "label": "Work Permit Status", "status": "Optional", "note": "If relocating from outside the EU, briefly clarify work authorization or visa status." },
+    { "label": "Matching Posting Language", "status": "Required", "note": "Submit a Spanish CV for Spanish ads and an English CV for international English postings." }
+  ],
+  "sectionOrder": [
+    { "step": "Header & Contact", "detail": "Full name, target role headline, city, phone (+34), email, LinkedIn/portfolio, and optional professional portrait." },
+    { "step": "Professional Profile (Perfil Profesional)", "detail": "2-3 concise lines highlighting domain, years of experience, and key skills." },
+    { "step": "Work Experience (Experiencia Laboral)", "detail": "Reverse-chronological list with MM/YYYY dates, company, city, and concrete outcome bullets." },
+    { "step": "Education (Formacion Academica)", "detail": "University degrees (Grado / Master), vocational FP diplomas, and relevant courses." },
+    { "step": "Skills & Languages (Idiomas)", "detail": "Technical tools, software, certifications, and CEFR-rated languages." }
+  ],
+  "culturalTips": [
+    "Include any regional language fluency (e.g., Catalan in Barcelona) prominently when applying locally.",
+    "For public-sector or EU-funded positions, the official Europass CV structure is widely recognized.",
+    "Avoid overly dense multi-column Canva graphics when applying through corporate ATS portals.",
+    "Use clear month/year dates and concise bullets showing impact rather than long task paragraphs."
+  ],
+  "commonMistakes": [
+    "Printing your DNI, NIE, or full residential street address on a job-board upload.",
+    "Sending a 3-4 page CV padded with outdated high-school courses.",
+    "Listing English proficiency vaguely as medium instead of B2/C1.",
+    "Using an overly casual photo on traditional corporate applications."
+  ],
+  "jobBoards": [
+    { "name": "Empleate (empleate.gob.es)", "focus": "Spain's official public employment portal listing thousands of private and public-sector vacancies." },
+    { "name": "LinkedIn Spain", "focus": "Strongest platform for Madrid/Barcelona tech, corporate, consulting, and remote international jobs." },
+    { "name": "Indeed Spain", "focus": "Broad coverage across hospitality, retail, logistics, healthcare, and office roles." }
+  ],
+  "faqs": [
+    { "q": "Do Spanish employers require a photo on a CV?", "a": "It is not legally required, though traditional Spanish companies still commonly see photos. Global tech firms and multinationals routinely accept photo-free CVs." },
+    { "q": "Is Europass required in Spain?", "a": "Only when explicitly requested—usually for public institutions, academic fellowships, or EU programs. Private companies prefer a crisp custom 1-2 page CV." },
+    { "q": "Should I include my age or marital status?", "a": "No—modern Spanish recruiting guidance favors omitting age, marital status, and family details." }
+  ]
+}

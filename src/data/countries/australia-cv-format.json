@@ -1,0 +1,51 @@
+{
+  "country": "Australia",
+  "region": "Asia-Pacific",
+  "title": "Australian Resume Format Guide: Length, AQF & Referees",
+  "description": "Complete guide to Australian resume and CV standards: 2-page format, Fair Work anti-bias no-photo norms, AQF degree levels, visa status, and referee expectations.",
+  "preferredTerm": "Resume (CV interchangeable)",
+  "standardLength": "2 pages (3 max senior)",
+  "photoRule": "Avoid (Strong Norm)",
+  "personalDetails": "Name, Suburb/City, State, Mobile, Email, LinkedIn, Visa status if relevant",
+  "paperSize": "A4 (210 x 297 mm)",
+  "dateFormat": "DD/MM/YYYY or MM/YYYY",
+  "lastUpdated": "December 2026",
+  "overview": "Australian employers generally use the words resume and CV interchangeably and favor a clean, practical 2-page A4 document written in Australian English. Protected personal details like photos, birth dates, and tax file numbers are omitted, while clearly stating work rights (citizen, PR, or visa subclass) and preparing 2 to 3 referees speeds up shortlisting.",
+  "quickRules": [
+    { "label": "Headshot / Photo", "status": "Avoid", "note": "Corporate employers and recruiters skip photos to reduce unconscious hiring bias under Australian workplace norms." },
+    { "label": "Date of Birth & TFN", "status": "Avoid", "note": "Never list age, marital status, religion, or your Tax File Number (TFN) on a job application." },
+    { "label": "Work Rights / Visa Status", "status": "Optional", "note": "Strongly recommended for international applicants (e.g., Full Work Rights, Permanent Resident, or visa subclass)." },
+    { "label": "Australian English Spelling", "status": "Required", "note": "Use local spellings such as organise, optimise, programme/program consistently, and centre." },
+    { "label": "Referees Section", "status": "Optional", "note": "Many Australian employers ask for 2-3 referees (with permission) or accept References available upon request until final stages." },
+    { "label": "AQF Qualification Context", "status": "Optional", "note": "Mapping overseas degrees to the Australian Qualifications Framework (e.g., Bachelor = AQF Level 7) helps recruiters assess equivalency." }
+  ],
+  "sectionOrder": [
+    { "step": "Header & Work Rights", "detail": "Full name, suburb/city and state (e.g., Melbourne, VIC), Australian mobile, email, LinkedIn, and a concise work-rights line if applicable." },
+    { "step": "Career Summary (3-4 lines)", "detail": "Grounded snapshot of your profession, years of experience, sector fit, and one or two quantified outcomes." },
+    { "step": "Key Skills / Core Competencies", "detail": "Clean grid of 6 to 12 role-matched technical tools, licences, and industry methods." },
+    { "step": "Employment History (Reverse-Chronological)", "detail": "Title, organisation, location, month/year dates, brief role scope, and STAR-style achievement bullets." },
+    { "step": "Education, Licences & Referees", "detail": "Qualifications (plus AQF level if helpful), white cards or industry tickets, and either 2 referees or available-upon-request line." }
+  ],
+  "culturalTips": [
+    "Keep tone authentic, friendly, and direct; Australian hiring managers dislike overly boastful buzzwords.",
+    "Include local licences, industry tickets, or First Aid/Working With Children checks when relevant to the role.",
+    "If providing referee details directly on your CV, notify referees in advance so they are ready for phone or email checks.",
+    "For government and public-sector applications, prepare explicit responses to Selection Criteria alongside your resume."
+  ],
+  "commonMistakes": [
+    "Including a headshot photo, birth date, nationality, or full street address.",
+    "Submitting a US Letter document instead of standard A4 sizing.",
+    "Omitting visa/work-rights clarity when applying from overseas.",
+    "Writing vague duties without measurable outcomes or AUD project values."
+  ],
+  "jobBoards": [
+    { "name": "Workforce Australia (workforceaustralia.gov.au)", "focus": "Official Australian Government employment portal operated by DEWR." },
+    { "name": "LinkedIn Australia", "focus": "Corporate, tech, finance, consulting, and mid-to-senior hiring across major cities." },
+    { "name": "Indeed Australia", "focus": "Wide coverage spanning healthcare, logistics, trades, hospitality, and office jobs." }
+  ],
+  "faqs": [
+    { "q": "Should I put referee phone numbers directly on an Australian resume?", "a": "Traditional Australian employers sometimes expect 2-3 named referees, though many privacy-conscious recruiters now accept References available on request until the interview stage. Check the job advert wording." },
+    { "q": "Is 1 page or 2 pages better in Australia?", "a": "Two clean A4 pages is the standard expectation across Sydney, Melbourne, Brisbane, and Perth. One page works for students and entry-level roles." },
+    { "q": "Do I need to list Australian Qualifications Framework (AQF) levels?", "a": "It is optional, not mandatory, but adding AQF context (such as AQF Level 7 for a Bachelor degree) helps HR quickly compare international degrees." }
+  ]
+}

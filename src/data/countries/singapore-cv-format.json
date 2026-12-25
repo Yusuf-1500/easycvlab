@@ -1,0 +1,51 @@
+{
+  "country": "Singapore",
+  "region": "Asia-Pacific",
+  "title": "Singapore Resume Format Guide: ATS, Work Pass & Local Norms",
+  "description": "Essential Singapore resume standards: 2-page A4 format, concise metrics-first bullets, optional photo norms, language fluency, and MyCareersFuture hiring context.",
+  "preferredTerm": "Resume / CV (Interchangeable)",
+  "standardLength": "1-2 pages",
+  "photoRule": "Optional (Not Required)",
+  "personalDetails": "Name, Phone (+65), Email, LinkedIn, City; Work Pass status if relevant",
+  "paperSize": "A4 (210 x 297 mm)",
+  "dateFormat": "MM/YYYY",
+  "lastUpdated": "December 2026",
+  "overview": "Singapore operates as a fast-moving global finance, logistics, and technology hub, so its resume conventions blend concise Anglo-American business style with practical regional context. Most corporate recruiters prefer a clean 1-to-2 page A4 resume highlighting measurable impact, regional APAC scope, certifications, and clear work authorization status.",
+  "quickRules": [
+    { "label": "Headshot / Photo", "status": "Optional", "note": "Not required for corporate roles and routinely omitted at multinational firms to avoid bias and keep ATS parsing clean." },
+    { "label": "NRIC / FIN / Passport Numbers", "status": "Avoid", "note": "Never print national ID numbers (NRIC/FIN) on a resume—Singapore PDPA data-privacy norms strongly discourage exposing personal IDs." },
+    { "label": "Work Authorization Clarity", "status": "Optional", "note": "Briefly noting Singapore Citizen, PR, or requiring Employment Pass/S Pass sponsorship helps recruiters screen eligibility transparently." },
+    { "label": "Notice Period / Availability", "status": "Optional", "note": "Short line such as 1-month notice or Immediate availability is frequently appreciated in Singapore." },
+    { "label": "Quantified Regional Impact", "status": "Required", "note": "Highlight APAC scope, markets covered, budgets (SGD/USD), and process efficiencies." },
+    { "label": "Date of Birth & Marital Status", "status": "Avoid", "note": "Fair-hiring practices discourage irrelevant demographic disclosures on resumes." }
+  ],
+  "sectionOrder": [
+    { "step": "Header", "detail": "Full name, Singapore or international phone, professional email, LinkedIn URL, location, and optional PR/work-pass or notice-period note." },
+    { "step": "Professional Summary", "detail": "2 to 3 sharp lines covering role focus, years of experience, APAC/industry domain, and standout metric." },
+    { "step": "Core Skills & Tools", "detail": "Compact list of hard technical skills, ERP/cloud tools, regulatory standards, and spoken languages." },
+    { "step": "Work Experience (Reverse-Chronological)", "detail": "Company, role, location, MM/YYYY dates, and 3-5 outcome-oriented bullets per role." },
+    { "step": "Education & Certifications", "detail": "Degree, university, honours if recent, and active professional credentials (e.g., CFA, ACCA, PMP, AWS)." }
+  ],
+  "culturalTips": [
+    "Highlight cross-border Southeast Asia / APAC collaboration if you have worked across multiple markets.",
+    "Include bilingual fluency (English plus Mandarin, Malay, Tamil, or regional Asian languages) when relevant to regional clients.",
+    "Respect fair-hiring expectations and keep formatting strictly clean, single-column A4 PDF.",
+    "If targeting roles advertised under Singapore's Fair Consideration Framework, ensure skills match the exact competency requirements listed on MyCareersFuture."
+  ],
+  "commonMistakes": [
+    "Listing NRIC, FIN, passport numbers, religion, or marital status in the header.",
+    "Writing dense multi-paragraph job descriptions with zero metrics.",
+    "Using flashy multi-column graphics that garble ATS parsing.",
+    "Omitting expected notice period when switching local jobs."
+  ],
+  "jobBoards": [
+    { "name": "MyCareersFuture (mycareersfuture.gov.sg)", "focus": "Singapore's national job portal (run by SWDA since July 2026) featuring skills-matched listings and salary ranges for Citizens/PRs." },
+    { "name": "LinkedIn Singapore", "focus": "Top channel for regional APAC headquarters, tech, fintech, and multinational roles." },
+    { "name": "Indeed Singapore", "focus": "Broad coverage across retail, engineering, logistics, and corporate employers." }
+  ],
+  "faqs": [
+    { "q": "Can foreigners apply directly on MyCareersFuture?", "a": "Foreign nationals can browse salary benchmarks and listings publicly, though applying through MyCareersFuture requires a Singpass login aimed at Singapore Citizens and PRs. International applicants should apply via LinkedIn or employer career portals." },
+    { "q": "Should I include expected salary on a Singapore resume?", "a": "No—leave salary off the resume PDF and provide it only in application portals or recruiter screens." },
+    { "q": "Is 2 pages standard in Singapore?", "a": "Yes for experienced professionals; one page is ideal for fresh graduates and candidates with under 3-4 years of work history." }
+  ]
+}

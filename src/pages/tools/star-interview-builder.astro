@@ -1,0 +1,164 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+
+const schema = {
+  '@context': 'https://schema.org',
+  '@type': 'SoftwareApplication',
+  name: 'STAR Interview Answer Builder',
+  applicationCategory: 'BusinessApplication',
+  operatingSystem: 'Any (Web Browser)',
+  offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
+  url: 'https://easycvlab.com/tools/star-interview-builder',
+  description: 'Structure behavioral interview answers with Situation, Task, Action, and Result prompts plus live speaking-time estimates.',
+};
+---
+
+<BaseLayout
+  title="STAR Interview Answer Builder - Structure & Time Your Story"
+  description="Turn any work story into a clear, 60-to-120-second behavioral interview answer using the STAR method (Situation, Task, Action, Result). Includes 5 sample prompts."
+  schema={schema}
+>
+  <section class="border-b border-slate-200 bg-white">
+    <div class="mx-auto max-w-6xl px-4 py-10 sm:px-6">
+      <nav class="text-xs font-medium text-slate-500">
+        <a href="/" class="hover:text-blue-600">Home</a>
+        <span class="mx-2">/</span>
+        <a href="/tools" class="hover:text-blue-600">Free Tools</a>
+        <span class="mx-2">/</span>
+        <span class="text-slate-800">STAR Interview Builder</span>
+      </nav>
+      <h1 class="mt-3 text-3xl font-extrabold tracking-tight text-slate-900 sm:text-4xl">
+        STAR Interview Answer Builder
+      </h1>
+      <p class="mt-2 max-w-3xl text-slate-600">
+        Organize behavioral answers ("Tell me about a time...") so they land within the ideal 60-to-120-second speaking window without rambling.
+      </p>
+    </div>
+  </section>
+
+  <section class="mx-auto max-w-6xl px-4 py-10 sm:px-6">
+    <div class="grid gap-8 lg:grid-cols-12">
+      <form class="space-y-4 rounded-xl border border-slate-200 bg-white p-6 shadow-xs lg:col-span-6">
+        <div>
+          <label for="st-prompt" class="block text-xs font-bold uppercase tracking-wider text-slate-700">Common Interview Question</label>
+          <select id="st-prompt" class="mt-1.5 w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm focus:border-blue-500 focus:outline-none">
+            <option value="conflict">Tell me about a disagreement with a teammate or stakeholder.</option>
+            <option value="deadline">Tell me about a time you met a tight deadline under pressure.</option>
+            <option value="mistake">Tell me about a mistake you made and what you learned.</option>
+            <option value="lead">Tell me about a time you led without formal authority.</option>
+            <option value="improve">Tell me about a process you improved to save time or cost.</option>
+          </select>
+        </div>
+
+        <div>
+          <label for="st-s" class="block text-xs font-bold text-slate-700">S - Situation (Brief Context, ~15%)</label>
+          <textarea id="st-s" rows="2" placeholder="Set the scene: team, project, and challenge in 1-2 lines." class="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2 text-sm focus:border-blue-500 focus:outline-none"></textarea>
+        </div>
+        <div>
+          <label for="st-t" class="block text-xs font-bold text-slate-700">T - Task (Your Specific Responsibility, ~15%)</label>
+          <textarea id="st-t" rows="2" placeholder="What goal or constraint were you personally accountable for?" class="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2 text-sm focus:border-blue-500 focus:outline-none"></textarea>
+        </div>
+        <div>
+          <label for="st-a" class="block text-xs font-bold text-slate-700">A - Action (Steps You Took - Use 'I', ~50%)</label>
+          <textarea id="st-a" rows="3" placeholder="Focus on concrete choices, tools, and communication steps you took." class="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2 text-sm focus:border-blue-500 focus:outline-none"></textarea>
+        </div>
+        <div>
+          <label for="st-r" class="block text-xs font-bold text-slate-700">R - Result (Quantified Outcome + Lesson, ~20%)</label>
+          <textarea id="st-r" rows="2" placeholder="Share numbers, time saved, stakeholder feedback, and what stuck." class="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2 text-sm focus:border-blue-500 focus:outline-none"></textarea>
+        </div>
+
+        <button id="st-sample" type="button" class="cursor-pointer rounded-lg border border-slate-300 bg-white px-4 py-2 text-xs font-semibold text-slate-700 hover:bg-slate-50">
+          Load Sample Story
+        </button>
+      </form>
+
+      <div class="flex flex-col rounded-xl border border-slate-200 bg-white p-6 shadow-xs lg:col-span-6">
+        <div class="flex flex-wrap items-center justify-between gap-3 border-b border-slate-100 pb-4">
+          <div>
+            <h2 class="text-base font-bold text-slate-900">Your Interview Script</h2>
+            <p id="st-timing" class="text-xs font-medium text-slate-500">0 words | ~0 sec spoken</p>
+          </div>
+          <div class="flex gap-2">
+            <button id="st-copy" type="button" class="cursor-pointer rounded-lg bg-blue-600 px-4 py-2 text-xs font-semibold text-white hover:bg-blue-700">
+              Copy Answer
+            </button>
+            <button id="st-dl" type="button" class="cursor-pointer rounded-lg border border-slate-300 bg-white px-4 py-2 text-xs font-semibold text-slate-700 hover:bg-slate-50">
+              Download .txt
+            </button>
+          </div>
+        </div>
+        <pre id="st-preview" class="mt-5 flex-1 whitespace-pre-wrap font-sans text-sm leading-relaxed text-slate-800"></pre>
+        <p class="mt-4 rounded-lg bg-slate-50 p-3 text-xs text-slate-600">
+          Tip: Spoken pace averages ~130 words/minute. Aim for <strong>130 to 260 words</strong> (roughly 60 to 120 seconds aloud) so interviewers stay engaged.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <script>
+    const pEl = document.getElementById('st-prompt') as HTMLSelectElement;
+    const sEl = document.getElementById('st-s') as HTMLTextAreaElement;
+    const tEl = document.getElementById('st-t') as HTMLTextAreaElement;
+    const aEl = document.getElementById('st-a') as HTMLTextAreaElement;
+    const rEl = document.getElementById('st-r') as HTMLTextAreaElement;
+    const sampleBtn = document.getElementById('st-sample') as HTMLButtonElement;
+    const copyBtn = document.getElementById('st-copy') as HTMLButtonElement;
+    const dlBtn = document.getElementById('st-dl') as HTMLButtonElement;
+    const timingEl = document.getElementById('st-timing') as HTMLParagraphElement;
+    const prevEl = document.getElementById('st-preview') as HTMLPreElement;
+
+    const buildText = () => {
+      const s = sEl.value.trim() || '[Situation: describe the team, setting, and problem briefly.]';
+      const t = tEl.value.trim() || '[Task: clarify your personal goal or constraint.]';
+      const a = aEl.value.trim() || '[Action: explain the exact steps you took.]';
+      const r = rEl.value.trim() || '[Result: quantify the outcome and takeaway.]';
+      return `${s}\n\n${t}\n\n${a}\n\n${r}`;
+    };
+
+    const render = () => {
+      const txt = buildText();
+      prevEl.textContent = txt;
+      const filled = [sEl.value, tEl.value, aEl.value, rEl.value].join(' ').trim();
+      const wc = filled ? filled.split(/\s+/).filter(Boolean).length : 0;
+      const sec = Math.round((wc / 130) * 60);
+      timingEl.textContent = `${wc} words | ~${sec} sec spoken (target: 60 to 120 sec)`;
+      timingEl.className = `text-xs font-semibold ${
+        sec >= 55 && sec <= 130 ? 'text-emerald-700' : sec === 0 ? 'text-slate-500' : 'text-amber-600'
+      }`;
+    };
+
+    sampleBtn.addEventListener('click', () => {
+      pEl.value = 'deadline';
+      sEl.value = 'At my previous company, a key enterprise client moved our analytics dashboard launch up by 10 days to coincide with their quarterly board meeting.';
+      tEl.value = 'As the lead analyst, I had to validate three legacy CSV feeds and deliver clean churn metrics without sacrificing accuracy or burning out the team.';
+      aEl.value = 'I first negotiated the MVP scope with the account manager so we prioritized the 4 executive KPIs over secondary charts. Next, I split data checks into parallel SQL scripts and set up a 15-minute daily stand-up to clear blockers quickly.';
+      rEl.value = 'We delivered the validated dashboard 2 days ahead of the revised deadline with zero data errors. The client renewed their annual contract, and we reused my SQL validation template across 12 later rollouts.';
+      render();
+    });
+
+    [pEl, sEl, tEl, aEl, rEl].forEach((el) => {
+      el.addEventListener('input', render);
+      el.addEventListener('change', render);
+    });
+
+    copyBtn.addEventListener('click', () => {
+      navigator.clipboard?.writeText(buildText());
+      copyBtn.textContent = 'Copied!';
+      setTimeout(() => { copyBtn.textContent = 'Copy Answer'; }, 1200);
+    });
+
+    dlBtn.addEventListener('click', () => {
+      const label = pEl.options[pEl.selectedIndex]?.text ?? 'Interview Question';
+      const full = `Question: ${label}\n\n${buildText()}`;
+      const blob = new Blob([full], { type: 'text/plain;charset=utf-8' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = 'star-interview-answer.txt';
+      a.click();
+      URL.revokeObjectURL(url);
+    });
+
+    render();
+  </script>
+</BaseLayout>

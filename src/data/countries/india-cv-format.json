@@ -1,0 +1,51 @@
+{
+  "country": "India",
+  "region": "Asia-Pacific",
+  "title": "India Resume Format Guide: ATS Rules, Length & Fresher Tips",
+  "description": "Learn modern Indian resume standards: 1-2 page ATS layout, dropping biodata clichés, skills placement, fresher project formatting, and NCS/Naukri hiring tips.",
+  "preferredTerm": "Resume (CV in Academia)",
+  "standardLength": "1 page fresher / 2 pages exp",
+  "photoRule": "Avoid (Modern Corporate Norm)",
+  "personalDetails": "Name, City/State, Phone (+91), Email, LinkedIn/GitHub",
+  "paperSize": "A4 (210 x 297 mm)",
+  "dateFormat": "MM/YYYY or DD/MM/YYYY",
+  "lastUpdated": "December 2026",
+  "overview": "Indian corporate hiring—spanning IT services, global capability centres (GCCs), startups, finance, and consulting—has shifted decisively toward crisp, ATS-friendly 1-to-2 page resumes modeled on global tech standards. Older biodata elements such as father's name, marital status, religion, full postal address, and handwritten declarations are outdated and best omitted for private-sector applications.",
+  "quickRules": [
+    { "label": "Headshot / Photo", "status": "Avoid", "note": "Unnecessary for modern IT, corporate, and startup roles; skip unless specifically requested (e.g., aviation, hospitality, or acting)." },
+    { "label": "Biodata Fields (Father Name, Religion, DOB)", "status": "Avoid", "note": "Outdated for corporate hiring; never include marital status, gender, religion, PAN, or Aadhaar numbers." },
+    { "label": "Clean ATS Formatting", "status": "Required", "note": "High application volumes mean recruiters rely heavily on ATS keyword filters on portals like Naukri and corporate portals." },
+    { "label": "Quantified Outcomes & Scale", "status": "Required", "note": "Specify exact technologies, team size, revenue impact, SLA metrics, or user scale." },
+    { "label": "Notice Period Clarity", "status": "Optional", "note": "In India's fast-switching IT and corporate market, adding e.g. Notice Period: 30 days / Serving Notice speeds up recruiter calls." },
+    { "label": "Freshers: Projects & Internships", "status": "Required", "note": "Recent graduates should feature 2-3 deployed projects (with GitHub/live links), internships, and core coursework on 1 page." }
+  ],
+  "sectionOrder": [
+    { "step": "Header", "detail": "Full name, city/state, mobile (+91), email, LinkedIn, GitHub/portfolio (for tech/design), and optional notice-period note." },
+    { "step": "Professional Summary (2-3 lines)", "detail": "Concise pitch detailing title, years of experience, core tech/domain stack, and top measurable achievement." },
+    { "step": "Core Technical Skills / Tools", "detail": "Categorized list of languages, frameworks, cloud platforms, ERP/CRM systems, or accounting standards." },
+    { "step": "Work Experience (or Projects for Freshers)", "detail": "Reverse-chronological list with MM/YYYY dates, employer, city, and impact-driven bullet points." },
+    { "step": "Education & Certifications", "detail": "Degree, university, graduation year, CGPA/percentage (if fresher or strong), and valued certifications (AWS, CA, PMP, etc.)." }
+  ],
+  "culturalTips": [
+    "Mirror exact technical keywords from the job description so ATS searches on Naukri and LinkedIn surface your profile cleanly.",
+    "Replace declaration footers (I hereby declare that all information is true...)—corporate recruiters consider them obsolete.",
+    "Include active certifications and hackathons or live links if competing in entry-level software or analytics pools.",
+    "Keep formatting crisp A4 single-column PDF without rating stars or crowded colour sidebars."
+  ],
+  "commonMistakes": [
+    "Sending an old-school 3-page Biodata listing parents' names, hobbies, religion, and signed declarations.",
+    "Printing PAN, Aadhaar, or full street address inside the header.",
+    "Listing generic skills like MS Office or good communication without concrete project proof.",
+    "Using 3+ pages when you have under 8 years of experience."
+  ],
+  "jobBoards": [
+    { "name": "National Career Service (ncs.gov.in)", "focus": "Official Ministry of Labour & Employment platform featuring verified jobs, job fairs, and career centres across India." },
+    { "name": "Naukri", "focus": "Major Indian private-sector portal heavily used by IT, GCC, corporate, and mid-career recruiters." },
+    { "name": "LinkedIn India", "focus": "Strong channel for startups, product companies, consulting, and multinational roles in Bengaluru, Hyderabad, Mumbai, and Delhi NCR." }
+  ],
+  "faqs": [
+    { "q": "Should freshers in India write a 1-page or 2-page resume?", "a": "Stick strictly to 1 clean page packed with internships, live projects, core skills, and education details." },
+    { "q": "Should I include my notice period on an Indian resume?", "a": "Yes—many Indian recruiters screen heavily by availability (Immediate, 30 days, or Serving notice period), so placing one clean line in the header or summary often improves callback speed." },
+    { "q": "Should I remove the Declaration statement at the bottom?", "a": "Yes for corporate, startup, and multinational applications. Declarations are reserved mainly for formal government/PSU forms when specifically instructed." }
+  ]
+}

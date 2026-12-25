@@ -1,0 +1,51 @@
+{
+  "country": "France",
+  "region": "Europe",
+  "title": "French CV Format Guide: Length, Photo Rules & Hiring Norms",
+  "description": "Learn modern French CV conventions: 1-page norm for early career, optional portrait photo etiquette, A4 layout, reverse chronology, and France Travail tips.",
+  "preferredTerm": "CV (Curriculum Vitae)",
+  "standardLength": "1 page (2 for 7-10+ yrs)",
+  "photoRule": "Optional (Decreasingly Required)",
+  "personalDetails": "Name, City, Phone (+33), Email, LinkedIn; photo & DOB optional",
+  "paperSize": "A4 (210 x 297 mm)",
+  "dateFormat": "MM/YYYY (or DD/MM/YYYY)",
+  "lastUpdated": "December 2026",
+  "overview": "French recruiters prize conciseness, clarity, and crisp visual balance. A single A4 page is the classic French standard for graduates and professionals with under 7-10 years of experience, extending to 2 pages only for senior specialists or executives. Photographs and dates of birth are strictly optional, though a clean professional portrait still appears on some traditional French CVs.",
+  "quickRules": [
+    { "label": "Single-Page Conciseness", "status": "Required", "note": "Keep early- and mid-career CVs to 1 tidy A4 page. French HR strongly dislikes padded multi-page layouts." },
+    { "label": "Professional Photo", "status": "Optional", "note": "Never legally required. Common in client-facing or traditional sectors, increasingly omitted at tech and international firms for unbiased screening." },
+    { "label": "Date of Birth & Marital Status", "status": "Avoid", "note": "Optional under tradition, yet modern French anti-discrimination guidance encourages leaving age, marital status, and children off." },
+    { "label": "Matching Language", "status": "Required", "note": "Apply in French if the job ad is in French; submit an English CV only when the posting is in English." },
+    { "label": "Education Level (Bac+3 / Bac+5)", "status": "Optional", "note": "Listing French equivalency (e.g., Master = Bac+5) helps recruiters understand international diplomas rapidly." },
+    { "label": "Language Proficiency (CEFR)", "status": "Required", "note": "State French and English levels cleanly (e.g., French C1, English B2 or Native) instead of vague words." }
+  ],
+  "sectionOrder": [
+    { "step": "Header & Target Title", "detail": "Full name, target job title right below your name, city (no full address needed), phone, email, LinkedIn, and optional headshot." },
+    { "step": "Short Profile Line (Accroche)", "detail": "2 crisp lines stating specialization, years of experience, and role focus." },
+    { "step": "Experiences Professionnelles", "detail": "Reverse-chronological list with MM/YYYY dates, company, city, and concise outcome-oriented bullets." },
+    { "step": "Formation (Education)", "detail": "Highest degree first, university/Grande Ecole name, graduation year, and honours or Bac+ equivalency if helpful." },
+    { "step": "Competences & Langues", "detail": "Technical tools, certifications, CEFR language levels, and optional clean interests line (Centres d interet) if meaningful." }
+  ],
+  "culturalTips": [
+    "Include a concise targeted headline right under your name—French recruiters expect to see the exact role you are targeting immediately.",
+    "Always prepare a tailored cover letter (Lettre de motivation) when requested; keep it focused on 3 short paragraphs.",
+    "Use clean, restrained design on A4 without cluttered icons or unreadable sidebar graphics.",
+    "Explain international degree titles briefly (e.g., Bachelor equivalent Bac+3/4)."
+  ],
+  "commonMistakes": [
+    "Sending a 3-page chronological biography for a mid-level corporate role.",
+    "Listing French proficiency as intermediate when employers expect CEFR levels.",
+    "Leaving typos or mismatched gender/verb agreement in a French-language CV.",
+    "Adding a personal photo that looks casual, grainy, or heavily cropped."
+  ],
+  "jobBoards": [
+    { "name": "France Travail (francetravail.fr)", "focus": "France's national public employment agency portal (replaced Pole emploi in 2024), free for all candidates." },
+    { "name": "HelloWork", "focus": "Major French private job board covering corporate, regional, and mid-career roles." },
+    { "name": "Indeed France & LinkedIn", "focus": "Dominant platforms for international companies, tech hubs (Paris, Lyon, Toulouse), and English-language roles." }
+  ],
+  "faqs": [
+    { "q": "What happened to Pole emploi in France?", "a": "On January 1, 2024, Pole emploi officially became France Travail (francetravail.fr), serving as the unified public job portal and employment agency." },
+    { "q": "Is a photo mandatory on a French CV?", "a": "No. Including a photo is strictly optional. Omitting it is completely normal, especially at international and tech employers." },
+    { "q": "Can I use a 2-page CV in France?", "a": "Yes if you have 8-10+ years of substantial experience, management scope, or specialized technical projects. Early-career candidates should stay on 1 page." }
+  ]
+}

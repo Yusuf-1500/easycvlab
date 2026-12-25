@@ -1,0 +1,50 @@
+{
+  "country": "Switzerland",
+  "region": "Europe",
+  "title": "Swiss CV Format Guide: Photo, Permits & Reference Letters",
+  "description": "Learn Switzerland's CV expectations: customary professional headshot, work-permit clarity, 1-2 A4 pages, reverse chronology, and Arbeitszeugnisse conventions.",
+  "preferredTerm": "CV / Lebenslauf",
+  "standardLength": "1-2 pages (3 max senior)",
+  "photoRule": "Optional (Customary Norm)",
+  "personalDetails": "Name, City/Canton, Phone (+41), Email, Nationality/Permit, Optional Photo",
+  "paperSize": "A4 (210 x 297 mm)",
+  "dateFormat": "MM/YYYY (or DD.MM.YYYY)",
+  "lastUpdated": "December 2026",
+  "overview": "Swiss hiring combines high attention to accuracy with clean visual restraint. Official SECO arbeit.swiss guidance treats personal details and a plain professional portrait as customary (though optional). Applicants should avoid unexplained career gaps, list language proficiency precisely, state residency/permit status if relocating, and prepare employer reference letters (Arbeitszeugnisse / certificats de travail) when requested.",
+  "quickRules": [
+    { "label": "Professional Headshot", "status": "Optional", "note": "Customary on Swiss CVs—use a neutral head-and-shoulders business photo, or omit only if uncertain about photo quality or asked for blind screening." },
+    { "label": "Nationality & Work Permit", "status": "Optional", "note": "Very helpful if you already hold Permit B/C/G or EU/EFTA citizenship so employers verify hiring eligibility fast." },
+    { "label": "No Unexplained Gaps", "status": "Required", "note": "Keep MM/YYYY timelines continuous; label study, language immersion, travel, or parental leave briefly." },
+    { "label": "Language Proficiency (CEFR)", "status": "Required", "note": "Specify exact German, French, Italian, and English levels using CEFR (A1-C2) or Native." },
+    { "label": "Work Certificates (Reference Letters)", "status": "Optional", "note": "Swiss firms frequently request merged PDF copies of reference letters and diplomas after or with formal German/French applications." },
+    { "label": "Single-Column Clean ATS Layout", "status": "Required", "note": "Avoid skill bars, icons, and nested tables so screening tools parse text cleanly." }
+  ],
+  "sectionOrder": [
+    { "step": "Header & Personal Details", "detail": "Full name, city and canton, phone (+41), email, LinkedIn, nationality/permit if applicable, and optional crisp portrait." },
+    { "step": "Short Summary (Optional)", "detail": "2-3 understated factual lines connecting your background directly to the role." },
+    { "step": "Work Experience (Reverse-Chronological)", "detail": "Month/year dates, job title, company, city, and concrete measurable outcomes." },
+    { "step": "Education & Certifications", "detail": "University degrees, Swiss apprenticeships/diplomas, and professional credentials." },
+    { "step": "Skills, Languages & References", "detail": "Software/technical skills, CEFR languages, and optional note on references available on request." }
+  ],
+  "culturalTips": [
+    "Apply in the language of the canton and job advert: German (Zurich/Basel/Bern), French (Geneva/Lausanne), Italian (Ticino), or English for international firms.",
+    "Summarize roles older than 10 years concisely into one line rather than letting the CV spill onto 4 pages.",
+    "Use understated, factual phrasing rather than flashy US sales slogans.",
+    "Double-check spelling, spacing, and consistent date formatting—precision signals Swiss reliability."
+  ],
+  "commonMistakes": [
+    "Attaching a casual selfie or cropped holiday portrait instead of a clean business photo.",
+    "Leaving 6+ month timeline gaps unexplained.",
+    "Forgetting to mention Permit B/C/EU status when applying across cantons or from abroad.",
+    "Using decorative multi-column templates with graphic skill stars."
+  ],
+  "jobBoards": [
+    { "name": "Job-Room / arbeit.swiss", "focus": "Official Swiss public employment service portal administered via SECO." },
+    { "name": "LinkedIn Switzerland", "focus": "Leading hub for banking, pharma, tech, and international headquarters in Zurich, Basel, and Geneva." }
+  ],
+  "faqs": [
+    { "q": "Is a photo mandatory on a Swiss CV?", "a": "No—it is a strong local custom noted by SECO rather than a legal requirement. A sharp, plain business portrait is recommended when applying to traditional Swiss employers." },
+    { "q": "How long should a Swiss CV be?", "a": "One to two A4 pages for nearly all professionals, extending to three pages only for senior executives or academic records." },
+    { "q": "Should I attach my Arbeitszeugnisse on the first application?", "a": "Only when the job portal explicitly requests a complete dossier (certificates and diplomas merged cleanly into one compact PDF). Otherwise keep them ready for interview." }
+  ]
+}
