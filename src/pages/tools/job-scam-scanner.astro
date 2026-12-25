@@ -1,0 +1,490 @@
+---
+import ToolLayout from '../../layouts/ToolLayout.astro';
+
+const schema = {
+  '@context': 'https://schema.org',
+  '@type': 'SoftwareApplication',
+  name: 'Job Posting Red-Flag & Scam Scanner',
+  applicationCategory: 'BusinessApplication',
+  operatingSystem: 'Any (Web Browser)',
+  offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
+  url: 'https://easycvlab.com/tools/job-scam-scanner',
+  description: 'Free browser-based scanner checking pasted job descriptions for upfront-fee scams, Telegram/WhatsApp hiring traps, premature ID requests, unrealistic pay claims, and workplace culture red flags.',
+};
+
+const nextSteps = [
+  {
+    title: 'Kanban Application Tracker',
+    desc: 'Save verified job leads to your private local board with follow-up dates.',
+    href: '/tools/job-application-tracker',
+  },
+  {
+    title: 'ATS Keyword Matcher',
+    desc: 'Tailor your resume keywords once you confirm the posting looks legitimate.',
+    href: '/tools/ats-keyword-matcher',
+  },
+  {
+    title: 'Job Offer Comparator',
+    desc: 'Compare real hourly pay and commute costs before signing any final offer.',
+    href: '/tools/job-offer-comparator',
+  },
+];
+---
+
+<ToolLayout
+  title="Job Posting Red-Flag & Scam Scanner - Check Suspicious Ads"
+  description="Paste any job ad to scan locally for recruitment scam signals (upfront fees, Telegram/WhatsApp chats, fake checks, SSN requests) plus toxic culture warnings and transparency positives."
+  heading="Job Posting Red-Flag & Scam Scanner"
+  summary="Before sharing your phone number, resume, or personal ID with a new employer, paste the job description below to screen for common recruitment scam patterns and burnout warning signs."
+  breadcrumbLabel="Job Scam Scanner"
+  privacyNote="100% local pattern check - job ads are never uploaded or stored"
+  nextSteps={nextSteps}
+  schema={schema}
+>
+  <div slot="workspace" class="space-y-6">
+    <div>
+      <label for="sc-input" class="mb-2 block text-sm font-bold text-slate-800">Paste the Job Posting or Recruiter Message</label>
+      <textarea
+        id="sc-input"
+        rows="9"
+        placeholder="Paste the full job ad, email, or direct message text here..."
+        class="w-full rounded-xl border border-slate-300 bg-white p-4 text-sm leading-relaxed text-slate-800 shadow-xs focus:border-blue-500 focus:outline-none focus:ring-2 focus:ring-blue-100"
+      ></textarea>
+    </div>
+
+    <div class="flex flex-wrap items-center gap-2.5">
+      <button id="sc-scan-btn" type="button" class="cursor-pointer rounded-lg bg-blue-600 px-5 py-2.5 text-sm font-semibold text-white shadow-xs hover:bg-blue-700 transition">
+        Scan Posting
+      </button>
+      <button id="sc-sample-scam" type="button" class="cursor-pointer rounded-lg border border-rose-200 bg-rose-50 px-3.5 py-2.5 text-xs font-semibold text-rose-700 hover:bg-rose-100 transition">
+        Sample: Scam Pattern
+      </button>
+      <button id="sc-sample-culture" type="button" class="cursor-pointer rounded-lg border border-amber-200 bg-amber-50 px-3.5 py-2.5 text-xs font-semibold text-amber-800 hover:bg-amber-100 transition">
+        Sample: Culture Flags
+      </button>
+      <button id="sc-sample-clean" type="button" class="cursor-pointer rounded-lg border border-emerald-200 bg-emerald-50 px-3.5 py-2.5 text-xs font-semibold text-emerald-800 hover:bg-emerald-100 transition">
+        Sample: Clean Ad
+      </button>
+      <button id="sc-clear-btn" type="button" class="cursor-pointer rounded-lg border border-slate-200 bg-white px-3.5 py-2.5 text-xs font-medium text-slate-500 hover:text-slate-800 transition">
+        Clear
+      </button>
+      <span id="sc-error" class="hidden text-xs font-semibold text-rose-600"></span>
+    </div>
+
+    <div id="sc-results" class="hidden space-y-6">
+      <div class="grid gap-4 md:grid-cols-4">
+        <div id="sc-score-card" class="rounded-2xl border p-5 shadow-xs md:col-span-2">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <p class="text-xs font-bold uppercase tracking-wider text-slate-600">Legitimacy Signal Score</p>
+            <span id="sc-band-badge" class="rounded-full px-3 py-0.5 text-xs font-bold ring-1">-</span>
+          </div>
+          <p id="sc-score-val" class="mt-2 text-4xl font-extrabold text-slate-900">100/100</p>
+          <div class="mt-3 h-2.5 w-full overflow-hidden rounded-full bg-white/80 ring-1 ring-slate-200">
+            <div id="sc-score-bar" class="h-full rounded-full transition-all duration-300" style="width: 100%"></div>
+          </div>
+          <p id="sc-verdict" class="mt-2.5 text-xs leading-relaxed text-slate-700"></p>
+        </div>
+
+        <div class="rounded-2xl border border-slate-200 bg-white p-5 shadow-xs">
+          <p class="text-[11px] font-bold uppercase tracking-wider text-rose-600">Critical / Scam Flags</p>
+          <p id="sc-crit-count" class="mt-2 text-3xl font-extrabold text-rose-700">0</p>
+          <p class="mt-1 text-xs text-slate-500">High-risk fraud cues</p>
+        </div>
+
+        <div class="rounded-2xl border border-slate-200 bg-white p-5 shadow-xs">
+          <p class="text-[11px] font-bold uppercase tracking-wider text-amber-600">Caution / Culture Flags</p>
+          <p id="sc-warn-count" class="mt-2 text-3xl font-extrabold text-amber-600">0</p>
+          <p id="sc-pos-count" class="mt-1 text-xs font-semibold text-emerald-700">0 positive cues</p>
+        </div>
+      </div>
+
+      <div class="flex flex-wrap items-center justify-between gap-2">
+        <h2 class="text-base font-bold text-slate-900">Detailed Findings</h2>
+        <button id="sc-copy-btn" type="button" class="cursor-pointer rounded-lg border border-slate-300 bg-white px-3.5 py-1.5 text-xs font-semibold text-slate-700 hover:bg-slate-50 transition">
+          Copy Report
+        </button>
+      </div>
+
+      <div id="sc-findings" class="grid gap-4 md:grid-cols-2"></div>
+
+      <div class="rounded-xl border border-slate-200 bg-slate-50 p-5 text-xs leading-relaxed text-slate-600">
+        <strong>Independent Verification Reminder:</strong> No automated text check can guarantee an employer is real or fraudulent. Always verify openings directly on the company's official career domain (watch for lookalike domains), never pay upfront for laptops or background checks, and never share banking/government ID numbers before a signed verified contract.
+      </div>
+    </div>
+  </div>
+
+  <div slot="guide" class="space-y-8">
+    <section>
+      <h2 class="text-2xl font-bold text-slate-900">The 5 Most Common Job Scam Patterns</h2>
+      <ul class="mt-3 list-disc space-y-2 pl-5">
+        <li><strong>Fake Check / Equipment Scams:</strong> A recruiter claims they will mail or mobile-deposit a check so you can buy a laptop or software from an "approved vendor" via wire transfer or gift cards. The check later bounces, leaving you out thousands.</li>
+        <li><strong>Chat-Only Interviews:</strong> Legitimate employers rarely hire strictly over Telegram, WhatsApp, or Signal text messages with zero live video call or corporate domain email.</li>
+        <li><strong>Upfront Fee Requests:</strong> Real employers never charge applicants for training kits, uniform deposits, security clearances, visa processing guarantees, or paid task unlocks.</li>
+        <li><strong>Re-Shipping / Parcel Mule Roles:</strong> Listings offering easy pay simply to receive and forward mailed packages from home are frequently tied to stolen goods.</li>
+        <li><strong>Free Email Spoofing:</strong> Recruiter outreach claiming to represent a major brand while writing from <em>@gmail.com</em> or misspelled lookalike domains warrants immediate caution.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2 class="text-2xl font-bold text-slate-900">Scam Signals vs. Workplace Culture Warnings</h2>
+      <p class="mt-2">
+        Phrases like <em>"we are like a family"</em>, <em>"wear many hats"</em>, or <em>"entry-level role requiring 5 years of experience"</em> do not mean a listing is fraudulent—they simply highlight boundaries worth clarifying during the interview (actual working hours, overtime expectations, and team headcount).
+      </p>
+    </section>
+
+    <section>
+      <h2 class="text-2xl font-bold text-slate-900">Frequently Asked Questions</h2>
+      <div class="mt-4 space-y-3">
+        <details class="rounded-xl border border-slate-200 bg-white p-4">
+          <summary class="cursor-pointer font-bold text-slate-900">Does this tool name or blacklist real companies?</summary>
+          <p class="mt-2 text-sm text-slate-600">No. It inspects only the text patterns you paste locally inside your browser tab without storing data or rating specific company names.</p>
+        </details>
+        <details class="rounded-xl border border-slate-200 bg-white p-4">
+          <summary class="cursor-pointer font-bold text-slate-900">A legit local small business uses Gmail—is it automatically a scam?</summary>
+          <p class="mt-2 text-sm text-slate-600">Not automatically. Small shops and local trades sometimes use Gmail, which is why free email domains carry a moderate warning rather than a fraud verdict. Check physical address, phone number, reviews, and interview in person or on video.</p>
+        </details>
+      </div>
+    </section>
+  </div>
+
+  <script>
+    interface ScanRule {
+      title: string;
+      severity: 'critical' | 'caution' | 'culture' | 'positive';
+      weight: number;
+      regex: RegExp;
+      advice: string;
+    }
+
+    const RULES: ScanRule[] = [
+      {
+        title: 'Upfront Fee or Payment Request',
+        severity: 'critical',
+        weight: 36,
+        regex: /\b(upfront fee|registration fee|training fee|application fee|security deposit|pay (?:to|for) (?:apply|start|training|equipment|background check|certificate)|refundable deposit|unlock (?:your |higher )?tasks)\b/i,
+        advice: 'Legitimate employers never ask candidates to pay money to apply, train, or unlock work tasks.',
+      },
+      {
+        title: 'Equipment Check / Vendor Wire Trap',
+        severity: 'critical',
+        weight: 36,
+        regex: /\b(mobile deposit|e-?check|send (?:you )?a check|approved vendor|purchase equipment|buy (?:a |your )?(?:laptop|macbook|home office)|reimburse later)\b/i,
+        advice: 'Classic fake-check scam cue. Companies purchase and ship hardware directly rather than sending checks to buy from third-party vendors.',
+      },
+      {
+        title: 'Crypto, Gift Card, or Wire Payment',
+        severity: 'critical',
+        weight: 35,
+        regex: /\b(bitcoin|crypto(?:currency)?|usdt|ethereum|gift card|western union|moneygram|wire transfer|zelle|cash app|telegram wallet)\b/i,
+        advice: 'Scammers favor irreversible payment rails. Real payroll uses standard bank transfers or payroll processors.',
+      },
+      {
+        title: 'Off-Platform Messaging App Hiring',
+        severity: 'critical',
+        weight: 30,
+        regex: /\b(telegram|whatsapp|signal app|text-?only interview|google hangouts|wickr|contact .* on telegram|message .* on whatsapp|dm .* @)\b/i,
+        advice: 'Be very cautious when recruitment moves exclusively onto encrypted messaging apps instead of verified email and video calls.',
+      },
+      {
+        title: 'Sensitive Personal ID / Bank Info Upfront',
+        severity: 'critical',
+        weight: 32,
+        regex: /\b(social security(?: number)?|\bssn\b|bank account(?: number)?|routing number|credit card|debit card|cvv|online banking|passport copy|driver'?s license copy)\b/i,
+        advice: 'Never send bank numbers, card details, SSNs, or ID scans inside an ad response or pre-offer screening chat.',
+      },
+      {
+        title: 'No-Interview Instant Offer',
+        severity: 'critical',
+        weight: 28,
+        regex: /\b(no interview (?:required|needed)|immediate hire no experience|hired on the spot|guaranteed (?:job|offer|approval)|no phone call needed)\b/i,
+        advice: 'Real employers evaluate candidates through at least one live conversation before issuing an offer.',
+      },
+      {
+        title: 'Re-Shipping / Parcel Mule Indicator',
+        severity: 'critical',
+        weight: 34,
+        regex: /\b(receive (?:and forward )?packages|reshipping|parcel forwarding|inspect packages at home|mystery shopper.*check)\b/i,
+        advice: 'Package-forwarding roles advertised online are a well-known fraud pattern.',
+      },
+      {
+        title: 'Free Consumer Email Domain',
+        severity: 'caution',
+        weight: 14,
+        regex: /[a-z0-9._%+-]+@(gmail|yahoo|hotmail|outlook|live|aol|proton\.me|protonmail|yandex|mail)\.[a-z]{2,}/i,
+        advice: 'Verify domain ownership carefully. Major brands rarely hire using free consumer email addresses.',
+      },
+      {
+        title: 'Unrealistic Earnings or "Easy Money" Claim',
+        severity: 'caution',
+        weight: 18,
+        regex: /\b(easy money|unlimited income|make \$\s?\d{3,}\s*(?:a|per) day|earn \$\s?\d{4,}\s*(?:a|per) week|get paid daily|1-2 hours (?:a|per) day|\$?(?:40|50|60|75|80)\+?\s*\/?\s*h(?:ou)?r.*no experience)\b/i,
+        advice: 'Outsized pay claims paired with minimal duties or zero experience warrant skepticism.',
+      },
+      {
+        title: 'Artificial Urgency / Pressure',
+        severity: 'caution',
+        weight: 10,
+        regex: /\b(act now|apply immediately today|limited spots (?:left|only)|respond within \d+ hours?|urgent(?:ly)? hiring.*today|secret shopper|do not share this)\b/i,
+        advice: 'High-pressure deadlines discourage fact-checking. Take time to verify the company independently.',
+      },
+      {
+        title: 'Vague Duties & Generic Hype',
+        severity: 'caution',
+        weight: 8,
+        regex: /\b(work from home.*no skills|simple online tasks|click links|rate products|like videos|boost orders)\b/i,
+        advice: 'Task-boosting and video-liking jobs are widely associated with advance-fee task scams.',
+      },
+      {
+        title: '"Like a Family" / Emotional Boundary Cue',
+        severity: 'culture',
+        weight: 6,
+        regex: /\b(like a family|one big family|we'?re a family|work hard[, ]+play hard)\b/i,
+        advice: 'Often harmless, yet worth asking about working hours, PTO usage, and after-hours boundaries during interviews.',
+      },
+      {
+        title: 'Scope Creep / Buzzword Overload',
+        severity: 'culture',
+        weight: 6,
+        regex: /\b(rockstar|ninja|guru|wear many hats|hit the ground running|fast-paced high-pressure|thick skin)\b/i,
+        advice: 'Ask explicitly what the core top 3 priorities are and whether the role replaces one person or combines several.',
+      },
+      {
+        title: 'Overtime / Always-On Availability Cue',
+        severity: 'culture',
+        weight: 8,
+        regex: /\b(unpaid overtime|24\/7 availability|available evenings and weekends|no 9-to-5|sleep is optional|must be reachable at all times)\b/i,
+        advice: 'Clarify contract hours, on-call compensation, and weekend expectations before accepting.',
+      },
+      {
+        title: 'Entry-Level vs. Senior Experience Mismatch',
+        severity: 'culture',
+        weight: 7,
+        regex: /(?=[\s\S]*\b(entry[- ]level|junior|new grad|intern(?:ship)?)\b)(?=[\s\S]*\b([5-9]|1\d)\+?\s*years?\b)/i,
+        advice: 'Listing junior pay/title alongside 5+ years of experience signals poorly scoped requirements—ask what is truly required.',
+      },
+      {
+        title: 'Salary Transparency Present',
+        severity: 'positive',
+        weight: 5,
+        regex: /(\$|\u20ac|\u00a3|\b(?:USD|EUR|GBP|CAD|AUD|CHF|JPY|TRY)\b)\s?\d[\d,.]*(?:\s?[-to]+\s?(?:\$|\u20ac|\u00a3)?\s?\d[\d,.]*)?/i,
+        advice: 'Publishing concrete compensation figures is a strong transparency indicator.',
+      },
+      {
+        title: 'Structured Interview Process Mentioned',
+        severity: 'positive',
+        weight: 4,
+        regex: /\b(technical (?:screen|interview)|panel interview|hiring manager (?:call|interview)|video interview|interview stages|benefits package|paid time off|401\(k\)|pension)\b/i,
+        advice: 'Clear interview steps and standard employment benefits align with established hiring processes.',
+      },
+    ];
+
+    const inputEl = document.getElementById('sc-input') as HTMLTextAreaElement;
+    const scanBtn = document.getElementById('sc-scan-btn') as HTMLButtonElement;
+    const scamSampleBtn = document.getElementById('sc-sample-scam') as HTMLButtonElement;
+    const cultureSampleBtn = document.getElementById('sc-sample-culture') as HTMLButtonElement;
+    const cleanSampleBtn = document.getElementById('sc-sample-clean') as HTMLButtonElement;
+    const clearBtn = document.getElementById('sc-clear-btn') as HTMLButtonElement;
+    const errEl = document.getElementById('sc-error') as HTMLSpanElement;
+
+    const resultsEl = document.getElementById('sc-results') as HTMLDivElement;
+    const scoreCardEl = document.getElementById('sc-score-card') as HTMLDivElement;
+    const bandBadgeEl = document.getElementById('sc-band-badge') as HTMLSpanElement;
+    const scoreValEl = document.getElementById('sc-score-val') as HTMLParagraphElement;
+    const scoreBarEl = document.getElementById('sc-score-bar') as HTMLDivElement;
+    const verdictEl = document.getElementById('sc-verdict') as HTMLParagraphElement;
+    const critCountEl = document.getElementById('sc-crit-count') as HTMLParagraphElement;
+    const warnCountEl = document.getElementById('sc-warn-count') as HTMLParagraphElement;
+    const posCountEl = document.getElementById('sc-pos-count') as HTMLParagraphElement;
+    const findingsEl = document.getElementById('sc-findings') as HTMLDivElement;
+    const copyBtn = document.getElementById('sc-copy-btn') as HTMLButtonElement;
+
+    let lastReport = '';
+
+    const runScan = () => {
+      const text = inputEl.value.trim();
+      if (text.length < 25) {
+        errEl.textContent = 'Paste at least a short paragraph from the job ad or message.';
+        errEl.classList.remove('hidden');
+        return;
+      }
+      errEl.classList.add('hidden');
+
+      const hits: Array<ScanRule & { match: string }> = [];
+      let score = 96;
+      let critCount = 0;
+      let warnCount = 0;
+      let posCount = 0;
+
+      for (const rule of RULES) {
+        const m = text.match(rule.regex);
+        if (!m) continue;
+        const snippet = m[0].slice(0, 72);
+        hits.push({ ...rule, match: snippet });
+        if (rule.severity === 'positive') {
+          score += rule.weight;
+          posCount++;
+        } else {
+          score -= rule.weight;
+          if (rule.severity === 'critical') critCount++;
+          else warnCount++;
+        }
+      }
+
+      const exclamations = (text.match(/!/g) ?? []).length;
+      if (exclamations >= 4) {
+        score -= 6;
+        warnCount++;
+        hits.push({
+          title: 'Excessive Exclamation Marks',
+          severity: 'caution',
+          weight: 6,
+          regex: /!/,
+          match: `${exclamations} exclamation marks found`,
+          advice: 'Overly hyped punctuation is uncommon in polished corporate postings.',
+        });
+      }
+
+      if (posCount === 0 && text.length > 150) {
+        score -= 5;
+        hits.push({
+          title: 'No Concrete Pay Range Listed',
+          severity: 'culture',
+          weight: 5,
+          regex: /.*/,
+          match: 'Missing currency / salary figure',
+          advice: 'Not necessarily a scam, yet clarifying the budgeted range early saves interview time.',
+        });
+      }
+
+      score = Math.max(0, Math.min(100, Math.round(score)));
+
+      let bandLabel = 'Low Red-Flag Signal';
+      let verdict = 'No major scam triggers found. Still verify the company domain and research recent employee reviews.';
+      let cardCls = 'rounded-2xl border border-emerald-200 bg-emerald-50/60 p-5 shadow-xs md:col-span-2';
+      let badgeCls = 'rounded-full bg-emerald-100 px-3 py-0.5 text-xs font-bold text-emerald-800 ring-1 ring-emerald-300';
+      let barCls = 'h-full rounded-full bg-emerald-500 transition-all duration-300';
+
+      if (score < 35 || critCount >= 2) {
+        bandLabel = 'High Scam Risk';
+        verdict = 'Multiple severe fraud indicators detected. Do NOT send money, checks, bank info, or ID copies.';
+        cardCls = 'rounded-2xl border border-rose-300 bg-rose-50/70 p-5 shadow-xs md:col-span-2';
+        badgeCls = 'rounded-full bg-rose-100 px-3 py-0.5 text-xs font-bold text-rose-800 ring-1 ring-rose-300';
+        barCls = 'h-full rounded-full bg-rose-500 transition-all duration-300';
+      } else if (score < 60 || critCount === 1) {
+        bandLabel = 'Elevated Caution';
+        verdict = 'At least one serious warning cue appeared. Independently verify this role on the employer official site before replying.';
+        cardCls = 'rounded-2xl border border-amber-300 bg-amber-50/70 p-5 shadow-xs md:col-span-2';
+        badgeCls = 'rounded-full bg-amber-100 px-3 py-0.5 text-xs font-bold text-amber-800 ring-1 ring-amber-300';
+        barCls = 'h-full rounded-full bg-amber-500 transition-all duration-300';
+      } else if (score < 82) {
+        bandLabel = 'Mixed Signals';
+        verdict = 'Mostly looks legitimate, though some expectations or details deserve clear interview questions.';
+        cardCls = 'rounded-2xl border border-blue-200 bg-blue-50/60 p-5 shadow-xs md:col-span-2';
+        badgeCls = 'rounded-full bg-blue-100 px-3 py-0.5 text-xs font-bold text-blue-800 ring-1 ring-blue-300';
+        barCls = 'h-full rounded-full bg-blue-600 transition-all duration-300';
+      }
+
+      scoreCardEl.className = cardCls;
+      bandBadgeEl.className = badgeCls;
+      bandBadgeEl.textContent = bandLabel;
+      scoreValEl.textContent = `${score}/100`;
+      scoreBarEl.className = barCls;
+      scoreBarEl.style.width = `${score}%`;
+      verdictEl.textContent = verdict;
+
+      critCountEl.textContent = String(critCount);
+      warnCountEl.textContent = String(warnCount);
+      posCountEl.textContent = `${posCount} positive cue${posCount === 1 ? '' : 's'}`;
+
+      const order = { critical: 0, caution: 1, culture: 2, positive: 3 };
+      hits.sort((a, b) => order[a.severity] - order[b.severity]);
+
+      findingsEl.replaceChildren();
+      if (hits.length === 0) {
+        const empty = document.createElement('p');
+        empty.className = 'col-span-full rounded-xl border border-slate-200 bg-white p-6 text-sm text-slate-600';
+        empty.textContent = 'No automated red flags or transparency cues were matched. Always verify the company website independently.';
+        findingsEl.appendChild(empty);
+      } else {
+        hits.forEach((h) => {
+          const card = document.createElement('div');
+          const styleMap = {
+            critical: { wrap: 'border-rose-200 bg-rose-50/40', tag: 'bg-rose-100 text-rose-800', label: 'SCAM RISK' },
+            caution: { wrap: 'border-amber-200 bg-amber-50/40', tag: 'bg-amber-100 text-amber-800', label: 'CAUTION' },
+            culture: { wrap: 'border-slate-200 bg-white', tag: 'bg-slate-100 text-slate-700', label: 'ASK IN INTERVIEW' },
+            positive: { wrap: 'border-emerald-200 bg-emerald-50/40', tag: 'bg-emerald-100 text-emerald-800', label: 'POSITIVE' },
+          }[h.severity];
+
+          card.className = `rounded-xl border p-4 shadow-xs ${styleMap.wrap}`;
+
+          const top = document.createElement('div');
+          top.className = 'flex flex-wrap items-center justify-between gap-2';
+          const title = document.createElement('h3');
+          title.className = 'text-sm font-bold text-slate-900';
+          title.textContent = h.title;
+          const badge = document.createElement('span');
+          badge.className = `rounded px-2 py-0.5 text-[10px] font-bold tracking-wider ${styleMap.tag}`;
+          badge.textContent = styleMap.label;
+          top.appendChild(title);
+          top.appendChild(badge);
+
+          const matched = document.createElement('p');
+          matched.className = 'mt-2 rounded bg-white/80 px-2.5 py-1 font-mono text-[11px] text-slate-700 ring-1 ring-slate-200';
+          matched.textContent = `Cue: "${h.match}"`;
+
+          const adv = document.createElement('p');
+          adv.className = 'mt-2 text-xs leading-relaxed text-slate-600';
+          adv.textContent = h.advice;
+
+          card.appendChild(top);
+          card.appendChild(matched);
+          card.appendChild(adv);
+          findingsEl.appendChild(card);
+        });
+      }
+
+      lastReport = [
+        `Job Posting Scan Report - Score: ${score}/100 (${bandLabel})`,
+        `Critical Flags: ${critCount} | Caution/Culture Flags: ${warnCount} | Positives: ${posCount}`,
+        '',
+        ...hits.map((h) => `[${h.severity.toUpperCase()}] ${h.title} -> "${h.match}"`),
+      ].join('\n');
+
+      resultsEl.classList.remove('hidden');
+      resultsEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    };
+
+    scanBtn.addEventListener('click', runScan);
+    scamSampleBtn.addEventListener('click', () => {
+      inputEl.value = `URGENT HIRING TODAY!!! Easy money remote data entry job!! Make $600 a day working 1-2 hours a day, no experience needed!
+No interview required! To start immediately, message our HR manager on Telegram or WhatsApp, or email hiringdesk2026@gmail.com.
+We will send you a check via mobile deposit to buy a MacBook from our approved vendor before day one. Limited spots left - act now and send a copy of your driver's license to reserve your slot!`;
+      runScan();
+    });
+    cultureSampleBtn.addEventListener('click', () => {
+      inputEl.value = `Junior Marketing Coordinator (Entry-Level)
+We are a fast-paced startup looking for a rockstar ninja who loves to wear many hats and hit the ground running! We are like a family here and believe in work hard, play hard.
+Requirements: Minimum 5+ years of B2B campaign ownership, SEO, paid ads, design, and copywriting. Must be available evenings and weekends as needed with 24/7 availability for urgent launches. Competitive salary commensurate with experience.`;
+      runScan();
+    });
+    cleanSampleBtn.addEventListener('click', () => {
+      inputEl.value = `Data Analyst (Hybrid - London, UK)
+Salary: GBP 48,000 - 56,000 plus annual bonus, 25 days paid time off, and pension contribution.
+About the role: Partner with product and finance teams to build SQL and Power BI dashboards tracking retention and operational margins.
+Requirements: 2+ years with SQL (PostgreSQL or BigQuery), experience with BI visualization tools, and clear written communication.
+Interview process: 20-minute recruiter call, 45-minute technical screen with practical SQL discussion, and final hiring manager interview. Please apply through our official careers portal.`;
+      runScan();
+    });
+    clearBtn.addEventListener('click', () => {
+      inputEl.value = '';
+      errEl.classList.add('hidden');
+      resultsEl.classList.add('hidden');
+    });
+    copyBtn.addEventListener('click', () => {
+      if (!lastReport) return;
+      navigator.clipboard?.writeText(lastReport);
+      copyBtn.textContent = 'Copied!';
+      setTimeout(() => { copyBtn.textContent = 'Copy Report'; }, 1200);
+    });
+  </script>
+</ToolLayout>

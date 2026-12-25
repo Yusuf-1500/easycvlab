@@ -12,6 +12,7 @@ export interface ToolCatalogItem {
     | 'PDF, Photo & Files'
     | 'Resume & ATS'
     | 'Offers & Finance'
+    | 'Safety & Workspace'
     | 'Global & Academic'
     | 'Letters & Scripts'
     | 'Interviews';
@@ -76,34 +77,45 @@ export const TOOL_CATALOG: ToolCatalogItem[] = [
     cat: 'Offers & Finance',
     title: 'Job Offer Comparator',
     shortDesc: 'Compare Offer A vs. B including bonus, PTO, remote savings, and commute hours.',
-    badge: 'New',
+    badge: 'Popular',
   },
   {
     href: '/tools/freelance-rate-calculator',
     cat: 'Offers & Finance',
     title: 'Freelance Rate Calculator',
     shortDesc: 'Calculate minimum hourly and day rates from target take-home and billable hours.',
-    badge: 'New',
   },
   {
     href: '/tools/cash-runway-planner',
     cat: 'Offers & Finance',
     title: 'Job Search Runway Planner',
     shortDesc: 'See how many months savings and severance last across Standard vs. Lean budgets.',
-    badge: 'New',
   },
   {
     href: '/tools/salary-to-hourly-converter',
     cat: 'Offers & Finance',
     title: 'Salary to Hourly Converter',
     shortDesc: 'Convert annual, monthly, bi-weekly, daily, and hourly pay across 8 currencies.',
-    badge: 'Popular',
   },
   {
     href: '/tools/notice-period-calculator',
     cat: 'Offers & Finance',
     title: 'Notice Period Calculator',
     shortDesc: 'Find your exact last working day, remaining weekdays, and next start date.',
+  },
+  {
+    href: '/tools/job-scam-scanner',
+    cat: 'Safety & Workspace',
+    title: 'Job Scam & Red-Flag Scanner',
+    shortDesc: 'Scan job postings for upfront-fee scams, Telegram traps, and culture red flags.',
+    badge: 'New',
+  },
+  {
+    href: '/tools/job-application-tracker',
+    cat: 'Safety & Workspace',
+    title: 'Kanban Application Tracker',
+    shortDesc: 'Track saved, applied, interview, and offer stages privately with CSV/JSON backup.',
+    badge: 'New',
   },
   {
     href: '/tools/country-cv-checklist',
@@ -117,7 +129,6 @@ export const TOOL_CATALOG: ToolCatalogItem[] = [
     cat: 'Global & Academic',
     title: 'Global GPA Converter',
     shortDesc: 'Convert US 4.0, German Bavarian, UK Honours, French /20, India CGPA & custom scales.',
-    badge: 'New',
   },
   {
     href: '/tools/cover-letter-generator',
@@ -145,6 +156,7 @@ export const TOOL_CATEGORIES = [
   'PDF, Photo & Files',
   'Resume & ATS',
   'Offers & Finance',
+  'Safety & Workspace',
   'Global & Academic',
   'Letters & Scripts',
   'Interviews',
