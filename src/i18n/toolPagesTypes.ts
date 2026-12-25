@@ -7,7 +7,9 @@ export type LocalizedToolSlug =
   | 'notice-period-calculator'
   | 'job-offer-comparator'
   | 'cv-readability-checker'
-  | 'pdf-dossier-merger';
+  | 'pdf-dossier-merger'
+  | 'freelance-rate-calculator'
+  | 'resignation-letter-generator';
 
 export interface PhotoCropperPresetText {
   optionLabel: string;
@@ -683,5 +685,133 @@ export interface PdfDossierMergerMessages {
     orderItems: { lead: string; body: string }[];
     faqHeading: string;
     faqs: { q: string; a: string }[];
+  };
+}
+
+export interface FreelanceRateMessages {
+  code: string;
+  slug: 'freelance-rate-calculator';
+  meta: {
+    title: string;
+    description: string;
+    heading: string;
+    summary: string;
+    breadcrumbLabel: string;
+    privacyNote: string;
+    nextStepHeading: string;
+    schemaName: string;
+    schemaDescription: string;
+  };
+  nextSteps: {
+    key: 'job-offer-comparator' | 'cash-runway-planner' | 'salary-to-hourly-converter';
+    title: string;
+    desc: string;
+  }[];
+  workspace: {
+    currencyLabel: string;
+    takeHomeLabel: string;
+    overheadLabel: string;
+    overheadHint: string;
+    taxLabel: string;
+    unpaidLabel: string;
+    hoursLabel: string;
+    billableLabel: string;
+    billableHint: string;
+    minHourHeading: string;
+    minHourSub: string;
+    dayRateHeading: string;
+    dayRateSub: string;
+    monthlyHeading: string;
+    monthlySub: string;
+    breakdownHeading: string;
+    revLabel: string;
+    outRevNoteTemplate: string;
+    bhrsLabel: string;
+    outBhrsTemplate: string;
+    outBhrsNoteTemplate: string;
+    hourlyTemplate: string;
+    ladderHeading: string;
+    ladderTiers: {
+      label: string;
+      note: string;
+    }[];
+    disclaimer: string;
+  };
+  guide: {
+    formulaHeading: string;
+    formulaBody: string;
+    eq1: string;
+    eq2: string;
+    utilHeading: string;
+    utilBody: string;
+  };
+}
+
+export interface ResignationLetterMessages {
+  code: string;
+  slug: 'resignation-letter-generator';
+  meta: {
+    title: string;
+    description: string;
+    heading: string;
+    summary: string;
+    breadcrumbLabel: string;
+    privacyNote: string;
+    nextStepHeading: string;
+    schemaName: string;
+    schemaDescription: string;
+  };
+  nextSteps: {
+    key: 'notice-period-calculator' | 'job-offer-comparator' | 'salary-to-hourly-converter';
+    title: string;
+    desc: string;
+  }[];
+  workspace: {
+    toneLabel: string;
+    tones: {
+      standard: string;
+      grateful: string;
+      short: string;
+      growth: string;
+      immediate: string;
+    };
+    nameLabel: string;
+    namePlaceholder: string;
+    titleLabel: string;
+    titlePlaceholder: string;
+    managerLabel: string;
+    managerPlaceholder: string;
+    companyLabel: string;
+    companyPlaceholder: string;
+    lastDayLabel: string;
+    noteLabel: string;
+    notePlaceholder: string;
+    handoffLabel: string;
+    previewHeading: string;
+    copyBtn: string;
+    copiedBtn: string;
+    dlBtn: string;
+    placeholderName: string;
+    placeholderTitle: string;
+    placeholderManager: string;
+    placeholderCompany: string;
+    placeholderLastDay: string;
+    greetingTemplate: string;
+    closing: string;
+    handoffTemplate: string;
+    letterTemplate: string;
+    bodies: {
+      standard: string;
+      grateful: string;
+      short: string;
+      growth: string;
+      immediate: string;
+    };
+  };
+  guide: {
+    noticesHeading: string;
+    notices: { lead: string; body: string }[];
+    leaveOutHeading: string;
+    leaveOutBody: string;
   };
 }

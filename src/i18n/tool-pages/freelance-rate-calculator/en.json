@@ -1,0 +1,80 @@
+{
+  "code": "en",
+  "slug": "freelance-rate-calculator",
+  "meta": {
+    "title": "Freelance Minimum Rate Calculator - Hourly, Day & Monthly",
+    "description": "Find the true minimum hourly and day rate you must bill as a freelancer to match a full-time income after business costs, taxes, unpaid leave, and non-billable sales hours.",
+    "heading": "Freelance Minimum Rate Calculator",
+    "summary": "A common contractor mistake is dividing a target salary by 2,080 hours. Use this calculator to factor in unpaid time off, overhead, taxes, and non-billable admin time.",
+    "breadcrumbLabel": "Freelance Rate Calculator",
+    "privacyNote": "100% local calculation - zero data stored or transmitted",
+    "nextStepHeading": "Suggested Next Step",
+    "schemaName": "Freelance Minimum Rate Calculator",
+    "schemaDescription": "Calculate your minimum freelance hourly rate, day rate, and monthly retainer target based on take-home income goal, overhead, tax reserve, unpaid leave, and billable utilization."
+  },
+  "nextSteps": [
+    {
+      "key": "job-offer-comparator",
+      "title": "Job Offer Comparator",
+      "desc": "Weigh a full-time package with PTO and match against contract independence."
+    },
+    {
+      "key": "cash-runway-planner",
+      "title": "Job Search Runway Planner",
+      "desc": "Verify how many months your savings cover while building freelance client flow."
+    },
+    {
+      "key": "salary-to-hourly-converter",
+      "title": "Salary to Hourly Converter",
+      "desc": "Convert an annual full-time salary across all 7 pay schedules."
+    }
+  ],
+  "workspace": {
+    "currencyLabel": "Currency",
+    "takeHomeLabel": "Desired Annual Net",
+    "overheadLabel": "Annual Business Costs & Insurance",
+    "overheadHint": "Software, laptop, health insurance, accounting, liability cover, coworking.",
+    "taxLabel": "Estimated Tax & Social Contrib. Reserve (%)",
+    "unpaidLabel": "Unpaid Weeks Off / Yr",
+    "hoursLabel": "Total Hours / Week",
+    "billableLabel": "Billable Utilization (%)",
+    "billableHint": "Typical solo freelancers bill 55%-70%; the rest covers pitches, admin, and invoicing.",
+    "minHourHeading": "Minimum Hourly",
+    "minHourSub": "Floor rate to break even",
+    "dayRateHeading": "Day Rate (8h)",
+    "dayRateSub": "8 billable hours",
+    "monthlyHeading": "Monthly Billing",
+    "monthlySub": "Avg. across 12 months",
+    "breakdownHeading": "Why You Must Bill More Than a Salaried Hourly Rate",
+    "revLabel": "Annual Revenue Required",
+    "outRevNoteTemplate": "Includes {tax} tax reserve + {overhead} costs.",
+    "bhrsLabel": "Billable Hours / Year",
+    "outBhrsTemplate": "{hours} hrs",
+    "outBhrsNoteTemplate": "{weeks} working wks ({mult}x naive 2,080h baseline).",
+    "hourlyTemplate": "{rate}/hr",
+    "ladderHeading": "Suggested Rate Ladder",
+    "ladderTiers": [
+      {
+        "label": "Floor (Break-even)",
+        "note": "Minimum sustainable quote"
+      },
+      {
+        "label": "Target (+20% margin)",
+        "note": "Healthy cushion & savings"
+      },
+      {
+        "label": "Stretch / Rush (+40%)",
+        "note": "Short-term or urgent work"
+      }
+    ],
+    "disclaimer": "Disclaimer: Flat-rate planning estimate only. Tax rules, deductible expenses, VAT/GST registration thresholds, and mandatory self-employment contributions vary by country. Consult a qualified accountant before setting official tax reserves."
+  },
+  "guide": {
+    "formulaHeading": "Formula Behind Your Minimum Freelance Rate",
+    "formulaBody": "To preserve your target net take-home after tax, we gross up desired take-home using {eq1}, add annual business overhead to get Required Annual Revenue, and divide by realistic billable hours: {eq2}.",
+    "eq1": "Pre-Tax Profit = Desired Net / (1 - Tax Reserve)",
+    "eq2": "(52 - Unpaid Weeks) × Weekly Hours × Billable Utilization",
+    "utilHeading": "Why 100% Billable Utilization Is Unrealistic",
+    "utilBody": "Independent consultants spend significant weekly time writing proposals, chasing invoices, learning new tools, and handling bookkeeping. Planning around 60% to 70% billable hours keeps income realistic instead of forcing permanent overtime."
+  }
+}

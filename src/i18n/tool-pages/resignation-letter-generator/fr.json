@@ -1,0 +1,93 @@
+{
+  "code": "fr",
+  "slug": "resignation-letter-generator",
+  "meta": {
+    "title": "Générateur de Lettre de Démission Gratuit — Copier / .txt",
+    "description": "Rédigez une lettre de démission professionnelle en quelques secondes : standard avec préavis, reconnaissante, courte et directe, évolution ou départ immédiat.",
+    "heading": "Générateur de Lettre de Démission",
+    "summary": "Remplissez les champs ci-dessous pour créer une lettre respectueuse prête à envoyer dans votre navigateur. Copiez ou téléchargez le fichier .txt sans inscription.",
+    "breadcrumbLabel": "Lettre de Démission",
+    "privacyNote": "Rédaction 100% locale - vos données restent dans le navigateur",
+    "nextStepHeading": "Étape suivante recommandée",
+    "schemaName": "Générateur de Lettre de Démission",
+    "schemaDescription": "Outil gratuit de lettre de démission avec 5 tons professionnels, aperçu en direct, copie instantanée et téléchargement .txt."
+  },
+  "nextSteps": [
+    {
+      "key": "notice-period-calculator",
+      "title": "Calculateur de préavis",
+      "desc": "Vérifiez votre dernier jour travaillé exact avant l'envoi."
+    },
+    {
+      "key": "job-offer-comparator",
+      "title": "Comparateur d'offres d'emploi",
+      "desc": "Comparez le taux horaire réel de votre futur poste avant d'arrêter vos dates."
+    },
+    {
+      "key": "salary-to-hourly-converter",
+      "title": "Convertisseur salaire en taux horaire",
+      "desc": "Décomposez votre nouveau salaire annuel sur 7 périodes."
+    }
+  ],
+  "workspace": {
+    "toneLabel": "Ton de la lettre",
+    "tones": {
+      "standard": "Professionnel standard (avec préavis)",
+      "grateful": "Chaleureux et reconnaissant",
+      "short": "Court et direct",
+      "growth": "Évolution / nouvelle opportunité",
+      "immediate": "Départ immédiat (sans préavis)"
+    },
+    "nameLabel": "Votre nom complet",
+    "namePlaceholder": "Jordan Taylor",
+    "titleLabel": "Votre poste",
+    "titlePlaceholder": "Analyste Opérations",
+    "managerLabel": "Nom du responsable",
+    "managerPlaceholder": "Sarah Chen",
+    "companyLabel": "Entreprise",
+    "companyPlaceholder": "Acme SAS",
+    "lastDayLabel": "Dernier jour travaillé",
+    "noteLabel": "Note positive facultative",
+    "notePlaceholder": "Ex. : J'ai particulièrement apprécié accompagner les nouveaux membres lors de la croissance de l'équipe.",
+    "handoffLabel": "Proposer une aide pour la passation",
+    "previewHeading": "Aperçu en direct",
+    "copyBtn": "Copier la lettre",
+    "copiedBtn": "Copiée !",
+    "dlBtn": "Télécharger .txt",
+    "placeholderName": "[Votre nom complet]",
+    "placeholderTitle": "[Votre poste]",
+    "placeholderManager": "[Nom du responsable]",
+    "placeholderCompany": "[Entreprise]",
+    "placeholderLastDay": "[Dernier jour travaillé]",
+    "greetingTemplate": "Madame, Monsieur {manager},",
+    "closing": "Cordialement,",
+    "handoffTemplate": "D'ici le {lastDay}, je veillerai à assurer une transition fluide en documentant mes dossiers et en accompagnant mon remplaçant si besoin.",
+    "letterTemplate": "{date}\n\n{greeting}\n\n{body}\n\n{closing}\n{name}",
+    "bodies": {
+      "standard": "Par la présente, je vous informe de ma décision de démissionner de mon poste de {title} au sein de {company}. Mon dernier jour travaillé sera le {lastDay}.\n\nJe tiens à vous remercier ainsi que l'équipe pour le soutien et les opportunités reçus durant cette période.",
+      "grateful": "Je vous adresse officiellement ma démission du poste de {title} chez {company}, effective le {lastDay}.\n\nCette décision n'a pas été facile. Travailler à vos côtés a été particulièrement enrichissant et je vous remercie sincèrement pour votre confiance et votre accompagnement.",
+      "short": "Je vous informe formellement de ma démission du poste de {title} au sein de {company}. Mon contrat prendra fin le {lastDay}.\n\nMerci pour l'opportunité d'avoir contribué à l'équipe.",
+      "growth": "Je vous présente ma démission officielle de mon poste de {title} chez {company}, avec un dernier jour fixé au {lastDay}.\n\nJ'ai accepté une nouvelle opportunité en phase avec mes objectifs de carrière. Je garde un excellent souvenir de {company} et vous souhaite pleine réussite.",
+      "immediate": "Par la présente, je vous informe de ma démission immédiate de mon poste de {title} chez {company} ({today}).\n\nJe vous prie de m'excuser pour ce délai exceptionnel dû à des circonstances imprévues et vous remercie de m'indiquer les modalités de restitution du matériel."
+    }
+  },
+  "guide": {
+    "noticesHeading": "Durées de préavis à travers le monde",
+    "notices": [
+      {
+        "lead": "États-Unis et Canada :",
+        "body": "Deux semaines constituent l'usage courant, sauf clause contractuelle différente."
+      },
+      {
+        "lead": "France, UK, Allemagne et UE :",
+        "body": "Les préavis légaux ou conventionnels vont souvent de 1 à 3 mois. Relisez votre contrat avant d'arrêter votre date de départ."
+      },
+      {
+        "lead": "Envoi par e-mail :",
+        "body": "Utilisez un objet neutre tel que Démission — [Votre nom] et prévenez votre manager avant vos collègues."
+      }
+    ],
+    "leaveOutHeading": "À éviter dans la lettre",
+    "leaveOutBody": "Cette lettre reste durablement dans votre dossier RH. Gardez-la courte, positive et sans critiques sur la direction ou le salaire ; réservez vos retours pour l'entretien de départ."
+  }
+}

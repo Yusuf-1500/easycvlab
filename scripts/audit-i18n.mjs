@@ -19,6 +19,8 @@ const LOCALIZED_TOOL_SLUGS = [
   'job-offer-comparator',
   'cv-readability-checker',
   'pdf-dossier-merger',
+  'freelance-rate-calculator',
+  'resignation-letter-generator',
 ];
 const ORIGIN = 'https://www.easycvlab.com';
 
@@ -328,6 +330,55 @@ for (const slug of LOCALIZED_TOOL_SLUGS) {
       for (const tok of ['{file}', '{pages}', '{size}']) {
         if (!w.resultTemplate?.includes(tok)) {
           errors.push(`[PLACEHOLDER] tool-pages/${slug}/${f} workspace.resultTemplate icinde ${tok} olmali`);
+        }
+      }
+    }
+    if (slug === 'freelance-rate-calculator') {
+      const w = parsed.workspace ?? {};
+      if (!w.outRevNoteTemplate?.includes('{tax}') || !w.outRevNoteTemplate?.includes('{overhead}')) {
+        errors.push(`[PLACEHOLDER] tool-pages/${slug}/${f} workspace.outRevNoteTemplate icinde {tax}/{overhead} olmali`);
+      }
+      if (!w.outBhrsTemplate?.includes('{hours}')) {
+        errors.push(`[PLACEHOLDER] tool-pages/${slug}/${f} workspace.outBhrsTemplate icinde {hours} olmali`);
+      }
+      if (!w.outBhrsNoteTemplate?.includes('{weeks}') || !w.outBhrsNoteTemplate?.includes('{mult}')) {
+        errors.push(`[PLACEHOLDER] tool-pages/${slug}/${f} workspace.outBhrsNoteTemplate icinde {weeks}/{mult} olmali`);
+      }
+      if (!w.hourlyTemplate?.includes('{rate}')) {
+        errors.push(`[PLACEHOLDER] tool-pages/${slug}/${f} workspace.hourlyTemplate icinde {rate} olmali`);
+      }
+      const fb = parsed.guide?.formulaBody ?? '';
+      const i1 = fb.indexOf('{eq1}');
+      const i2 = fb.indexOf('{eq2}');
+      if (i1 === -1 || i2 === -1 || i2 < i1) {
+        errors.push(`[PLACEHOLDER] tool-pages/${slug}/${f} guide.formulaBody icinde {eq1} sonra {eq2} olmali`);
+      }
+    }
+    if (slug === 'resignation-letter-generator') {
+      const w = parsed.workspace ?? {};
+      if (!w.greetingTemplate?.includes('{manager}')) {
+        errors.push(`[PLACEHOLDER] tool-pages/${slug}/${f} workspace.greetingTemplate icinde {manager} olmali`);
+      }
+      if (!w.handoffTemplate?.includes('{lastDay}')) {
+        errors.push(`[PLACEHOLDER] tool-pages/${slug}/${f} workspace.handoffTemplate icinde {lastDay} olmali`);
+      }
+      for (const tok of ['{date}', '{greeting}', '{body}', '{closing}', '{name}']) {
+        if (!w.letterTemplate?.includes(tok)) {
+          errors.push(`[PLACEHOLDER] tool-pages/${slug}/${f} workspace.letterTemplate icinde ${tok} olmali`);
+        }
+      }
+      for (const k of ['standard', 'grateful', 'short', 'growth']) {
+        const b = w.bodies?.[k] ?? '';
+        for (const tok of ['{title}', '{company}', '{lastDay}']) {
+          if (!b.includes(tok)) {
+            errors.push(`[PLACEHOLDER] tool-pages/${slug}/${f} workspace.bodies.${k} icinde ${tok} olmali`);
+          }
+        }
+      }
+      const imm = w.bodies?.immediate ?? '';
+      for (const tok of ['{title}', '{company}', '{today}']) {
+        if (!imm.includes(tok)) {
+          errors.push(`[PLACEHOLDER] tool-pages/${slug}/${f} workspace.bodies.immediate icinde ${tok} olmali`);
         }
       }
     }

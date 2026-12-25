@@ -1,0 +1,80 @@
+{
+  "code": "it",
+  "slug": "freelance-rate-calculator",
+  "meta": {
+    "title": "Calcolatore Tariffa Freelance Minima - Ora, Giorno e Mese",
+    "description": "Scopri la tariffa oraria e giornaliera minima da fatturare come freelance per eguagliare uno stipendio fisso dopo costi aziendali, tasse, ferie non pagate e ore commerciali.",
+    "heading": "Calcolatore Tariffa Freelance Minima",
+    "summary": "Un errore comune è dividere lo stipendio desiderato per 2.080 ore. Usa questo calcolatore per includere assenze non retribuite, costi fissi, tasse e tempo amministrativo.",
+    "breadcrumbLabel": "Tariffa Freelance",
+    "privacyNote": "Calcolo 100% locale - nessun dato salvato o trasmesso",
+    "nextStepHeading": "Prossimo passo consigliato",
+    "schemaName": "Calcolatore Tariffa Freelance Minima",
+    "schemaDescription": "Calcola tariffa oraria minima, tariffa giornaliera e fatturato mensile obiettivo in base a netto desiderato, costi fissi, riserva fiscale, assenze e ore fatturabili."
+  },
+  "nextSteps": [
+    {
+      "key": "job-offer-comparator",
+      "title": "Comparatore offerte di lavoro",
+      "desc": "Confronta un contratto dipendente con ferie e contributi rispetto alla libera professione."
+    },
+    {
+      "key": "cash-runway-planner",
+      "title": "Pianificatore di autonomia finanziaria",
+      "desc": "Verifica quanti mesi coprono i tuoi risparmi mentre costruisci il giro clienti."
+    },
+    {
+      "key": "salary-to-hourly-converter",
+      "title": "Convertitore stipendio-paga oraria",
+      "desc": "Converti uno stipendio annuo lordo in tutti i 7 periodi di paga."
+    }
+  ],
+  "workspace": {
+    "currencyLabel": "Valuta",
+    "takeHomeLabel": "Netto annuo desiderato",
+    "overheadLabel": "Costi aziendali e assicurazioni annue",
+    "overheadHint": "Software, portatile, assicurazione sanitaria, commercialista, RC professionale, coworking.",
+    "taxLabel": "Riserva stimata tasse e contributi (%)",
+    "unpaidLabel": "Settimane non retribuite / anno",
+    "hoursLabel": "Ore totali / settimana",
+    "billableLabel": "Percentuale fatturabile (%)",
+    "billableHint": "I freelance singoli fatturano in media tra il 55% e il 70%; il resto serve a preventivi e gestione.",
+    "minHourHeading": "Minima oraria",
+    "minHourSub": "Soglia minima di pareggio",
+    "dayRateHeading": "Tariffa giornaliera (8h)",
+    "dayRateSub": "8 ore fatturabili",
+    "monthlyHeading": "Fatturazione mensile",
+    "monthlySub": "Media su 12 mesi",
+    "breakdownHeading": "Perché devi fatturare più di una paga oraria da dipendente",
+    "revLabel": "Fatturato annuo richiesto",
+    "outRevNoteTemplate": "Include {tax} di riserva fiscale + {overhead} di spese.",
+    "bhrsLabel": "Ore fatturabili / anno",
+    "outBhrsTemplate": "{hours} ore",
+    "outBhrsNoteTemplate": "{weeks} sett. lavorative ({mult}x base semplice 2.080 ore).",
+    "hourlyTemplate": "{rate}/ora",
+    "ladderHeading": "Scala tariffaria consigliata",
+    "ladderTiers": [
+      {
+        "label": "Soglia (Pareggio)",
+        "note": "Preventivo minimo sostenibile"
+      },
+      {
+        "label": "Obiettivo (+20% margine)",
+        "note": "Margine sano e risparmio"
+      },
+      {
+        "label": "Urgenza / Breve (+40%)",
+        "note": "Progetti brevi o urgenti"
+      }
+    ],
+    "disclaimer": "Avvertenza: Stima indicativa ad aliquota piatta. Norme fiscali, deduzioni, soglie IVA e contributi previdenziali variano per paese. Consulta un commercialista qualificato."
+  },
+  "guide": {
+    "formulaHeading": "Formula alla base della tariffa minima freelance",
+    "formulaBody": "Per proteggere il netto obiettivo dopo le tasse, calcoliamo {eq1}, sommiamo le spese aziendali annue per ottenere il fatturato richiesto e dividiamo per le ore fatturabili realistiche: {eq2}.",
+    "eq1": "Utile ante imposte = Netto desiderato / (1 - Riserva fiscale)",
+    "eq2": "(52 - Settimane non pagate) × Ore settimanali × % Fatturabile",
+    "utilHeading": "Perché il 100% di ore fatturabili non è realistico",
+    "utilBody": "I consulenti indipendenti dedicano ogni settimana tempo a proposte, solleciti fatture, aggiornamento tecnico e contabilità. Pianificare tra il 60% e il 70% mantiene il reddito realistico evitando straordinari continui."
+  }
+}

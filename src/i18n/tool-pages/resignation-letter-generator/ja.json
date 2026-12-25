@@ -1,0 +1,93 @@
+{
+  "code": "ja",
+  "slug": "resignation-letter-generator",
+  "meta": {
+    "title": "無料退職届・英語レター作成ツール — コピー＆.txt保存",
+    "description": "数秒で丁寧な退職届・退職レターを作成。標準（予告あり）・感謝重視・簡潔・キャリアアップ・即日退職の5トーンから選べます。",
+    "heading": "退職届・レター作成ツール",
+    "summary": "以下の項目を入力するだけで、ブラウザ内に礼儀正しい送信可能な退職レターを作成できます。登録不要でコピーや.txt保存が可能。",
+    "breadcrumbLabel": "退職届作成ツール",
+    "privacyNote": "100%ローカル作成 — 入力情報はブラウザ外へ送信されません",
+    "nextStepHeading": "次におすすめのステップ",
+    "schemaName": "退職届・レター作成ツール",
+    "schemaDescription": "5つのトーン・リアルタイムプレビュー・コピー・.txt保存に対応した無料ブラウザ退職届ジェネレーター。"
+  },
+  "nextSteps": [
+    {
+      "key": "notice-period-calculator",
+      "title": "退職予告期間計算機",
+      "desc": "正式通知を送る前に正確な最終出社日を確認します。"
+    },
+    {
+      "key": "job-offer-comparator",
+      "title": "オファー条件比較ツール",
+      "desc": "退職日を確定する前に転職先の実質時給を比較します。"
+    },
+    {
+      "key": "salary-to-hourly-converter",
+      "title": "年収・時給換算ツール",
+      "desc": "新しい年俸を7つの支払いスケジュールへ分解して確認します。"
+    }
+  ],
+  "workspace": {
+    "toneLabel": "レターのトーン",
+    "tones": {
+      "standard": "標準・ビジネス（予告あり）",
+      "grateful": "丁寧・感謝重視",
+      "short": "簡潔・ストレート",
+      "growth": "キャリアアップ / 新たな機会",
+      "immediate": "即日退職（予告なし）"
+    },
+    "nameLabel": "氏名",
+    "namePlaceholder": "山田 太郎",
+    "titleLabel": "役職・職種",
+    "titlePlaceholder": "オペレーションアナリスト",
+    "managerLabel": "上司の氏名",
+    "managerPlaceholder": "佐藤 花子",
+    "companyLabel": "会社名",
+    "companyPlaceholder": "株式会社アクメ",
+    "lastDayLabel": "最終出社日",
+    "noteLabel": "任意のポジティブな一言",
+    "notePlaceholder": "例：昨年のチーム拡大期に新メンバーの育成に関われたことを大変感謝しております。",
+    "handoffLabel": "引き継ぎ資料作成や後任サポートの申し出を含める",
+    "previewHeading": "リアルタイムプレビュー",
+    "copyBtn": "本文をコピー",
+    "copiedBtn": "コピー完了！",
+    "dlBtn": ".txt をダウンロード",
+    "placeholderName": "[氏名]",
+    "placeholderTitle": "[役職・職種]",
+    "placeholderManager": "[上司の氏名]",
+    "placeholderCompany": "[会社名]",
+    "placeholderLastDay": "[最終出社日]",
+    "greetingTemplate": "{manager} 様",
+    "closing": "敬具",
+    "handoffTemplate": "{lastDay}までの間、進行中業務のドキュメント化や後任者への引き継ぎを通じて円滑な移行に努めてまいります。",
+    "letterTemplate": "{date}\n\n{greeting}\n\n{body}\n\n{closing}\n{name}",
+    "bodies": {
+      "standard": "このたび、{company}における{title}の職を辞したく、正式にご連絡申し上げます。最終出社日は{lastDay}を予定しております。\n\n在職中は皆様からの温かいご支援と多くの成長機会をいただき、心より感謝申し上げます。",
+      "grateful": "{company}の{title}を{lastDay}付で退職させていただく運びとなりましたため、正式にお知らせ申し上げます。\n\n決して容易な決断ではありませんでしたが、皆様と働けた時間は私にとって非常に貴重であり、これまでのご信頼とご指導に深く感謝しております。",
+      "short": "{company}の{title}を退職する旨、正式にご通知申し上げます。最終出社日は{lastDay}となります。\n\nこれまでチームに貢献する機会をいただきありがとうございました。",
+      "growth": "{company}における{title}の職を{lastDay}付で退職いたしたく、ご報告申し上げます。\n\n今後のキャリア目標に沿う新たな機会をお受けすることになりました。{company}で得た経験と出会いに感謝し、皆様の今後ますますのご活躍を心よりお祈り申し上げます。",
+      "immediate": "やむを得ない事情により、本日（{today}）付で{company}の{title}を即日退職させていただきたく、正式にご通知申し上げます。\n\n急なご連絡となりましたことをお詫び申し上げます。貸与品の返却および最終手続きの方法をご指示いただけますと幸いです。"
+    }
+  },
+  "guide": {
+    "noticesHeading": "国・地域別の退職予告期間",
+    "notices": [
+      {
+        "lead": "米国・カナダ：",
+        "body": "別段の定めがない限り、2週間前の通知が一般的なマナーです。"
+      },
+      {
+        "lead": "日本・英国・ドイツ・EU：",
+        "body": "法定・契約上の予告期間は2週間〜3か月が一般的です。最終日を決める前に必ず雇用契約書や就業規則を確認しましょう。"
+      },
+      {
+        "lead": "メールで送る場合：",
+        "body": "件名は「退職のご連絡 — [氏名]」のように簡潔にし、同僚より先に直属の上司へ共有しましょう。"
+      }
+    ],
+    "leaveOutHeading": "レターに書くべきでないこと",
+    "leaveOutBody": "退職届は人事記録として長く残ります。簡潔かつ前向きにまとめ、上司や給与への不満は書かずに、建設的な意見は退職面談で伝えるのが賢明です。"
+  }
+}

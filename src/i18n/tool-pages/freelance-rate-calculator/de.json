@@ -1,0 +1,80 @@
+{
+  "code": "de",
+  "slug": "freelance-rate-calculator",
+  "meta": {
+    "title": "Freelance-Stundensatzrechner - Minimum pro Stunde, Tag & Monat",
+    "description": "Berechne deinen minimalen Stundensatz und Tagessatz als Freelancer inklusive Betriebskosten, Steuern, Urlaub ohne Lohn und Akquisezeit.",
+    "heading": "Freelance-Mindeststundensatzrechner",
+    "summary": "Ein typischer Fehler ist es, das Zielgehalt einfach durch 2.080 Stunden zu teilen. Dieser Rechner berücksichtigt Urlaub, Kosten, Steuern und nicht abrechenbare Zeit.",
+    "breadcrumbLabel": "Freelance-Stundensatz",
+    "privacyNote": "100% lokale Berechnung - keine Daten gespeichert oder gesendet",
+    "nextStepHeading": "Empfohlener nächster Schritt",
+    "schemaName": "Freelance-Mindeststundensatzrechner",
+    "schemaDescription": "Berechnet Mindeststundensatz, Tagessatz und Monatsumsatz anhand von Nettoziel, Betriebskosten, Steuerrücklage, Urlaub und Auslastung."
+  },
+  "nextSteps": [
+    {
+      "key": "job-offer-comparator",
+      "title": "Jobangebots-Vergleich",
+      "desc": "Vergleiche Festanstellung mit Urlaub und Zuschuss gegen die Selbstständigkeit."
+    },
+    {
+      "key": "cash-runway-planner",
+      "title": "Finanzpuffer-Planer",
+      "desc": "Prüfe, wie viele Monate deine Rücklagen beim Kundenaufbau reichen."
+    },
+    {
+      "key": "salary-to-hourly-converter",
+      "title": "Gehalt-in-Stundenlohn-Rechner",
+      "desc": "Rechne ein Jahresgehalt auf alle 7 Abrechnungszeiträume um."
+    }
+  ],
+  "workspace": {
+    "currencyLabel": "Währung",
+    "takeHomeLabel": "Gewünschtes Netto / Jahr",
+    "overheadLabel": "Jährliche Betriebskosten & Versicherungen",
+    "overheadHint": "Software, Laptop, Krankenversicherung, Steuerberater, Haftpflicht, Coworking.",
+    "taxLabel": "Geschätzte Steuer- & Sozialrücklage (%)",
+    "unpaidLabel": "Unbezahlte Wochen frei / Jahr",
+    "hoursLabel": "Gesamtstunden / Woche",
+    "billableLabel": "Abrechenbare Auslastung (%)",
+    "billableHint": "Typische Solo-Selbstständige berechnen 55%-70%; der Rest entfällt auf Akquise und Büro.",
+    "minHourHeading": "Mindest-Stundensatz",
+    "minHourSub": "Untergrenze für Kostendeckung",
+    "dayRateHeading": "Tagessatz (8 Std.)",
+    "dayRateSub": "8 abrechenbare Stunden",
+    "monthlyHeading": "Monatsumsatz",
+    "monthlySub": "Schnitt über 12 Monate",
+    "breakdownHeading": "Warum du mehr als einen Angestellten-Stundenlohn verlangen musst",
+    "revLabel": "Benötigter Jahresumsatz",
+    "outRevNoteTemplate": "Enthält {tax} Steuerrücklage + {overhead} Kosten.",
+    "bhrsLabel": "Fakturierbare Stunden / Jahr",
+    "outBhrsTemplate": "{hours} Std.",
+    "outBhrsNoteTemplate": "{weeks} Arbeitswochen ({mult}x einfache 2.080-Std.-Rechnung).",
+    "hourlyTemplate": "{rate}/Std.",
+    "ladderHeading": "Empfohlene Preisstufen",
+    "ladderTiers": [
+      {
+        "label": "Untergrenze (Break-even)",
+        "note": "Nachhaltiges Minimum"
+      },
+      {
+        "label": "Zielwert (+20% Marge)",
+        "note": "Gesunder Puffer & Rücklage"
+      },
+      {
+        "label": "Kurzfristig / Eilauftrag (+40%)",
+        "note": "Kurze oder dringende Projekte"
+      }
+    ],
+    "disclaimer": "Hinweis: Pauschale Orientierungsschätzung. Steuerregeln, absetzbare Kosten, Umsatzsteuer-Grenzen und Pflichtbeiträge variieren je Land. Lass deine Rücklagen steuerlich prüfen."
+  },
+  "guide": {
+    "formulaHeading": "Formel für deinen Mindeststundensatz",
+    "formulaBody": "Um dein gewünschtes Netto nach Steuern zu sichern, rechnen wir {eq1}, addieren jährliche Betriebskosten und teilen durch realistisch abrechenbare Stunden: {eq2}.",
+    "eq1": "Gewinn vor Steuern = Ziel-Netto / (1 - Steuerrücklage)",
+    "eq2": "(52 - Unbezahlte Wochen) × Wochenstunden × Auslastung",
+    "utilHeading": "Warum 100% Auslastung unrealistisch ist",
+    "utilBody": "Freiberufler verbringen jede Woche viel Zeit mit Angeboten, Buchhaltung, Rechnungen und Weiterbildung. Eine Planung mit 60% bis 70% vermeidet dauerhafte Überstunden."
+  }
+}

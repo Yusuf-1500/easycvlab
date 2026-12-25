@@ -1,0 +1,93 @@
+{
+  "code": "it",
+  "slug": "resignation-letter-generator",
+  "meta": {
+    "title": "Generatore Lettera di Dimissioni Gratis — Copia o .txt",
+    "description": "Scrivi una lettera di dimissioni professionale in pochi secondi. Scegli tra preavviso standard, riconoscente, breve e diretta, crescita professionale o uscita immediata.",
+    "heading": "Generatore Lettera di Dimissioni",
+    "summary": "Compila i campi qui sotto per creare una lettera rispettosa e pronta da inviare direttamente nel browser. Copiala o scarica un file .txt senza registrazione.",
+    "breadcrumbLabel": "Lettera di Dimissioni",
+    "privacyNote": "Bozza 100% locale - i tuoi dati non lasciano mai il browser",
+    "nextStepHeading": "Prossimo passo consigliato",
+    "schemaName": "Generatore Lettera di Dimissioni",
+    "schemaDescription": "Generatore gratuito di lettere di dimissioni con 5 toni professionali, anteprima live, copia istantanea e download .txt."
+  },
+  "nextSteps": [
+    {
+      "key": "notice-period-calculator",
+      "title": "Calcolatore periodo di preavviso",
+      "desc": "Verifica l'ultimo giorno lavorativo esatto prima di inviare la comunicazione formale."
+    },
+    {
+      "key": "job-offer-comparator",
+      "title": "Comparatore offerte di lavoro",
+      "desc": "Confronta il valore orario reale del nuovo ruolo prima di confermare le date."
+    },
+    {
+      "key": "salary-to-hourly-converter",
+      "title": "Convertitore stipendio-paga oraria",
+      "desc": "Suddividi la nuova retribuzione annua in 7 periodi di paga."
+    }
+  ],
+  "workspace": {
+    "toneLabel": "Tono della lettera",
+    "tones": {
+      "standard": "Professionale standard (con preavviso)",
+      "grateful": "Cordiale e riconoscente",
+      "short": "Breve e diretta",
+      "growth": "Crescita / nuova opportunità",
+      "immediate": "Uscita immediata (senza preavviso)"
+    },
+    "nameLabel": "Nome e cognome",
+    "namePlaceholder": "Jordan Taylor",
+    "titleLabel": "Il tuo ruolo",
+    "titlePlaceholder": "Analista Operativo",
+    "managerLabel": "Nome del responsabile",
+    "managerPlaceholder": "Sarah Chen",
+    "companyLabel": "Nome azienda",
+    "companyPlaceholder": "Acme S.r.l.",
+    "lastDayLabel": "Ultimo giorno lavorativo",
+    "noteLabel": "Nota positiva facoltativa",
+    "notePlaceholder": "Es.: Ho apprezzato molto accompagnare i nuovi colleghi durante la crescita dello scorso anno.",
+    "handoffLabel": "Offri supporto per il passaggio di consegne",
+    "previewHeading": "Anteprima dal vivo",
+    "copyBtn": "Copia lettera",
+    "copiedBtn": "Copiata!",
+    "dlBtn": "Scarica .txt",
+    "placeholderName": "[Nome e cognome]",
+    "placeholderTitle": "[Il tuo ruolo]",
+    "placeholderManager": "[Nome del responsabile]",
+    "placeholderCompany": "[Azienda]",
+    "placeholderLastDay": "[Ultimo giorno lavorativo]",
+    "greetingTemplate": "Gentile {manager},",
+    "closing": "Cordiali saluti,",
+    "handoffTemplate": "Fino al {lastDay}, mi impegno a garantire un passaggio di consegne ordinato, documentando le attività in corso e supportando chi mi sostituirà.",
+    "letterTemplate": "{date}\n\n{greeting}\n\n{body}\n\n{closing}\n{name}",
+    "bodies": {
+      "standard": "Con la presente rassegno formalmente le mie dimissioni dal ruolo di {title} presso {company}. Il mio ultimo giorno lavorativo sarà il {lastDay}.\n\nDesidero ringraziare Lei e tutto il team per il supporto e le opportunità avute durante la mia permanenza in azienda.",
+      "grateful": "Le scrivo per comunicare formalmente le mie dimissioni dal ruolo di {title} presso {company}, con decorrenza finale il {lastDay}.\n\nNon è stata una decisione semplice. Lavorare con Lei e con l'intero team è stato molto gratificante e Le sono sinceramente grato/a per la fiducia e la crescita sostenuta in questi anni.",
+      "short": "Comunico formalmente le mie dimissioni dalla posizione di {title} presso {company}. Il mio ultimo giorno di lavoro sarà il {lastDay}.\n\nGrazie per l'opportunità di aver contribuito al lavoro del team.",
+      "growth": "Con la presente presento le mie dimissioni dal ruolo di {title} presso {company}. Il mio ultimo giorno lavorativo sarà il {lastDay}.\n\nHo accettato una nuova opportunità in linea con i miei obiettivi professionali a lungo termine. Apprezzo sinceramente quanto appreso in {company} e auguro a Lei e al team i migliori successi.",
+      "immediate": "Con la presente rassegno formalmente le mie dimissioni dal ruolo di {title} presso {company}, con effetto immediato ({today}).\n\nMi scuso per lo scarso preavviso dovuto a circostanze impreviste e La ringrazio per la comprensione. La prego di indicarmi come restituire eventuali dispositivi aziendali e completare le pratiche finali."
+    }
+  },
+  "guide": {
+    "noticesHeading": "Periodi di preavviso nel mondo",
+    "notices": [
+      {
+        "lead": "Stati Uniti e Canada:",
+        "body": "Due settimane sono la prassi di cortesia standard, salvo clausole diverse nel contratto."
+      },
+      {
+        "lead": "Italia, Regno Unito, Germania e UE:",
+        "body": "I termini legali o CCNL variano spesso da 1 a 3 mesi. Verifica sempre il contratto firmato prima di fissare la data finale."
+      },
+      {
+        "lead": "In caso di invio via e-mail:",
+        "body": "Usa un oggetto neutro come Dimissioni — [Nome] e informa il responsabile prima dei colleghi."
+      }
+    ],
+    "leaveOutHeading": "Cosa lasciare fuori dalla lettera",
+    "leaveOutBody": "La lettera di dimissioni resta nel fascicolo HR. Mantienila breve, rispettosa e priva di lamentele su gestione o stipendio; riserva eventuali spunti costruttivi al colloquio di uscita."
+  }
+}

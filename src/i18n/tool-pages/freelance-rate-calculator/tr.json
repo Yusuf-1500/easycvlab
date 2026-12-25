@@ -1,0 +1,80 @@
+{
+  "code": "tr",
+  "slug": "freelance-rate-calculator",
+  "meta": {
+    "title": "Freelance Asgari Ücret Hesaplayıcı - Saatlik, Günlük ve Aylık",
+    "description": "İş giderleri, vergi rezervi, ücretsiz izinler ve faturalandırılamayan satış saatleri sonrasında tam zamanlı gelire ulaşmak için gereken minimum freelance saatlik ve günlük ücreti hesaplayın.",
+    "heading": "Freelance Asgari Ücret Hesaplayıcı",
+    "summary": "Bağımsız çalışanların en sık yaptığı hata hedef maaşı 2.080 saate bölmektir. Bu araçla ücretsiz izin, genel gider, vergi ve idari süreleri doğru hesaplayın.",
+    "breadcrumbLabel": "Freelance Ücret Hesaplayıcı",
+    "privacyNote": "%100 yerel hesaplama - hiçbir veri saklanmaz veya gönderilmez",
+    "nextStepHeading": "Önerilen Sonraki Adım",
+    "schemaName": "Freelance Asgari Ücret Hesaplayıcı",
+    "schemaDescription": "Hedef net gelir, genel giderler, vergi karşılığı, ücretsiz izin ve faturalandırılabilir saat oranına göre minimum saatlik, günlük ve aylık freelance ücretini hesaplar."
+  },
+  "nextSteps": [
+    {
+      "key": "job-offer-comparator",
+      "title": "İş Teklifi Karşılaştırıcı",
+      "desc": "İzin ve yan haklı tam zamanlı paketi bağımsız çalışmayla kıyaslayın."
+    },
+    {
+      "key": "cash-runway-planner",
+      "title": "Nakit Dayanıklılık Planlayıcı",
+      "desc": "Müşteri akışınız otururken birikiminizin kaç ay yeteceğini görün."
+    },
+    {
+      "key": "salary-to-hourly-converter",
+      "title": "Maaş - Saatlik Dönüştürücü",
+      "desc": "Yıllık maaşı 7 farklı ödeme periyodunda karşılaştırın."
+    }
+  ],
+  "workspace": {
+    "currencyLabel": "Para Birimi",
+    "takeHomeLabel": "Hedef Yıllık Net",
+    "overheadLabel": "Yıllık İş Giderleri ve Sigorta",
+    "overheadHint": "Yazılım, bilgisayar, sağlık sigortası, muhasebe, sorumluluk sigortası, ortak ofis.",
+    "taxLabel": "Tahmini Vergi ve Prim Karşılığı (%)",
+    "unpaidLabel": "Ücretsiz İzin / Yıl (Hafta)",
+    "hoursLabel": "Toplam Saat / Hafta",
+    "billableLabel": "Faturalandırılabilir Oran (%)",
+    "billableHint": "Serbest çalışanlar genellikle %55-%70 arası fatura keser; kalanı teklif ve yönetime gider.",
+    "minHourHeading": "Asgari Saatlik",
+    "minHourSub": "Başa baş taban fiyat",
+    "dayRateHeading": "Günlük Ücret (8 sa)",
+    "dayRateSub": "8 faturalı saat",
+    "monthlyHeading": "Aylık Faturalama",
+    "monthlySub": "12 ay ortalaması",
+    "breakdownHeading": "Neden Maaşlı Saatlik Orandan Daha Yüksek Teklif Vermelisiniz?",
+    "revLabel": "Gereken Yıllık Ciro",
+    "outRevNoteTemplate": "{tax} vergi rezervi + {overhead} gider dahil.",
+    "bhrsLabel": "Faturalı Saat / Yıl",
+    "outBhrsTemplate": "{hours} saat",
+    "outBhrsNoteTemplate": "{weeks} çalışma haftası (saf 2.080 saatin {mult} katı).",
+    "hourlyTemplate": "{rate}/sa",
+    "ladderHeading": "Önerilen Fiyat Basamakları",
+    "ladderTiers": [
+      {
+        "label": "Taban (Başa baş)",
+        "note": "Sürdürülebilir en düşük teklif"
+      },
+      {
+        "label": "Hedef (+%20 marj)",
+        "note": "Sağlıklı güvenlik payı"
+      },
+      {
+        "label": "Acil / Esnek (+%40)",
+        "note": "Kısa süreli veya acil işler"
+      }
+    ],
+    "disclaimer": "Uyarı: Yalnızca sabit oranlı planlama tahminidir. Vergi dilimleri, gider indirimi, KDV eşikleri ve zorunlu bağkur/prim oranları ülkeye göre değişir. Resmi rezervler için mali müşavirinize danışın."
+  },
+  "guide": {
+    "formulaHeading": "Asgari Freelance Ücretinin Arkasındaki Formül",
+    "formulaBody": "Vergi sonrası hedef net gelirinizi korumak için {eq1} hesabıyla vergi öncesi kârı bulur, yıllık giderleri ekleyip gereken ciroyu gerçekçi faturalı saatlere böleriz: {eq2}.",
+    "eq1": "Vergi Öncesi Kâr = Hedef Net / (1 - Vergi Oranı)",
+    "eq2": "(52 - Ücretsiz Hafta) × Haftalık Saat × Faturalandırılabilir Oran",
+    "utilHeading": "Neden %100 Faturalandırılabilirlik Gerçekçi Değildir?",
+    "utilBody": "Bağımsız danışmanlar her hafta teklif hazırlamaya, fatura takibine, yeni araç öğrenmeye ve muhasebeye önemli vakit ayırır. %60-%70 bandında plan yapmak sürekli fazla mesai baskısını önler."
+  }
+}

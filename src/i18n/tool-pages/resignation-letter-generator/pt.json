@@ -1,0 +1,93 @@
+{
+  "code": "pt",
+  "slug": "resignation-letter-generator",
+  "meta": {
+    "title": "Gerador de Carta de Demissão Grátis — Copiar ou Baixar (.txt)",
+    "description": "Escreva uma carta de demissão profissional em segundos. Escolha entre aviso padrão, grata, curta e direta, crescimento ou saída imediata.",
+    "heading": "Gerador de Carta de Demissão",
+    "summary": "Preencha os campos para gerar uma carta respeitosa pronta para envio direto no navegador. Copie ou baixe o arquivo .txt sem cadastro.",
+    "breadcrumbLabel": "Carta de Demissão",
+    "privacyNote": "Redação 100% local - seus dados nunca saem do navegador",
+    "nextStepHeading": "Próximo passo sugerido",
+    "schemaName": "Gerador de Carta de Demissão",
+    "schemaDescription": "Criador gratuito de cartas de demissão com 5 tons profissionais, prévia ao vivo, cópia rápida e download .txt."
+  },
+  "nextSteps": [
+    {
+      "key": "notice-period-calculator",
+      "title": "Calculadora de aviso prévio",
+      "desc": "Confira seu último dia exato de trabalho antes de enviar o comunicado."
+    },
+    {
+      "key": "job-offer-comparator",
+      "title": "Comparador de propostas",
+      "desc": "Compare o valor real por hora da próxima vaga antes de fechar datas."
+    },
+    {
+      "key": "salary-to-hourly-converter",
+      "title": "Conversor de salário para hora",
+      "desc": "Converta sua nova remuneração anual em 7 períodos de pagamento."
+    }
+  ],
+  "workspace": {
+    "toneLabel": "Tom da carta",
+    "tones": {
+      "standard": "Profissional padrão (com aviso)",
+      "grateful": "Cordial e agradecida",
+      "short": "Curta e direta",
+      "growth": "Crescimento / nova oportunidade",
+      "immediate": "Saída imediata (sem aviso)"
+    },
+    "nameLabel": "Seu nome completo",
+    "namePlaceholder": "Jordan Taylor",
+    "titleLabel": "Seu cargo",
+    "titlePlaceholder": "Analista de Operações",
+    "managerLabel": "Nome do gestor",
+    "managerPlaceholder": "Sarah Chen",
+    "companyLabel": "Nome da empresa",
+    "companyPlaceholder": "Acme Ltda",
+    "lastDayLabel": "Último dia de trabalho",
+    "noteLabel": "Nota positiva opcional",
+    "notePlaceholder": "Ex.: Valorizei muito apoiar novos colegas durante a expansão do último ano.",
+    "handoffLabel": "Oferecer ajuda na transição e passagem de bastão",
+    "previewHeading": "Prévia ao vivo",
+    "copyBtn": "Copiar carta",
+    "copiedBtn": "Copiada!",
+    "dlBtn": "Baixar .txt",
+    "placeholderName": "[Seu nome completo]",
+    "placeholderTitle": "[Seu cargo]",
+    "placeholderManager": "[Nome do gestor]",
+    "placeholderCompany": "[Empresa]",
+    "placeholderLastDay": "[Último dia de trabalho]",
+    "greetingTemplate": "Prezado(a) {manager},",
+    "closing": "Atenciosamente,",
+    "handoffTemplate": "Até {lastDay}, estou comprometido(a) em garantir uma transição tranquila, documentando tarefas em andamento e apoiando o treinamento do substituto.",
+    "letterTemplate": "{date}\n\n{greeting}\n\n{body}\n\n{closing}\n{name}",
+    "bodies": {
+      "standard": "Por meio desta, comunico formalmente meu pedido de demissão do cargo de {title} na {company}. Meu último dia de trabalho será {lastDay}.\n\nAgradeço a você e à equipe pelo apoio e pelas oportunidades durante meu período aqui.",
+      "grateful": "Escrevo para formalizar meu desligamento do cargo de {title} na {company}, com término em {lastDay}.\n\nNão foi uma decisão fácil. Trabalhar com você e com a equipe foi muito gratificante, e sou sincero(a) ao agradecer pela confiança e orientação recebidas.",
+      "short": "Comunico formalmente meu pedido de demissão do cargo de {title} na {company}. Meu último dia será {lastDay}.\n\nObrigado pela oportunidade de contribuir com a equipe.",
+      "growth": "Apresento meu pedido formal de demissão do cargo de {title} na {company}. Meu último dia será {lastDay}.\n\nAceitei uma nova oportunidade alinhada aos meus objetivos de longo prazo. Sou muito grato(a) pelo aprendizado na {company} e desejo sucesso contínuo à equipe.",
+      "immediate": "Comunico formalmente minha demissão do cargo de {title} na {company}, com efeito imediato ({today}).\n\nPeço desculpas pelo curto prazo causado por circunstâncias imprevistas e agradeço a compreensão. Por favor, informe como devolver equipamentos e concluir a documentação."
+    }
+  },
+  "guide": {
+    "noticesHeading": "Prazos de aviso prévio pelo mundo",
+    "notices": [
+      {
+        "lead": "EUA e Canadá:",
+        "body": "Duas semanas são a cortesia padrão, salvo previsão distinta em contrato."
+      },
+      {
+        "lead": "Brasil, Portugal, Reino Unido e UE:",
+        "body": "Prazos legais ou contratuais variam comumente de 30 dias a 3 meses. Confira seu contrato assinado antes de definir o último dia."
+      },
+      {
+        "lead": "Ao enviar por e-mail:",
+        "body": "Use um assunto neutro como Pedido de desligamento — [Seu nome] e fale primeiro com seu gestor."
+      }
+    ],
+    "leaveOutHeading": "O que deixar de fora",
+    "leaveOutBody": "Cartas de demissão permanecem arquivadas no RH. Mantenha o texto breve, cordial e sem reclamações sobre gestão ou salário; guarde sugestões para a entrevista de desligamento."
+  }
+}

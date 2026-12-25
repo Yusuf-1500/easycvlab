@@ -1,0 +1,93 @@
+{
+  "code": "en",
+  "slug": "resignation-letter-generator",
+  "meta": {
+    "title": "Free Resignation Letter Generator — Copy or Download (.txt)",
+    "description": "Write a professional resignation letter in seconds. Choose from standard two-week notice, grateful, short & direct, relocation, or immediate departure templates.",
+    "heading": "Resignation Letter Generator",
+    "summary": "Fill in the details below to generate a respectful, ready-to-send resignation letter directly inside your browser. Copy the text or download a clean .txt file with zero sign-up.",
+    "breadcrumbLabel": "Resignation Letter Generator",
+    "privacyNote": "100% local drafting - your resignation details never leave your browser",
+    "nextStepHeading": "Suggested Next Step",
+    "schemaName": "Resignation Letter Generator",
+    "schemaDescription": "Free browser-based resignation letter builder with 5 professional tones, live preview, instant copy, and .txt download."
+  },
+  "nextSteps": [
+    {
+      "key": "notice-period-calculator",
+      "title": "Notice Period Calculator",
+      "desc": "Verify your exact final working day before sending your formal notice."
+    },
+    {
+      "key": "job-offer-comparator",
+      "title": "Job Offer Comparator",
+      "desc": "Compare your next role's real hourly value before finalizing dates."
+    },
+    {
+      "key": "salary-to-hourly-converter",
+      "title": "Salary to Hourly Converter",
+      "desc": "Break down your new annual salary across 7 pay periods."
+    }
+  ],
+  "workspace": {
+    "toneLabel": "Letter Tone",
+    "tones": {
+      "standard": "Standard Professional (2 Weeks Notice)",
+      "grateful": "Warm & Grateful",
+      "short": "Short & Direct",
+      "growth": "Career Growth / New Opportunity",
+      "immediate": "Immediate Departure (No Notice)"
+    },
+    "nameLabel": "Your Full Name",
+    "namePlaceholder": "Jordan Taylor",
+    "titleLabel": "Your Job Title",
+    "titlePlaceholder": "Operations Analyst",
+    "managerLabel": "Manager's Name",
+    "managerPlaceholder": "Sarah Chen",
+    "companyLabel": "Company Name",
+    "companyPlaceholder": "Acme Corp",
+    "lastDayLabel": "Last Working Day",
+    "noteLabel": "Optional Positive Note",
+    "notePlaceholder": "e.g. I especially valued mentoring new team members during last year's expansion.",
+    "handoffLabel": "Offer help with transition and handoff notes",
+    "previewHeading": "Live Letter Preview",
+    "copyBtn": "Copy Letter",
+    "copiedBtn": "Copied!",
+    "dlBtn": "Download .txt",
+    "placeholderName": "[Your Full Name]",
+    "placeholderTitle": "[Your Job Title]",
+    "placeholderManager": "[Manager Name]",
+    "placeholderCompany": "[Company Name]",
+    "placeholderLastDay": "[Last Working Day]",
+    "greetingTemplate": "Dear {manager},",
+    "closing": "Sincerely,",
+    "handoffTemplate": "Between now and {lastDay}, I am committed to ensuring a smooth transition and am happy to document ongoing tasks or help train a replacement.",
+    "letterTemplate": "{date}\n\n{greeting}\n\n{body}\n\n{closing}\n{name}",
+    "bodies": {
+      "standard": "Please accept this letter as formal notice that I am resigning from my position as {title} at {company}. My last working day will be {lastDay}.\n\nI want to thank you and the team for the support and opportunities I have had during my time here. I have valued working alongside everyone and learning from this experience.",
+      "grateful": "I am writing to formally announce my resignation as {title} at {company}, effective {lastDay}.\n\nThis was not an easy decision. Working with you and the entire team has been genuinely rewarding, and I am deeply grateful for the trust, mentorship, and career growth you supported during my tenure.",
+      "short": "Please accept this letter as formal notification of my resignation from the role of {title} at {company}. My final day of employment will be {lastDay}.\n\nThank you for the opportunity to contribute to the team.",
+      "growth": "Please accept this letter as my formal resignation from my position as {title} at {company}. My final working day will be {lastDay}.\n\nI have accepted a new opportunity that aligns closely with my long-term career goals. I sincerely appreciate the skills and friendships I gained while working at {company}, and I wish you and the team continued success.",
+      "immediate": "Please accept this letter as formal notice of my resignation from my position as {title} at {company}, effective immediately ({today}).\n\nI apologize for the short notice caused by unforeseen circumstances and appreciate your understanding. Please let me know the best way to return any company property and complete final paperwork."
+    }
+  },
+  "guide": {
+    "noticesHeading": "Notice Periods Around the World",
+    "notices": [
+      {
+        "lead": "United States & Canada:",
+        "body": "Two weeks notice is standard courtesy, though most contracts are at-will unless specified otherwise."
+      },
+      {
+        "lead": "United Kingdom, Germany & EU:",
+        "body": "Statutory or contractual notice periods are commonly 1 to 3 months depending on tenure. Always double-check your signed agreement before setting your last day."
+      },
+      {
+        "lead": "When delivering by email:",
+        "body": "Use a neutral subject line such as Resignation — [Your Name] and share it with your manager before telling coworkers."
+      }
+    ],
+    "leaveOutHeading": "What to Leave Out",
+    "leaveOutBody": "Remember that resignation letters remain permanently in your HR file. Keep yours brief, forward-looking, and free of complaints about management or pay. Save constructive feedback for an optional exit interview."
+  }
+}

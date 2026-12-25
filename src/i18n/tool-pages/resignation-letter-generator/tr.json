@@ -1,0 +1,93 @@
+{
+  "code": "tr",
+  "slug": "resignation-letter-generator",
+  "meta": {
+    "title": "Ücretsiz İstifa Mektubu Oluşturucu — Kopyala veya .txt İndir",
+    "description": "Saniyeler içinde profesyonel bir istifa dilekçesi hazırlayın. Standart ihbar süreli, teşekkür odaklı, kısa ve net, kariyer gelişimi veya acil ayrılış şablonlarından seçin.",
+    "heading": "İstifa Mektubu Oluşturucu",
+    "summary": "Aşağıdaki bilgileri doldurarak tarayıcınızda saygılı ve göndermeye hazır bir istifa dilekçesi oluşturun. Üyelik gerektirmeden kopyalayın veya .txt olarak indirin.",
+    "breadcrumbLabel": "İstifa Mektubu Oluşturucu",
+    "privacyNote": "%100 yerel oluşturma - bilgileriniz tarayıcınızdan çıkmaz",
+    "nextStepHeading": "Önerilen Sonraki Adım",
+    "schemaName": "İstifa Mektubu Oluşturucu",
+    "schemaDescription": "5 profesyonel ton, canlı önizleme, anında kopyalama ve .txt indirme destekli ücretsiz istifa mektubu aracı."
+  },
+  "nextSteps": [
+    {
+      "key": "notice-period-calculator",
+      "title": "İhbar Süresi Hesaplayıcı",
+      "desc": "Resmi bildiriminizi göndermeden önce tam son çalışma gününüzü doğrulayın."
+    },
+    {
+      "key": "job-offer-comparator",
+      "title": "İş Teklifi Karşılaştırıcı",
+      "desc": "Tarihleri kesinleştirmeden önce yeni teklifin gerçek saatlik değerini kıyaslayın."
+    },
+    {
+      "key": "salary-to-hourly-converter",
+      "title": "Maaş - Saatlik Dönüştürücü",
+      "desc": "Yeni yıllık maaşınızı 7 farklı ödeme dönemine bölün."
+    }
+  ],
+  "workspace": {
+    "toneLabel": "Mektup Tonu",
+    "tones": {
+      "standard": "Standart Profesyonel (İhbar Süreli)",
+      "grateful": "Sıcak ve Teşekkür Odaklı",
+      "short": "Kısa ve Net",
+      "growth": "Kariyer Gelişimi / Yeni Fırsat",
+      "immediate": "Acil Ayrılış (İhbarsız)"
+    },
+    "nameLabel": "Adınız Soyadınız",
+    "namePlaceholder": "Deniz Kaya",
+    "titleLabel": "Ünvanınız",
+    "titlePlaceholder": "Operasyon Analisti",
+    "managerLabel": "Yöneticinizin Adı",
+    "managerPlaceholder": "Selim Demir",
+    "companyLabel": "Şirket Adı",
+    "companyPlaceholder": "Acme A.Ş.",
+    "lastDayLabel": "Son Çalışma Günü",
+    "noteLabel": "İsteğe Bağlı Olumlu Not",
+    "notePlaceholder": "Örn. Geçen yılki büyüme sürecinde yeni ekip arkadaşlarına mentorluk yapmaktan büyük memnuniyet duydum.",
+    "handoffLabel": "Devir teslim ve geçiş notlarında destek öner",
+    "previewHeading": "Canlı Mektup Önizlemesi",
+    "copyBtn": "Mektubu Kopyala",
+    "copiedBtn": "Kopyalandı!",
+    "dlBtn": ".txt İndir",
+    "placeholderName": "[Adınız Soyadınız]",
+    "placeholderTitle": "[Ünvanınız]",
+    "placeholderManager": "[Yönetici Adı]",
+    "placeholderCompany": "[Şirket Adı]",
+    "placeholderLastDay": "[Son Çalışma Günü]",
+    "greetingTemplate": "Sayın {manager},",
+    "closing": "Saygılarımla,",
+    "handoffTemplate": "Bugünden {lastDay} tarihine kadar sorunsuz bir geçiş sağlamaya, mevcut görevleri belgelemeye ve yerine geçecek ekip arkadaşının uyumuna destek olmaya hazırım.",
+    "letterTemplate": "{date}\n\n{greeting}\n\n{body}\n\n{closing}\n{name}",
+    "bodies": {
+      "standard": "Bu yazıyı, {company} bünyesinde yürüttüğüm {title} görevimden istifa ettiğime dair resmi bildirimim olarak kabul etmenizi rica ederim. Son çalışma günüm {lastDay} olacaktır.\n\nBurada çalıştığım süre boyunca sağladığınız destek ve fırsatlar için size ve tüm ekibe teşekkür ederim.",
+      "grateful": "{company} bünyesindeki {title} pozisyonumdan {lastDay} tarihi itibarıyla ayrılacağımı resmi olarak bildirmek isterim.\n\nBu benim için kolay bir karar değildi. Sizinle ve ekiple çalışmak son derece değerliydi; gösterdiğiniz güven, rehberlik ve destek için içtenlikle teşekkür ederim.",
+      "short": "{company} şirketindeki {title} görevimden istifa ettiğimi resmi olarak bildiririm. Son çalışma günüm {lastDay} tarihidir.\n\nEkibe katkı sunma fırsatı için teşekkür ederim.",
+      "growth": "{company} bünyesindeki {title} pozisyonumdan istifa ettiğimi bildiririm. Son çalışma günüm {lastDay} olacaktır.\n\nUzun vadeli kariyer hedeflerimle örtüşen yeni bir fırsatı kabul ettim. {company} çatısı altında kazandığım yetkinlikler ve dostluklar için minnettarım; size ve ekibe başarılar dilerim.",
+      "immediate": "{company} bünyesindeki {title} görevimden {today} tarihi itibarıyla derhal geçerli olmak üzere istifa ettiğimi resmi olarak bildiririm.\n\nÖngörülemeyen nedenlerle kısa süreli bildirim yapmak zorunda kaldığım için özür diler, anlayışınız için teşekkür ederim. Şirket ekipmanlarının teslimi ve kapanış evrakları konusunda yönlendirmenizi rica ederim."
+    }
+  },
+  "guide": {
+    "noticesHeading": "Dünyada İhbar Süreleri",
+    "notices": [
+      {
+        "lead": "ABD ve Kanada:",
+        "body": "2 haftalık bildirim genel nezaket kuralıdır; ancak çoğu sözleşme aksini belirtmedikçe serbest fesih esasına dayanır."
+      },
+      {
+        "lead": "İngiltere, Almanya, Türkiye ve AB:",
+        "body": "İhbar süreleri kıdeme göre genellikle 2 haftadan 3 aya kadar değişir. Son gününüzü yazmadan önce sözleşmenizi kontrol edin."
+      },
+      {
+        "lead": "E-posta ile gönderirken:",
+        "body": "İstifa Bildirimi — [Adınız] gibi sade bir konu başlığı kullanın ve iş arkadaşlarınızdan önce yöneticinizle paylaşın."
+      }
+    ],
+    "leaveOutHeading": "Mektuba Neleri Yazmamalısınız?",
+    "leaveOutBody": "İstifa mektupları özlük dosyanızda kalıcı olarak saklanır. Metninizi kısa, ileriye dönük ve yönetim ya da maaş şikâyetlerinden uzak tutun; yapıcı eleştirileri çıkış görüşmesine saklayın."
+  }
+}

@@ -11,6 +11,8 @@ export const LOCALIZED_TOOL_SLUGS: LocalizedToolSlug[] = [
   'job-offer-comparator',
   'cv-readability-checker',
   'pdf-dossier-merger',
+  'freelance-rate-calculator',
+  'resignation-letter-generator',
 ];
 
 const toolPageModules = import.meta.glob<{ default?: unknown }>(

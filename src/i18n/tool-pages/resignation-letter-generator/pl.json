@@ -1,0 +1,93 @@
+{
+  "code": "pl",
+  "slug": "resignation-letter-generator",
+  "meta": {
+    "title": "Darmowy Generator Wypowiedzenia Umowy — Kopiuj lub .txt",
+    "description": "Przygotuj profesjonalne pismo o rezygnacji z pracy w kilka sekund. Wybierz jeden z 5 tonów: standardowy, wdzięczny, krótki, rozwój kariery lub natychmiastowy.",
+    "heading": "Generator Wypowiedzenia Umowy o Pracę",
+    "summary": "Uzupełnij pola poniżej, aby wygenerować uprzejme i gotowe do wysłania pismo bezpośrednio w przeglądarce. Skopiuj tekst lub pobierz czysty plik .txt bez logowania.",
+    "breadcrumbLabel": "Generator Wypowiedzenia",
+    "privacyNote": "Tworzenie w 100% lokalne - dane zostają w Twojej przeglądarce",
+    "nextStepHeading": "Sugerowany kolejny krok",
+    "schemaName": "Generator Wypowiedzenia Umowy o Pracę",
+    "schemaDescription": "Bezpłatny kreator wypowiedzenia pracy z 5 profesjonalnymi stylami, podglądem na żywo, kopiowaniem i pobieraniem .txt."
+  },
+  "nextSteps": [
+    {
+      "key": "notice-period-calculator",
+      "title": "Kalkulator okresu wypowiedzenia",
+      "desc": "Sprawdź dokładny ostatni dzień pracy przed złożeniem pisma."
+    },
+    {
+      "key": "job-offer-comparator",
+      "title": "Porównywarka ofert pracy",
+      "desc": "Porównaj realną stawkę godzinową nowej oferty przed ustaleniem dat."
+    },
+    {
+      "key": "salary-to-hourly-converter",
+      "title": "Przelicznik pensji na godzinę",
+      "desc": "Rozbij nowe roczne wynagrodzenie na 7 okresów wypłaty."
+    }
+  ],
+  "workspace": {
+    "toneLabel": "Ton pisma",
+    "tones": {
+      "standard": "Standardowy profesjonalny (z wypowiedzeniem)",
+      "grateful": "Serdeczny i pełen wdzięczności",
+      "short": "Krótki i konkretny",
+      "growth": "Rozwój kariery / nowa szansa",
+      "immediate": "Natychmiastowe odejście (bez okresu)"
+    },
+    "nameLabel": "Twoje imię i nazwisko",
+    "namePlaceholder": "Jordan Taylor",
+    "titleLabel": "Twoje stanowisko",
+    "titlePlaceholder": "Analityk Operacyjny",
+    "managerLabel": "Imię i nazwisko przełożonego",
+    "managerPlaceholder": "Sarah Chen",
+    "companyLabel": "Nazwa firmy",
+    "companyPlaceholder": "Acme Sp. z o.o.",
+    "lastDayLabel": "Ostatni dzień pracy",
+    "noteLabel": "Opcjonalna pozytywna uwaga",
+    "notePlaceholder": "Np. Szczególnie ceniłem możliwość wspierania nowych osób podczas zeszłorocznego rozwoju zespołu.",
+    "handoffLabel": "Zaoferuj pomoc w przekazaniu obowiązków",
+    "previewHeading": "Podgląd na żywo",
+    "copyBtn": "Kopiuj pismo",
+    "copiedBtn": "Skopiowano!",
+    "dlBtn": "Pobierz .txt",
+    "placeholderName": "[Twoje imię i nazwisko]",
+    "placeholderTitle": "[Twoje stanowisko]",
+    "placeholderManager": "[Imię przełożonego]",
+    "placeholderCompany": "[Nazwa firmy]",
+    "placeholderLastDay": "[Ostatni dzień pracy]",
+    "greetingTemplate": "Szanowny Panie / Szanowna Pani {manager},",
+    "closing": "Z poważaniem,",
+    "handoffTemplate": "Do dnia {lastDay} zobowiązuję się zapewnić sprawne przekazanie obowiązków, uporządkowanie dokumentacji i pomoc we wdrożeniu następcy.",
+    "letterTemplate": "{date}\n\n{greeting}\n\n{body}\n\n{closing}\n{name}",
+    "bodies": {
+      "standard": "Proszę przyjąć niniejsze pismo jako formalne wypowiedzenie mojego zatrudnienia na stanowisku {title} w firmie {company}. Moim ostatnim dniem pracy będzie {lastDay}.\n\nPragnę podziękować Panu/Pani oraz całemu zespołowi za wsparcie i możliwości rozwoju podczas dotychczasowej współpracy.",
+      "grateful": "Niniejszym składam formalną rezygnację ze stanowiska {title} w firmie {company}, ze skutkiem na dzień {lastDay}.\n\nNie była to łatwa decyzja. Praca z zespołem była bardzo satysfakcjonująca i szczerze dziękuję za zaufanie, wsparcie oraz zdobytą wiedzę.",
+      "short": "Informuję formalnie o rezygnacji ze stanowiska {title} w firmie {company}. Ostatnim dniem pracy będzie {lastDay}.\n\nDziękuję za możliwość współpracy z zespołem.",
+      "growth": "Niniejszym składam wypowiedzenie umowy na stanowisku {title} w firmie {company}. Ostatnim dniem pracy będzie {lastDay}.\n\nPrzyjąłem nową ofertę zgodną z moimi długofalowymi celami zawodowymi. Bardzo doceniam doświadczenie zdobyte w {company} i życzę całemu zespołowi dalszych sukcesów.",
+      "immediate": "Składam formalne wypowiedzenie ze stanowiska {title} w firmie {company} ze skutkiem natychmiastowym ({today}).\n\nPrzepraszam za nagłe zawiadomienie spowodowane nieprzewidzianymi okolicznościami i dziękuję za wyrozumiałość. Proszę o informację dotyczącą zwrotu sprzętu i formalności końcowych."
+    }
+  },
+  "guide": {
+    "noticesHeading": "Okresy wypowiedzenia na świecie",
+    "notices": [
+      {
+        "lead": "USA i Kanada:",
+        "body": "Dwa tygodnie to standardowa uprzejmość, jeśli umowa nie stanowi inaczej."
+      },
+      {
+        "lead": "Polska, Wielka Brytania, Niemcy i UE:",
+        "body": "Ustawowe lub umowne okresy wynoszą zazwyczaj od 2 tygodni do 3 miesięcy. Sprawdź zapisy podpisanej umowy przed wyznaczeniem daty."
+      },
+      {
+        "lead": "Przy wysyłce e-mailem:",
+        "body": "Użyj neutralnego tematu, np. Wypowiedzenie umowy — [Imię i nazwisko], i powiadom przełożonego przed zespołem."
+      }
+    ],
+    "leaveOutHeading": "Czego nie umieszczać w piśmie",
+    "leaveOutBody": "Pismo wypowiedzenia zostaje na stałe w aktach osobowych. Utrzymaj je w krótkim, profesjonalnym tonie bez skarg na zarząd czy pensję; konstruktywne uwagi zostaw na rozmowę wyjściową."
+  }
+}

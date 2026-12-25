@@ -1,0 +1,93 @@
+{
+  "code": "es",
+  "slug": "resignation-letter-generator",
+  "meta": {
+    "title": "Generador de Carta de Renuncia Gratis — Copia o Descarga (.txt)",
+    "description": "Redacta una carta de renuncia profesional en segundos. Elige entre preaviso estándar, agradecimiento, breve y directa, crecimiento profesional o salida inmediata.",
+    "heading": "Generador de Carta de Renuncia",
+    "summary": "Completa los campos para generar una carta respetuosa y lista para enviar desde tu navegador. Cópiala o descárgala en .txt sin registro.",
+    "breadcrumbLabel": "Carta de Renuncia",
+    "privacyNote": "Redacción 100% local - tus datos nunca salen del navegador",
+    "nextStepHeading": "Siguiente paso sugerido",
+    "schemaName": "Generador de Carta de Renuncia",
+    "schemaDescription": "Generador gratuito de cartas de renuncia con 5 tonos profesionales, vista previa en vivo, copia instantánea y descarga .txt."
+  },
+  "nextSteps": [
+    {
+      "key": "notice-period-calculator",
+      "title": "Calculadora de preaviso",
+      "desc": "Confirma tu último día laboral exacto antes de enviar el aviso formal."
+    },
+    {
+      "key": "job-offer-comparator",
+      "title": "Comparador de ofertas laborales",
+      "desc": "Compara el valor real por hora de tu próximo empleo antes de fijar fechas."
+    },
+    {
+      "key": "salary-to-hourly-converter",
+      "title": "Conversor de salario a hora",
+      "desc": "Desglosa tu nuevo sueldo anual en 7 periodos de pago."
+    }
+  ],
+  "workspace": {
+    "toneLabel": "Tono de la carta",
+    "tones": {
+      "standard": "Profesional estándar (con preaviso)",
+      "grateful": "Cercana y agradecida",
+      "short": "Corta y directa",
+      "growth": "Crecimiento profesional / nueva etapa",
+      "immediate": "Salida inmediata (sin preaviso)"
+    },
+    "nameLabel": "Tu nombre completo",
+    "namePlaceholder": "Jordan Taylor",
+    "titleLabel": "Tu puesto",
+    "titlePlaceholder": "Analista de Operaciones",
+    "managerLabel": "Nombre de tu responsable",
+    "managerPlaceholder": "Sarah Chen",
+    "companyLabel": "Nombre de la empresa",
+    "companyPlaceholder": "Acme Corp",
+    "lastDayLabel": "Último día laboral",
+    "noteLabel": "Nota positiva opcional",
+    "notePlaceholder": "Ej.: Valoré especialmente acompañar a nuevos compañeros durante la expansión del año pasado.",
+    "handoffLabel": "Ofrecer ayuda con el traspaso de tareas",
+    "previewHeading": "Vista previa en vivo",
+    "copyBtn": "Copiar carta",
+    "copiedBtn": "¡Copiada!",
+    "dlBtn": "Descargar .txt",
+    "placeholderName": "[Tu nombre completo]",
+    "placeholderTitle": "[Tu puesto]",
+    "placeholderManager": "[Nombre del responsable]",
+    "placeholderCompany": "[Empresa]",
+    "placeholderLastDay": "[Último día laboral]",
+    "greetingTemplate": "Estimado/a {manager}:",
+    "closing": "Atentamente,",
+    "handoffTemplate": "De aquí al {lastDay}, me comprometo a facilitar una transición ordenada, documentando tareas en curso y apoyando la formación de mi relevo.",
+    "letterTemplate": "{date}\n\n{greeting}\n\n{body}\n\n{closing}\n{name}",
+    "bodies": {
+      "standard": "Sirva la presente como notificación formal de mi renuncia al puesto de {title} en {company}. Mi último día laboral será el {lastDay}.\n\nQuiero agradecerle a usted y al equipo el apoyo y las oportunidades brindadas durante mi etapa aquí.",
+      "grateful": "Le escribo para comunicar formalmente mi renuncia como {title} en {company}, con efecto el {lastDay}.\n\nNo ha sido una decisión fácil. Trabajar con usted y todo el equipo ha sido muy enriquecedor y agradezco sinceramente la confianza y el acompañamiento recibidos.",
+      "short": "Presento formalmente mi renuncia al puesto de {title} en {company}. Mi último día de trabajo será el {lastDay}.\n\nGracias por la oportunidad de haber contribuido al equipo.",
+      "growth": "Le presento mi renuncia formal al puesto de {title} en {company}. Mi último día laboral será el {lastDay}.\n\nHe aceptado una nueva oportunidad alineada con mis objetivos profesionales a largo plazo. Agradezco mucho lo aprendido en {company} y les deseo el mayor éxito.",
+      "immediate": "Presento formalmente mi renuncia al puesto de {title} en {company}, con efecto inmediato ({today}).\n\nLamento el escaso margen de aviso debido a circunstancias imprevistas y agradezco su comprensión. Indíqueme cómo devolver el equipo de la empresa y finalizar la documentación."
+    }
+  },
+  "guide": {
+    "noticesHeading": "Periodos de preaviso en el mundo",
+    "notices": [
+      {
+        "lead": "EE. UU. y Canadá:",
+        "body": "Dos semanas es la cortesía habitual, salvo que el contrato indique otro plazo."
+      },
+      {
+        "lead": "Reino Unido, Alemania y UE:",
+        "body": "Suelen ser de 1 a 3 meses según antigüedad. Revisa tu contrato firmado antes de confirmar tu último día."
+      },
+      {
+        "lead": "Envío por correo:",
+        "body": "Usa un asunto neutral como Renuncia — [Tu nombre] y avisa a tu responsable antes que a tus compañeros."
+      }
+    ],
+    "leaveOutHeading": "Qué conviene omitir",
+    "leaveOutBody": "Las cartas de renuncia quedan guardadas en tu expediente de RR. HH. Mantenla breve, positiva y sin quejas sobre dirección o salario; deja las sugerencias para la entrevista de salida."
+  }
+}

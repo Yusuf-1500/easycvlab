@@ -1,0 +1,80 @@
+{
+  "code": "ja",
+  "slug": "freelance-rate-calculator",
+  "meta": {
+    "title": "フリーランス最低単価計算機 - 時給・日額・月額",
+    "description": "経費・税金積立・無給休暇・営業時間を加味して、正社員の手取りに匹敵するフリーランスの最低時給・日額単価を算出します。",
+    "heading": "フリーランス最低単価計算機",
+    "summary": "目標年収をそのまま2,080時間で割るのはよくある失敗です。無給休暇・経費・税金・非請求の事務時間まで織り込んで現実的な単価を計算しましょう。",
+    "breadcrumbLabel": "フリーランス単価",
+    "privacyNote": "100%ローカル計算 — 入力データは保存・送信されません",
+    "nextStepHeading": "次におすすめのステップ",
+    "schemaName": "フリーランス最低単価計算機",
+    "schemaDescription": "希望手取り額・年間経費・税積立・無給休暇・稼働率から最低時給・日額・月間売上の目安を計算する無料ツール。"
+  },
+  "nextSteps": [
+    {
+      "key": "job-offer-comparator",
+      "title": "オファー条件比較ツール",
+      "desc": "有給や補助付きの正社員オファーと独立した場合の条件を比較します。"
+    },
+    {
+      "key": "cash-runway-planner",
+      "title": "資金ランウェイ計算機",
+      "desc": "顧客基盤を築く間に貯蓄が何ヶ月持つか確認します。"
+    },
+    {
+      "key": "salary-to-hourly-converter",
+      "title": "年収・時給換算ツール",
+      "desc": "年俸を7つの給与支払いスケジュールへ換算して比較します。"
+    }
+  ],
+  "workspace": {
+    "currencyLabel": "通貨",
+    "takeHomeLabel": "年間希望手取り額",
+    "overheadLabel": "年間事業経費・保険料",
+    "overheadHint": "ソフト代、PC、健康保険、税理士費用、賠償保険、コワーキングなど。",
+    "taxLabel": "税金・社会保険積立率 (%)",
+    "unpaidLabel": "年間無給休暇（週数）",
+    "hoursLabel": "週あたり総稼働時間",
+    "billableLabel": "請求可能稼働率 (%)",
+    "billableHint": "一般的なフリーランスは55%〜70%を請求時間に充て、残りは営業・経理に使います。",
+    "minHourHeading": "最低時給",
+    "minHourSub": "損益分岐の下限単価",
+    "dayRateHeading": "日額単価（8時間）",
+    "dayRateSub": "請求対象8時間換算",
+    "monthlyHeading": "月間必要売上",
+    "monthlySub": "12か月平均",
+    "breakdownHeading": "正社員の時給換算より高く請求すべき理由",
+    "revLabel": "年間必要売上高",
+    "outRevNoteTemplate": "税金積立 {tax} ＋ 経費 {overhead} を含む。",
+    "bhrsLabel": "年間請求可能時間",
+    "outBhrsTemplate": "{hours}時間",
+    "outBhrsNoteTemplate": "稼働{weeks}週（単純な2,080時間換算の{mult}倍）。",
+    "hourlyTemplate": "{rate}/時間",
+    "ladderHeading": "推奨プライシング目安",
+    "ladderTiers": [
+      {
+        "label": "下限（損益分岐）",
+        "note": "持続できる最低見積り"
+      },
+      {
+        "label": "目標（+20%余裕）",
+        "note": "健全な余力・貯蓄"
+      },
+      {
+        "label": "特急・短期（+40%）",
+        "note": "短期・緊急対応案件"
+      }
+    ],
+    "disclaimer": "免責事項：概算試算用ツールです。税制・経費控除・消費税免税点・社会保険料は国や自治体で異なります。正式な積立額は税理士へご相談ください。"
+  },
+  "guide": {
+    "formulaHeading": "最低単価を導く計算式",
+    "formulaBody": "税引後の手取りを確保するため、{eq1}で税引前利益を算出し、年間経費を加えて必要売上を求めたうえで、現実的な請求可能時間（{eq2}）で割ります。",
+    "eq1": "税引前利益 = 希望手取り ÷ (1 - 税積立率)",
+    "eq2": "(52 - 無給週数) × 週稼働時間 × 請求可能稼働率",
+    "utilHeading": "稼働率100%が非現実的な理由",
+    "utilBody": "独立すると提案書作成・請求管理・学習・確定申告に毎週多くの時間を使います。60%〜70%で設計すれば無理な残業を前提にせず安定した収入計画を立てられます。"
+  }
+}

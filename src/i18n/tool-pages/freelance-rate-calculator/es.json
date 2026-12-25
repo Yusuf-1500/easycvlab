@@ -1,0 +1,80 @@
+{
+  "code": "es",
+  "slug": "freelance-rate-calculator",
+  "meta": {
+    "title": "Calculadora de Tarifa Freelance Mínima - Hora, Día y Mes",
+    "description": "Calcula la tarifa por hora y diaria mínima que debes facturar como autónomo tras gastos, impuestos, vacaciones no pagadas y horas comerciales.",
+    "heading": "Calculadora de Tarifa Freelance Mínima",
+    "summary": "Un error habitual es dividir el salario objetivo entre 2.080 horas. Usa esta herramienta para incluir tiempo libre no pagado, gastos, impuestos y horas de gestión.",
+    "breadcrumbLabel": "Tarifa Freelance",
+    "privacyNote": "Cálculo 100% local - no se guarda ni envía ningún dato",
+    "nextStepHeading": "Siguiente paso sugerido",
+    "schemaName": "Calculadora de Tarifa Freelance Mínima",
+    "schemaDescription": "Calcula tu tarifa horaria, diaria y facturación mensual mínima según ingresos netos deseados, gastos, impuestos, vacaciones y ocupación facturable."
+  },
+  "nextSteps": [
+    {
+      "key": "job-offer-comparator",
+      "title": "Comparador de ofertas laborales",
+      "desc": "Compara un contrato fijo con vacaciones frente a trabajar por cuenta propia."
+    },
+    {
+      "key": "cash-runway-planner",
+      "title": "Planificador de autonomía financiera",
+      "desc": "Comprueba cuántos meses cubren tus ahorros mientras consigues clientes."
+    },
+    {
+      "key": "salary-to-hourly-converter",
+      "title": "Conversor de salario a hora",
+      "desc": "Convierte un sueldo anual en los 7 calendarios de pago."
+    }
+  ],
+  "workspace": {
+    "currencyLabel": "Divisa",
+    "takeHomeLabel": "Ingreso neto anual deseado",
+    "overheadLabel": "Gastos anuales de negocio y seguros",
+    "overheadHint": "Software, portátil, seguro médico, gestoría, responsabilidad civil, coworking.",
+    "taxLabel": "Reserva estimada de impuestos y cuotas (%)",
+    "unpaidLabel": "Semanas libres no pagadas / año",
+    "hoursLabel": "Horas totales / semana",
+    "billableLabel": "Porcentaje facturable (%)",
+    "billableHint": "Los freelancers suelen facturar entre 55% y 70%; el resto es ventas y administración.",
+    "minHourHeading": "Mínima por hora",
+    "minHourSub": "Tarifa base para cubrir costes",
+    "dayRateHeading": "Tarifa diaria (8 h)",
+    "dayRateSub": "8 horas facturables",
+    "monthlyHeading": "Facturación mensual",
+    "monthlySub": "Media en 12 meses",
+    "breakdownHeading": "Por qué debes facturar más que un sueldo por hora",
+    "revLabel": "Facturación anual necesaria",
+    "outRevNoteTemplate": "Incluye {tax} de impuestos + {overhead} de gastos.",
+    "bhrsLabel": "Horas facturables / año",
+    "outBhrsTemplate": "{hours} h",
+    "outBhrsNoteTemplate": "{weeks} semanas activas ({mult}x base simple de 2.080 h).",
+    "hourlyTemplate": "{rate}/h",
+    "ladderHeading": "Escalera de tarifas sugerida",
+    "ladderTiers": [
+      {
+        "label": "Suelo (punto muerto)",
+        "note": "Presupuesto mínimo sostenible"
+      },
+      {
+        "label": "Objetivo (+20% margen)",
+        "note": "Colchón saludable y ahorro"
+      },
+      {
+        "label": "Urgente / Extra (+40%)",
+        "note": "Proyectos cortos o urgentes"
+      }
+    ],
+    "disclaimer": "Aviso: Estimación orientativa de tipo fijo. Normas fiscales, deducciones, IVA y cuotas varían según país. Consulta con un asesor contable antes de fijar tus reservas."
+  },
+  "guide": {
+    "formulaHeading": "Fórmula detrás de tu tarifa mínima freelance",
+    "formulaBody": "Para conservar tu neto objetivo tras impuestos, calculamos {eq1}, sumamos gastos anuales y dividimos entre horas realmente facturables: {eq2}.",
+    "eq1": "Beneficio bruto = Neto deseado / (1 - Reserva fiscal)",
+    "eq2": "(52 - Semanas no pagadas) × Horas semanales × % Facturable",
+    "utilHeading": "Por qué el 100% facturable no es realista",
+    "utilBody": "Los consultores independientes dedican horas cada semana a presupuestos, facturas, formación y contabilidad. Planificar entre el 60% y el 70% mantiene ingresos sostenibles sin horas extra constantes."
+  }
+}

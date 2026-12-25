@@ -1,0 +1,93 @@
+{
+  "code": "de",
+  "slug": "resignation-letter-generator",
+  "meta": {
+    "title": "Kostenloser Kündigungsschreiben-Generator — Kopieren & .txt",
+    "description": "Erstelle in Sekunden ein seriöses Kündigungsschreiben. Wähle aus 5 Tönen: Standard, dankbar, kurz & direkt, beruflicher Aufstieg oder fristlos.",
+    "heading": "Kündigungsschreiben-Generator",
+    "summary": "Fülle die Felder aus und erstelle direkt im Browser ein höfliches, versandfertiges Kündigungsschreiben. Ohne Anmeldung kopieren oder als .txt speichern.",
+    "breadcrumbLabel": "Kündigungsschreiben",
+    "privacyNote": "100% lokal erstellt - deine Angaben bleiben im Browser",
+    "nextStepHeading": "Empfohlener nächster Schritt",
+    "schemaName": "Kündigungsschreiben-Generator",
+    "schemaDescription": "Kostenloser Generator für Kündigungsschreiben mit 5 professionellen Vorlagen, Live-Vorschau, Kopierfunktion und .txt-Download."
+  },
+  "nextSteps": [
+    {
+      "key": "notice-period-calculator",
+      "title": "Kündigungsfrist-Rechner",
+      "desc": "Prüfe vor dem Versand deinen exakten letzten Arbeitstag."
+    },
+    {
+      "key": "job-offer-comparator",
+      "title": "Jobangebots-Vergleich",
+      "desc": "Vergleiche den realen Stundenlohn des neuen Angebots vor Vertragszusage."
+    },
+    {
+      "key": "salary-to-hourly-converter",
+      "title": "Gehalt-in-Stundenlohn-Rechner",
+      "desc": "Rechne dein neues Jahresgehalt auf 7 Zeiträume um."
+    }
+  ],
+  "workspace": {
+    "toneLabel": "Ton des Schreibens",
+    "tones": {
+      "standard": "Standard professionell (mit Frist)",
+      "grateful": "Wertschätzend & dankbar",
+      "short": "Kurz & direkt",
+      "growth": "Karriereschritt / Neue Chance",
+      "immediate": "Sofortiger Austritt (ohne Frist)"
+    },
+    "nameLabel": "Ihr vollständiger Name",
+    "namePlaceholder": "Jordan Taylor",
+    "titleLabel": "Ihre Position",
+    "titlePlaceholder": "Operations Analyst",
+    "managerLabel": "Name der Führungskraft",
+    "managerPlaceholder": "Sarah Chen",
+    "companyLabel": "Unternehmensname",
+    "companyPlaceholder": "Acme GmbH",
+    "lastDayLabel": "Letzter Arbeitstag",
+    "noteLabel": "Optionaler positiver Hinweis",
+    "notePlaceholder": "z. B. Besonders geschätzt habe ich die Einarbeitung neuer Teammitglieder im vergangenen Jahr.",
+    "handoffLabel": "Unterstützung bei Übergabe und Einarbeitung anbieten",
+    "previewHeading": "Live-Vorschau",
+    "copyBtn": "Text kopieren",
+    "copiedBtn": "Kopiert!",
+    "dlBtn": ".txt herunterladen",
+    "placeholderName": "[Ihr vollständiger Name]",
+    "placeholderTitle": "[Ihre Position]",
+    "placeholderManager": "[Name der Führungskraft]",
+    "placeholderCompany": "[Unternehmen]",
+    "placeholderLastDay": "[Letzter Arbeitstag]",
+    "greetingTemplate": "Sehr geehrte/r {manager},",
+    "closing": "Mit freundlichen Grüßen",
+    "handoffTemplate": "Bis zum {lastDay} sorge ich selbstverständlich für eine geordnete Übergabe, dokumentiere laufende Aufgaben und unterstütze bei der Einarbeitung einer Nachfolge.",
+    "letterTemplate": "{date}\n\n{greeting}\n\n{body}\n\n{closing}\n{name}",
+    "bodies": {
+      "standard": "hiermit kündige ich mein Arbeitsverhältnis als {title} bei {company} fristgerecht zum {lastDay}.\n\nIch danke Ihnen und dem gesamten Team herzlich für die Unterstützung und die wertvollen Erfahrungen während meiner Zeit im Unternehmen.",
+      "grateful": "hiermit möchte ich mein Arbeitsverhältnis als {title} bei {company} ordentlich zum {lastDay} beenden.\n\nDiese Entscheidung ist mir nicht leicht gefallen. Die Zusammenarbeit mit Ihnen und dem Team war sehr bereichernd, und ich bin aufrichtig dankbar für Ihr Vertrauen und Ihre Förderung.",
+      "short": "hiermit kündige ich meine Tätigkeit als {title} bei {company} ordentlich zum {lastDay}.\n\nVielen Dank für die Möglichkeit, Teil des Teams gewesen zu sein.",
+      "growth": "hiermit kündige ich mein Arbeitsverhältnis als {title} bei {company} zum {lastDay}.\n\nIch habe eine neue berufliche Chance angenommen, die optimal zu meinen langfristigen Zielen passt. Ich schätze alles, was ich bei {company} gelernt habe, und wünsche Ihnen weiterhin viel Erfolg.",
+      "immediate": "hiermit kündige ich mein Arbeitsverhältnis als {title} bei {company} mit sofortiger Wirkung ({today}).\n\nIch bitte die kurzfristige Mitteilung aufgrund unvorhergesehener Umstände zu entschuldigen und danke für Ihr Verständnis. Bitte teilen Sie mir mit, wie ich Firmeneigentum und Unterlagen geordnet übergeben kann."
+    }
+  },
+  "guide": {
+    "noticesHeading": "Kündigungsfristen weltweit",
+    "notices": [
+      {
+        "lead": "USA & Kanada:",
+        "body": "Zwei Wochen gelten als übliche Höflichkeit, sofern vertraglich nichts anderes vereinbart ist."
+      },
+      {
+        "lead": "Deutschland, UK & EU:",
+        "body": "Gesetzliche oder vertragliche Fristen liegen meist zwischen 1 und 3 Monaten (in DE oft schriftlich per Papier!). Prüfe deinen Vertrag vorab."
+      },
+      {
+        "lead": "Per E-Mail ankündigen:",
+        "body": "Wähle einen sachlichen Betreff wie Kündigung — [Ihr Name] und informiere zuerst deine Führungskraft."
+      }
+    ],
+    "leaveOutHeading": "Was nicht ins Schreiben gehört",
+    "leaveOutBody": "Das Kündigungsschreiben verbleibt dauerhaft in der Personalakte. Halte es kurz, sachlich und frei von Kritik an Gehalt oder Führung; konstruktives Feedback gehört ins Austrittsgespräch."
+  }
+}

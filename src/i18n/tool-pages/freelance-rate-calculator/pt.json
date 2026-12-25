@@ -1,0 +1,80 @@
+{
+  "code": "pt",
+  "slug": "freelance-rate-calculator",
+  "meta": {
+    "title": "Calculadora de Taxa Freelance Mínima - Hora, Dia e Mês",
+    "description": "Descubra o valor mínimo por hora e diária para cobrar como freelancer após despesas, impostos, folgas não pagas e horas comerciais.",
+    "heading": "Calculadora de Taxa Freelance Mínima",
+    "summary": "Um erro comum é dividir o salário desejado por 2.080 horas. Use esta calculadora para considerar férias não remuneradas, custos, impostos e tempo administrativo.",
+    "breadcrumbLabel": "Taxa Freelance",
+    "privacyNote": "Cálculo 100% local - nenhum dado armazenado ou enviado",
+    "nextStepHeading": "Próximo passo sugerido",
+    "schemaName": "Calculadora de Taxa Freelance Mínima",
+    "schemaDescription": "Calcula sua hora mínima, diária e faturamento mensal com base na meta líquida, custos, reserva fiscal, folgas e horas faturáveis."
+  },
+  "nextSteps": [
+    {
+      "key": "job-offer-comparator",
+      "title": "Comparador de propostas",
+      "desc": "Compare um emprego fixo com benefícios frente à atuação autônoma."
+    },
+    {
+      "key": "cash-runway-planner",
+      "title": "Planejador de reserva financeira",
+      "desc": "Veja por quantos meses sua reserva sustenta a fase de prospecção."
+    },
+    {
+      "key": "salary-to-hourly-converter",
+      "title": "Conversor de salário para hora",
+      "desc": "Converta um salário anual nos 7 períodos de pagamento."
+    }
+  ],
+  "workspace": {
+    "currencyLabel": "Moeda",
+    "takeHomeLabel": "Meta líquida anual",
+    "overheadLabel": "Custos anuais de negócio e seguro",
+    "overheadHint": "Softwares, notebook, plano de saúde, contador, seguro, coworking.",
+    "taxLabel": "Reserva estimada de impostos (%)",
+    "unpaidLabel": "Semanas sem remuneração / ano",
+    "hoursLabel": "Horas totais / semana",
+    "billableLabel": "Ocupação faturável (%)",
+    "billableHint": "Autônomos costumam faturar 55%-70%; o restante vai para vendas e gestão.",
+    "minHourHeading": "Hora mínima",
+    "minHourSub": "Piso para empatar custos",
+    "dayRateHeading": "Diária (8 h)",
+    "dayRateSub": "8 horas faturáveis",
+    "monthlyHeading": "Faturamento mensal",
+    "monthlySub": "Média em 12 meses",
+    "breakdownHeading": "Por que cobrar mais que a hora de um salário CLT/fixo",
+    "revLabel": "Faturamento anual necessário",
+    "outRevNoteTemplate": "Inclui {tax} de impostos + {overhead} de custos.",
+    "bhrsLabel": "Horas faturáveis / ano",
+    "outBhrsTemplate": "{hours} h",
+    "outBhrsNoteTemplate": "{weeks} sem. úteis ({mult}x base simples de 2.080 h).",
+    "hourlyTemplate": "{rate}/h",
+    "ladderHeading": "Escada de preços sugerida",
+    "ladderTiers": [
+      {
+        "label": "Piso (Equilíbrio)",
+        "note": "Valor mínimo sustentável"
+      },
+      {
+        "label": "Alvo (+20% margem)",
+        "note": "Reserva saudável"
+      },
+      {
+        "label": "Urgente / Curto (+40%)",
+        "note": "Demandas curtas ou urgentes"
+      }
+    ],
+    "disclaimer": "Aviso: Estimativa de planejamento com alíquota fixa. Regras tributárias, despesas dedutíveis e contribuições variam por país. Consulte um contador."
+  },
+  "guide": {
+    "formulaHeading": "Fórmula por trás da sua taxa mínima",
+    "formulaBody": "Para preservar sua meta líquida após impostos, calculamos {eq1}, somamos custos anuais e dividimos pelas horas faturáveis reais: {eq2}.",
+    "eq1": "Lucro antes de impostos = Líquido desejado / (1 - Reserva fiscal)",
+    "eq2": "(52 - Semanas não pagas) × Horas semanais × % Faturável",
+    "utilHeading": "Por que 100% faturável não é realista",
+    "utilBody": "Consultores dedicam tempo semanal a propostas, cobranças, aprendizado e finanças. Planejar com 60% a 70% faturável evita horas extras constantes."
+  }
+}

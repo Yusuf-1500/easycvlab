@@ -1,0 +1,80 @@
+{
+  "code": "pl",
+  "slug": "freelance-rate-calculator",
+  "meta": {
+    "title": "Kalkulator Minimalnej Stawki Freelance - Godzina, Dzień, Miesiąc",
+    "description": "Oblicz minimalną stawkę godzinową i dniówkę freelancera po uwzględnieniu kosztów firmy, podatków, niepłatnego urlopu i czasu na sprzedaż.",
+    "heading": "Kalkulator Minimalnej Stawki Freelance",
+    "summary": "Częstym błędem jest dzielenie docelowej pensji przez 2 080 godzin. Ten kalkulator uwzględnia dni wolne bez wynagrodzenia, koszty stałe, podatki i czas administracyjny.",
+    "breadcrumbLabel": "Stawka Freelance",
+    "privacyNote": "Obliczenia w 100% lokalne - brak zapisu i wysyłania danych",
+    "nextStepHeading": "Sugerowany kolejny krok",
+    "schemaName": "Kalkulator Minimalnej Stawki Freelance",
+    "schemaDescription": "Oblicza minimalną stawkę godzinową, dniówkę i cel miesięczny na podstawie celu netto, kosztów, rezerwy podatkowej, urlopu i wykorzystania godzin."
+  },
+  "nextSteps": [
+    {
+      "key": "job-offer-comparator",
+      "title": "Porównywarka ofert pracy",
+      "desc": "Porównaj umowę o pracę z urlopem i benefitami ze współpracą B2B."
+    },
+    {
+      "key": "cash-runway-planner",
+      "title": "Planer poduszki finansowej",
+      "desc": "Sprawdź, na ile miesięcy wystarczą oszczędności podczas pozyskiwania klientów."
+    },
+    {
+      "key": "salary-to-hourly-converter",
+      "title": "Przelicznik pensji na godzinę",
+      "desc": "Przelicz roczne wynagrodzenie etatowe na wszystkie 7 okresów wypłaty."
+    }
+  ],
+  "workspace": {
+    "currencyLabel": "Waluta",
+    "takeHomeLabel": "Docelowe netto rocznie",
+    "overheadLabel": "Roczne koszty firmy i ubezpieczenia",
+    "overheadHint": "Oprogramowanie, sprzęt, ubezpieczenie zdrowotne, księgowość, OC, coworking.",
+    "taxLabel": "Szacowana rezerwa podatkowo-składkowa (%)",
+    "unpaidLabel": "Niepłatne tygodnie wolne / rok",
+    "hoursLabel": "Wszystkie godziny / tydzień",
+    "billableLabel": "Udział godzin fakturowanych (%)",
+    "billableHint": "Typowi freelancerzy fakturują 55%-70% czasu; reszta to oferty, administracja i rozliczenia.",
+    "minHourHeading": "Minimum na godzinę",
+    "minHourSub": "Stawka progu rentowności",
+    "dayRateHeading": "Dniówka (8 godz.)",
+    "dayRateSub": "8 godzin fakturowanych",
+    "monthlyHeading": "Miesięczne przychody",
+    "monthlySub": "Średnia z 12 miesięcy",
+    "breakdownHeading": "Dlaczego musisz stawkować wyżej niż stawka godzinowa na etacie",
+    "revLabel": "Wymagany przychód roczny",
+    "outRevNoteTemplate": "Obejmuje {tax} rezerwy podatkowej + {overhead} kosztów.",
+    "bhrsLabel": "Godziny fakturowane / rok",
+    "outBhrsTemplate": "{hours} godz.",
+    "outBhrsNoteTemplate": "{weeks} tyg. roboczych ({mult}x uproszczone 2 080 godz.).",
+    "hourlyTemplate": "{rate}/godz.",
+    "ladderHeading": "Sugerowana drabinka stawek",
+    "ladderTiers": [
+      {
+        "label": "Minimum (Próg)",
+        "note": "Minimalna zrównoważona wycena"
+      },
+      {
+        "label": "Cel (+20% marży)",
+        "note": "Bezpieczny bufor i oszczędności"
+      },
+      {
+        "label": "Pilne / Krótkie (+40%)",
+        "note": "Zlecenia pilne lub krótkoterminowe"
+      }
+    ],
+    "disclaimer": "Uwaga: Szacunek orientacyjny ze stałą stopą. Przepisy podatkowe, koszty uzyskania przychodu, progi VAT i składki ZUS różnią się w zależności od kraju. Skonsultuj się z księgowym."
+  },
+  "guide": {
+    "formulaHeading": "Wzór stojący za minimalną stawką freelancera",
+    "formulaBody": "Aby zachować docelowe dochody netto po opodatkowaniu, obliczamy {eq1}, dodajemy roczne koszty firmy i dzielimy przez realną liczbę godzin fakturowanych: {eq2}.",
+    "eq1": "Zysk przed opodatkowaniem = Cel netto / (1 - Rezerwa podatkowa)",
+    "eq2": "(52 - Niepłatne tygodnie) × Godziny w tygodniu × % Fakturowany",
+    "utilHeading": "Dlaczego 100% czasu fakturowanego jest nierealistyczne",
+    "utilBody": "Niezależni specjaliści co tydzień poświęcają czas na przygotowanie ofert, pilnowanie płatności, naukę i księgowość. Planowanie 60% do 70% chroni przed ciągłymi nadgodzinami."
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "code": "fr",
+  "slug": "freelance-rate-calculator",
+  "meta": {
+    "title": "Calculateur Tarif Freelance Minimum - Heure, Jour et Mois",
+    "description": "Calculez le tarif horaire et journalier minimum à facturer en freelance pour atteindre un revenu net cible après frais, impôts, congés et temps commercial.",
+    "heading": "Calculateur de Tarif Freelance Minimum",
+    "summary": "Diviser un salaire cible par 2 080 heures est une erreur courante. Intégrez vos congés non payés, charges fixes, impôts et tâches administratives.",
+    "breadcrumbLabel": "Tarif Freelance",
+    "privacyNote": "Calcul 100% local - aucune donnée stockée ni transmise",
+    "nextStepHeading": "Étape suivante recommandée",
+    "schemaName": "Calculateur de Tarif Freelance Minimum",
+    "schemaDescription": "Estime votre taux horaire, TJM et facturation mensuelle minimum selon le net souhaité, les charges, impôts, congés et taux d'occupation."
+  },
+  "nextSteps": [
+    {
+      "key": "job-offer-comparator",
+      "title": "Comparateur d'offres d'emploi",
+      "desc": "Comparez un CDI avec congés et primes face au statut indépendant."
+    },
+    {
+      "key": "cash-runway-planner",
+      "title": "Planificateur de trésorerie",
+      "desc": "Vérifiez combien de mois vos réserves couvrent pendant votre lancement."
+    },
+    {
+      "key": "salary-to-hourly-converter",
+      "title": "Convertisseur salaire en taux horaire",
+      "desc": "Convertissez un salaire annuel sur 7 rythmes de paiement."
+    }
+  ],
+  "workspace": {
+    "currencyLabel": "Devise",
+    "takeHomeLabel": "Revenu net annuel souhaité",
+    "overheadLabel": "Frais annuels & assurances",
+    "overheadHint": "Logiciels, matériel, mutuelle, comptable, RC pro, coworking.",
+    "taxLabel": "Réserve impôts & cotisations (%)",
+    "unpaidLabel": "Semaines non payées / an",
+    "hoursLabel": "Heures totales / semaine",
+    "billableLabel": "Taux de facturation (%)",
+    "billableHint": "Un indépendant facture en moyenne 55% à 70% de son temps ; le reste sert au commercial et à la gestion.",
+    "minHourHeading": "Horaire minimum",
+    "minHourSub": "Seuil d'équilibre",
+    "dayRateHeading": "TJM (8 h)",
+    "dayRateSub": "8 heures facturables",
+    "monthlyHeading": "Facturation mensuelle",
+    "monthlySub": "Moyenne sur 12 mois",
+    "breakdownHeading": "Pourquoi facturer plus qu'un taux horaire salarié",
+    "revLabel": "Chiffre d'affaires annuel requis",
+    "outRevNoteTemplate": "Inclut {tax} d'impôts + {overhead} de frais.",
+    "bhrsLabel": "Heures facturables / an",
+    "outBhrsTemplate": "{hours} h",
+    "outBhrsNoteTemplate": "{weeks} sem. travaillées ({mult}x la base simple 2 080 h).",
+    "hourlyTemplate": "{rate}/h",
+    "ladderHeading": "Grille tarifaire recommandée",
+    "ladderTiers": [
+      {
+        "label": "Plancher (Équilibre)",
+        "note": "Devis minimal durable"
+      },
+      {
+        "label": "Cible (+20% marge)",
+        "note": "Marge de sécurité saine"
+      },
+      {
+        "label": "Urgent / Court (+40%)",
+        "note": "Missions courtes ou urgentes"
+      }
+    ],
+    "disclaimer": "Avertissement : Estimation forfaitaire indicative uniquement. Fiscalité, déductions, seuils de TVA et cotisations varient selon les pays. Consultez un expert-comptable."
+  },
+  "guide": {
+    "formulaHeading": "Formule derrière votre tarif minimum",
+    "formulaBody": "Pour préserver votre net après impôts, nous calculons {eq1}, ajoutons les frais annuels puis divisons par les heures facturables réalistes : {eq2}.",
+    "eq1": "Bénéfice avant impôt = Net cible / (1 - Taux de réserve)",
+    "eq2": "(52 - Semaines non payées) × Heures hebdo × % Facturable",
+    "utilHeading": "Pourquoi facturer 100% du temps est irréaliste",
+    "utilBody": "Les consultants consacrent chaque semaine du temps aux devis, relances, veille et comptabilité. Viser 60% à 70% facturable permet des revenus réalistes sans surmenage."
+  }
+}

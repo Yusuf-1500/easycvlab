@@ -1,0 +1,325 @@
+---
+import ToolLayout from '../layouts/ToolLayout.astro';
+import { SITE } from '../data/site';
+import { getToolPageHref, getToolPageMessages } from '../i18n/toolPages';
+import type { Locale } from '../i18n/config';
+import type { FreelanceRateMessages } from '../i18n/toolPagesTypes';
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const m = getToolPageMessages<FreelanceRateMessages>('freelance-rate-calculator', locale);
+const isDefault = locale === 'en';
+const pageUrl = isDefault
+  ? `${SITE.url}/tools/freelance-rate-calculator/`
+  : `${SITE.url}/${locale}/tools/freelance-rate-calculator/`;
+
+const schema = {
+  '@context': 'https://schema.org',
+  '@type': 'SoftwareApplication',
+  name: m.meta.schemaName,
+  applicationCategory: 'FinanceApplication',
+  operatingSystem: 'Any (Web Browser)',
+  inLanguage: locale,
+  offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
+  url: pageUrl,
+  description: m.meta.schemaDescription,
+};
+
+const nextSteps = m.nextSteps.map((s) => ({
+  title: s.title,
+  desc: s.desc,
+  href: getToolPageHref(s.key, locale),
+}));
+
+const f1 = m.guide.formulaBody.indexOf('{eq1}');
+const f2 = m.guide.formulaBody.indexOf('{eq2}');
+const hasEqs = f1 !== -1 && f2 !== -1 && f2 > f1;
+const eqParts = hasEqs
+  ? [
+      m.guide.formulaBody.slice(0, f1),
+      m.guide.formulaBody.slice(f1 + 5, f2),
+      m.guide.formulaBody.slice(f2 + 5),
+    ]
+  : null;
+
+const clientI18n = {
+  locale,
+  outRevNoteTemplate: m.workspace.outRevNoteTemplate,
+  outBhrsTemplate: m.workspace.outBhrsTemplate,
+  outBhrsNoteTemplate: m.workspace.outBhrsNoteTemplate,
+  hourlyTemplate: m.workspace.hourlyTemplate,
+  ladderTiers: m.workspace.ladderTiers,
+};
+---
+
+<ToolLayout
+  lang={locale}
+  title={m.meta.title}
+  description={m.meta.description}
+  heading={m.meta.heading}
+  summary={m.meta.summary}
+  breadcrumbLabel={m.meta.breadcrumbLabel}
+  privacyNote={m.meta.privacyNote}
+  nextStepHeading={m.meta.nextStepHeading}
+  nextSteps={nextSteps}
+  schema={schema}
+>
+  <div slot="workspace" class="grid gap-8 lg:grid-cols-12">
+    <form class="space-y-4 rounded-2xl border border-slate-200 bg-white p-6 shadow-xs lg:col-span-5">
+      <div class="grid gap-3 sm:grid-cols-2">
+        <div>
+          <label for="fr-currency" class="block text-xs font-bold uppercase tracking-wider text-slate-700">{m.workspace.currencyLabel}</label>
+          <select id="fr-currency" dir="ltr" class="mt-1 w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm font-semibold">
+            <option value="USD">USD ($)</option>
+            <option value="EUR">EUR (&euro;)</option>
+            <option value="GBP">GBP (&pound;)</option>
+            <option value="CAD">CAD (CA$)</option>
+            <option value="AUD">AUD (A$)</option>
+            <option value="CHF">CHF</option>
+            <option value="JPY">JPY (&yen;)</option>
+            <option value="TRY">TRY (&#8378;)</option>
+          </select>
+        </div>
+        <div>
+          <label for="fr-takehome" class="block text-xs font-bold uppercase tracking-wider text-slate-700">{m.workspace.takeHomeLabel}</label>
+          <input id="fr-takehome" type="number" dir="ltr" min="0" step="any" value="60000" class="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2 text-sm font-bold" />
+        </div>
+      </div>
+
+      <div>
+        <label for="fr-overhead" class="block text-xs font-bold text-slate-700">{m.workspace.overheadLabel}</label>
+        <input id="fr-overhead" type="number" dir="ltr" min="0" step="any" value="10000" class="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2 text-sm" />
+        <p class="mt-1 text-[11px] text-slate-500">{m.workspace.overheadHint}</p>
+      </div>
+
+      <div>
+        <div class="flex justify-between text-xs font-bold text-slate-700">
+          <label for="fr-tax">{m.workspace.taxLabel}</label>
+          <span id="fr-tax-val" dir="ltr" class="text-blue-600">25%</span>
+        </div>
+        <input id="fr-tax" type="range" dir="ltr" min="0" max="55" step="1" value="25" class="mt-1.5 w-full accent-blue-600" />
+      </div>
+
+      <div class="grid gap-3 sm:grid-cols-2">
+        <div>
+          <label for="fr-unpaid" class="block text-xs font-bold text-slate-700">{m.workspace.unpaidLabel}</label>
+          <input id="fr-unpaid" type="number" dir="ltr" min="0" max="30" step="1" value="5" class="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2 text-sm" />
+        </div>
+        <div>
+          <label for="fr-hours" class="block text-xs font-bold text-slate-700">{m.workspace.hoursLabel}</label>
+          <input id="fr-hours" type="number" dir="ltr" min="5" max="80" step="1" value="40" class="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2 text-sm" />
+        </div>
+      </div>
+
+      <div>
+        <div class="flex justify-between text-xs font-bold text-slate-700">
+          <label for="fr-billable">{m.workspace.billableLabel}</label>
+          <span id="fr-billable-val" dir="ltr" class="text-blue-600">65%</span>
+        </div>
+        <input id="fr-billable" type="range" dir="ltr" min="25" max="95" step="5" value="65" class="mt-1.5 w-full accent-blue-600" />
+        <p class="mt-1 text-[11px] text-slate-500">{m.workspace.billableHint}</p>
+      </div>
+    </form>
+
+    <div class="space-y-4 lg:col-span-7">
+      <div class="grid gap-4 sm:grid-cols-3">
+        <div class="rounded-2xl border-2 border-blue-300 bg-blue-50/50 p-5 shadow-xs">
+          <p class="text-[11px] font-bold uppercase tracking-wider text-blue-700">{m.workspace.minHourHeading}</p>
+          <p id="fr-out-hour" dir="ltr" class="mt-2 inline-block text-3xl font-extrabold text-slate-900">-</p>
+          <p class="mt-1 text-[11px] text-slate-600">{m.workspace.minHourSub}</p>
+        </div>
+        <div class="rounded-2xl border border-slate-200 bg-white p-5 shadow-xs">
+          <p class="text-[11px] font-bold uppercase tracking-wider text-slate-500">{m.workspace.dayRateHeading}</p>
+          <p id="fr-out-day" dir="ltr" class="mt-2 inline-block text-2xl font-extrabold text-slate-900">-</p>
+          <p class="mt-1 text-[11px] text-slate-500">{m.workspace.dayRateSub}</p>
+        </div>
+        <div class="rounded-2xl border border-slate-200 bg-white p-5 shadow-xs">
+          <p class="text-[11px] font-bold uppercase tracking-wider text-slate-500">{m.workspace.monthlyHeading}</p>
+          <p id="fr-out-month" dir="ltr" class="mt-2 inline-block text-2xl font-extrabold text-slate-900">-</p>
+          <p class="mt-1 text-[11px] text-slate-500">{m.workspace.monthlySub}</p>
+        </div>
+      </div>
+
+      <div class="rounded-2xl border border-slate-200 bg-white p-6 shadow-xs">
+        <h2 class="text-sm font-bold text-slate-900">{m.workspace.breakdownHeading}</h2>
+        <div class="mt-4 grid gap-4 sm:grid-cols-2">
+          <div class="rounded-xl bg-slate-50 p-4">
+            <p class="text-[11px] font-bold uppercase tracking-wider text-slate-500">{m.workspace.revLabel}</p>
+            <p id="fr-out-rev" dir="ltr" class="mt-1 inline-block text-xl font-extrabold text-slate-900">-</p>
+            <p id="fr-out-rev-note" class="mt-1 text-xs text-slate-600">-</p>
+          </div>
+          <div class="rounded-xl bg-slate-50 p-4">
+            <p class="text-[11px] font-bold uppercase tracking-wider text-slate-500">{m.workspace.bhrsLabel}</p>
+            <p id="fr-out-bhrs" dir="ltr" class="mt-1 inline-block text-xl font-extrabold text-slate-900">-</p>
+            <p id="fr-out-bhrs-note" class="mt-1 text-xs text-slate-600">-</p>
+          </div>
+        </div>
+
+        <div class="mt-4 rounded-xl border border-emerald-200 bg-emerald-50/50 p-4">
+          <p class="text-xs font-bold text-emerald-900">{m.workspace.ladderHeading}</p>
+          <div id="fr-ladder" class="mt-2 grid gap-2 text-xs sm:grid-cols-3"></div>
+        </div>
+
+        <p class="mt-4 text-[11px] text-slate-500">{m.workspace.disclaimer}</p>
+      </div>
+    </div>
+  </div>
+
+  <div slot="guide" class="space-y-8">
+    <section>
+      <h2 class="text-2xl font-bold text-slate-900">{m.guide.formulaHeading}</h2>
+      <p class="mt-2">
+        {eqParts ? (
+          <>
+            {eqParts[0]}
+            <strong dir="ltr" class="inline-block">{m.guide.eq1}</strong>
+            {eqParts[1]}
+            <strong dir="ltr" class="inline-block">{m.guide.eq2}</strong>
+            {eqParts[2]}
+          </>
+        ) : (
+          m.guide.formulaBody
+        )}
+      </p>
+    </section>
+
+    <section>
+      <h2 class="text-2xl font-bold text-slate-900">{m.guide.utilHeading}</h2>
+      <p class="mt-2">{m.guide.utilBody}</p>
+    </section>
+  </div>
+
+  <script type="application/json" id="fr-i18n" set:html={JSON.stringify(clientI18n).replaceAll('<', '\\u003c')} />
+
+  <script>
+    interface FreelanceI18n {
+      locale: string;
+      outRevNoteTemplate: string;
+      outBhrsTemplate: string;
+      outBhrsNoteTemplate: string;
+      hourlyTemplate: string;
+      ladderTiers: { label: string; note: string }[];
+    }
+
+    const i18nEl = document.getElementById('fr-i18n');
+    const i18n = JSON.parse(i18nEl?.textContent || '{}') as FreelanceI18n;
+    const rawLocale = i18n.locale || 'en';
+    const numLocale = rawLocale === 'ar' ? 'ar-u-nu-latn' : rawLocale;
+
+    const curEl = document.getElementById('fr-currency') as HTMLSelectElement;
+    const netEl = document.getElementById('fr-takehome') as HTMLInputElement;
+    const overEl = document.getElementById('fr-overhead') as HTMLInputElement;
+    const taxEl = document.getElementById('fr-tax') as HTMLInputElement;
+    const taxVal = document.getElementById('fr-tax-val') as HTMLSpanElement;
+    const unpaidEl = document.getElementById('fr-unpaid') as HTMLInputElement;
+    const hrsEl = document.getElementById('fr-hours') as HTMLInputElement;
+    const billEl = document.getElementById('fr-billable') as HTMLInputElement;
+    const billVal = document.getElementById('fr-billable-val') as HTMLSpanElement;
+
+    const outHour = document.getElementById('fr-out-hour') as HTMLParagraphElement;
+    const outDay = document.getElementById('fr-out-day') as HTMLParagraphElement;
+    const outMonth = document.getElementById('fr-out-month') as HTMLParagraphElement;
+    const outRev = document.getElementById('fr-out-rev') as HTMLParagraphElement;
+    const outRevNote = document.getElementById('fr-out-rev-note') as HTMLParagraphElement;
+    const outBhrs = document.getElementById('fr-out-bhrs') as HTMLParagraphElement;
+    const outBhrsNote = document.getElementById('fr-out-bhrs-note') as HTMLParagraphElement;
+    const ladderEl = document.getElementById('fr-ladder') as HTMLDivElement;
+
+    const fmt = (v: number, c: string, dec = 0) => {
+      const d = c === 'JPY' ? 0 : dec;
+      try {
+        return new Intl.NumberFormat(numLocale, {
+          style: 'currency',
+          currency: c,
+          numberingSystem: 'latn',
+          minimumFractionDigits: d,
+          maximumFractionDigits: d,
+        }).format(v);
+      } catch {
+        return new Intl.NumberFormat('en-US', {
+          style: 'currency',
+          currency: c,
+          minimumFractionDigits: d,
+          maximumFractionDigits: d,
+        }).format(v);
+      }
+    };
+
+    const fmtInt = (v: number) => {
+      try {
+        return new Intl.NumberFormat(numLocale, { numberingSystem: 'latn' }).format(Math.round(v));
+      } catch {
+        return Math.round(v).toLocaleString('en-US');
+      }
+    };
+
+    const calc = () => {
+      const c = curEl.value;
+      const desiredNet = Math.max(0, Number(netEl.value) || 0);
+      const overhead = Math.max(0, Number(overEl.value) || 0);
+      const taxPct = Math.max(0, Math.min(55, Number(taxEl.value) || 0));
+      const unpaidWks = Math.max(0, Math.min(30, Number(unpaidEl.value) || 0));
+      const weeklyHrs = Math.max(5, Number(hrsEl.value) || 40);
+      const billPct = Math.max(25, Math.min(95, Number(billEl.value) || 65));
+
+      taxVal.textContent = `${taxPct}%`;
+      billVal.textContent = `${billPct}%`;
+
+      const preTaxProfit = desiredNet / Math.max(0.1, 1 - taxPct / 100);
+      const taxReserve = preTaxProfit - desiredNet;
+      const annualRev = preTaxProfit + overhead;
+      const workWks = Math.max(1, 52 - unpaidWks);
+      const totalWorkHrs = workWks * weeklyHrs;
+      const billableHrs = Math.max(1, totalWorkHrs * (billPct / 100));
+
+      const minHr = annualRev / billableHrs;
+      const dayRate = minHr * 8;
+      const monthRev = annualRev / 12;
+      const naivHr = desiredNet / Math.max(1, 52 * weeklyHrs);
+      const mult = naivHr > 0 ? (minHr / naivHr).toFixed(2) : '1.00';
+
+      outHour.textContent = i18n.hourlyTemplate.replaceAll('{rate}', fmt(minHr, c, 2));
+      outDay.textContent = fmt(dayRate, c, 0);
+      outMonth.textContent = fmt(monthRev, c, 0);
+      outRev.textContent = fmt(annualRev, c, 0);
+      outRevNote.textContent = i18n.outRevNoteTemplate
+        .replaceAll('{tax}', fmt(taxReserve, c, 0))
+        .replaceAll('{overhead}', fmt(overhead, c, 0));
+      outBhrs.textContent = i18n.outBhrsTemplate.replaceAll('{hours}', fmtInt(billableHrs));
+      outBhrsNote.textContent = i18n.outBhrsNoteTemplate
+        .replaceAll('{weeks}', String(workWks))
+        .replaceAll('{mult}', mult);
+
+      ladderEl.replaceChildren();
+      const mults = [1, 1.2, 1.4];
+      (i18n.ladderTiers ?? []).forEach((tier, idx) => {
+        const rate = minHr * (mults[idx] ?? 1);
+        const box = document.createElement('div');
+        box.className = 'rounded-lg bg-white p-2.5 ring-1 ring-emerald-200';
+        const l = document.createElement('p');
+        l.className = 'font-semibold text-slate-600';
+        l.textContent = tier.label;
+        const r = document.createElement('p');
+        r.dir = 'ltr';
+        r.className = 'mt-0.5 inline-block text-sm font-extrabold text-emerald-800';
+        r.textContent = i18n.hourlyTemplate.replaceAll('{rate}', fmt(rate, c, 2));
+        const n = document.createElement('p');
+        n.className = 'text-[10px] text-slate-500';
+        n.textContent = tier.note;
+        box.appendChild(l);
+        box.appendChild(r);
+        box.appendChild(n);
+        ladderEl.appendChild(box);
+      });
+    };
+
+    [curEl, netEl, overEl, taxEl, unpaidEl, hrsEl, billEl].forEach((el) => {
+      el.addEventListener('input', calc);
+      el.addEventListener('change', calc);
+    });
+    calc();
+  </script>
+</ToolLayout>
