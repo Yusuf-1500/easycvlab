@@ -1,0 +1,150 @@
+{
+  "code": "ja",
+  "common": {
+    "homeBreadcrumb": "ホーム",
+    "all": "すべて",
+    "enBadge": "EN",
+    "enEntriesNote": "※個別の詳細ガイドや各ツール画面は現在英語（EN表示）で開きます。順次ローカライズを進めています。"
+  },
+  "countries": {
+    "title": "国別CV・履歴書フォーマットガイド{count}か国 - 世界の基準",
+    "description": "世界{count}市場の無料CVガイド：証明写真のルール、ページ数、用紙サイズ、個人情報規定、主要求人ポータルを一覧で比較。",
+    "schemaName": "世界{count}か国のCV・履歴書フォーマットガイド",
+    "schemaDescription": "世界{count}市場におけるCV/レジュメの呼称、写真、長さ、個人情報規定、公的求人サイトを比較します。",
+    "breadcrumb": "国別基準",
+    "heading": "CV・履歴書フォーマットガイド（{count}か国）",
+    "subtitle": "採用ルールは国ごとに大きく異なります。地域で絞り込み、国名やキーワードで検索し、応募前に2か国を並べて比較できます。",
+    "ctaCompare": "2か国を並べて比較",
+    "ctaChecklist": "チェックリストを開く",
+    "searchPlaceholder": "国名・用語・写真ルールで検索（例：Germany, RODO, Rirekisho）...",
+    "countTemplate": "{total}市場中 {shown}件を表示",
+    "thCountry": "国",
+    "thRegion": "地域",
+    "thTerm": "一般的な呼称",
+    "thLength": "長さ",
+    "thPhoto": "写真ルール",
+    "thGuide": "ガイド",
+    "readLink": "読む"
+  },
+  "resume-examples": {
+    "title": "職種別レジュメ・CV例文{count}選 - ATS対応サンプル",
+    "description": "ATSキーワード、評価される資格、改善前後の実績表現、コピー可能なテキスト付きで{count}職種のレジュメ例文を掲載。",
+    "schemaName": "ATS対応・職種別レジュメ例文{count}選",
+    "schemaDescription": "{count}職種の実践的なATSキーワード、資格、コピー用プレーンテキストテンプレートを無料公開。",
+    "breadcrumb": "職種例文",
+    "heading": "職種別レジュメ例文（{count}職種）",
+    "subtitle": "各ガイドに重要ATSキーワード、関連資格、表現の改善例、コピー用サンプルを収録。{tool1}や{tool2}でそのまま検証できます。",
+    "tool1Text": "PDF ATSシミュレーター",
+    "tool2Text": "ATSキーワード照合ツール",
+    "searchPlaceholder": "職種・スキル・ツールで検索（例：Nurse, SQL, Figma, CPA）...",
+    "countTemplate": "{total}職種中 {shown}件を表示",
+    "metaTemplate": "ATS語 {keywords}件 · 改善例 {rewrites}件",
+    "viewLink": "例文を詳しく見る"
+  },
+  "cover-letters": {
+    "title": "状況別カバーレター例文集 - 無料テンプレート＆解説",
+    "description": "キャリアチェンジ、未経験、ブランク、フルリモート、海外移住など難しい応募状況に特化した実践的なカバーレター例文。",
+    "schemaName": "状況別カバーレター例文＆テンプレート",
+    "schemaDescription": "転職・未経験・空白期間・リモート・海外移住に対応した無料カバーレター構成とコピー用サンプル。",
+    "breadcrumb": "カバーレター",
+    "heading": "カバーレターラボ（{count}シナリオ）",
+    "subtitle": "採用担当者は定型的な美辞麗句を読み飛ばします。状況別の構成・注意点・サンプルを選ぶか、{tool}で自分用に作成できます。",
+    "toolText": "カバーレター作成ツール",
+    "readLink": "ガイドと例文を読む"
+  },
+  "email-scripts": {
+    "title": "転職・英語メール例文集 - お礼・年収交渉・フォローアップ",
+    "description": "件名案と送信タイミング付きでそのままコピー可能：面接後のお礼、オファー交渉、応募フォロー、辞退、リファレンス依頼。",
+    "schemaName": "キャリア・ビジネスメール例文集",
+    "schemaDescription": "面接後のお礼、給与交渉、進捗確認、内定辞退、リファレンス依頼向けの簡潔で丁寧なメール文例。",
+    "breadcrumb": "メール例文",
+    "heading": "メール例文ラボ（{count}テンプレート）",
+    "subtitle": "採用担当者の時間を奪わない簡潔で丁寧なメール文面。各テンプレートから件名・本文のコピーやメール起動が可能です。",
+    "openLink": "例文を開く"
+  },
+  "interview-questions": {
+    "title": "面接質問＆回答例ガイド - 実践対策フレームワーク",
+    "description": "定番の難問を構造化フレームワーク、レベル別回答例、NG表現、効果的な逆質問で攻略するための実践ガイド。",
+    "schemaName": "面接質問と回答フレームワーク集",
+    "schemaDescription": "よくある面接質問の回答構成、評価ポイント、注意点、逆質問をまとめた対策ガイド。",
+    "breadcrumb": "面接Q&A",
+    "heading": "面接質問ラボ（{count}ガイド）",
+    "subtitle": "定番質問の裏で採用担当者が本当に確認しているポイントを理解しましょう。仕上げの声出し練習は{tool}で行えます。",
+    "toolText": "STAR構成＆ペースタイマー",
+    "openLink": "構成と回答例を見る"
+  },
+  "guides": {
+    "title": "キャリア・ATSガイド - ナレッジベース＆テンプレート",
+    "description": "EasyCVLabの5つのライブラリを横断閲覧：国別ガイド{countries}か国、職種別CV{resumes}選、カバーレター、メール例文、面接Q&A。",
+    "breadcrumb": "キャリアガイド",
+    "heading": "キャリア・ATSガイドハブ",
+    "subtitle": "下の5つのオープンライブラリから探すか、白紙の状態から内定判断までのステップ別ワークフローに沿って進められます。",
+    "openHub": "一覧を見る",
+    "libraries": [
+      {
+        "key": "countries",
+        "label": "国別CVガイド",
+        "countTemplate": "{count}か国",
+        "desc": "写真、ページ数、用紙サイズ、個人情報、公式求人ポータル。"
+      },
+      {
+        "key": "resume-examples",
+        "label": "レジュメ例文",
+        "countTemplate": "{count}職種",
+        "desc": "ATSキーワード、資格、表現改善例、コピー可能な本文。"
+      },
+      {
+        "key": "cover-letters",
+        "label": "カバーレター例",
+        "countTemplate": "{count}シナリオ",
+        "desc": "キャリアチェンジ、ブランク、未経験、リモート、移住。"
+      },
+      {
+        "key": "email-scripts",
+        "label": "メール例文集",
+        "countTemplate": "{count}テンプレ",
+        "desc": "お礼、年収交渉、フォローアップ、辞退、リファレンス依頼。"
+      },
+      {
+        "key": "interview-questions",
+        "label": "面接Q&Aガイド",
+        "countTemplate": "{count}ガイド",
+        "desc": "回答構成、レベル別例文、NGポイント、逆質問。"
+      }
+    ],
+    "workflows": [
+      {
+        "step": "ワークフロー A",
+        "title": "海外・外資系応募の準備",
+        "links": [
+          "応募先の国別ルールを確認（{countries}ガイド）",
+          "2か国の基準を並べて比較",
+          "ATSシミュレーターでPDFを確認",
+          "状況別カバーレターを参照"
+        ]
+      },
+      {
+        "step": "ワークフロー B",
+        "title": "職務経歴の表現を強化",
+        "links": [
+          "職種別の例文を確認（{resumes}職種）",
+          "求人票とキーワードを照合",
+          "弱い動詞をアクション動詞へ置換",
+          "ページ数と可読性を診断"
+        ]
+      },
+      {
+        "step": "ワークフロー C",
+        "title": "面接・条件比較・連絡対応",
+        "links": [
+          "面接Q&Aガイドを確認（{interviews}ガイド）",
+          "STARタイマーで話す長さを練習",
+          "実質時給で2つのオファーを比較",
+          "お礼・条件交渉メールを送信"
+        ]
+      }
+    ],
+    "editorialNote": "各国のルール検証や例文制作の基準を確認したい場合は、{policy}をご覧ください。",
+    "editorialLinkText": "編集・レビューポリシー"
+  }
+}

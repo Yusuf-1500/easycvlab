@@ -1,0 +1,150 @@
+{
+  "code": "de",
+  "common": {
+    "homeBreadcrumb": "Startseite",
+    "all": "Alle",
+    "enBadge": "EN",
+    "enEntriesNote": "Hinweis: Einzelne Leitfäden und interaktive Tools öffnen sich derzeit auf Englisch (EN-Hinweis), während weitere Übersetzungen folgen."
+  },
+  "countries": {
+    "title": "{count} Länder-Leitfäden für Lebenslauf & CV - Globale Standards",
+    "description": "Kostenlose CV-Leitfäden für {count} Arbeitsmärkte: Foto-Regeln, Seitenlänge, Papierformat, Pflichtangaben und offizielle Jobportale.",
+    "schemaName": "{count} Internationale CV- und Lebenslauf-Leitfäden",
+    "schemaDescription": "Vergleiche Bezeichnung, Foto-Regeln, Umfang, Datenschutz und offizielle Jobportale in {count} Arbeitsmärkten.",
+    "breadcrumb": "Länder-Standards",
+    "heading": "CV- & Lebenslauf-Leitfäden ({count} Länder)",
+    "subtitle": "Bewerbungsregeln unterscheiden sich je nach Land stark. Filtere nach Region, suche nach Begriffen oder vergleiche zwei Märkte direkt nebeneinander.",
+    "ctaCompare": "2 Länder direkt vergleichen",
+    "ctaChecklist": "Interaktive Checkliste öffnen",
+    "searchPlaceholder": "Land, Begriff oder Foto-Regel suchen (z. B. Germany, RODO, Rirekisho)...",
+    "countTemplate": "{shown} von {total} Märkten angezeigt",
+    "thCountry": "Land",
+    "thRegion": "Region",
+    "thTerm": "Üblicher Begriff",
+    "thLength": "Länge",
+    "thPhoto": "Foto-Regel",
+    "thGuide": "Leitfaden",
+    "readLink": "Lesen"
+  },
+  "resume-examples": {
+    "title": "{count} Lebenslauf-Beispiele nach Beruf - ATS-taugliche Muster",
+    "description": "Entdecke {count} berufsspezifische Lebenslauf-Beispiele mit ATS-Keywords, Zertifikaten, Vorher/Nachher-Punkten und kopierbaren Mustern.",
+    "schemaName": "{count} ATS-freundliche Lebenslauf-Beispiele",
+    "schemaDescription": "Kostenlose Muster für {count} Berufe mit ATS-Keywords, Zertifikaten und kopierbarem Klartext.",
+    "breadcrumb": "Beispiele",
+    "heading": "Lebenslauf-Beispiele nach Beruf ({count} Berufe)",
+    "subtitle": "Jeder Leitfaden enthält wichtige ATS-Keywords, gefragte Zertifikate, verbesserte Formulierungen und eine kopierbare Textvorlage für unseren {tool1} oder {tool2}.",
+    "tool1Text": "PDF-ATS-Simulator",
+    "tool2Text": "ATS-Keyword-Abgleich",
+    "searchPlaceholder": "Beruf, Keyword oder Software suchen (z. B. Nurse, SQL, Figma, CPA)...",
+    "countTemplate": "{shown} von {total} Berufen angezeigt",
+    "metaTemplate": "{keywords} ATS-Keywords · {rewrites} Text-Upgrades",
+    "viewLink": "Beispiel ansehen"
+  },
+  "cover-letters": {
+    "title": "Anschreiben-Beispiele nach Szenario - Gratis-Vorlagen",
+    "description": "Praxisnahe Anschreiben-Muster für Quereinstieg, Berufseinstieg, Lücken im Lebenslauf, Remote-Jobs und internationale Umzüge.",
+    "schemaName": "Anschreiben-Beispiele & Szenario-Vorlagen",
+    "schemaDescription": "Kostenlose Anschreiben-Guides und kopierbare Vorlagen für Quereinstieg, Berufseinstieg, Lücken, Remote und Umzug.",
+    "breadcrumb": "Anschreiben",
+    "heading": "Anschreiben-Labor ({count} Szenarien)",
+    "subtitle": "Recruiter überfliegen austauschbare Floskeln. Wähle dein Szenario für Aufbau, Tipps und ein kopierbares Muster - oder nutze den {tool}.",
+    "toolText": "Anschreiben-Generator",
+    "readLink": "Guide & Muster lesen"
+  },
+  "email-scripts": {
+    "title": "E-Mail-Vorlagen für Bewerbungen - Dank, Verhandlung & Follow-up",
+    "description": "Kopierbare Business-E-Mails mit Betreffzeilen und idealem Timing: Dankesmail, Gehaltsverhandlung, Nachfassen, Absagen und Referenzen.",
+    "schemaName": "Karriere-E-Mail-Vorlagen",
+    "schemaDescription": "Höfliche, knappe E-Mail-Skripte für Vorstellungsgespräche, Gehalt, Nachfassen und Referenzanfragen.",
+    "breadcrumb": "E-Mail-Vorlagen",
+    "heading": "E-Mail-Skripte-Labor ({count} Vorlagen)",
+    "subtitle": "Kurze, höfliche E-Mails, die Zeit respektieren. Öffne jede Vorlage, um Betreff und Text zu kopieren oder direkt dein Mailprogramm zu starten.",
+    "openLink": "Vorlage öffnen"
+  },
+  "interview-questions": {
+    "title": "Interviewfragen & Beispielantworten - Praxis-Guides",
+    "description": "Meistere schwierige Fragen im Vorstellungsgespräch mit Antwortstrukturen, Beispielen, typischen Fehlern und klugen Rückfragen.",
+    "schemaName": "Interviewfragen & Antwortstrukturen",
+    "schemaDescription": "Strukturierte Antworten, Bewertungskriterien, Fallstricke und Rückfragen für typische Vorstellungsgespräche.",
+    "breadcrumb": "Interviewfragen",
+    "heading": "Interviewfragen-Labor ({count} Leitfäden)",
+    "subtitle": "Verstehe, was Unternehmen hinter klassischen Fragen wirklich prüfen. Übe deine Antworten laut mit unserem {tool}.",
+    "toolText": "STAR-Builder & Sprechtimer",
+    "openLink": "Struktur & Antworten ansehen"
+  },
+  "guides": {
+    "title": "Karriere- & ATS-Ratgeber - Wissensbereiche & Vorlagen",
+    "description": "Nutze alle 5 EasyCVLab-Bibliotheken: {countries} Länder-Guides, {resumes} Berufsbeispiele, Anschreiben, E-Mail-Skripte und Interview-Guides.",
+    "breadcrumb": "Ratgeber",
+    "heading": "Karriere- & ATS-Ratgeberzentrum",
+    "subtitle": "Entdecke alle fünf offenen Wissensbereiche oder folge einem klaren Ablauf vom ersten Entwurf bis zum Jobangebot.",
+    "openHub": "Bereich öffnen",
+    "libraries": [
+      {
+        "key": "countries",
+        "label": "Länder-Guides",
+        "countTemplate": "{count} Länder",
+        "desc": "Foto-Normen, Länge, Papierformat, Datenschutz und offizielle Portale."
+      },
+      {
+        "key": "resume-examples",
+        "label": "Lebenslauf-Beispiele",
+        "countTemplate": "{count} Berufe",
+        "desc": "ATS-Keywords, Zertifikate, Vorher/Nachher-Punkte und Textmuster."
+      },
+      {
+        "key": "cover-letters",
+        "label": "Anschreiben-Labor",
+        "countTemplate": "{count} Szenarien",
+        "desc": "Quereinstieg, Lücken, Berufseinstieg, Remote und Umzug."
+      },
+      {
+        "key": "email-scripts",
+        "label": "E-Mail-Vorlagen",
+        "countTemplate": "{count} Vorlagen",
+        "desc": "Dankesmail, Gegenangebot, Follow-up, Absage und Referenzen."
+      },
+      {
+        "key": "interview-questions",
+        "label": "Interview-Guides",
+        "countTemplate": "{count} Guides",
+        "desc": "Antwortstrukturen, Beispiele, Warnzeichen und gute Rückfragen."
+      }
+    ],
+    "workflows": [
+      {
+        "step": "Ablauf A",
+        "title": "Internationale Bewerbung vorbereiten",
+        "links": [
+          "Länderregeln prüfen ({countries} Guides)",
+          "2 Länder direkt vergleichen",
+          "PDF im ATS-Simulator testen",
+          "Passende Anschreiben ansehen"
+        ]
+      },
+      {
+        "step": "Ablauf B",
+        "title": "Schwache Stichpunkte verbessern",
+        "links": [
+          "Berufsbeispiele studieren ({resumes} Berufe)",
+          "Keywords der Anzeige abgleichen",
+          "Passive Verben mit dem Finder ersetzen",
+          "Seitenumfang & Lesbarkeit prüfen"
+        ]
+      },
+      {
+        "step": "Ablauf C",
+        "title": "Gespräche & Angebote meistern",
+        "links": [
+          "Interview-Guides lesen ({interviews} Guides)",
+          "Antworten mit STAR-Timer üben",
+          "Zwei Angebote nach Stundenwert vergleichen",
+          "Dankes- & Verhandlungs-Mails senden"
+        ]
+      }
+    ],
+    "editorialNote": "Möchtest du sehen, wie wir Länderregeln prüfen und eigene Beispiele erstellen? Lies unsere {policy}.",
+    "editorialLinkText": "Redaktions- und Prüfrichtlinien"
+  }
+}

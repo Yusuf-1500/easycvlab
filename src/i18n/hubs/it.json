@@ -1,0 +1,150 @@
+{
+  "code": "it",
+  "common": {
+    "homeBreadcrumb": "Home",
+    "all": "Tutti",
+    "enBadge": "EN",
+    "enEntriesNote": "Nota: Le singole guide e gli strumenti interattivi si aprono attualmente in inglese (badge EN) mentre prosegue la traduzione."
+  },
+  "countries": {
+    "title": "{count} Guide al Formato CV per Paese - Standard Globali",
+    "description": "Guide gratuite al CV per {count} mercati del lavoro: regole sulla foto, lunghezza, formato carta, dati personali e portali lavoro ufficiali.",
+    "schemaName": "{count} Guide Internazionali al Formato CV",
+    "schemaDescription": "Confronta termini CV/Resume, foto, lunghezza, dati personali e portali pubblici per l'impiego in {count} paesi.",
+    "breadcrumb": "Standard per paese",
+    "heading": "Guide al Formato CV ({count} Paesi)",
+    "subtitle": "Le aspettative di selezione cambiano molto da un paese all'altro. Filtra per regione, cerca per nome o confronta due mercati affiancati prima di inviare la candidatura.",
+    "ctaCompare": "Confronta 2 paesi affiancati",
+    "ctaChecklist": "Apri la checklist interattiva",
+    "searchPlaceholder": "Cerca paese, termine o regola foto (es. Germany, RODO, Rirekisho)...",
+    "countTemplate": "{shown} mercati mostrati su {total}",
+    "thCountry": "Paese",
+    "thRegion": "Regione",
+    "thTerm": "Termine preferito",
+    "thLength": "Lunghezza",
+    "thPhoto": "Regola foto",
+    "thGuide": "Guida",
+    "readLink": "Leggi"
+  },
+  "resume-examples": {
+    "title": "{count} Esempi di CV per Professione - Modelli ATS",
+    "description": "Esplora {count} esempi di CV per ruolo con parole chiave ATS reali, certificazioni, miglioramenti prima/dopo e bozze copiabili.",
+    "schemaName": "{count} Esempi di CV Compatibili ATS",
+    "schemaDescription": "Modelli gratuiti per {count} professioni con parole chiave ATS, certificazioni e testo semplice copiabile.",
+    "breadcrumb": "Esempi di CV",
+    "heading": "Esempi di CV per Professione ({count} Ruoli)",
+    "subtitle": "Ogni guida include parole chiave ATS prioritarie, certificazioni richieste, riscritture dei risultati e un testo copiabile da testare in {tool1} o {tool2}.",
+    "tool1Text": "Simulatore ATS PDF",
+    "tool2Text": "Confronto parole chiave ATS",
+    "searchPlaceholder": "Cerca ruolo, parola chiave o software (es. Nurse, SQL, Figma, CPA)...",
+    "countTemplate": "{shown} professioni mostrate su {total}",
+    "metaTemplate": "{keywords} parole chiave ATS · {rewrites} riscritture",
+    "viewLink": "Vedi esempio completo"
+  },
+  "cover-letters": {
+    "title": "Lettere di Presentazione per Scenario - Modelli Gratuiti",
+    "description": "Scopri esempi pratici di lettera di presentazione: cambio carriera, nessuna esperienza, pause lavorative, lavoro remoto e trasferimento all'estero.",
+    "schemaName": "Esempi e Modelli di Lettere di Presentazione",
+    "schemaDescription": "Guide e modelli gratuiti per cambio carriera, primo impiego, pause, remoto e trasferimento internazionale.",
+    "breadcrumb": "Lettere di presentazione",
+    "heading": "Lettere di Presentazione ({count} Scenari)",
+    "subtitle": "I selezionatori saltano i testi robotici. Scegli il tuo scenario per struttura, errori da evitare ed esempio copiabile, oppure usa il {tool}.",
+    "toolText": "Generatore lettera di presentazione",
+    "readLink": "Leggi guida ed esempio"
+  },
+  "email-scripts": {
+    "title": "Modelli E-mail Professionali - Ringraziamento e Negoziazione",
+    "description": "E-mail professionali pronte da copiare con oggetto e tempistica ideale: ringraziamento colloquio, controproposta salariale, follow-up e referenze.",
+    "schemaName": "Script E-mail per la Carriera",
+    "schemaDescription": "E-mail brevi e cortesi per colloqui, negoziazione salariale, follow-up, rifiuto offerte e richieste di referenze.",
+    "breadcrumb": "Modelli e-mail",
+    "heading": "Laboratorio E-mail ({count} Modelli)",
+    "subtitle": "E-mail brevi e cortesi che rispettano il tempo del selezionatore. Apri un modello per copiare oggetto, testo o avviare subito la tua app di posta.",
+    "openLink": "Apri modello"
+  },
+  "interview-questions": {
+    "title": "Domande di Colloquio e Risposte Esempio - Guide Pratiche",
+    "description": "Affronta le domande più difficili con strutture chiare, risposte per livello, errori comuni e domande intelligenti per il selezionatore.",
+    "schemaName": "Domande di Colloquio e Strutture di Risposta",
+    "schemaDescription": "Risposte strutturate, criteri di valutazione, segnali d'allarme e domande di approfondimento per i colloqui di lavoro.",
+    "breadcrumb": "Domande di colloquio",
+    "heading": "Laboratorio Colloqui ({count} Guide)",
+    "subtitle": "Scopri cosa valutano davvero i selezionatori dietro ogni domanda classica. Allenati ad alta voce con il nostro {tool}.",
+    "toolText": "Builder STAR e timer voce",
+    "openLink": "Vedi struttura e risposte"
+  },
+  "guides": {
+    "title": "Guide Carriera e ATS - Risorse e Modelli",
+    "description": "Accedi a tutte le 5 librerie EasyCVLab: {countries} guide CV per paese, {resumes} esempi professionali, lettere, e-mail e guide colloquio.",
+    "breadcrumb": "Guide carriera",
+    "heading": "Centro Guide Carriera e ATS",
+    "subtitle": "Esplora le cinque librerie aperte qui sotto o segui un percorso passo dopo passo dalla bozza bianca alla decisione sull'offerta.",
+    "openHub": "Apri sezione",
+    "libraries": [
+      {
+        "key": "countries",
+        "label": "Guide per paese",
+        "countTemplate": "{count} Paesi",
+        "desc": "Foto, lunghezza, formato carta, privacy e portali lavoro ufficiali."
+      },
+      {
+        "key": "resume-examples",
+        "label": "Esempi di CV",
+        "countTemplate": "{count} Ruoli",
+        "desc": "Parole chiave ATS, certificazioni, riscritture e testo copiabile."
+      },
+      {
+        "key": "cover-letters",
+        "label": "Lettere di presentazione",
+        "countTemplate": "{count} Scenari",
+        "desc": "Cambio carriera, pause, primo impiego, remoto e trasferimento."
+      },
+      {
+        "key": "email-scripts",
+        "label": "Modelli e-mail",
+        "countTemplate": "{count} Modelli",
+        "desc": "Ringraziamento, controproposta, follow-up, rifiuto e referenze."
+      },
+      {
+        "key": "interview-questions",
+        "label": "Guide colloquio",
+        "countTemplate": "{count} Guide",
+        "desc": "Strutture di risposta, esempi, errori comuni e domande mirate."
+      }
+    ],
+    "workflows": [
+      {
+        "step": "Percorso A",
+        "title": "Prepara una candidatura internazionale",
+        "links": [
+          "Controlla le regole del paese ({countries} guide)",
+          "Confronta 2 paesi affiancati",
+          "Verifica il PDF nel simulatore ATS",
+          "Esplora le lettere di presentazione"
+        ]
+      },
+      {
+        "step": "Percorso B",
+        "title": "Migliora i punti deboli del CV",
+        "links": [
+          "Studia gli esempi per ruolo ({resumes} ruoli)",
+          "Allinea le parole chiave dell'annuncio",
+          "Sostituisci verbi passivi con il cercatore",
+          "Verifica lunghezza e leggibilità"
+        ]
+      },
+      {
+        "step": "Percorso C",
+        "title": "Gestisci colloqui, offerte e follow-up",
+        "links": [
+          "Studia le guide colloquio ({interviews} guide)",
+          "Cronometra le risposte con STAR",
+          "Confronta due offerte per valore orario",
+          "Invia e-mail di ringraziamento e negoziazione"
+        ]
+      }
+    ],
+    "editorialNote": "Vuoi vedere come verifichiamo le regole regionali e scriviamo esempi originali? Leggi la nostra {policy}.",
+    "editorialLinkText": "Politica editoriale e di revisione"
+  }
+}

@@ -3,6 +3,7 @@ import { DEFAULT_LOCALE, type Locale } from './config';
 import { ACTIVE_LOCALES } from './index';
 import { ACTIVE_TOOL_LOCALES } from './tools';
 import { ACTIVE_LEGAL_LOCALES, LEGAL_SLUGS } from './legal';
+import { ACTIVE_HUB_LOCALES, HUB_SLUGS } from './hubs';
 
 export interface AlternateLink {
   hreflang: string;
@@ -61,6 +62,14 @@ export function getTranslatedRouteMap(): Record<string, Partial<Record<Locale, s
       entry[loc] = loc === 'en' ? `/${slug}/` : `/${loc}/${slug}/`;
     }
     map[`legal:${slug}`] = entry;
+  }
+
+  for (const slug of HUB_SLUGS) {
+    const entry: Partial<Record<Locale, string>> = {};
+    for (const loc of ACTIVE_HUB_LOCALES) {
+      entry[loc] = loc === 'en' ? `/${slug}/` : `/${loc}/${slug}/`;
+    }
+    map[`hub:${slug}`] = entry;
   }
 
   return map;

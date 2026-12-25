@@ -1,0 +1,150 @@
+{
+  "code": "fr",
+  "common": {
+    "homeBreadcrumb": "Accueil",
+    "all": "Tous",
+    "enBadge": "EN",
+    "enEntriesNote": "Note : les guides détaillés et outils interactifs s'ouvrent actuellement en anglais (badge EN) pendant le déploiement des traductions."
+  },
+  "countries": {
+    "title": "{count} Guides de Format CV par Pays - Normes Mondiales",
+    "description": "Guides CV gratuits pour {count} marchés de l'emploi : règles photo, longueur, format papier, mentions personnelles et portails officiels.",
+    "schemaName": "{count} Guides Internationaux de Format CV",
+    "schemaDescription": "Comparez les conventions CV/Resume, la photo, la longueur, les données personnelles et les portails publics dans {count} pays.",
+    "breadcrumb": "Normes par pays",
+    "heading": "Guides de Format CV ({count} Pays)",
+    "subtitle": "Les attentes de recrutement varient fortement d'un pays à l'autre. Filtrez par région, recherchez un pays ou comparez deux marchés côte à côte.",
+    "ctaCompare": "Comparer 2 pays côte à côte",
+    "ctaChecklist": "Ouvrir la checklist interactive",
+    "searchPlaceholder": "Rechercher un pays, terme ou règle photo (ex. Germany, RODO, Rirekisho)...",
+    "countTemplate": "{shown} marchés affichés sur {total}",
+    "thCountry": "Pays",
+    "thRegion": "Région",
+    "thTerm": "Terme utilisé",
+    "thLength": "Longueur",
+    "thPhoto": "Règle photo",
+    "thGuide": "Guide",
+    "readLink": "Lire"
+  },
+  "resume-examples": {
+    "title": "{count} Exemples de CV par Métier - Modèles ATS",
+    "description": "Parcourez {count} exemples de CV par profession avec mots-clés ATS, certifications, améliorations avant/après et modèles texte copiables.",
+    "schemaName": "{count} Exemples de CV Compatibles ATS",
+    "schemaDescription": "Modèles gratuits pour {count} métiers avec listes de mots-clés ATS, certifications et texte brut copiable.",
+    "breadcrumb": "Exemples de CV",
+    "heading": "Exemples de CV par Métier ({count} Profils)",
+    "subtitle": "Chaque guide comprend des mots-clés ATS prioritaires, les certifications utiles, des puces améliorées et un exemple copiable à tester dans {tool1} ou {tool2}.",
+    "tool1Text": "Simulateur ATS PDF",
+    "tool2Text": "Comparateur de mots-clés ATS",
+    "searchPlaceholder": "Rechercher un métier, mot-clé ou outil (ex. Nurse, SQL, Figma, CPA)...",
+    "countTemplate": "{shown} métiers affichés sur {total}",
+    "metaTemplate": "{keywords} mots-clés ATS · {rewrites} puces améliorées",
+    "viewLink": "Voir l'exemple complet"
+  },
+  "cover-letters": {
+    "title": "Lettres de Motivation par Scénario - Modèles Gratuits",
+    "description": "Découvrez des modèles de lettres de motivation : reconversion, débutant, pause carrière, télétravail et expatriation.",
+    "schemaName": "Exemples et Modèles de Lettres de Motivation",
+    "schemaDescription": "Guides et modèles gratuits pour reconversion, premier emploi, pauses, télétravail et mobilité internationale.",
+    "breadcrumb": "Lettres de motivation",
+    "heading": "Lettres de Motivation ({count} Scénarios)",
+    "subtitle": "Les recruteurs ignorent les formules robotiques. Choisissez votre situation pour obtenir la structure, les erreurs à éviter et un exemple copiable, ou utilisez le {tool}.",
+    "toolText": "Générateur de lettre de motivation",
+    "readLink": "Lire le guide & modèle"
+  },
+  "email-scripts": {
+    "title": "Modèles d'E-mails Carrière - Remerciement & Négociation",
+    "description": "Modèles d'e-mails professionnels prêts à copier avec objet et bon timing : remerciement, contre-offre salariale, relances et références.",
+    "schemaName": "Scripts d'E-mails Carrière",
+    "schemaDescription": "E-mails courts et polis pour les entretiens, la négociation salariale, les relances, les refus et les demandes de références.",
+    "breadcrumb": "Scripts e-mails",
+    "heading": "Laboratoire d'E-mails ({count} Modèles)",
+    "subtitle": "Des e-mails courts et polis qui respectent le temps du recruteur. Ouvrez un modèle pour copier l'objet, le texte ou lancer votre messagerie.",
+    "openLink": "Ouvrir le modèle"
+  },
+  "interview-questions": {
+    "title": "Questions d'Entretien et Réponses Modèles - Guides",
+    "description": "Maîtrisez les questions clés d'entretien grâce à des structures claires, des réponses par niveau, les pièges et les questions à poser.",
+    "schemaName": "Questions d'Entretien & Cadres de Réponse",
+    "schemaDescription": "Réponses structurées, critères de sélection, alertes et questions de suivi pour les entretiens d'embauche.",
+    "breadcrumb": "Questions d'entretien",
+    "heading": "Laboratoire d'Entretiens ({count} Guides)",
+    "subtitle": "Comprenez ce que les recruteurs testent vraiment derrière chaque question classique. Entraînez-vous à voix haute avec notre {tool}.",
+    "toolText": "Constructeur STAR & chronomètre",
+    "openLink": "Voir le cadre et les réponses"
+  },
+  "guides": {
+    "title": "Guides Carrière & ATS - Ressources et Modèles",
+    "description": "Accédez aux 5 bibliothèques EasyCVLab : {countries} guides pays, {resumes} exemples métiers, lettres, e-mails et guides d'entretien.",
+    "breadcrumb": "Guides carrière",
+    "heading": "Centre de Guides Carrière & ATS",
+    "subtitle": "Explorez nos cinq bibliothèques ouvertes ou suivez un parcours étape par étape du brouillon vierge jusqu'au choix de l'offre.",
+    "openHub": "Ouvrir le hub",
+    "libraries": [
+      {
+        "key": "countries",
+        "label": "Guides par pays",
+        "countTemplate": "{count} pays",
+        "desc": "Photo, longueur, format papier, mentions et portails officiels."
+      },
+      {
+        "key": "resume-examples",
+        "label": "Exemples de CV",
+        "countTemplate": "{count} métiers",
+        "desc": "Mots-clés ATS, certifications, puces améliorées et texte copiable."
+      },
+      {
+        "key": "cover-letters",
+        "label": "Lettres de motivation",
+        "countTemplate": "{count} scénarios",
+        "desc": "Reconversion, pauses, débutant, télétravail et expatriation."
+      },
+      {
+        "key": "email-scripts",
+        "label": "Scripts e-mails",
+        "countTemplate": "{count} modèles",
+        "desc": "Remerciement, contre-offre, relance, refus et références."
+      },
+      {
+        "key": "interview-questions",
+        "label": "Guides d'entretien",
+        "countTemplate": "{count} guides",
+        "desc": "Cadres de réponse, exemples, pièges et bonnes questions."
+      }
+    ],
+    "workflows": [
+      {
+        "step": "Parcours A",
+        "title": "Préparer une candidature internationale",
+        "links": [
+          "Vérifier les règles du pays ({countries} guides)",
+          "Comparer 2 pays côte à côte",
+          "Tester votre PDF dans le simulateur ATS",
+          "Parcourir les lettres de motivation"
+        ]
+      },
+      {
+        "step": "Parcours B",
+        "title": "Renforcer les puces de votre CV",
+        "links": [
+          "Étudier les exemples métiers ({resumes} profils)",
+          "Comparer les mots-clés de l'offre",
+          "Remplacer les verbes faibles",
+          "Vérifier longueur et lisibilité"
+        ]
+      },
+      {
+        "step": "Parcours C",
+        "title": "Gérer entretiens, offres et relances",
+        "links": [
+          "Lire les guides d'entretien ({interviews} guides)",
+          "Chronométrer vos réponses avec STAR",
+          "Comparer deux offres au taux horaire réel",
+          "Envoyer des e-mails de remerciement & négociation"
+        ]
+      }
+    ],
+    "editorialNote": "Vous voulez savoir comment nous vérifions les règles locales et créons nos exemples ? Consultez notre {policy}.",
+    "editorialLinkText": "Politique éditoriale et de vérification"
+  }
+}

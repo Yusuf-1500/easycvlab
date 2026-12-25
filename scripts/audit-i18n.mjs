@@ -5,7 +5,9 @@ const DIST = path.resolve('dist');
 const MSG_DIR = path.resolve('src/i18n/messages');
 const TOOLS_DIR = path.resolve('src/i18n/tools');
 const LEGAL_DIR = path.resolve('src/i18n/legal');
+const HUBS_DIR = path.resolve('src/i18n/hubs');
 const LEGAL_SLUGS = ['about', 'contact', 'editorial-policy', 'privacy-policy', 'terms'];
+const HUB_SLUGS = ['countries', 'resume-examples', 'cover-letters', 'email-scripts', 'interview-questions', 'guides'];
 const ORIGIN = 'https://www.easycvlab.com';
 
 const errors = [];
@@ -106,6 +108,38 @@ const activeLegalLocales = validateJsonDir(LEGAL_DIR, 'legal', (parsed, code, f)
   }
 });
 
+const activeHubLocales = validateJsonDir(HUBS_DIR, 'hubs', (parsed, code, f) => {
+  if (parsed.code !== code) errors.push(`[HUB CODE] hubs/${f} code=${parsed.code}`);
+  const co = parsed.countries;
+  if (!co?.countTemplate?.includes('{shown}') || !co?.countTemplate?.includes('{total}')) {
+    errors.push(`[PLACEHOLDER] hubs/${f} countries.countTemplate icinde {shown}/{total} olmali`);
+  }
+  const re = parsed['resume-examples'];
+  const i1 = re?.subtitle?.indexOf('{tool1}') ?? -1;
+  const i2 = re?.subtitle?.indexOf('{tool2}') ?? -1;
+  if (i1 === -1 || i2 === -1 || i2 < i1) {
+    errors.push(`[PLACEHOLDER] hubs/${f} resume-examples.subtitle icinde {tool1} sonra {tool2} olmali`);
+  }
+  if (!re?.countTemplate?.includes('{shown}') || !re?.countTemplate?.includes('{total}')) {
+    errors.push(`[PLACEHOLDER] hubs/${f} resume-examples.countTemplate icinde {shown}/{total} olmali`);
+  }
+  if (!re?.metaTemplate?.includes('{keywords}') || !re?.metaTemplate?.includes('{rewrites}')) {
+    errors.push(`[PLACEHOLDER] hubs/${f} resume-examples.metaTemplate icinde {keywords}/{rewrites} olmali`);
+  }
+  if (!parsed['cover-letters']?.subtitle?.includes('{tool}')) {
+    errors.push(`[PLACEHOLDER] hubs/${f} cover-letters.subtitle icinde {tool} olmali`);
+  }
+  if (!parsed['interview-questions']?.subtitle?.includes('{tool}')) {
+    errors.push(`[PLACEHOLDER] hubs/${f} interview-questions.subtitle icinde {tool} olmali`);
+  }
+  if (!parsed.guides?.editorialNote?.includes('{policy}')) {
+    errors.push(`[PLACEHOLDER] hubs/${f} guides.editorialNote icinde {policy} olmali`);
+  }
+  if (!parsed.guides?.description?.includes('{countries}') || !parsed.guides?.description?.includes('{resumes}')) {
+    errors.push(`[PLACEHOLDER] hubs/${f} guides.description icinde {countries}/{resumes} olmali`);
+  }
+});
+
 if (!fs.existsSync(DIST)) {
   errors.push('[DIST YOK] Once npm run build calistirin.');
 } else {
@@ -152,12 +186,8 @@ if (!fs.existsSync(DIST)) {
     }
 
     if (html.includes('\uFFFD')) errors.push(`[HTML U+FFFD] ${route}`);
-    if (route.startsWith('/ar/') && dir !== 'rtl') {
-      errors.push(`[HTML RTL EKSIK] ${route}`);
-    }
-    if (!route.startsWith('/ar/') && lang === 'ar') {
-      errors.push(`[YANLIS AR LANG] ${route}`);
-    }
+    if (route.startsWith('/ar/') && dir !== 'rtl') errors.push(`[HTML RTL EKSIK] ${route}`);
+    if (!route.startsWith('/ar/') && lang === 'ar') errors.push(`[YANLIS AR LANG] ${route}`);
     if (/\/(contact|privacy-policy)\/$/.test(route) && !html.includes('hello@easycvlab.com')) {
       errors.push(`[EMAIL EKSIK] ${route}`);
     }
@@ -230,6 +260,15 @@ if (!fs.existsSync(DIST)) {
       }
     }
   }
+  for (const slug of HUB_SLUGS) {
+    for (const loc of activeHubLocales) {
+      const u = `${ORIGIN}${loc === 'en' ? `/${slug}/` : `/${loc}/${slug}/`}`;
+      const info = pageInfo.get(u);
+      if (!info || info.alternates.length !== activeHubLocales.length + 1) {
+        errors.push(`[HUB HREFLANG SAYI] ${u} -> ${info?.alternates.length ?? 'YOK'} (beklenen ${activeHubLocales.length + 1})`);
+      }
+    }
+  }
 
   const smPath = path.join(DIST, 'sitemap-0.xml');
   const smCount = fs.existsSync(smPath)
@@ -240,6 +279,7 @@ if (!fs.existsSync(DIST)) {
   console.log(`Ana sayfa dilleri      : ${activeLocales.length} (${activeLocales.join(', ')})`);
   console.log(`Tools hub dilleri      : ${activeToolLocales.length} (${activeToolLocales.join(', ')})`);
   console.log(`Legal/Trust dilleri    : ${activeLegalLocales.length} (${activeLegalLocales.join(', ')})`);
+  console.log(`Kategori hub dilleri   : ${activeHubLocales.length} (${activeHubLocales.join(', ')})`);
   console.log(`Taranan HTML sayfa     : ${pageInfo.size}`);
   console.log(`Sitemap URL sayisi     : ${smCount}`);
   console.log(`Hreflang iceren sayfa  : ${hreflangPageCount}`);

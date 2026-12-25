@@ -1,0 +1,150 @@
+{
+  "code": "tr",
+  "common": {
+    "homeBreadcrumb": "Ana Sayfa",
+    "all": "Tümü",
+    "enBadge": "EN",
+    "enEntriesNote": "Not: Tekil rehber sayfaları ve interaktif araç ekranları yerelleştirme tamamlanana kadar İngilizce (EN etiketiyle) açılır."
+  },
+  "countries": {
+    "title": "{count} Ülke CV ve Özgeçmiş Format Rehberi - Küresel Standartlar",
+    "description": "{count} iş piyasası için ücretsiz ülke bazlı CV rehberleri: fotoğraf kuralları, sayfa sayısı, kâğıt boyutu, kimlik bilgileri ve resmi iş portalları.",
+    "schemaName": "{count} Uluslararası CV ve Özgeçmiş Format Rehberi",
+    "schemaDescription": "{count} küresel pazarda CV/Resume adlandırmasını, fotoğraf kurallarını, sayfa uzunluğunu, kişisel bilgileri ve resmi iş portallarını karşılaştırın.",
+    "breadcrumb": "Ülke CV Standartları",
+    "heading": "CV ve Özgeçmiş Format Rehberleri ({count} Ülke)",
+    "subtitle": "İşe alım beklentileri sınırlar ötesinde keskin biçimde değişir. Kıtaya göre filtreleyin, ülke adıyla arayın veya başvurunuzu uyarlamadan önce iki pazarı yan yana kıyaslayın.",
+    "ctaCompare": "2 Ülkeyi Yan Yana Karşılaştır",
+    "ctaChecklist": "İnteraktif Kontrol Listesini Aç",
+    "searchPlaceholder": "Ülke, terim veya fotoğraf kuralı arayın (ör. Germany, RODO, Rirekisho)...",
+    "countTemplate": "{total} pazardan {shown} tanesi gösteriliyor",
+    "thCountry": "Ülke",
+    "thRegion": "Bölge",
+    "thTerm": "Tercih Edilen Terim",
+    "thLength": "Uzunluk",
+    "thPhoto": "Fotoğraf Kuralı",
+    "thGuide": "Rehber",
+    "readLink": "İncele"
+  },
+  "resume-examples": {
+    "title": "Mesleğe Göre {count} CV Örneği - ATS Uyumlu Şablonlar",
+    "description": "Gerçek ATS anahtar kelimeleri, sektörel sertifikalar, öncesi/sonrası madde iyileştirmeleri ve kopyalanabilir düz metin örnekleriyle {count} meslek CV rehberi.",
+    "schemaName": "Mesleğe Göre {count} ATS Uyumlu CV Örneği",
+    "schemaDescription": "ATS anahtar kelime listeleri, sertifikalar, madde iyileştirmeleri ve kopyalanabilir şablonlarla {count} kariyer alanı için ücretsiz CV örnekleri.",
+    "breadcrumb": "CV Örnekleri",
+    "heading": "Mesleğe Göre CV Örnekleri ({count} Meslek)",
+    "subtitle": "Her rehberde öncelikli ATS anahtar kelimeleri, değer verilen sertifikalar, zayıf-güçlü madde dönüşümleri ve doğrudan {tool1} veya {tool2} içinde test edebileceğiniz düz metin CV yer alır.",
+    "tool1Text": "PDF ATS Simülatörü",
+    "tool2Text": "ATS Anahtar Kelime Eşleştirici",
+    "searchPlaceholder": "Meslek, anahtar kelime veya yazılım arayın (ör. Nurse, SQL, Figma, CPA)...",
+    "countTemplate": "{total} meslekten {shown} tanesi gösteriliyor",
+    "metaTemplate": "{keywords} ATS kelimesi · {rewrites} madde iyileştirmesi",
+    "viewLink": "Tüm Örneği Gör"
+  },
+  "cover-letters": {
+    "title": "Senaryoya Göre Ön Yazı Örnekleri - Ücretsiz Şablonlar ve Rehberler",
+    "description": "Zorlu başvuru senaryoları için pratik ön yazı örnekleri: kariyer değişikliği, deneyimsiz başvuru, çalışma boşlukları, uzaktan iş ve yurt dışına taşınma.",
+    "schemaName": "Ön Yazı Örnekleri ve Senaryo Şablonları",
+    "schemaDescription": "Kariyer değişikliği, giriş seviyesi, boşluk açıklaması, uzaktan çalışma ve uluslararası taşınma için ücretsiz ön yazı şablonları.",
+    "breadcrumb": "Ön Yazılar",
+    "heading": "Ön Yazı Laboratuvarı ({count} Senaryo Rehberi)",
+    "subtitle": "İşe alım yöneticileri robotik ve boş metinleri atlar. Yapı rehberi, yapılması ve kaçınılması gerekenler ile kopyalanabilir örnek için senaryonuzu seçin - veya {tool} ile kendi taslağınızı oluşturun.",
+    "toolText": "Ön Yazı Oluşturucu",
+    "readLink": "Rehberi ve Örneği Oku"
+  },
+  "email-scripts": {
+    "title": "Kariyer E-posta Şablonları - Teşekkür, Pazarlık ve Takip",
+    "description": "Konu satırı fikirleri ve gönderim zamanlamasıyla kopyalamaya hazır profesyonel e-postalar: mülakat teşekkürü, maaş karşı teklifi, takip ve referans talepleri.",
+    "schemaName": "Kariyer E-posta Şablonları",
+    "schemaDescription": "Mülakat teşekkürü, maaş pazarlığı, başvuru takibi, teklif reddi ve referans talebi için nazik ve öz e-posta metinleri.",
+    "breadcrumb": "E-posta Şablonları",
+    "heading": "Kariyer E-posta Laboratuvarı ({count} Şablon)",
+    "subtitle": "İK uzmanlarının zamanına saygı duyan kısa ve nazik e-postalar. Konu satırını ve metni kopyalamak veya tek tıkla e-posta uygulamanızı açmak için herhangi bir şablonu seçin.",
+    "openLink": "Şablonu Aç"
+  },
+  "interview-questions": {
+    "title": "Mülakat Soruları ve Örnek Cevaplar - Pratik Hazırlık Rehberleri",
+    "description": "Yapılandırılmış çerçeveler, seviye bazlı örnek yanıtlar, kaçınılması gereken hatalar ve akıllı karşı sorularla en zorlu mülakat sorularına hazırlanın.",
+    "schemaName": "Mülakat Soruları ve Yanıt Çerçeveleri",
+    "schemaDescription": "En yaygın iş görüşmesi soruları için yapılandırılmış cevaplar, değerlendirme kriterleri ve riskli ifadeler.",
+    "breadcrumb": "Mülakat Soruları",
+    "heading": "Mülakat Soruları Laboratuvarı ({count} Kapsamlı Rehber)",
+    "subtitle": "Klasik soruların arkasında işe alım yöneticilerinin gerçekte neyi ölçtüğünü anlayın. Son yanıtınızı sesli olarak {tool} içinde prova edin.",
+    "toolText": "STAR Oluşturucu ve Tempo Sayacı",
+    "openLink": "Çerçeveyi ve Cevapları Gör"
+  },
+  "guides": {
+    "title": "Kariyer ve ATS Rehberleri - Bilgi Merkezleri ve Şablonlar",
+    "description": "EasyCVLab'in 5 açık içerik kütüphanesine ulaşın: {countries} ülke CV rehberi, {resumes} meslek CV örneği, ön yazı senaryoları, kariyer e-posta şablonları ve mülakat rehberleri.",
+    "breadcrumb": "Kariyer Rehberleri",
+    "heading": "Kariyer ve ATS Rehber Merkezi",
+    "subtitle": "Beş açık bilgi kütüphanesini keşfedin veya boş bir taslaktan güvenli teklif kararına ulaşmak için adım adım iş akışlarını takip edin.",
+    "openHub": "Merkezi Aç",
+    "libraries": [
+      {
+        "key": "countries",
+        "label": "Ülke CV Rehberleri",
+        "countTemplate": "{count} Ülke",
+        "desc": "Fotoğraf kuralları, uzunluk, kâğıt boyutu, kimlik bilgileri ve resmi iş portalları."
+      },
+      {
+        "key": "resume-examples",
+        "label": "CV Örnekleri",
+        "countTemplate": "{count} Meslek",
+        "desc": "ATS kelimeleri, sertifikalar, madde iyileştirmeleri ve kopyalanabilir metinler."
+      },
+      {
+        "key": "cover-letters",
+        "label": "Ön Yazı Laboratuvarı",
+        "countTemplate": "{count} Senaryo",
+        "desc": "Kariyer değişikliği, boşluk, yeni mezun, uzaktan iş ve taşınma planları."
+      },
+      {
+        "key": "email-scripts",
+        "label": "E-posta Laboratuvarı",
+        "countTemplate": "{count} Şablon",
+        "desc": "Teşekkür, karşı teklif, takip, teklif reddi ve referans e-postaları."
+      },
+      {
+        "key": "interview-questions",
+        "label": "Mülakat Q&A Merkezi",
+        "countTemplate": "{count} Rehber",
+        "desc": "Yanıt çerçeveleri, örnek cevaplar, riskler ve akıllı karşı sorular."
+      }
+    ],
+    "workflows": [
+      {
+        "step": "İş Akışı A",
+        "title": "Uluslararası Başvuru Hazırlayın",
+        "links": [
+          "Hedef ülke kurallarını inceleyin ({countries} rehber)",
+          "2 ülkeyi yan yana karşılaştırın",
+          "PDF dosyanızı ATS Simülatöründe doğrulayın",
+          "Senaryoya göre Ön Yazılara göz atın"
+        ]
+      },
+      {
+        "step": "İş Akışı B",
+        "title": "Zayıf CV Maddelerini Güçlendirin",
+        "links": [
+          "Mesleğe özel örnekleri inceleyin ({resumes} meslek)",
+          "İş ilanı anahtar kelimelerini eşleştirin",
+          "Edilgen fiilleri Güçlü Fiil Bulucu ile değiştirin",
+          "Sayfa uzunluğunu ve dili denetleyin"
+        ]
+      },
+      {
+        "step": "İş Akışı C",
+        "title": "Mülakat, Teklif ve Takibi Yönetin",
+        "links": [
+          "Mülakat rehberlerini inceleyin ({interviews} rehber)",
+          "STAR Tempo Sayacı ile süre prova edin",
+          "A ve B tekliflerinin gerçek saatlik değerini kıyaslayın",
+          "Teşekkür ve pazarlık e-postalarını gönderin"
+        ]
+      }
+    ],
+    "editorialNote": "Bölgesel kuralları nasıl doğruladığımızı ve özgün örnekler hazırladığımızı görmek ister misiniz? {policy} sayfamızı inceleyin.",
+    "editorialLinkText": "Editoryal ve İnceleme Politikası"
+  }
+}

@@ -1,0 +1,150 @@
+{
+  "code": "pl",
+  "common": {
+    "homeBreadcrumb": "Strona główna",
+    "all": "Wszystkie",
+    "enBadge": "EN",
+    "enEntriesNote": "Uwaga: Pojedyncze poradniki i narzędzia interaktywne otwierają się obecnie po angielsku (oznaczenie EN), podczas gdy trwają tłumaczenia."
+  },
+  "countries": {
+    "title": "{count} Poradników Formatu CV dla Krajów - Standardy Globalne",
+    "description": "Bezpłatne poradniki CV dla {count} rynków pracy: zasady zdjęć, długość, rozmiar papieru, dane osobowe i oficjalne portale pracy.",
+    "schemaName": "{count} Międzynarodowych Poradników Formatu CV",
+    "schemaDescription": "Porównaj nazewnictwo CV/Resume, zdjęcia, objętość, dane osobowe i publiczne portale pracy w {count} krajach.",
+    "breadcrumb": "Standardy według krajów",
+    "heading": "Poradniki Formatu CV ({count} Krajów)",
+    "subtitle": "Wymagania rekrutacyjne mocno różnią się między krajami. Filtruj według regionu, szukaj po nazwie lub porównaj dwa rynki obok siebie.",
+    "ctaCompare": "Porównaj 2 kraje obok siebie",
+    "ctaChecklist": "Otwórz listę kontrolną",
+    "searchPlaceholder": "Szukaj kraju, terminu lub zasady zdjęcia (np. Germany, RODO, Rirekisho)...",
+    "countTemplate": "Wyświetlono {shown} z {total} rynków",
+    "thCountry": "Kraj",
+    "thRegion": "Region",
+    "thTerm": "Preferowany termin",
+    "thLength": "Długość",
+    "thPhoto": "Zasada zdjęcia",
+    "thGuide": "Poradnik",
+    "readLink": "Czytaj"
+  },
+  "resume-examples": {
+    "title": "{count} Przykładów CV według Zawodu - Wzory ATS",
+    "description": "Przeglądaj {count} przykładów CV z realnymi słowami kluczowymi ATS, certyfikatami, poprawkami przed/po i gotowym tekstem.",
+    "schemaName": "{count} Przykładów CV Przyjaznych ATS",
+    "schemaDescription": "Darmowe wzory dla {count} zawodów z listami słów kluczowych ATS, certyfikatami i tekstem do kopiowania.",
+    "breadcrumb": "Przykłady CV",
+    "heading": "Przykłady CV według Zawodu ({count} Stanowisk)",
+    "subtitle": "Każdy poradnik zawiera kluczowe frazy ATS, cenione certyfikaty, ulepszone punkty oraz gotowy tekst do sprawdzenia w {tool1} lub {tool2}.",
+    "tool1Text": "Symulator ATS PDF",
+    "tool2Text": "Dopasowanie słów kluczowych ATS",
+    "searchPlaceholder": "Szukaj zawodu, słowa lub narzędzia (np. Nurse, SQL, Figma, CPA)...",
+    "countTemplate": "Wyświetlono {shown} z {total} zawodów",
+    "metaTemplate": "{keywords} słów kluczowych ATS · {rewrites} poprawek",
+    "viewLink": "Zobacz pełny przykład"
+  },
+  "cover-letters": {
+    "title": "Listy Motywacyjne według Scenariusza - Darmowe Wzory",
+    "description": "Sprawdź praktyczne przykłady listów motywacyjnych: zmiana branży, brak doświadczenia, przerwy w pracy, praca zdalna i relokacja.",
+    "schemaName": "Przykłady i Szablony Listów Motywacyjnych",
+    "schemaDescription": "Bezpłatne poradniki i wzory na zmianę branży, pierwszą pracę, przerwy, pracę zdalną i wyjazd za granicę.",
+    "breadcrumb": "Listy motywacyjne",
+    "heading": "Listy Motywacyjne ({count} Scenariuszy)",
+    "subtitle": "Rekruterzy pomijają sztuczne frazesy. Wybierz scenariusz, aby poznać strukturę, błędy do uniknięcia i przykład, lub użyj narzędzia {tool}.",
+    "toolText": "Generator listu motywacyjnego",
+    "readLink": "Przeczytaj poradnik i przykład"
+  },
+  "email-scripts": {
+    "title": "Szablony E-mail w Rekrutacji - Podziękowanie i Negocjacje",
+    "description": "Gotowe do skopiowania profesjonalne e-maile z tematem i najlepszym czasem wysłania: podziękowanie, kontroferta, przypomnienie i referencje.",
+    "schemaName": "Szablony E-mail dla Kandydatów",
+    "schemaDescription": "Krótkie, uprzejme wiadomości e-mail po rozmowie, do negocjacji płacowych, follow-up i próśb o referencje.",
+    "breadcrumb": "Szablony e-mail",
+    "heading": "Laboratorium E-maili ({count} Szablonów)",
+    "subtitle": "Krótkie i uprzejme wiadomości szanujące czas rekrutera. Otwórz szablon, aby skopiować temat, treść lub uruchomić program pocztowy.",
+    "openLink": "Otwórz szablon"
+  },
+  "interview-questions": {
+    "title": "Pytania na Rozmowę i Przykładowe Odpowiedzi - Poradniki",
+    "description": "Opanuj najtrudniejsze pytania rekrutacyjne dzięki strukturom odpowiedzi, przykładom, błędom do uniknięcia i trafnym pytaniom do rekrutera.",
+    "schemaName": "Pytania na Rozmowę i Ramy Odpowiedzi",
+    "schemaDescription": "Uporządkowane odpowiedzi, kryteria oceny, pułapki oraz pytania końcowe na rozmowę o pracę.",
+    "breadcrumb": "Pytania na rozmowę",
+    "heading": "Laboratorium Rozmów ({count} Poradników)",
+    "subtitle": "Zrozum, co rekruterzy naprawdę sprawdzają w klasycznych pytaniach. Poćwicz swoją odpowiedź na głos w narzędziu {tool}.",
+    "toolText": "Kreator STAR i stoper",
+    "openLink": "Zobacz ramy i odpowiedzi"
+  },
+  "guides": {
+    "title": "Poradniki Kariery i ATS - Baza Wiedzy i Szablony",
+    "description": "Uzyskaj dostęp do 5 bibliotek EasyCVLab: {countries} poradników krajowych, {resumes} przykładów CV, listów, e-maili i poradników na rozmowę.",
+    "breadcrumb": "Poradniki kariery",
+    "heading": "Centrum Poradników Kariery i ATS",
+    "subtitle": "Przeglądaj pięć otwartych bibliotek poniżej lub przejdź krok po kroku od pustego szkicu do pewnego wyboru oferty.",
+    "openHub": "Otwórz dział",
+    "libraries": [
+      {
+        "key": "countries",
+        "label": "Poradniki dla krajów",
+        "countTemplate": "{count} Rynków",
+        "desc": "Zasady zdjęć, długość, papier, dane osobowe i oficjalne portale."
+      },
+      {
+        "key": "resume-examples",
+        "label": "Przykłady CV",
+        "countTemplate": "{count} Zawodów",
+        "desc": "Słowa kluczowe ATS, certyfikaty, poprawki i gotowy tekst."
+      },
+      {
+        "key": "cover-letters",
+        "label": "Listy motywacyjne",
+        "countTemplate": "{count} Scenariuszy",
+        "desc": "Zmiana branży, przerwy, start kariery, zdalna i relokacja."
+      },
+      {
+        "key": "email-scripts",
+        "label": "Szablony e-mail",
+        "countTemplate": "{count} Szablonów",
+        "desc": "Podziękowanie, kontroferta, przypomnienie, odmowa i referencje."
+      },
+      {
+        "key": "interview-questions",
+        "label": "Pytania na rozmowę",
+        "countTemplate": "{count} Poradników",
+        "desc": "Struktury odpowiedzi, przykłady, błędy i mądre pytania."
+      }
+    ],
+    "workflows": [
+      {
+        "step": "Scenariusz A",
+        "title": "Przygotuj aplikację międzynarodową",
+        "links": [
+          "Sprawdź zasady kraju docelowego ({countries} poradników)",
+          "Porównaj 2 kraje obok siebie",
+          "Przetestuj PDF w symulatorze ATS",
+          "Przeglądaj listy motywacyjne"
+        ]
+      },
+      {
+        "step": "Scenariusz B",
+        "title": "Wzmocnij słabe punkty w CV",
+        "links": [
+          "Sprawdź przykłady dla zawodu ({resumes} zawodów)",
+          "Dopasuj słowa kluczowe z ogłoszenia",
+          "Zastąp słabe czasowniki w wyszukiwarce",
+          "Sprawdź objętość i czytelność"
+        ]
+      },
+      {
+        "step": "Scenariusz C",
+        "title": "Rozmowy, oferty i dalszy kontakt",
+        "links": [
+          "Przeczytaj poradniki na rozmowę ({interviews} poradników)",
+          "Zmierz czas odpowiedzi w stoperze STAR",
+          "Porównaj dwie oferty po stawce godzinowej",
+          "Wyślij podziękowanie lub negocjacje e-mail"
+        ]
+      }
+    ],
+    "editorialNote": "Chcesz sprawdzić, jak weryfikujemy zasady lokalne i tworzymy oryginalne przykłady? Przeczytaj naszą {policy}.",
+    "editorialLinkText": "Politykę redakcyjną i weryfikacji"
+  }
+}

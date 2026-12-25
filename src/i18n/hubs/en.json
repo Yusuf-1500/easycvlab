@@ -1,0 +1,150 @@
+{
+  "code": "en",
+  "common": {
+    "homeBreadcrumb": "Home",
+    "all": "All",
+    "enBadge": "EN",
+    "enEntriesNote": "Individual guides and interactive tools open in English directly in your browser."
+  },
+  "countries": {
+    "title": "{count} Country CV & Resume Format Guides - Global Standards",
+    "description": "Free country-by-country CV guides for {count} job markets: photo rules, length, paper size, personal IDs, and official job boards.",
+    "schemaName": "{count} International CV & Resume Format Guides",
+    "schemaDescription": "Compare CV vs resume naming, photo rules, page length, personal details, and official public job boards across {count} global markets.",
+    "breadcrumb": "Country CV Standards",
+    "heading": "CV & Resume Format Guides ({count} Countries)",
+    "subtitle": "Hiring expectations shift sharply across borders. Filter by continent, search by country name, or compare any two markets side by side before tailoring your application.",
+    "ctaCompare": "Compare 2 Countries Side by Side",
+    "ctaChecklist": "Open Interactive Checklist",
+    "searchPlaceholder": "Search country, term, or photo rule (e.g. Germany, RODO, Rirekisho)...",
+    "countTemplate": "Showing {shown} of {total} markets",
+    "thCountry": "Country",
+    "thRegion": "Region",
+    "thTerm": "Preferred Term",
+    "thLength": "Length",
+    "thPhoto": "Photo Rule",
+    "thGuide": "Guide",
+    "readLink": "Read"
+  },
+  "resume-examples": {
+    "title": "{count} Resume Examples by Profession - ATS-Ready Samples",
+    "description": "Browse {count} profession-specific resume examples featuring real ATS keywords, industry certifications, before/after bullet rewrites, and copy-ready plain-text samples.",
+    "schemaName": "{count} ATS-Friendly Resume Examples by Profession",
+    "schemaDescription": "Free profession-specific resume examples covering {count} careers with ATS keyword lists, certifications, before/after bullet rewrites, and copyable plain-text templates.",
+    "breadcrumb": "Resume Examples",
+    "heading": "Resume Examples by Profession ({count} Roles)",
+    "subtitle": "Each guide includes priority ATS keywords, valued certifications, weak-versus-strong bullet rewrites, and a copyable plain-text resume you can test straight inside our {tool1} or {tool2}.",
+    "tool1Text": "PDF ATS Simulator",
+    "tool2Text": "ATS Keyword Matcher",
+    "searchPlaceholder": "Search role, keyword, or software (e.g. Nurse, SQL, Figma, CPA)...",
+    "countTemplate": "Showing {shown} of {total} professions",
+    "metaTemplate": "{keywords} ATS keywords · {rewrites} bullet rewrites",
+    "viewLink": "View Full Example"
+  },
+  "cover-letters": {
+    "title": "Cover Letter Examples by Scenario - Free Templates & Guides",
+    "description": "Browse practical cover letter examples for tricky job search situations: career changes, zero experience, employment gaps, remote roles, and relocating abroad.",
+    "schemaName": "Cover Letter Examples & Scenario Templates",
+    "schemaDescription": "Free scenario-specific cover letter guides and copy-ready templates covering career changes, entry-level roles, employment gaps, remote applications, and international relocation.",
+    "breadcrumb": "Cover Letters",
+    "heading": "Cover Letter Lab ({count} Scenario Guides)",
+    "subtitle": "Real hiring managers skip robotic fluff. Pick your exact application scenario below for structure guidance, dos and don'ts, and a copyable plain-text sample - or draft your own in the {tool}.",
+    "toolText": "Cover Letter Generator",
+    "readLink": "Read Guide & Sample"
+  },
+  "email-scripts": {
+    "title": "Career Email Scripts - Thank-You, Negotiation & Follow-Up",
+    "description": "Copy-ready professional email scripts with subject line ideas and exact send timing: interview thank-you, salary counter-offer, follow-ups, declining offers, and reference requests.",
+    "schemaName": "Career Email Scripts & Copy-Ready Templates",
+    "schemaDescription": "Polite, concise career email scripts for interview thank-yous, salary negotiation, application follow-ups, declining offers, and requesting references.",
+    "breadcrumb": "Email Scripts",
+    "heading": "Career Email Scripts Lab ({count} Templates)",
+    "subtitle": "Short, polite emails that respect recruiter time. Open any template to copy the subject line, body text, or launch your mail app directly with one click.",
+    "openLink": "Open Script"
+  },
+  "interview-questions": {
+    "title": "Interview Questions & Sample Answers - Practical Prep Guides",
+    "description": "Master the toughest job interview questions with structured frameworks, multi-level sample answers, red flags to avoid, and smart questions to ask back.",
+    "schemaName": "Interview Questions & Answer Frameworks",
+    "schemaDescription": "Structured answers, interviewer scoring criteria, red flags to avoid, and follow-up questions for the most common job interview prompts.",
+    "breadcrumb": "Interview Q&A",
+    "heading": "Interview Questions Lab ({count} Deep Guides)",
+    "subtitle": "Understand what hiring managers are actually testing behind every classic prompt. Practice your final story out loud inside our {tool}.",
+    "toolText": "STAR Builder & Pace Timer",
+    "openLink": "See Framework & Answers"
+  },
+  "guides": {
+    "title": "Career & ATS Guides - Playbooks, Templates & Q&A Hubs",
+    "description": "Access all 5 EasyCVLab content libraries: {countries} country CV guides, {resumes} profession resumes, cover letter scenarios, career email scripts, and interview Q&A guides.",
+    "breadcrumb": "Career Guides",
+    "heading": "Career & ATS Playbook Hub",
+    "subtitle": "Explore all five open knowledge libraries below, or follow a step-by-step workflow to go from blank draft to confident offer decision.",
+    "openHub": "Open Hub",
+    "libraries": [
+      {
+        "key": "countries",
+        "label": "Country CV Guides",
+        "countTemplate": "{count} Markets",
+        "desc": "Photo norms, length, paper sizes, IDs, and official job boards worldwide."
+      },
+      {
+        "key": "resume-examples",
+        "label": "Resume Examples",
+        "countTemplate": "{count} Roles",
+        "desc": "ATS keywords, valued certifications, bullet rewrites, and copyable plain text."
+      },
+      {
+        "key": "cover-letters",
+        "label": "Cover Letter Lab",
+        "countTemplate": "{count} Scenarios",
+        "desc": "Career changes, gaps, entry-level, remote, and relocation blueprints."
+      },
+      {
+        "key": "email-scripts",
+        "label": "Email Scripts Lab",
+        "countTemplate": "{count} Templates",
+        "desc": "Thank-you, counter-offer, follow-up, decline, and reference emails."
+      },
+      {
+        "key": "interview-questions",
+        "label": "Interview Q&A Lab",
+        "countTemplate": "{count} Guides",
+        "desc": "Frameworks, multi-level sample answers, red flags, and smart follow-ups."
+      }
+    ],
+    "workflows": [
+      {
+        "step": "Workflow A",
+        "title": "Prepare an International Application",
+        "links": [
+          "Check target country rules ({countries} guides)",
+          "Compare 2 countries side by side",
+          "Verify your PDF inside ATS Simulator",
+          "Browse scenario Cover Letters"
+        ]
+      },
+      {
+        "step": "Workflow B",
+        "title": "Upgrade Weak Resume Bullets",
+        "links": [
+          "Study role-specific examples ({resumes} roles)",
+          "Match job posting keywords",
+          "Swap passive words with Action Verb Finder",
+          "Audit page length & pronouns"
+        ]
+      },
+      {
+        "step": "Workflow C",
+        "title": "Handle Interviews, Offers & Follow-Ups",
+        "links": [
+          "Study Interview Q&A Guides ({interviews} guides)",
+          "Time answers with STAR Pace Timer",
+          "Compare Offer A vs. B real hourly value",
+          "Send polished Thank-You & Negotiation Emails"
+        ]
+      }
+    ],
+    "editorialNote": "Want to see how we verify regional rules and draft original examples? Read our {policy}.",
+    "editorialLinkText": "Editorial & Review Policy"
+  }
+}

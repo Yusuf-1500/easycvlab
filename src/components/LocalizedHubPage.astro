@@ -1,0 +1,673 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { SITE } from '../data/site';
+import { getHubHref, getHubMessages } from '../i18n/hubs';
+import { getLegalHref } from '../i18n/legal';
+import type { Locale } from '../i18n/config';
+import type { HubSlug } from '../i18n/hubsTypes';
+
+interface Props {
+  locale: Locale;
+  hub: HubSlug;
+}
+
+const { locale, hub } = Astro.props;
+const hm = getHubMessages(locale);
+const isDefault = locale === 'en';
+const homeHref = isDefault ? '/' : `/${locale}/`;
+const pageUrl = isDefault ? `${SITE.url}/${hub}/` : `${SITE.url}/${locale}/${hub}/`;
+
+const fmt = (tpl: string, vars: Record<string, string | number>): string => {
+  let out = tpl;
+  for (const [k, v] of Object.entries(vars)) {
+    out = out.replaceAll(`{${k}}`, String(v));
+  }
+  return out;
+};
+
+const splitOne = (text: string, token: string): [string, string] => {
+  const idx = text.indexOf(token);
+  if (idx === -1) return [text, ''];
+  return [text.slice(0, idx), text.slice(idx + token.length)];
+};
+
+const splitTwo = (text: string, t1: string, t2: string): [string, string, string] => {
+  const i1 = text.indexOf(t1);
+  const i2 = text.indexOf(t2);
+  if (i1 === -1 || i2 === -1 || i2 < i1) return [text, '', ''];
+  return [text.slice(0, i1), text.slice(i1 + t1.length, i2), text.slice(i2 + t2.length)];
+};
+
+const countries =
+  hub === 'countries' || hub === 'guides'
+    ? (await getCollection('countries')).sort((a, b) => a.data.country.localeCompare(b.data.country))
+    : [];
+const resumes =
+  hub === 'resume-examples' || hub === 'guides'
+    ? (await getCollection('resumes')).sort((a, b) => a.data.role.localeCompare(b.data.role))
+    : [];
+const letters =
+  hub === 'cover-letters' || hub === 'guides'
+    ? (await getCollection('coverLetters')).sort((a, b) => a.data.scenario.localeCompare(b.data.scenario))
+    : [];
+const scripts =
+  hub === 'email-scripts' || hub === 'guides'
+    ? (await getCollection('emailScripts')).sort((a, b) => a.data.scenario.localeCompare(b.data.scenario))
+    : [];
+const iqGuides =
+  hub === 'interview-questions' || hub === 'guides'
+    ? (await getCollection('interviewQuestions')).sort((a, b) => a.data.topic.localeCompare(b.data.topic))
+    : [];
+
+const regions = ['All', ...Array.from(new Set(countries.map((c) => c.data.region)))];
+const industries = ['All', ...Array.from(new Set(resumes.map((r) => r.data.industry))).sort()];
+
+const countsByLib: Record<string, number> = {
+  countries: countries.length,
+  'resume-examples': resumes.length,
+  'cover-letters': letters.length,
+  'email-scripts': scripts.length,
+  'interview-questions': iqGuides.length,
+};
+
+const workflowHrefs: string[][] = [
+  [
+    getHubHref(locale, 'countries'),
+    '/tools/country-cv-comparator',
+    '/tools/pdf-ats-simulator',
+    getHubHref(locale, 'cover-letters'),
+  ],
+  [
+    getHubHref(locale, 'resume-examples'),
+    '/tools/ats-keyword-matcher',
+    '/tools/action-verb-finder',
+    '/tools/cv-readability-checker',
+  ],
+  [
+    getHubHref(locale, 'interview-questions'),
+    '/tools/star-interview-builder',
+    '/tools/job-offer-comparator',
+    getHubHref(locale, 'email-scripts'),
+  ],
+];
+
+let pageTitle = '';
+let pageDesc = '';
+let schema: Record<string, unknown> | undefined = undefined;
+
+if (hub === 'countries') {
+  pageTitle = fmt(hm.countries.title, { count: countries.length });
+  pageDesc = fmt(hm.countries.description, { count: countries.length });
+  schema = {
+    '@context': 'https://schema.org',
+    '@type': 'CollectionPage',
+    name: fmt(hm.countries.schemaName, { count: countries.length }),
+    url: pageUrl,
+    inLanguage: locale,
+    description: fmt(hm.countries.schemaDescription, { count: countries.length }),
+  };
+} else if (hub === 'resume-examples') {
+  pageTitle = fmt(hm['resume-examples'].title, { count: resumes.length });
+  pageDesc = fmt(hm['resume-examples'].description, { count: resumes.length });
+  schema = {
+    '@context': 'https://schema.org',
+    '@type': 'CollectionPage',
+    name: fmt(hm['resume-examples'].schemaName, { count: resumes.length }),
+    url: pageUrl,
+    inLanguage: locale,
+    description: fmt(hm['resume-examples'].schemaDescription, { count: resumes.length }),
+  };
+} else if (hub === 'cover-letters') {
+  pageTitle = hm['cover-letters'].title;
+  pageDesc = hm['cover-letters'].description;
+  schema = {
+    '@context': 'https://schema.org',
+    '@type': 'CollectionPage',
+    name: hm['cover-letters'].schemaName,
+    url: pageUrl,
+    inLanguage: locale,
+    description: hm['cover-letters'].schemaDescription,
+  };
+} else if (hub === 'email-scripts') {
+  pageTitle = hm['email-scripts'].title;
+  pageDesc = hm['email-scripts'].description;
+  schema = {
+    '@context': 'https://schema.org',
+    '@type': 'CollectionPage',
+    name: hm['email-scripts'].schemaName,
+    url: pageUrl,
+    inLanguage: locale,
+    description: hm['email-scripts'].schemaDescription,
+  };
+} else if (hub === 'interview-questions') {
+  pageTitle = hm['interview-questions'].title;
+  pageDesc = hm['interview-questions'].description;
+  schema = {
+    '@context': 'https://schema.org',
+    '@type': 'CollectionPage',
+    name: hm['interview-questions'].schemaName,
+    url: pageUrl,
+    inLanguage: locale,
+    description: hm['interview-questions'].schemaDescription,
+  };
+} else {
+  pageTitle = hm.guides.title;
+  pageDesc = fmt(hm.guides.description, {
+    countries: countries.length,
+    resumes: resumes.length,
+  });
+}
+
+const reParts =
+  hub === 'resume-examples'
+    ? splitTwo(hm['resume-examples'].subtitle, '{tool1}', '{tool2}')
+    : (['', '', ''] as [string, string, string]);
+const clParts =
+  hub === 'cover-letters'
+    ? splitOne(hm['cover-letters'].subtitle, '{tool}')
+    : (['', ''] as [string, string]);
+const iqParts =
+  hub === 'interview-questions'
+    ? splitOne(hm['interview-questions'].subtitle, '{tool}')
+    : (['', ''] as [string, string]);
+const edParts =
+  hub === 'guides'
+    ? splitOne(hm.guides.editorialNote, '{policy}')
+    : (['', ''] as [string, string]);
+---
+
+<BaseLayout lang={locale} title={pageTitle} description={pageDesc} schema={schema}>
+  {hub === 'countries' && (
+    <>
+      <section class="border-b border-slate-200 bg-white">
+        <div class="mx-auto max-w-6xl px-4 py-12 sm:px-6 lg:py-16">
+          <nav class="text-xs font-medium text-slate-500">
+            <a href={homeHref} class="hover:text-blue-600">{hm.common.homeBreadcrumb}</a>
+            <span class="mx-2">/</span>
+            <span class="text-slate-800">{hm.countries.breadcrumb}</span>
+          </nav>
+          <h1 class="mt-3 text-3xl font-extrabold tracking-tight text-slate-900 sm:text-4xl">
+            {fmt(hm.countries.heading, { count: countries.length })}
+          </h1>
+          <p class="mt-3 max-w-3xl text-base leading-relaxed text-slate-600 sm:text-lg">
+            {hm.countries.subtitle}
+          </p>
+          <div class="mt-6 flex flex-wrap gap-3">
+            <a href="/tools/country-cv-comparator" class="rounded-lg bg-blue-600 px-5 py-2.5 text-sm font-semibold text-white shadow-xs hover:bg-blue-700 transition">
+              {hm.countries.ctaCompare} &rarr;
+            </a>
+            <a href="/tools/country-cv-checklist" class="rounded-lg border border-slate-300 bg-white px-5 py-2.5 text-sm font-semibold text-slate-700 hover:bg-slate-50 transition">
+              {hm.countries.ctaChecklist}
+            </a>
+          </div>
+          {!isDefault && (
+            <p class="mt-4 max-w-3xl rounded-lg border border-blue-100 bg-blue-50/60 px-3.5 py-2 text-xs text-slate-700">
+              {hm.common.enEntriesNote}
+            </p>
+          )}
+        </div>
+      </section>
+
+      <section class="mx-auto max-w-6xl px-4 py-10 sm:px-6 space-y-6">
+        <div class="flex flex-col gap-4 md:flex-row md:items-center md:justify-between">
+          <input
+            id="co-search"
+            type="search"
+            placeholder={hm.countries.searchPlaceholder}
+            class="w-full rounded-xl border border-slate-300 bg-white px-4 py-2.5 text-sm shadow-xs focus:border-blue-500 focus:outline-none md:max-w-md"
+          />
+          <p
+            id="co-count"
+            data-template={hm.countries.countTemplate}
+            class="text-sm font-semibold text-slate-500"
+          >
+            {fmt(hm.countries.countTemplate, { shown: countries.length, total: countries.length })}
+          </p>
+        </div>
+
+        <div id="co-regions" class="flex flex-wrap gap-2">
+          {regions.map((reg, idx) => (
+            <button
+              type="button"
+              data-reg={reg}
+              class={`co-reg-btn cursor-pointer rounded-full px-3.5 py-1.5 text-xs font-semibold transition ${
+                idx === 0 ? 'bg-slate-900 text-white' : 'border border-slate-200 bg-white text-slate-700 hover:border-slate-400'
+              }`}
+            >
+              {reg === 'All' ? hm.common.all : reg}
+            </button>
+          ))}
+        </div>
+
+        <div class="overflow-x-auto rounded-2xl border border-slate-200 bg-white shadow-xs">
+          <table class="w-full min-w-[700px] text-start text-sm">
+            <thead class="border-b border-slate-200 bg-slate-50 text-xs uppercase tracking-wider text-slate-600">
+              <tr>
+                <th class="px-5 py-3.5 font-bold">{hm.countries.thCountry}</th>
+                <th class="px-5 py-3.5 font-bold">{hm.countries.thRegion}</th>
+                <th class="px-5 py-3.5 font-bold">{hm.countries.thTerm}</th>
+                <th class="px-5 py-3.5 font-bold">{hm.countries.thLength}</th>
+                <th class="px-5 py-3.5 font-bold">{hm.countries.thPhoto}</th>
+                <th class="px-5 py-3.5 font-bold">{hm.countries.thGuide}</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-slate-100">
+              {countries.map(({ id, data }) => (
+                <tr
+                  data-region={data.region}
+                  data-search={`${data.country} ${data.region} ${data.preferredTerm} ${data.photoRule} ${data.description}`.toLowerCase()}
+                  class="co-row hover:bg-slate-50/70 transition"
+                >
+                  <td class="px-5 py-3.5 font-bold text-slate-900">{data.country}</td>
+                  <td class="px-5 py-3.5 text-xs font-semibold text-slate-500">{data.region}</td>
+                  <td class="px-5 py-3.5 text-slate-700">{data.preferredTerm}</td>
+                  <td class="px-5 py-3.5 text-slate-700">{data.standardLength}</td>
+                  <td class="px-5 py-3.5 text-slate-700">{data.photoRule}</td>
+                  <td class="px-5 py-3.5">
+                    <a href={`/countries/${id}`} class="inline-flex items-center gap-1.5 font-semibold text-blue-600 hover:underline">
+                      <span>{hm.countries.readLink} &rarr;</span>
+                      {!isDefault && (
+                        <span class="rounded bg-slate-100 px-1 py-0.5 text-[10px] font-bold text-slate-500">{hm.common.enBadge}</span>
+                      )}
+                    </a>
+                  </td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <script>
+        const searchEl = document.getElementById('co-search') as HTMLInputElement;
+        const countEl = document.getElementById('co-count') as HTMLParagraphElement;
+        const tpl = countEl?.dataset.template ?? 'Showing {shown} of {total}';
+        const regBtns = Array.from(document.querySelectorAll('.co-reg-btn')) as HTMLButtonElement[];
+        const rows = Array.from(document.querySelectorAll('.co-row')) as HTMLTableRowElement[];
+        let activeReg = 'All';
+
+        const filter = () => {
+          const q = searchEl.value.trim().toLowerCase();
+          let shown = 0;
+          rows.forEach((tr) => {
+            const regOk = activeReg === 'All' || tr.dataset.region === activeReg;
+            const txtOk = !q || (tr.dataset.search ?? '').includes(q);
+            const vis = regOk && txtOk;
+            tr.classList.toggle('hidden', !vis);
+            if (vis) shown++;
+          });
+          countEl.textContent = tpl.replaceAll('{shown}', String(shown)).replaceAll('{total}', String(rows.length));
+        };
+
+        regBtns.forEach((btn) => {
+          btn.addEventListener('click', () => {
+            activeReg = btn.dataset.reg ?? 'All';
+            regBtns.forEach((b) => {
+              const on = b === btn;
+              b.className = `co-reg-btn cursor-pointer rounded-full px-3.5 py-1.5 text-xs font-semibold transition ${
+                on ? 'bg-slate-900 text-white' : 'border border-slate-200 bg-white text-slate-700 hover:border-slate-400'
+              }`;
+            });
+            filter();
+          });
+        });
+
+        searchEl.addEventListener('input', filter);
+      </script>
+    </>
+  )}
+
+  {hub === 'resume-examples' && (
+    <>
+      <section class="border-b border-slate-200 bg-white">
+        <div class="mx-auto max-w-6xl px-4 py-12 sm:px-6 lg:py-16">
+          <nav class="text-xs font-medium text-slate-500">
+            <a href={homeHref} class="hover:text-blue-600">{hm.common.homeBreadcrumb}</a>
+            <span class="mx-2">/</span>
+            <span class="text-slate-800">{hm['resume-examples'].breadcrumb}</span>
+          </nav>
+          <h1 class="mt-3 text-3xl font-extrabold tracking-tight text-slate-900 sm:text-4xl">
+            {fmt(hm['resume-examples'].heading, { count: resumes.length })}
+          </h1>
+          <p class="mt-3 max-w-3xl text-base leading-relaxed text-slate-600 sm:text-lg">
+            {reParts[0]}
+            <a href="/tools/pdf-ats-simulator" class="font-semibold text-blue-600 underline">{hm['resume-examples'].tool1Text}</a>
+            {reParts[1]}
+            <a href="/tools/ats-keyword-matcher" class="font-semibold text-blue-600 underline">{hm['resume-examples'].tool2Text}</a>
+            {reParts[2]}
+          </p>
+          {!isDefault && (
+            <p class="mt-4 max-w-3xl rounded-lg border border-blue-100 bg-blue-50/60 px-3.5 py-2 text-xs text-slate-700">
+              {hm.common.enEntriesNote}
+            </p>
+          )}
+        </div>
+      </section>
+
+      <section class="mx-auto max-w-6xl px-4 py-10 sm:px-6 space-y-6">
+        <div class="flex flex-col gap-4 md:flex-row md:items-center md:justify-between">
+          <input
+            id="re-search"
+            type="search"
+            placeholder={hm['resume-examples'].searchPlaceholder}
+            class="w-full rounded-xl border border-slate-300 bg-white px-4 py-2.5 text-sm shadow-xs focus:border-blue-500 focus:outline-none md:max-w-md"
+          />
+          <p
+            id="re-count"
+            data-template={hm['resume-examples'].countTemplate}
+            class="text-sm font-semibold text-slate-500"
+          >
+            {fmt(hm['resume-examples'].countTemplate, { shown: resumes.length, total: resumes.length })}
+          </p>
+        </div>
+
+        <div id="re-industries" class="flex flex-wrap gap-2">
+          {industries.map((ind, idx) => (
+            <button
+              type="button"
+              data-ind={ind}
+              class={`re-ind-btn cursor-pointer rounded-full px-3.5 py-1.5 text-xs font-semibold transition ${
+                idx === 0 ? 'bg-slate-900 text-white' : 'border border-slate-200 bg-white text-slate-700 hover:border-slate-400'
+              }`}
+            >
+              {ind === 'All' ? hm.common.all : ind}
+            </button>
+          ))}
+        </div>
+
+        <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+          {resumes.map(({ id, data }) => (
+            <article
+              data-industry={data.industry}
+              data-search={`${data.role} ${data.industry} ${data.experienceLevel} ${data.description} ${data.topKeywords.join(' ')}`.toLowerCase()}
+              class="re-card flex flex-col rounded-xl border border-slate-200 bg-white p-6 shadow-xs transition hover:border-blue-300 hover:shadow-md"
+            >
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <div class="flex flex-wrap items-center gap-2">
+                  <span class="rounded-md bg-blue-50 px-2.5 py-1 text-xs font-semibold text-blue-700">{data.industry}</span>
+                  <span class="rounded-md bg-slate-100 px-2.5 py-1 text-xs font-medium text-slate-600">{data.idealLength}</span>
+                </div>
+                {!isDefault && (
+                  <span class="rounded bg-slate-100 px-1.5 py-0.5 text-[10px] font-bold text-slate-500">{hm.common.enBadge}</span>
+                )}
+              </div>
+              <h2 class="mt-4 text-xl font-bold text-slate-900">{data.role}</h2>
+              <p class="mt-2 flex-1 text-sm leading-relaxed text-slate-600">{data.description}</p>
+              <p class="mt-4 text-xs text-slate-500">
+                {fmt(hm['resume-examples'].metaTemplate, {
+                  keywords: data.topKeywords.length,
+                  rewrites: data.bulletComparisons.length,
+                })}
+              </p>
+              <a href={`/resume-examples/${id}`} class="mt-4 inline-flex items-center text-sm font-semibold text-blue-600 hover:text-blue-700">
+                {hm['resume-examples'].viewLink} &rarr;
+              </a>
+            </article>
+          ))}
+        </div>
+      </section>
+
+      <script>
+        const searchEl = document.getElementById('re-search') as HTMLInputElement;
+        const countEl = document.getElementById('re-count') as HTMLParagraphElement;
+        const tpl = countEl?.dataset.template ?? 'Showing {shown} of {total}';
+        const btns = Array.from(document.querySelectorAll('.re-ind-btn')) as HTMLButtonElement[];
+        const cards = Array.from(document.querySelectorAll('.re-card')) as HTMLElement[];
+        let activeInd = 'All';
+
+        const applyFilter = () => {
+          const q = searchEl.value.trim().toLowerCase();
+          let shown = 0;
+          cards.forEach((card) => {
+            const indOk = activeInd === 'All' || card.dataset.industry === activeInd;
+            const txtOk = !q || (card.dataset.search ?? '').includes(q);
+            const vis = indOk && txtOk;
+            card.classList.toggle('hidden', !vis);
+            if (vis) shown++;
+          });
+          countEl.textContent = tpl.replaceAll('{shown}', String(shown)).replaceAll('{total}', String(cards.length));
+        };
+
+        btns.forEach((btn) => {
+          btn.addEventListener('click', () => {
+            activeInd = btn.dataset.ind ?? 'All';
+            btns.forEach((b) => {
+              const on = b === btn;
+              b.className = `re-ind-btn cursor-pointer rounded-full px-3.5 py-1.5 text-xs font-semibold transition ${
+                on ? 'bg-slate-900 text-white' : 'border border-slate-200 bg-white text-slate-700 hover:border-slate-400'
+              }`;
+            });
+            applyFilter();
+          });
+        });
+
+        searchEl.addEventListener('input', applyFilter);
+      </script>
+    </>
+  )}
+
+  {hub === 'cover-letters' && (
+    <>
+      <section class="border-b border-slate-200 bg-white">
+        <div class="mx-auto max-w-6xl px-4 py-12 sm:px-6 lg:py-16">
+          <nav class="text-xs font-medium text-slate-500">
+            <a href={homeHref} class="hover:text-blue-600">{hm.common.homeBreadcrumb}</a>
+            <span class="mx-2">/</span>
+            <span class="text-slate-800">{hm['cover-letters'].breadcrumb}</span>
+          </nav>
+          <h1 class="mt-3 text-3xl font-extrabold tracking-tight text-slate-900 sm:text-4xl">
+            {fmt(hm['cover-letters'].heading, { count: letters.length })}
+          </h1>
+          <p class="mt-3 max-w-3xl text-base leading-relaxed text-slate-600 sm:text-lg">
+            {clParts[0]}
+            <a href="/tools/cover-letter-generator" class="font-semibold text-blue-600 underline">{hm['cover-letters'].toolText}</a>
+            {clParts[1]}
+          </p>
+          {!isDefault && (
+            <p class="mt-4 max-w-3xl rounded-lg border border-blue-100 bg-blue-50/60 px-3.5 py-2 text-xs text-slate-700">
+              {hm.common.enEntriesNote}
+            </p>
+          )}
+        </div>
+      </section>
+
+      <section class="mx-auto max-w-6xl px-4 py-12 sm:px-6">
+        <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+          {letters.map(({ id, data }) => (
+            <article class="flex flex-col rounded-xl border border-slate-200 bg-white p-6 shadow-xs transition hover:border-blue-300 hover:shadow-md">
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <div class="flex flex-wrap items-center gap-2">
+                  <span class="rounded-md bg-blue-50 px-2.5 py-1 text-xs font-semibold text-blue-700">{data.category}</span>
+                  <span class="rounded-md bg-slate-100 px-2.5 py-1 text-xs font-medium text-slate-600">{data.idealLength}</span>
+                </div>
+                {!isDefault && (
+                  <span class="rounded bg-slate-100 px-1.5 py-0.5 text-[10px] font-bold text-slate-500">{hm.common.enBadge}</span>
+                )}
+              </div>
+              <h2 class="mt-4 text-xl font-bold text-slate-900">{data.scenario}</h2>
+              <p class="mt-2 flex-1 text-sm leading-relaxed text-slate-600">{data.description}</p>
+              <a href={`/cover-letters/${id}`} class="mt-5 inline-flex items-center text-sm font-semibold text-blue-600 hover:text-blue-700">
+                {hm['cover-letters'].readLink} &rarr;
+              </a>
+            </article>
+          ))}
+        </div>
+      </section>
+    </>
+  )}
+
+  {hub === 'email-scripts' && (
+    <>
+      <section class="border-b border-slate-200 bg-white">
+        <div class="mx-auto max-w-6xl px-4 py-12 sm:px-6 lg:py-16">
+          <nav class="text-xs font-medium text-slate-500">
+            <a href={homeHref} class="hover:text-blue-600">{hm.common.homeBreadcrumb}</a>
+            <span class="mx-2">/</span>
+            <span class="text-slate-800">{hm['email-scripts'].breadcrumb}</span>
+          </nav>
+          <h1 class="mt-3 text-3xl font-extrabold tracking-tight text-slate-900 sm:text-4xl">
+            {fmt(hm['email-scripts'].heading, { count: scripts.length })}
+          </h1>
+          <p class="mt-3 max-w-3xl text-base leading-relaxed text-slate-600 sm:text-lg">
+            {hm['email-scripts'].subtitle}
+          </p>
+          {!isDefault && (
+            <p class="mt-4 max-w-3xl rounded-lg border border-blue-100 bg-blue-50/60 px-3.5 py-2 text-xs text-slate-700">
+              {hm.common.enEntriesNote}
+            </p>
+          )}
+        </div>
+      </section>
+
+      <section class="mx-auto max-w-6xl px-4 py-12 sm:px-6">
+        <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+          {scripts.map(({ id, data }) => (
+            <article class="flex flex-col rounded-xl border border-slate-200 bg-white p-6 shadow-xs transition hover:border-blue-300 hover:shadow-md">
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <div class="flex flex-wrap items-center gap-2">
+                  <span class="rounded-md bg-blue-50 px-2.5 py-1 text-xs font-semibold text-blue-700">{data.stage}</span>
+                  <span class="rounded-md bg-emerald-50 px-2.5 py-1 text-xs font-medium text-emerald-700">{data.timing}</span>
+                </div>
+                {!isDefault && (
+                  <span class="rounded bg-slate-100 px-1.5 py-0.5 text-[10px] font-bold text-slate-500">{hm.common.enBadge}</span>
+                )}
+              </div>
+              <h2 class="mt-4 text-xl font-bold text-slate-900">{data.scenario}</h2>
+              <p class="mt-2 flex-1 text-sm leading-relaxed text-slate-600">{data.description}</p>
+              <a href={`/email-scripts/${id}`} class="mt-5 inline-flex items-center text-sm font-semibold text-blue-600 hover:text-blue-700">
+                {hm['email-scripts'].openLink} &rarr;
+              </a>
+            </article>
+          ))}
+        </div>
+      </section>
+    </>
+  )}
+
+  {hub === 'interview-questions' && (
+    <>
+      <section class="border-b border-slate-200 bg-white">
+        <div class="mx-auto max-w-6xl px-4 py-12 sm:px-6 lg:py-16">
+          <nav class="text-xs font-medium text-slate-500">
+            <a href={homeHref} class="hover:text-blue-600">{hm.common.homeBreadcrumb}</a>
+            <span class="mx-2">/</span>
+            <span class="text-slate-800">{hm['interview-questions'].breadcrumb}</span>
+          </nav>
+          <h1 class="mt-3 text-3xl font-extrabold tracking-tight text-slate-900 sm:text-4xl">
+            {fmt(hm['interview-questions'].heading, { count: iqGuides.length })}
+          </h1>
+          <p class="mt-3 max-w-3xl text-base leading-relaxed text-slate-600 sm:text-lg">
+            {iqParts[0]}
+            <a href="/tools/star-interview-builder" class="font-semibold text-blue-600 underline">{hm['interview-questions'].toolText}</a>
+            {iqParts[1]}
+          </p>
+          {!isDefault && (
+            <p class="mt-4 max-w-3xl rounded-lg border border-blue-100 bg-blue-50/60 px-3.5 py-2 text-xs text-slate-700">
+              {hm.common.enEntriesNote}
+            </p>
+          )}
+        </div>
+      </section>
+
+      <section class="mx-auto max-w-6xl px-4 py-12 sm:px-6">
+        <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+          {iqGuides.map(({ id, data }) => (
+            <article class="flex flex-col rounded-xl border border-slate-200 bg-white p-6 shadow-xs transition hover:border-blue-300 hover:shadow-md">
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <div class="flex flex-wrap items-center gap-2">
+                  <span class="rounded-md bg-blue-50 px-2.5 py-1 text-xs font-semibold text-blue-700">{data.category}</span>
+                  <span class="rounded-md bg-amber-50 px-2.5 py-1 text-xs font-medium text-amber-800">{data.difficulty}</span>
+                </div>
+                {!isDefault && (
+                  <span class="rounded bg-slate-100 px-1.5 py-0.5 text-[10px] font-bold text-slate-500">{hm.common.enBadge}</span>
+                )}
+              </div>
+              <h2 class="mt-4 text-xl font-bold text-slate-900">{data.topic}</h2>
+              <p class="mt-2 flex-1 text-sm leading-relaxed text-slate-600">{data.description}</p>
+              <a href={`/interview-questions/${id}`} class="mt-5 inline-flex items-center text-sm font-semibold text-blue-600 hover:text-blue-700">
+                {hm['interview-questions'].openLink} &rarr;
+              </a>
+            </article>
+          ))}
+        </div>
+      </section>
+    </>
+  )}
+
+  {hub === 'guides' && (
+    <>
+      <section class="border-b border-slate-200 bg-white">
+        <div class="mx-auto max-w-6xl px-4 py-12 sm:px-6 lg:py-16">
+          <nav class="text-xs font-medium text-slate-500">
+            <a href={homeHref} class="hover:text-blue-600">{hm.common.homeBreadcrumb}</a>
+            <span class="mx-2">/</span>
+            <span class="text-slate-800">{hm.guides.breadcrumb}</span>
+          </nav>
+          <h1 class="mt-3 text-3xl font-extrabold tracking-tight text-slate-900 sm:text-4xl">
+            {hm.guides.heading}
+          </h1>
+          <p class="mt-3 max-w-2xl text-base leading-relaxed text-slate-600 sm:text-lg">
+            {hm.guides.subtitle}
+          </p>
+        </div>
+      </section>
+
+      <section class="mx-auto max-w-6xl px-4 py-12 sm:px-6 space-y-12">
+        <div class="grid gap-5 sm:grid-cols-2 lg:grid-cols-5">
+          {hm.guides.libraries.map((lib) => (
+            <a
+              href={getHubHref(locale, lib.key)}
+              class="flex flex-col rounded-2xl border border-slate-200 bg-white p-5 shadow-xs hover:border-blue-400 hover:shadow-md transition"
+            >
+              <span class="w-fit rounded-md bg-emerald-50 px-2 py-0.5 text-[11px] font-bold text-emerald-700 ring-1 ring-emerald-200">
+                {fmt(lib.countTemplate, { count: countsByLib[lib.key] })}
+              </span>
+              <h2 class="mt-3 text-base font-bold text-slate-900">{lib.label}</h2>
+              <p class="mt-1.5 flex-1 text-xs leading-relaxed text-slate-600">{lib.desc}</p>
+              <span class="mt-4 text-xs font-semibold text-blue-600">{hm.guides.openHub} &rarr;</span>
+            </a>
+          ))}
+        </div>
+
+        <div class="grid gap-6 md:grid-cols-3">
+          {hm.guides.workflows.map((wf, wIdx) => (
+            <article class="rounded-2xl border border-slate-200 bg-white p-6 shadow-xs">
+              <span class="rounded-md bg-blue-50 px-2.5 py-1 text-xs font-semibold text-blue-700">{wf.step}</span>
+              <h2 class="mt-3 text-lg font-bold text-slate-900">{wf.title}</h2>
+              <ol class="mt-4 space-y-2.5 text-sm">
+                {wf.links.map((lk, i) => (
+                  <li>
+                    <a
+                      href={workflowHrefs[wIdx][i]}
+                      class="flex items-start gap-2.5 rounded-lg p-1.5 text-slate-700 hover:bg-slate-50 hover:text-blue-700 transition"
+                    >
+                      <span class="flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-slate-100 text-[11px] font-bold text-slate-600">
+                        {i + 1}
+                      </span>
+                      <span>
+                        {fmt(lk, {
+                          countries: countries.length,
+                          resumes: resumes.length,
+                          interviews: iqGuides.length,
+                        })}
+                      </span>
+                    </a>
+                  </li>
+                ))}
+              </ol>
+            </article>
+          ))}
+        </div>
+
+        <div class="rounded-2xl border border-slate-200 bg-white p-6 sm:p-8 text-sm text-slate-600">
+          {edParts[0]}
+          <a href={getLegalHref(locale, 'editorial-policy')} class="font-semibold text-blue-600 underline">
+            {hm.guides.editorialLinkText}
+          </a>
+          {edParts[1]}
+        </div>
+      </section>
+    </>
+  )}
+</BaseLayout>

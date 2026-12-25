@@ -7,6 +7,7 @@ import { LOCALE_META, type Locale } from '../i18n/config';
 import { getMessages } from '../i18n/index';
 import { getToolMessages, getToolSlug, hasToolsLocale } from '../i18n/tools';
 import { getLegalHref } from '../i18n/legal';
+import { getHubHref } from '../i18n/hubs';
 import { getAlternatesForPath, getLocaleFromPath } from '../i18n/routes';
 
 interface Props {
@@ -35,6 +36,12 @@ const editorialHref = getLegalHref(currentLocale, 'editorial-policy');
 const contactHref = getLegalHref(currentLocale, 'contact');
 const privacyHref = getLegalHref(currentLocale, 'privacy-policy');
 const termsHref = getLegalHref(currentLocale, 'terms');
+const countriesHref = getHubHref(currentLocale, 'countries');
+const resumesHref = getHubHref(currentLocale, 'resume-examples');
+const coverLettersHref = getHubHref(currentLocale, 'cover-letters');
+const emailScriptsHref = getHubHref(currentLocale, 'email-scripts');
+const interviewHref = getHubHref(currentLocale, 'interview-questions');
+const guidesHref = getHubHref(currentLocale, 'guides');
 
 const year = new Date().getFullYear();
 const copyrightText = msg.footer.rights.replace('{year}', String(year));
@@ -122,9 +129,9 @@ const defaultSchema = {
             </div>
           </details>
 
-          <a href="/countries" class="hover:text-blue-600 transition">{msg.nav.countries}</a>
-          <a href="/resume-examples" class="hover:text-blue-600 transition">{msg.nav.examples}</a>
-          <a href="/guides" class="hover:text-blue-600 transition">{msg.nav.guides}</a>
+          <a href={countriesHref} class="hover:text-blue-600 transition">{msg.nav.countries}</a>
+          <a href={resumesHref} class="hover:text-blue-600 transition">{msg.nav.examples}</a>
+          <a href={guidesHref} class="hover:text-blue-600 transition">{msg.nav.guides}</a>
           <a href={aboutHref} class="hover:text-blue-600 transition">{msg.nav.about}</a>
         </nav>
 
@@ -151,9 +158,9 @@ const defaultSchema = {
             </summary>
             <div class="absolute end-0 mt-2 w-56 rounded-xl border border-slate-200 bg-white p-2 shadow-lg">
               <a href={toolsHubHref} class="block rounded-lg px-3 py-2 text-sm font-semibold text-blue-600 hover:bg-blue-50">{msg.nav.viewAllTools}</a>
-              <a href="/countries" class="block rounded-lg px-3 py-2 text-sm text-slate-700 hover:bg-slate-50">{msg.nav.countries}</a>
-              <a href="/resume-examples" class="block rounded-lg px-3 py-2 text-sm text-slate-700 hover:bg-slate-50">{msg.nav.examples}</a>
-              <a href="/guides" class="block rounded-lg px-3 py-2 text-sm text-slate-700 hover:bg-slate-50">{msg.nav.guides}</a>
+              <a href={countriesHref} class="block rounded-lg px-3 py-2 text-sm text-slate-700 hover:bg-slate-50">{msg.nav.countries}</a>
+              <a href={resumesHref} class="block rounded-lg px-3 py-2 text-sm text-slate-700 hover:bg-slate-50">{msg.nav.examples}</a>
+              <a href={guidesHref} class="block rounded-lg px-3 py-2 text-sm text-slate-700 hover:bg-slate-50">{msg.nav.guides}</a>
               <div class="my-1 border-t border-slate-100"></div>
               <a href={aboutHref} class="block rounded-lg px-3 py-2 text-xs text-slate-600 hover:bg-slate-50">{msg.footer.links.about}</a>
               <a href={editorialHref} class="block rounded-lg px-3 py-2 text-xs text-slate-600 hover:bg-slate-50">{msg.footer.links.editorialPolicy}</a>
@@ -179,12 +186,12 @@ const defaultSchema = {
         <div>
           <p class="text-sm font-semibold uppercase tracking-wider text-slate-900">{msg.footer.knowledgeBase}</p>
           <ul class="mt-3 space-y-2 text-sm text-slate-600">
-            <li><a href="/countries" class="hover:text-blue-600">{msg.footer.links.countries}</a></li>
-            <li><a href="/resume-examples" class="hover:text-blue-600">{msg.footer.links.examples}</a></li>
-            <li><a href="/cover-letters" class="hover:text-blue-600">{msg.footer.links.coverLetters}</a></li>
-            <li><a href="/email-scripts" class="hover:text-blue-600">{msg.footer.links.emailScripts}</a></li>
-            <li><a href="/interview-questions" class="hover:text-blue-600">{msg.footer.links.interviewQa}</a></li>
-            <li><a href="/guides" class="hover:text-blue-600">{msg.footer.links.guides}</a></li>
+            <li><a href={countriesHref} class="hover:text-blue-600">{msg.footer.links.countries}</a></li>
+            <li><a href={resumesHref} class="hover:text-blue-600">{msg.footer.links.examples}</a></li>
+            <li><a href={coverLettersHref} class="hover:text-blue-600">{msg.footer.links.coverLetters}</a></li>
+            <li><a href={emailScriptsHref} class="hover:text-blue-600">{msg.footer.links.emailScripts}</a></li>
+            <li><a href={interviewHref} class="hover:text-blue-600">{msg.footer.links.interviewQa}</a></li>
+            <li><a href={guidesHref} class="hover:text-blue-600">{msg.footer.links.guides}</a></li>
             <li><a href={toolsHubHref} class="hover:text-blue-600">{msg.footer.links.allTools}</a></li>
           </ul>
         </div>

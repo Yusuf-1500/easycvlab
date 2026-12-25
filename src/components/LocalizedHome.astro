@@ -3,6 +3,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import { SITE } from '../data/site';
 import { getMessages } from '../i18n/index';
 import { hasToolsLocale } from '../i18n/tools';
+import { getHubHref } from '../i18n/hubs';
 import type { Locale } from '../i18n/config';
 
 interface Props {
@@ -24,11 +25,11 @@ const toolHrefMap: Record<string, string> = {
 };
 
 const libraryHrefMap: Record<string, string> = {
-  countries: '/countries',
-  'resume-examples': '/resume-examples',
-  'cover-letters': '/cover-letters',
-  'email-scripts': '/email-scripts',
-  'interview-questions': '/interview-questions',
+  countries: getHubHref(locale, 'countries'),
+  'resume-examples': getHubHref(locale, 'resume-examples'),
+  'cover-letters': getHubHref(locale, 'cover-letters'),
+  'email-scripts': getHubHref(locale, 'email-scripts'),
+  'interview-questions': getHubHref(locale, 'interview-questions'),
 };
 
 const schema = {
@@ -78,7 +79,7 @@ const schema = {
         <a href={toolsHubHref} class="rounded-lg bg-blue-600 px-5 py-3 text-sm font-semibold text-white hover:bg-blue-700 transition">
           {msg.home.ctaPrimary} &rarr;
         </a>
-        <a href="/countries" class="rounded-lg border border-slate-300 bg-white px-5 py-3 text-sm font-semibold text-slate-700 hover:bg-slate-50 transition">
+        <a href={libraryHrefMap.countries} class="rounded-lg border border-slate-300 bg-white px-5 py-3 text-sm font-semibold text-slate-700 hover:bg-slate-50 transition">
           {msg.home.ctaSecondary}
         </a>
       </div>
