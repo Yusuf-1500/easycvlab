@@ -61,7 +61,7 @@
 - [x] Launch /cover-letters, /email-scripts, and /interview-questions Content Collections silos (24 guides live)
 - [x] Target milestone: 120+ unique, cross-linked static pages (120 live!)
 
-### Phase 8: Production Launch, Cloudflare & AdSense (COMPLETED) (COMPLETED)
+### Phase 8: Production Launch, Cloudflare & AdSense (COMPLETED)
 - [ ] Push repository to GitHub and connect Cloudflare Pages to easycvlab.com
 - [ ] Configure Cloudflare Email Routing (hello@easycvlab.com -> personal inbox)
 - [ ] Submit sitemap-index.xml to Google Search Console & Bing Webmaster Tools
@@ -81,4 +81,5 @@
 ### Phase 9: Multi-Language Expansion (11 Languages) (9A DONE)
 - [x] Configure Astro i18n routing for 11 languages (en, tr, es, de, fr, pt, it, pl, ru, ar RTL, ja) with reciprocal hreflang & x-default
 - [x] Localize core UI shell (BaseLayout, header/footer, LanguageSwitcher, RTL support, scripts/audit-i18n.mjs)
-- [ ] Phase 9B: Localize top interactive tools & core guides across active languages
+- [x] Phase 9B: Localize /tools/ hub, 7 categories, 23 tool cards & mega-menu across 11 languages (141 pages, 22 reciprocal hreflang pages)
+- [ ] Phase 9C: Localize legal/trust pages or top interactive tools across 11 languages
