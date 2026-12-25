@@ -1,0 +1,113 @@
+{
+  "code": "ja",
+  "slug": "global-gpa-converter",
+  "meta": {
+    "title": "世界GPA換算ツール - 米国4.0・ドイツ式・英国・仏20点・インドCGPA",
+    "description": "米国4.0 GPA、ドイツ修正バイエルン方式（1.0-5.0）、英国Honours、フランス20点満点、インド10点CGPA、百分率、独自スケールを透明な計算式で相互変換します。",
+    "heading": "世界GPA・国際成績換算ツール",
+    "summary": "海外大学院出願・奨学金・英文CV作成に向けて、6つの主要成績評価システム間でスコアをリアルタイム計算式付きで換算できます。",
+    "breadcrumbLabel": "世界GPA換算",
+    "privacyNote": "100%ローカル計算エンジン — 修正バイエルン方式の計算式を明示",
+    "nextStepHeading": "次におすすめのステップ",
+    "schemaName": "世界GPA・国際成績換算ツール",
+    "schemaDescription": "米国4.0 GPA、ドイツ修正バイエルン方式（1.0-5.0）、英国Honours、フランス/20、インドCGPA 10点満点、独自スケール間で大学成績を換算します。"
+  },
+  "nextSteps": [
+    {
+      "key": "germany-cv-format",
+      "title": "ドイツCV（Lebenslauf）ガイド",
+      "desc": "ドイツ形式の成績表記・CEFR語学レベル・卒業論文の書き方を確認できます。"
+    },
+    {
+      "key": "pdf-dossier-merger",
+      "title": "応募書類PDF結合ツール",
+      "desc": "CV・志望理由書・成績証明書を提出用の1つのPDFファイルに結合します。"
+    },
+    {
+      "key": "country-cv-checklist",
+      "title": "国別CVチェックリスト",
+      "desc": "応募前に世界30市場の提出ルールをチェックできます。"
+    }
+  ],
+  "workspace": {
+    "systemLabel": "元の成績評価システム",
+    "systems": {
+      "us4": "米国 4.0 GPA（合格下限：2.0）",
+      "pct": "百分率（0 - 100%、合格下限：50%）",
+      "de": "ドイツ成績（1.0 最高 - 4.0 合格）",
+      "fr": "フランス /20（合格下限：10/20）",
+      "in": "インド 10点CGPA（合格下限：4.0）",
+      "custom": "カスタムスケール（満点・合格下限を指定）"
+    },
+    "scoreLabel": "成績・スコア",
+    "hints": {
+      "us4": "範囲：0.00〜4.00（仮定の合格下限：2.00）",
+      "pct": "範囲：0〜100%（仮定の合格下限：50%）",
+      "de": "範囲：1.0（最高）〜4.0（合格）/ 5.0（不合格）",
+      "fr": "範囲：0〜20（合格下限：10/20）",
+      "in": "範囲：0.0〜10.0 CGPA",
+      "custom": "ご自身のスコアと満点・最低合格点を入力してください"
+    },
+    "indiaMultLabel": "インド CGPA→% 換算ルール",
+    "indiaMult95": "CGPA × 9.5（CBSE目安式）",
+    "indiaMult10": "CGPA × 10（線形10点スケール）",
+    "customMaxLabel": "満点（最大可能点）",
+    "customMinPassLabel": "最低合格点",
+    "formulaBoxTitle": "修正バイエルン方式・ライブ計算（ドイツ）",
+    "disclaimerLead": "ECTS・入試評価に関するご注意：",
+    "disclaimerBody": "換算結果は標準的な線形計算式に基づく参考値です。公式審査機関（uni-assist、WES、UK ENIC等）は大学ごとの独自基準を適用する場合があります。成績証明書の公式表記を書き換えず、括弧書きの補足としてのみ記載してください。",
+    "table": {
+      "thUs": "米国 4.0",
+      "thPct": "百分率",
+      "thDe": "ドイツ (1.0-4.0)",
+      "thUk": "英国 Honours",
+      "thFr": "フランス /20",
+      "thIn": "インド CGPA (x9.5)"
+    },
+    "germanBands": {
+      "sehrGut": "Sehr Gut（優・非常に良い）",
+      "gut": "Gut（良・良い）",
+      "befriedigend": "Befriedigend（可・標準的）",
+      "ausreichend": "Ausreichend（合格水準）",
+      "below": "合格下限未満（>4.0 / 5.0）"
+    },
+    "ukBands": {
+      "firstMain": "First Class",
+      "firstSub": "英国 1st（約70%+）",
+      "upperMain": "Upper Second (2:1)",
+      "upperSub": "修士課程の一般的な目安",
+      "lowerMain": "Lower Second (2:2)",
+      "lowerSub": "英国 2:2 水準",
+      "thirdMain": "Third Class",
+      "thirdSub": "英国 3rd / 合格",
+      "belowMain": "合格未満",
+      "belowSub": "40%基準未満"
+    },
+    "frBands": {
+      "tresBien": "Très Bien",
+      "bien": "Bien",
+      "assezBien": "Assez Bien",
+      "passable": "Passable",
+      "below": "合格未満"
+    },
+    "usBandTemplate": "目安：{letter} 相当",
+    "directDeTemplate": "ドイツ評価の直接入力：{val}（{band}）",
+    "cards": {
+      "deTitle": "ドイツ成績",
+      "usTitle": "米国 4.0 GPA",
+      "pctTitle": "百分率",
+      "pctSub": "合格帯で線形マッピング",
+      "ukTitle": "英国 Honours",
+      "frTitle": "フランス /20",
+      "inTitleTemplate": "インド CGPA（/{mult}）",
+      "inSub": "10.0点満点"
+    }
+  },
+  "guide": {
+    "formulaHeading": "修正バイエルン方式の仕組み",
+    "formulaBody": "ドイツの大学や審査ポータルでは、海外の合格成績を換算する際に修正バイエルン方式 {formula} が広く使われます。P_maxは満点、P_minは卒業に必要な最低合格点、Pは取得スコアです。結果が1.0に近いほど優秀で、4.0が最低合格ラインです。",
+    "formulaExpr": "N = 1 + 3 × (P_max - P) / (P_max - P_min)",
+    "cvHeading": "換算後の成績をCVに記載すべきですか？",
+    "cvBody": "必ず公式の元成績を先に記載し、海外応募時は分かりやすい補足としてのみ現地換算を添えてください（例：GPA 3.6/4.0［ドイツ換算 約1.6］、First-Class Honours［英国］）。卒業後5年以内、または特に優秀な成績の場合のみ記載するのが一般的です。"
+  }
+}

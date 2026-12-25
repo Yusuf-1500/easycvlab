@@ -1,0 +1,113 @@
+{
+  "code": "tr",
+  "slug": "global-gpa-converter",
+  "meta": {
+    "title": "Küresel Not Ortalaması (GPA) Çevirici - ABD 4.0, Almanya, İngiltere, Fransa ve Hindistan",
+    "description": "Notlarınızı ABD 4.0 GPA, Alman Modifiye Bavyera Formülü (1.0-5.0), İngiltere Honours, Fransa /20, Hindistan 10'luk CGPA, yüzdelik ve özel sistemler arasında şeffaf şekilde dönüştürün.",
+    "heading": "Küresel GPA ve Uluslararası Not Çevirici",
+    "summary": "Yüksek lisans başvuruları, burslar ve uluslararası CV'ler için lisans notunuzu canlı formül şeffaflığıyla 6 akademik sistem arasında dönüştürün.",
+    "breadcrumbLabel": "Küresel GPA Çevirici",
+    "privacyNote": "%100 yerel formül motoru - tam Modifiye Bavyera hesabını gösterir",
+    "nextStepHeading": "Önerilen Sonraki Adım",
+    "schemaName": "Küresel GPA ve Not Çevirici",
+    "schemaDescription": "Üniversite notlarını ABD 4.0 GPA, Alman Modifiye Bavyera Formülü (1.0-5.0), İngiltere Honours, Fransa /20, Hindistan 10'luk CGPA ve özel sistemler arasında çevirir."
+  },
+  "nextSteps": [
+    {
+      "key": "germany-cv-format",
+      "title": "Almanya Lebenslauf Rehberi",
+      "desc": "Alman not sistemini, CEFR dil seviyelerini ve tez başlığını CV'de nasıl yazacağınızı görün."
+    },
+    {
+      "key": "pdf-dossier-merger",
+      "title": "Başvuru Dosyası Birleştirici",
+      "desc": "CV, niyet mektubu ve transkript belgelerinizi tek PDF dosyasında birleştirin."
+    },
+    {
+      "key": "country-cv-checklist",
+      "title": "Ülke CV Kontrol Listesi",
+      "desc": "Başvuru göndermeden önce 30 küresel pazarın CV kurallarını kontrol edin."
+    }
+  ],
+  "workspace": {
+    "systemLabel": "Not Sisteminiz",
+    "systems": {
+      "us4": "ABD 4.0 GPA Ölçeği (Geçme Notu: 2.0)",
+      "pct": "Yüzdelik (0 - 100%, Geçme Notu: 50%)",
+      "de": "Alman Notu (1.0 en iyi - 4.0 geçme)",
+      "fr": "Fransa /20 Ölçeği (Geçme Notu: 10/20)",
+      "in": "Hindistan 10'luk CGPA (Geçme Notu: 4.0)",
+      "custom": "Özel Ölçek (Maksimum ve Geçme Notunu Girin)"
+    },
+    "scoreLabel": "Notunuz / Puanınız",
+    "hints": {
+      "us4": "Aralık: 0.00 - 4.00 (Varsayılan geçme: 2.00)",
+      "pct": "Aralık: 0 - 100% (Varsayılan geçme: 50%)",
+      "de": "Aralık: 1.0 (en iyi) - 4.0 (geçme) / 5.0 (başarısız)",
+      "fr": "Aralık: 0 - 20 (Geçme notu: 10/20)",
+      "in": "Aralık: 0.0 - 10.0 CGPA",
+      "custom": "Notunuzu, sistemin maksimumunu ve geçme notunu girin"
+    },
+    "indiaMultLabel": "Hindistan CGPA-% Dönüşüm Kuralı",
+    "indiaMult95": "CGPA × 9.5 (CBSE Gösterge Formülü)",
+    "indiaMult10": "CGPA × 10 (Doğrusal 10'luk Ölçek)",
+    "customMaxLabel": "En Yüksek Olası Not",
+    "customMinPassLabel": "En Düşük Geçme Notu",
+    "formulaBoxTitle": "Canlı Modifiye Bavyera Formülü (Almanya)",
+    "disclaimerLead": "ECTS ve Kabul Süreçleri Hakkında Önemli Not:",
+    "disclaimerBody": "Dönüşümler standart doğrusal geçme bandı formüllerine dayalı gösterge niteliğinde tahminlerdir. Resmi kurum değerlendirmeleri (uni-assist, WES veya UK ENIC) okula özel tablolar uygulayabilir. Orijinal transkript notunuzu asla silmeyin; karşılığını yalnızca bağlam için parantez içinde ekleyin.",
+    "table": {
+      "thUs": "ABD 4.0",
+      "thPct": "Yüzdelik",
+      "thDe": "Almanya (1.0-4.0)",
+      "thUk": "İngiltere Honours",
+      "thFr": "Fransa /20",
+      "thIn": "Hindistan CGPA (x9.5)"
+    },
+    "germanBands": {
+      "sehrGut": "Sehr Gut (Çok İyi)",
+      "gut": "Gut (İyi)",
+      "befriedigend": "Befriedigend (Tatmin Edici)",
+      "ausreichend": "Ausreichend (Geçer)",
+      "below": "Geçme Notu Altı (>4.0 / 5.0)"
+    },
+    "ukBands": {
+      "firstMain": "First Class",
+      "firstSub": "İngiltere 1st (yaklaşık %70+)",
+      "upperMain": "Upper Second (2:1)",
+      "upperSub": "Standart yüksek lisans eşiği",
+      "lowerMain": "Lower Second (2:2)",
+      "lowerSub": "İngiltere 2:2 aralığı",
+      "thirdMain": "Third Class",
+      "thirdSub": "İngiltere 3rd / Geçer",
+      "belowMain": "Geçer Altı",
+      "belowSub": "%40 eşiğinin altı"
+    },
+    "frBands": {
+      "tresBien": "Très Bien (Çok İyi)",
+      "bien": "Bien (İyi)",
+      "assezBien": "Assez Bien (Orta Üstü)",
+      "passable": "Passable (Geçer)",
+      "below": "Geçer Altı"
+    },
+    "usBandTemplate": "Yaklaşık {letter} bandı",
+    "directDeTemplate": "Doğrudan Alman notu girişi: {val} ({band})",
+    "cards": {
+      "deTitle": "Alman Notu",
+      "usTitle": "ABD 4.0 GPA",
+      "pctTitle": "Yüzdelik",
+      "pctSub": "Geçme bandı eşleştirmesi",
+      "ukTitle": "İngiltere Honours",
+      "frTitle": "Fransa /20",
+      "inTitleTemplate": "Hindistan CGPA (/{mult})",
+      "inSub": "10.0 üzerinden"
+    }
+  },
+  "guide": {
+    "formulaHeading": "Modifiye Bavyera Formülü Nasıl Çalışır?",
+    "formulaBody": "Alman üniversiteleri ve değerlendirme portalları yabancı geçer notları çoğunlukla Modifiye Bavyera Formülüyle dönüştürür: {formula}. Burada P_max mümkün olan en yüksek puan, P_min mezuniyet için gereken en düşük geçme notu ve P sizin notunuzdur. 1.0 en iyi Alman notu, 4.0 ise minimum geçme notudur.",
+    "formulaExpr": "N = 1 + 3 × (P_max - P) / (P_max - P_min)",
+    "cvHeading": "Dönüştürülmüş Notu CV'ye Yazmalı mısınız?",
+    "cvBody": "Her zaman önce resmi orijinal notunuzu yazın; yurt dışına başvuruyorsanız kısa yerel bağlam ekleyin — örneğin GPA 3.6/4.0 (yaklaşık 1.6 Alman eşdeğeri) veya First-Class Honours (İngiltere). Notları yalnızca mezuniyetiniz yeniyse (5 yıldan az) veya ortalamanız güçlüyse paylaşın."
+  }
+}

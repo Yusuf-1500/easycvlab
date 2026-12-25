@@ -1,0 +1,113 @@
+{
+  "code": "de",
+  "slug": "global-gpa-converter",
+  "meta": {
+    "title": "Globaler Noten-Umrechner (GPA) - US 4.0, Bayerische Formel, UK, FR & Indien",
+    "description": "Rechne Noten transparent zwischen US 4.0 GPA, modifizierter bayerischer Formel (1.0-5.0), UK Honours, Frankreich /20, Indien 10-Punkte-CGPA, Prozent und eigenen Skalen um.",
+    "heading": "Globaler GPA- & Noten-Umrechner",
+    "summary": "Übertrage deine Abschlussnote mit transparenter Live-Formel in 6 internationale Hochschulsysteme — ideal für Master-Bewerbungen, Stipendien und internationale Lebensläufe.",
+    "breadcrumbLabel": "Noten-Umrechner (GPA)",
+    "privacyNote": "100% lokale Formel-Engine - zeigt die exakte bayerische Berechnung",
+    "nextStepHeading": "Empfohlener nächster Schritt",
+    "schemaName": "Globaler GPA- & Noten-Umrechner",
+    "schemaDescription": "Konvertiert Universitätsnoten zwischen US 4.0 GPA, modifizierter bayerischer Formel (1.0-5.0), UK Honours, Frankreich /20, Indien CGPA, Prozent und benutzerdefinierten Skalen."
+  },
+  "nextSteps": [
+    {
+      "key": "germany-cv-format",
+      "title": "Deutschland Lebenslauf-Guide",
+      "desc": "So gibst du Abschlussnote, GER-Sprachniveaus und Abschlussarbeit korrekt an."
+    },
+    {
+      "key": "pdf-dossier-merger",
+      "title": "Bewerbungsmappe zusammenfügen",
+      "desc": "Verbinde Lebenslauf, Motivationsschreiben und Zeugnisse in einer PDF-Datei."
+    },
+    {
+      "key": "country-cv-checklist",
+      "title": "Länder-CV-Checkliste",
+      "desc": "Prüfe die Regeln für 30 Arbeitsmärkte vor dem Versand deiner Bewerbung."
+    }
+  ],
+  "workspace": {
+    "systemLabel": "Dein Notensystem",
+    "systems": {
+      "us4": "US 4.0 GPA-Skala (Bestehen: 2.0)",
+      "pct": "Prozent (0 - 100%, Bestehen: 50%)",
+      "de": "Deutsche Note (1.0 beste - 4.0 bestanden)",
+      "fr": "Frankreich /20-Skala (Bestehen: 10/20)",
+      "in": "Indien 10-Punkte-CGPA (Bestehen: 4.0)",
+      "custom": "Eigene Skala (Max & Bestehensgrenze)"
+    },
+    "scoreLabel": "Deine Note / Punktzahl",
+    "hints": {
+      "us4": "Bereich: 0.00 bis 4.00 (Bestehensgrenze: 2.00)",
+      "pct": "Bereich: 0 bis 100% (Bestehensgrenze: 50%)",
+      "de": "Bereich: 1.0 (beste) bis 4.0 (bestanden) / 5.0 (nicht bestanden)",
+      "fr": "Bereich: 0 bis 20 (Bestehensgrenze: 10/20)",
+      "in": "Bereich: 0.0 bis 10.0 CGPA",
+      "custom": "Gib deine Note sowie Maximum und Bestehensgrenze an"
+    },
+    "indiaMultLabel": "Indien CGPA-zu-%-Regel",
+    "indiaMult95": "CGPA × 9.5 (CBSE-Richtformel)",
+    "indiaMult10": "CGPA × 10 (Lineare 10-Punkte-Skala)",
+    "customMaxLabel": "Bestmögliche Note",
+    "customMinPassLabel": "Minimale Bestehensnote",
+    "formulaBoxTitle": "Live modifizierte bayerische Formel (Deutschland)",
+    "disclaimerLead": "Wichtiger Hinweis zu ECTS & Zulassung:",
+    "disclaimerBody": "Umrechnungen sind unverbindliche Richtwerte auf Basis linearer Standardformeln. Offizielle Bewertungsstellen (z. B. uni-assist, WES oder UK ENIC) nutzen teils hochschulspezifische Tabellen. Ersetze niemals deine Originalnote — nenne das Äquivalent nur ergänzend in Klammern.",
+    "table": {
+      "thUs": "US 4.0",
+      "thPct": "Prozent",
+      "thDe": "Deutschland (1.0-4.0)",
+      "thUk": "UK Honours",
+      "thFr": "Frankreich /20",
+      "thIn": "Indien CGPA (x9.5)"
+    },
+    "germanBands": {
+      "sehrGut": "Sehr Gut",
+      "gut": "Gut",
+      "befriedigend": "Befriedigend",
+      "ausreichend": "Ausreichend",
+      "below": "Nicht bestanden (>4.0 / 5.0)"
+    },
+    "ukBands": {
+      "firstMain": "First Class",
+      "firstSub": "UK 1st (ca. 70%+)",
+      "upperMain": "Upper Second (2:1)",
+      "upperSub": "Übliche Master-Grenze",
+      "lowerMain": "Lower Second (2:2)",
+      "lowerSub": "UK 2:2-Bereich",
+      "thirdMain": "Third Class",
+      "thirdSub": "UK 3rd / Bestanden",
+      "belowMain": "Nicht bestanden",
+      "belowSub": "Unter 40%-Richtwert"
+    },
+    "frBands": {
+      "tresBien": "Très Bien",
+      "bien": "Bien",
+      "assezBien": "Assez Bien",
+      "passable": "Passable",
+      "below": "Nicht bestanden"
+    },
+    "usBandTemplate": "Ca. {letter}-Bereich",
+    "directDeTemplate": "Direkte deutsche Eingabe: {val} ({band})",
+    "cards": {
+      "deTitle": "Deutsche Note",
+      "usTitle": "US 4.0 GPA",
+      "pctTitle": "Prozent",
+      "pctSub": "Über Bestehensband skaliert",
+      "ukTitle": "UK Honours",
+      "frTitle": "Frankreich /20",
+      "inTitleTemplate": "Indien CGPA (/{mult})",
+      "inSub": "Von 10.0 Punkten"
+    }
+  },
+  "guide": {
+    "formulaHeading": "So funktioniert die modifizierte bayerische Formel",
+    "formulaBody": "Deutsche Hochschulen und Zulassungsportale rechnen ausländische Bestehensnoten meist mit der modifizierten bayerischen Formel um: {formula}. Dabei ist P_max die bestmögliche Note, P_min die niedrigste Bestehensnote und P dein Ergebnis. 1.0 steht für die Bestnote und 4.0 für das knappe Bestehen.",
+    "formulaExpr": "N = 1 + 3 × (P_max - P) / (P_max - P_min)",
+    "cvHeading": "Solltest du umgerechnete Noten im Lebenslauf angeben?",
+    "cvBody": "Nenne immer zuerst deine offizielle Originalnote und füge bei internationalen Bewerbungen kurz den lokalen Bezug hinzu — etwa GPA 3.6/4.0 (ca. 1.6 deutsches Äquivalent) oder First-Class Honours (UK). Gib Noten nur an, wenn der Abschluss aktuell (unter 5 Jahre) oder besonders stark ist."
+  }
+}

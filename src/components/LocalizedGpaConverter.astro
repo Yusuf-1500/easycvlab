@@ -1,0 +1,438 @@
+---
+import ToolLayout from '../layouts/ToolLayout.astro';
+import { SITE } from '../data/site';
+import { getToolPageHref, getToolPageMessages } from '../i18n/toolPages';
+import type { Locale } from '../i18n/config';
+import type { GpaConverterMessages } from '../i18n/toolPagesTypes';
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const m = getToolPageMessages<GpaConverterMessages>('global-gpa-converter', locale);
+const isDefault = locale === 'en';
+const pageUrl = isDefault
+  ? `${SITE.url}/tools/global-gpa-converter/`
+  : `${SITE.url}/${locale}/tools/global-gpa-converter/`;
+
+const schema = {
+  '@context': 'https://schema.org',
+  '@type': 'SoftwareApplication',
+  name: m.meta.schemaName,
+  applicationCategory: 'EducationalApplication',
+  operatingSystem: 'Any (Web Browser)',
+  inLanguage: locale,
+  offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
+  url: pageUrl,
+  description: m.meta.schemaDescription,
+};
+
+const nextSteps = m.nextSteps.map((s) => ({
+  title: s.title,
+  desc: s.desc,
+  href:
+    s.key === 'germany-cv-format'
+      ? '/countries/germany-cv-format'
+      : getToolPageHref(s.key, locale),
+}));
+
+const splitOne = (text: string, token: string): [string, string] => {
+  const idx = text.indexOf(token);
+  if (idx === -1) return [text, ''];
+  return [text.slice(0, idx), text.slice(idx + token.length)];
+};
+
+const formulaParts = splitOne(m.guide.formulaBody, '{formula}');
+
+const clientI18n = {
+  hints: m.workspace.hints,
+  germanBands: m.workspace.germanBands,
+  ukBands: m.workspace.ukBands,
+  frBands: m.workspace.frBands,
+  usBandTemplate: m.workspace.usBandTemplate,
+  directDeTemplate: m.workspace.directDeTemplate,
+  cards: m.workspace.cards,
+};
+---
+
+<ToolLayout
+  lang={locale}
+  title={m.meta.title}
+  description={m.meta.description}
+  heading={m.meta.heading}
+  summary={m.meta.summary}
+  breadcrumbLabel={m.meta.breadcrumbLabel}
+  privacyNote={m.meta.privacyNote}
+  nextStepHeading={m.meta.nextStepHeading}
+  nextSteps={nextSteps}
+  schema={schema}
+>
+  <div slot="workspace" class="space-y-6">
+    <div class="grid gap-6 lg:grid-cols-12">
+      <form class="space-y-4 rounded-2xl border border-slate-200 bg-white p-6 shadow-xs lg:col-span-5">
+        <div>
+          <label for="gpa-system" class="block text-xs font-bold uppercase tracking-wider text-slate-700">{m.workspace.systemLabel}</label>
+          <select id="gpa-system" class="mt-1.5 w-full rounded-lg border border-slate-300 bg-white px-3 py-2.5 text-sm font-semibold">
+            <option value="us4" selected>{m.workspace.systems.us4}</option>
+            <option value="pct">{m.workspace.systems.pct}</option>
+            <option value="de">{m.workspace.systems.de}</option>
+            <option value="fr">{m.workspace.systems.fr}</option>
+            <option value="in">{m.workspace.systems.in}</option>
+            <option value="custom">{m.workspace.systems.custom}</option>
+          </select>
+        </div>
+
+        <div>
+          <label for="gpa-score" class="block text-xs font-bold text-slate-700">{m.workspace.scoreLabel}</label>
+          <input id="gpa-score" type="number" dir="ltr" step="0.01" value="3.50" class="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2.5 text-xl font-extrabold text-slate-900 focus:border-blue-500 focus:outline-none" />
+          <p id="gpa-range-hint" class="mt-1 text-xs text-slate-500">{m.workspace.hints.us4}</p>
+        </div>
+
+        <div id="gpa-india-wrap" class="hidden">
+          <label for="gpa-india-mult" class="block text-xs font-bold text-slate-700">{m.workspace.indiaMultLabel}</label>
+          <select id="gpa-india-mult" class="mt-1 w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm">
+            <option value="9.5" selected>{m.workspace.indiaMult95}</option>
+            <option value="10">{m.workspace.indiaMult10}</option>
+          </select>
+        </div>
+
+        <div id="gpa-custom-wrap" class="hidden grid gap-3 sm:grid-cols-2">
+          <div>
+            <label for="gpa-max" class="block text-xs font-bold text-slate-700">{m.workspace.customMaxLabel}</label>
+            <input id="gpa-max" type="number" dir="ltr" step="any" value="100" class="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2 text-sm" />
+          </div>
+          <div>
+            <label for="gpa-minpass" class="block text-xs font-bold text-slate-700">{m.workspace.customMinPassLabel}</label>
+            <input id="gpa-minpass" type="number" dir="ltr" step="any" value="60" class="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2 text-sm" />
+          </div>
+        </div>
+
+        <div class="rounded-xl border border-blue-200 bg-blue-50/60 p-4 text-xs leading-relaxed text-slate-700">
+          <p class="font-bold text-blue-900">{m.workspace.formulaBoxTitle}</p>
+          <p id="gpa-formula-live" dir="ltr" class="mt-1 text-left font-mono text-[11px] text-slate-800">-</p>
+        </div>
+      </form>
+
+      <div class="space-y-4 lg:col-span-7">
+        <div id="gpa-cards" class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3"></div>
+        <div class="rounded-xl border border-slate-200 bg-slate-50 p-4 text-xs leading-relaxed text-slate-600">
+          <strong>{m.workspace.disclaimerLead}</strong> {m.workspace.disclaimerBody}
+        </div>
+      </div>
+    </div>
+
+    <div class="overflow-x-auto rounded-xl border border-slate-200 bg-white shadow-xs">
+      <table class="w-full min-w-[680px] text-start text-xs sm:text-sm">
+        <thead class="border-b border-slate-200 bg-slate-50 uppercase tracking-wider text-slate-600">
+          <tr>
+            <th class="px-4 py-3 font-bold">{m.workspace.table.thUs}</th>
+            <th class="px-4 py-3 font-bold">{m.workspace.table.thPct}</th>
+            <th class="px-4 py-3 font-bold">{m.workspace.table.thDe}</th>
+            <th class="px-4 py-3 font-bold">{m.workspace.table.thUk}</th>
+            <th class="px-4 py-3 font-bold">{m.workspace.table.thFr}</th>
+            <th class="px-4 py-3 font-bold">{m.workspace.table.thIn}</th>
+          </tr>
+        </thead>
+        <tbody class="divide-y divide-slate-100 text-slate-700">
+          <tr>
+            <td class="px-4 py-2.5 font-bold"><span dir="ltr" class="inline-block">4.0</span></td>
+            <td class="px-4 py-2.5"><span dir="ltr" class="inline-block">95% - 100%</span></td>
+            <td class="px-4 py-2.5"><span dir="ltr" class="inline-block">1.0 (Sehr Gut)</span></td>
+            <td class="px-4 py-2.5"><span dir="ltr" class="inline-block">First Class (70%+)</span></td>
+            <td class="px-4 py-2.5"><span dir="ltr" class="inline-block">16 - 20 (Tr&egrave;s Bien)</span></td>
+            <td class="px-4 py-2.5"><span dir="ltr" class="inline-block">9.5 - 10.0</span></td>
+          </tr>
+          <tr>
+            <td class="px-4 py-2.5 font-bold"><span dir="ltr" class="inline-block">3.7</span></td>
+            <td class="px-4 py-2.5"><span dir="ltr" class="inline-block">90% - 94%</span></td>
+            <td class="px-4 py-2.5"><span dir="ltr" class="inline-block">1.3 - 1.5 (Sehr Gut)</span></td>
+            <td class="px-4 py-2.5"><span dir="ltr" class="inline-block">First Class (70%+)</span></td>
+            <td class="px-4 py-2.5"><span dir="ltr" class="inline-block">15 - 16</span></td>
+            <td class="px-4 py-2.5"><span dir="ltr" class="inline-block">9.0 - 9.4</span></td>
+          </tr>
+          <tr>
+            <td class="px-4 py-2.5 font-bold"><span dir="ltr" class="inline-block">3.3</span></td>
+            <td class="px-4 py-2.5"><span dir="ltr" class="inline-block">83% - 89%</span></td>
+            <td class="px-4 py-2.5"><span dir="ltr" class="inline-block">1.7 - 2.0 (Gut)</span></td>
+            <td class="px-4 py-2.5"><span dir="ltr" class="inline-block">Upper Second (2:1)</span></td>
+            <td class="px-4 py-2.5"><span dir="ltr" class="inline-block">14 - 14.9 (Bien)</span></td>
+            <td class="px-4 py-2.5"><span dir="ltr" class="inline-block">8.3 - 8.9</span></td>
+          </tr>
+          <tr>
+            <td class="px-4 py-2.5 font-bold"><span dir="ltr" class="inline-block">3.0</span></td>
+            <td class="px-4 py-2.5"><span dir="ltr" class="inline-block">75% - 82%</span></td>
+            <td class="px-4 py-2.5"><span dir="ltr" class="inline-block">2.3 - 2.5 (Gut)</span></td>
+            <td class="px-4 py-2.5"><span dir="ltr" class="inline-block">Upper Second (2:1)</span></td>
+            <td class="px-4 py-2.5"><span dir="ltr" class="inline-block">12 - 13.9 (Assez Bien)</span></td>
+            <td class="px-4 py-2.5"><span dir="ltr" class="inline-block">7.5 - 8.2</span></td>
+          </tr>
+          <tr>
+            <td class="px-4 py-2.5 font-bold"><span dir="ltr" class="inline-block">2.5</span></td>
+            <td class="px-4 py-2.5"><span dir="ltr" class="inline-block">65% - 74%</span></td>
+            <td class="px-4 py-2.5"><span dir="ltr" class="inline-block">2.8 - 3.2 (Befriedigend)</span></td>
+            <td class="px-4 py-2.5"><span dir="ltr" class="inline-block">Lower Second (2:2)</span></td>
+            <td class="px-4 py-2.5"><span dir="ltr" class="inline-block">11 - 11.9</span></td>
+            <td class="px-4 py-2.5"><span dir="ltr" class="inline-block">6.5 - 7.4</span></td>
+          </tr>
+          <tr>
+            <td class="px-4 py-2.5 font-bold"><span dir="ltr" class="inline-block">2.0</span></td>
+            <td class="px-4 py-2.5"><span dir="ltr" class="inline-block">50% - 64%</span></td>
+            <td class="px-4 py-2.5"><span dir="ltr" class="inline-block">3.6 - 4.0 (Ausreichend)</span></td>
+            <td class="px-4 py-2.5"><span dir="ltr" class="inline-block">Third Class</span></td>
+            <td class="px-4 py-2.5"><span dir="ltr" class="inline-block">10 - 10.9 (Passable)</span></td>
+            <td class="px-4 py-2.5"><span dir="ltr" class="inline-block">5.3 - 6.4</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <div slot="guide" class="space-y-8">
+    <section>
+      <h2 class="text-2xl font-bold text-slate-900">{m.guide.formulaHeading}</h2>
+      <p class="mt-2">
+        {formulaParts[0]}<strong dir="ltr" class="inline-block font-mono text-[15px]">{m.guide.formulaExpr}</strong>{formulaParts[1]}
+      </p>
+    </section>
+
+    <section>
+      <h2 class="text-2xl font-bold text-slate-900">{m.guide.cvHeading}</h2>
+      <p class="mt-2">{m.guide.cvBody}</p>
+    </section>
+  </div>
+
+  <script type="application/json" id="gpa-i18n" set:html={JSON.stringify(clientI18n).replaceAll('<', '\\u003c')} />
+
+  <script>
+    interface GpaI18n {
+      hints: Record<'us4' | 'pct' | 'de' | 'fr' | 'in' | 'custom', string>;
+      germanBands: {
+        sehrGut: string;
+        gut: string;
+        befriedigend: string;
+        ausreichend: string;
+        below: string;
+      };
+      ukBands: {
+        firstMain: string;
+        firstSub: string;
+        upperMain: string;
+        upperSub: string;
+        lowerMain: string;
+        lowerSub: string;
+        thirdMain: string;
+        thirdSub: string;
+        belowMain: string;
+        belowSub: string;
+      };
+      frBands: {
+        tresBien: string;
+        bien: string;
+        assezBien: string;
+        passable: string;
+        below: string;
+      };
+      usBandTemplate: string;
+      directDeTemplate: string;
+      cards: {
+        deTitle: string;
+        usTitle: string;
+        pctTitle: string;
+        pctSub: string;
+        ukTitle: string;
+        frTitle: string;
+        inTitleTemplate: string;
+        inSub: string;
+      };
+    }
+
+    const i18nEl = document.getElementById('gpa-i18n');
+    const i18n = JSON.parse(i18nEl?.textContent || '{}') as GpaI18n;
+
+    const sysEl = document.getElementById('gpa-system') as HTMLSelectElement;
+    const scoreEl = document.getElementById('gpa-score') as HTMLInputElement;
+    const hintEl = document.getElementById('gpa-range-hint') as HTMLParagraphElement;
+    const indiaWrap = document.getElementById('gpa-india-wrap') as HTMLDivElement;
+    const indiaMultEl = document.getElementById('gpa-india-mult') as HTMLSelectElement;
+    const customWrap = document.getElementById('gpa-custom-wrap') as HTMLDivElement;
+    const maxEl = document.getElementById('gpa-max') as HTMLInputElement;
+    const minPassEl = document.getElementById('gpa-minpass') as HTMLInputElement;
+    const formulaLiveEl = document.getElementById('gpa-formula-live') as HTMLParagraphElement;
+    const cardsEl = document.getElementById('gpa-cards') as HTMLDivElement;
+
+    const clamp = (n: number, lo: number, hi: number) => Math.max(lo, Math.min(hi, n));
+
+    const germanBand = (n: number) => {
+      const gb = i18n.germanBands;
+      if (n <= 1.5) return gb.sehrGut;
+      if (n <= 2.5) return gb.gut;
+      if (n <= 3.5) return gb.befriedigend;
+      if (n <= 4.0) return gb.ausreichend;
+      return gb.below;
+    };
+
+    const ukBand = (pct: number) => {
+      const ub = i18n.ukBands;
+      if (pct >= 70) return { main: ub.firstMain, sub: ub.firstSub };
+      if (pct >= 60) return { main: ub.upperMain, sub: ub.upperSub };
+      if (pct >= 50) return { main: ub.lowerMain, sub: ub.lowerSub };
+      if (pct >= 40) return { main: ub.thirdMain, sub: ub.thirdSub };
+      return { main: ub.belowMain, sub: ub.belowSub };
+    };
+
+    const frBand = (fr: number) => {
+      const fb = i18n.frBands;
+      if (fr >= 16) return fb.tresBien;
+      if (fr >= 14) return fb.bien;
+      if (fr >= 12) return fb.assezBien;
+      if (fr >= 10) return fb.passable;
+      return fb.below;
+    };
+
+    const usLetter = (g: number) => {
+      if (g >= 3.85) return 'A / A+';
+      if (g >= 3.5) return 'A-';
+      if (g >= 3.15) return 'B+';
+      if (g >= 2.85) return 'B';
+      if (g >= 2.5) return 'B-';
+      if (g >= 2.15) return 'C+';
+      if (g >= 1.85) return 'C';
+      return '< C';
+    };
+
+    const addCard = (title: string, value: string, note: string, highlight = false, ltrVal = true) => {
+      const card = document.createElement('div');
+      card.className = `rounded-xl border p-4 shadow-xs ${
+        highlight ? 'border-blue-300 bg-blue-50/50' : 'border-slate-200 bg-white'
+      }`;
+      const t = document.createElement('p');
+      t.className = 'text-[11px] font-bold uppercase tracking-wider text-slate-500';
+      t.textContent = title;
+      const v = document.createElement('p');
+      v.className = 'mt-1.5 text-2xl font-extrabold text-slate-900';
+      if (ltrVal) {
+        const sp = document.createElement('span');
+        sp.dir = 'ltr';
+        sp.className = 'inline-block';
+        sp.textContent = value;
+        v.appendChild(sp);
+      } else {
+        v.textContent = value;
+      }
+      const n = document.createElement('p');
+      n.className = 'mt-1 text-xs text-slate-600';
+      n.textContent = note;
+      card.appendChild(t);
+      card.appendChild(v);
+      card.appendChild(n);
+      cardsEl.appendChild(card);
+    };
+
+    const applySystemDefaults = () => {
+      const sys = sysEl.value as 'us4' | 'pct' | 'de' | 'fr' | 'in' | 'custom';
+      indiaWrap.classList.toggle('hidden', sys !== 'in');
+      customWrap.classList.toggle('hidden', sys !== 'custom');
+
+      if (sys === 'us4') scoreEl.value = '3.50';
+      else if (sys === 'pct') scoreEl.value = '82';
+      else if (sys === 'de') scoreEl.value = '1.8';
+      else if (sys === 'fr') scoreEl.value = '15';
+      else if (sys === 'in') scoreEl.value = '8.5';
+      else scoreEl.value = '85';
+
+      hintEl.textContent = i18n.hints[sys] ?? '';
+      render();
+    };
+
+    const render = () => {
+      const sys = sysEl.value;
+      const raw = Number(scoreEl.value) || 0;
+      const indiaMult = Number(indiaMultEl.value) || 9.5;
+
+      let german = 1.0;
+      let pct = 0;
+      let us4 = 0;
+      let fr = 0;
+      let inCgpa = 0;
+      let formulaTxt = '';
+
+      if (sys === 'de') {
+        german = clamp(raw, 1.0, 5.0);
+        const passRatio = german <= 4.0 ? (4.0 - german) / 3.0 : 0;
+        pct = german <= 4.0 ? 50 + passRatio * 50 : Math.max(0, 50 - (german - 4.0) * 50);
+        us4 = german <= 4.0 ? 2.0 + passRatio * 2.0 : Math.max(0, 2.0 - (german - 4.0) * 2.0);
+        fr = german <= 4.0 ? 10 + passRatio * 10 : Math.max(0, 10 - (german - 4.0) * 10);
+        inCgpa = clamp(pct / indiaMult, 0, 10);
+        formulaTxt = i18n.directDeTemplate
+          .replaceAll('{val}', german.toFixed(2))
+          .replaceAll('{band}', germanBand(german));
+      } else {
+        let pMax = 100;
+        let pMin = 50;
+        let p = raw;
+
+        if (sys === 'us4') {
+          pMax = 4.0;
+          pMin = 2.0;
+          p = clamp(raw, 0, 4.0);
+        } else if (sys === 'pct') {
+          pMax = 100;
+          pMin = 50;
+          p = clamp(raw, 0, 100);
+        } else if (sys === 'fr') {
+          pMax = 20;
+          pMin = 10;
+          p = clamp(raw, 0, 20);
+        } else if (sys === 'in') {
+          pMax = 10;
+          pMin = 4;
+          p = clamp(raw, 0, 10);
+        } else {
+          pMax = Math.max(1, Number(maxEl.value) || 100);
+          pMin = Math.min(pMax - 0.1, Number(minPassEl.value) || 50);
+          p = clamp(raw, 0, pMax);
+        }
+
+        const bav = 1 + 3 * ((pMax - p) / Math.max(0.01, pMax - pMin));
+        german = clamp(bav, 1.0, 5.0);
+        formulaTxt = `1 + 3 \u00d7 (${pMax} - ${p.toFixed(2)}) / (${pMax} - ${pMin}) = ${bav.toFixed(2)}`;
+
+        const ratio = p >= pMin ? (p - pMin) / Math.max(0.01, pMax - pMin) : 0;
+        if (sys === 'pct') {
+          pct = p;
+        } else if (sys === 'in') {
+          pct = clamp(p * indiaMult, 0, 100);
+        } else if (sys === 'fr') {
+          pct = clamp(p >= 10 ? 50 + ratio * 50 : p * 5, 0, 100);
+        } else {
+          pct = clamp(p >= pMin ? 50 + ratio * 50 : (p / Math.max(0.01, pMin)) * 50, 0, 100);
+        }
+
+        us4 = sys === 'us4' ? p : clamp(p >= pMin ? 2.0 + ratio * 2.0 : (p / Math.max(0.01, pMin)) * 2.0, 0, 4.0);
+        fr = sys === 'fr' ? p : clamp(p >= pMin ? 10 + ratio * 10 : (p / Math.max(0.01, pMin)) * 10, 0, 20);
+        inCgpa = sys === 'in' ? p : clamp(pct / indiaMult, 0, 10);
+      }
+
+      const uk = ukBand(pct);
+      formulaLiveEl.textContent = formulaTxt;
+
+      const c = i18n.cards;
+      cardsEl.replaceChildren();
+      addCard(c.deTitle, german <= 4.0 ? german.toFixed(2) : '>4.0', germanBand(german), sys === 'de', true);
+      addCard(c.usTitle, us4.toFixed(2), i18n.usBandTemplate.replaceAll('{letter}', usLetter(us4)), sys === 'us4', true);
+      addCard(c.pctTitle, `${pct.toFixed(1)}%`, c.pctSub, sys === 'pct', true);
+      addCard(c.ukTitle, uk.main, uk.sub, false, false);
+      addCard(c.frTitle, `${fr.toFixed(1)} / 20`, frBand(fr), sys === 'fr', true);
+      addCard(c.inTitleTemplate.replaceAll('{mult}', indiaMult === 9.5 ? '9.5' : '10'), inCgpa.toFixed(2), c.inSub, sys === 'in', true);
+    };
+
+    sysEl.addEventListener('change', applySystemDefaults);
+    [scoreEl, indiaMultEl, maxEl, minPassEl].forEach((el) => {
+      el.addEventListener('input', render);
+      el.addEventListener('change', render);
+    });
+
+    applySystemDefaults();
+  </script>
+</ToolLayout>

@@ -1,0 +1,20 @@
+---
+import LocalizedGpaConverter from '../../../components/LocalizedGpaConverter.astro';
+import { getNonDefaultToolPageLocales } from '../../../i18n/toolPages';
+import type { Locale } from '../../../i18n/config';
+
+export function getStaticPaths() {
+  return getNonDefaultToolPageLocales('global-gpa-converter').map((lang) => ({
+    params: { lang },
+    props: { locale: lang },
+  }));
+}
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+---
+
+<LocalizedGpaConverter locale={locale} />

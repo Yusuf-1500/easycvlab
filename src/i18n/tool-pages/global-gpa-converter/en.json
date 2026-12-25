@@ -1,0 +1,113 @@
+{
+  "code": "en",
+  "slug": "global-gpa-converter",
+  "meta": {
+    "title": "Global GPA Converter - US 4.0, German Bavarian, UK, FR & India",
+    "description": "Convert grades transparently between US 4.0 GPA, German Modified Bavarian Formula (1.0-5.0), UK Honours (First/2:1/2:2), France /20, India 10-point CGPA, percentage, and custom scales.",
+    "heading": "Global GPA & International Grade Converter",
+    "summary": "Translate your degree grade across 6 international academic systems with live formula transparency — built for global master's applications, scholarships, and international CVs.",
+    "breadcrumbLabel": "Global GPA Converter",
+    "privacyNote": "100% local formula engine - shows exact Modified Bavarian calculation",
+    "nextStepHeading": "Suggested Next Step",
+    "schemaName": "Global GPA & Grade Converter",
+    "schemaDescription": "Convert university grades across US 4.0 GPA, German Modified Bavarian Formula (1.0-5.0), UK Honours, French /20, India 10-point CGPA, percentage, and custom scales."
+  },
+  "nextSteps": [
+    {
+      "key": "germany-cv-format",
+      "title": "Germany Lebenslauf Guide",
+      "desc": "Check how to format your German grade, CEFR levels, and degree thesis on a CV."
+    },
+    {
+      "key": "pdf-dossier-merger",
+      "title": "Application Dossier Merger",
+      "desc": "Combine your CV, motivation letter, and academic transcripts into one PDF."
+    },
+    {
+      "key": "country-cv-checklist",
+      "title": "Country CV Checklist",
+      "desc": "Review rules across 30 global markets before sending your application."
+    }
+  ],
+  "workspace": {
+    "systemLabel": "Your Grading System",
+    "systems": {
+      "us4": "US 4.0 GPA Scale (Min Pass: 2.0)",
+      "pct": "Percentage (0 - 100%, Min Pass: 50%)",
+      "de": "German Grade (1.0 best - 4.0 pass)",
+      "fr": "France /20 Scale (Min Pass: 10/20)",
+      "in": "India 10-Point CGPA (Min Pass: 4.0)",
+      "custom": "Custom Scale (Define Max & Min Pass)"
+    },
+    "scoreLabel": "Your Grade / Score",
+    "hints": {
+      "us4": "Range: 0.00 to 4.00 (Min pass assumed: 2.00)",
+      "pct": "Range: 0 to 100% (Min pass assumed: 50%)",
+      "de": "Range: 1.0 (best) to 4.0 (pass) / 5.0 (fail)",
+      "fr": "Range: 0 to 20 (Min pass: 10/20)",
+      "in": "Range: 0.0 to 10.0 CGPA",
+      "custom": "Enter your score plus system Max and Min Pass"
+    },
+    "indiaMultLabel": "India CGPA-to-% Rule",
+    "indiaMult95": "CGPA × 9.5 (CBSE Indicative Formula)",
+    "indiaMult10": "CGPA × 10 (Linear 10-Point Scale)",
+    "customMaxLabel": "Max Possible Grade",
+    "customMinPassLabel": "Min Passing Grade",
+    "formulaBoxTitle": "Live Modified Bavarian Formula (Germany)",
+    "disclaimerLead": "Important note on ECTS & Admissions:",
+    "disclaimerBody": "Conversions are indicative estimates based on standard linear passing-band formulas. Official university evaluations (such as uni-assist, WES, or UK ENIC) may apply school-specific tables. Never replace your original transcript grade — list the equivalent in parentheses only as helpful context.",
+    "table": {
+      "thUs": "US 4.0",
+      "thPct": "Percentage",
+      "thDe": "Germany (1.0-4.0)",
+      "thUk": "UK Honours",
+      "thFr": "France /20",
+      "thIn": "India CGPA (x9.5)"
+    },
+    "germanBands": {
+      "sehrGut": "Sehr Gut (Very Good)",
+      "gut": "Gut (Good)",
+      "befriedigend": "Befriedigend (Satisfactory)",
+      "ausreichend": "Ausreichend (Pass)",
+      "below": "Below Passing (>4.0 / 5.0)"
+    },
+    "ukBands": {
+      "firstMain": "First Class",
+      "firstSub": "UK 1st (70%+ approx.)",
+      "upperMain": "Upper Second (2:1)",
+      "upperSub": "Standard MSc threshold",
+      "lowerMain": "Lower Second (2:2)",
+      "lowerSub": "UK 2:2 range",
+      "thirdMain": "Third Class",
+      "thirdSub": "UK 3rd / Pass",
+      "belowMain": "Below Pass",
+      "belowSub": "Under 40% benchmark"
+    },
+    "frBands": {
+      "tresBien": "Très Bien",
+      "bien": "Bien",
+      "assezBien": "Assez Bien",
+      "passable": "Passable",
+      "below": "Below Pass"
+    },
+    "usBandTemplate": "Approx. {letter} band",
+    "directDeTemplate": "Direct German scale input: {val} ({band})",
+    "cards": {
+      "deTitle": "German Grade",
+      "usTitle": "US 4.0 GPA",
+      "pctTitle": "Percentage",
+      "pctSub": "Passing-band mapped",
+      "ukTitle": "UK Honours",
+      "frTitle": "France /20",
+      "inTitleTemplate": "India CGPA (/{mult})",
+      "inSub": "Out of 10.0 points"
+    }
+  },
+  "guide": {
+    "formulaHeading": "How the Modified Bavarian Formula Works",
+    "formulaBody": "German universities and evaluation portals widely convert foreign passing grades using the Modified Bavarian Formula: {formula}, where P_max is the highest possible score, P_min is the lowest passing grade required to graduate, and P is your score. A result of 1.0 is the best possible German mark and 4.0 is the minimum passing mark.",
+    "formulaExpr": "N = 1 + 3 × (P_max - P) / (P_max - P_min)",
+    "cvHeading": "Should You List Converted Grades on Your CV?",
+    "cvBody": "Always write your official original grade first, then add brief local context if applying abroad — for example: GPA 3.6/4.0 (approx. 1.6 German equivalent) or First-Class Honours (UK). Only include grades when they are recent (under 5 years) or notably strong."
+  }
+}

@@ -1,4 +1,7 @@
-export type LocalizedToolSlug = 'cv-photo-cropper' | 'salary-to-hourly-converter';
+export type LocalizedToolSlug =
+  | 'cv-photo-cropper'
+  | 'salary-to-hourly-converter'
+  | 'global-gpa-converter';
 
 export interface PhotoCropperPresetText {
   optionLabel: string;
@@ -133,5 +136,107 @@ export interface SalaryConverterMessages {
   };
   guide: {
     sections: { heading: string; body: string }[];
+  };
+}
+
+export interface GpaConverterMessages {
+  code: string;
+  slug: 'global-gpa-converter';
+  meta: {
+    title: string;
+    description: string;
+    heading: string;
+    summary: string;
+    breadcrumbLabel: string;
+    privacyNote: string;
+    nextStepHeading: string;
+    schemaName: string;
+    schemaDescription: string;
+  };
+  nextSteps: {
+    key: 'germany-cv-format' | 'pdf-dossier-merger' | 'country-cv-checklist';
+    title: string;
+    desc: string;
+  }[];
+  workspace: {
+    systemLabel: string;
+    systems: {
+      us4: string;
+      pct: string;
+      de: string;
+      fr: string;
+      in: string;
+      custom: string;
+    };
+    scoreLabel: string;
+    hints: {
+      us4: string;
+      pct: string;
+      de: string;
+      fr: string;
+      in: string;
+      custom: string;
+    };
+    indiaMultLabel: string;
+    indiaMult95: string;
+    indiaMult10: string;
+    customMaxLabel: string;
+    customMinPassLabel: string;
+    formulaBoxTitle: string;
+    disclaimerLead: string;
+    disclaimerBody: string;
+    table: {
+      thUs: string;
+      thPct: string;
+      thDe: string;
+      thUk: string;
+      thFr: string;
+      thIn: string;
+    };
+    germanBands: {
+      sehrGut: string;
+      gut: string;
+      befriedigend: string;
+      ausreichend: string;
+      below: string;
+    };
+    ukBands: {
+      firstMain: string;
+      firstSub: string;
+      upperMain: string;
+      upperSub: string;
+      lowerMain: string;
+      lowerSub: string;
+      thirdMain: string;
+      thirdSub: string;
+      belowMain: string;
+      belowSub: string;
+    };
+    frBands: {
+      tresBien: string;
+      bien: string;
+      assezBien: string;
+      passable: string;
+      below: string;
+    };
+    usBandTemplate: string;
+    directDeTemplate: string;
+    cards: {
+      deTitle: string;
+      usTitle: string;
+      pctTitle: string;
+      pctSub: string;
+      ukTitle: string;
+      frTitle: string;
+      inTitleTemplate: string;
+      inSub: string;
+    };
+  };
+  guide: {
+    formulaHeading: string;
+    formulaBody: string;
+    formulaExpr: string;
+    cvHeading: string;
+    cvBody: string;
   };
 }

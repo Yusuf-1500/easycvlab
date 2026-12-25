@@ -1,0 +1,113 @@
+{
+  "code": "pt",
+  "slug": "global-gpa-converter",
+  "meta": {
+    "title": "Conversor Global de Notas (GPA) - EUA 4.0, Alemanha, Reino Unido, França e Índia",
+    "description": "Converta notas com transparência entre GPA 4.0 dos EUA, fórmula bávara modificada da Alemanha (1.0-5.0), UK Honours, França /20, CGPA de 10 pontos da Índia e escalas próprias.",
+    "heading": "Conversor Global de GPA e Notas Internacionais",
+    "summary": "Traduza sua média acadêmica entre 6 sistemas internacionais com transparência de fórmula ao vivo — ideal para mestrados no exterior, bolsas e currículos globais.",
+    "breadcrumbLabel": "Conversor Global de GPA",
+    "privacyNote": "Motor de fórmula 100% local - exibe o cálculo bávaro exato",
+    "nextStepHeading": "Próximo passo sugerido",
+    "schemaName": "Conversor Global de GPA e Notas",
+    "schemaDescription": "Converte notas universitárias entre GPA 4.0 dos EUA, fórmula bávara modificada (1.0-5.0), UK Honours, França /20, CGPA Índia 10 pontos e escalas personalizadas."
+  },
+  "nextSteps": [
+    {
+      "key": "germany-cv-format",
+      "title": "Guia Lebenslauf da Alemanha",
+      "desc": "Veja como apresentar nota alemã, níveis CEFR e TCC/tese no currículo."
+    },
+    {
+      "key": "pdf-dossier-merger",
+      "title": "Unificador de dossiê PDF",
+      "desc": "Junte currículo, carta de motivação e históricos acadêmicos em um único PDF."
+    },
+    {
+      "key": "country-cv-checklist",
+      "title": "Checklist de CV por país",
+      "desc": "Confira regras em 30 mercados globais antes de enviar sua candidatura."
+    }
+  ],
+  "workspace": {
+    "systemLabel": "Seu sistema de notas",
+    "systems": {
+      "us4": "Escala GPA 4.0 dos EUA (Aprovação: 2.0)",
+      "pct": "Porcentagem (0 - 100%, Aprovação: 50%)",
+      "de": "Nota alemã (1.0 melhor - 4.0 aprovado)",
+      "fr": "Escala França /20 (Aprovação: 10/20)",
+      "in": "CGPA de 10 pontos Índia (Aprovação: 4.0)",
+      "custom": "Escala personalizada (Máximo e corte)"
+    },
+    "scoreLabel": "Sua nota / pontuação",
+    "hints": {
+      "us4": "Faixa: 0.00 a 4.00 (aprovação estimada: 2.00)",
+      "pct": "Faixa: 0 a 100% (aprovação estimada: 50%)",
+      "de": "Faixa: 1.0 (melhor) a 4.0 (aprovado) / 5.0 (reprovado)",
+      "fr": "Faixa: 0 a 20 (aprovação: 10/20)",
+      "in": "Faixa: 0.0 a 10.0 CGPA",
+      "custom": "Informe sua nota, valor máximo e mínimo para aprovação"
+    },
+    "indiaMultLabel": "Regra Índia CGPA para %",
+    "indiaMult95": "CGPA × 9.5 (Fórmula indicativa CBSE)",
+    "indiaMult10": "CGPA × 10 (Escala linear 10 pontos)",
+    "customMaxLabel": "Nota máxima possível",
+    "customMinPassLabel": "Nota mínima de aprovação",
+    "formulaBoxTitle": "Fórmula bávara modificada ao vivo (Alemanha)",
+    "disclaimerLead": "Nota importante sobre ECTS e admissões:",
+    "disclaimerBody": "As conversões são estimativas indicativas baseadas em fórmulas lineares padrão. Avaliações oficiais (como uni-assist, WES ou UK ENIC) podem aplicar tabelas próprias de cada instituição. Nunca substitua sua nota oficial — adicione o equivalente entre parênteses apenas como contexto.",
+    "table": {
+      "thUs": "EUA 4.0",
+      "thPct": "Porcentagem",
+      "thDe": "Alemanha (1.0-4.0)",
+      "thUk": "UK Honours",
+      "thFr": "França /20",
+      "thIn": "Índia CGPA (x9.5)"
+    },
+    "germanBands": {
+      "sehrGut": "Sehr Gut (Muito bom)",
+      "gut": "Gut (Bom)",
+      "befriedigend": "Befriedigend (Satisfatório)",
+      "ausreichend": "Ausreichend (Aprovado)",
+      "below": "Abaixo da aprovação (>4.0 / 5.0)"
+    },
+    "ukBands": {
+      "firstMain": "First Class",
+      "firstSub": "UK 1st (aprox. 70%+)",
+      "upperMain": "Upper Second (2:1)",
+      "upperSub": "Nota típica para mestrado",
+      "lowerMain": "Lower Second (2:2)",
+      "lowerSub": "Faixa UK 2:2",
+      "thirdMain": "Third Class",
+      "thirdSub": "UK 3rd / Aprovado",
+      "belowMain": "Abaixo do corte",
+      "belowSub": "Abaixo da base de 40%"
+    },
+    "frBands": {
+      "tresBien": "Très Bien",
+      "bien": "Bien",
+      "assezBien": "Assez Bien",
+      "passable": "Passable",
+      "below": "Abaixo do corte"
+    },
+    "usBandTemplate": "Faixa aprox. {letter}",
+    "directDeTemplate": "Entrada direta escala alemã: {val} ({band})",
+    "cards": {
+      "deTitle": "Nota alemã",
+      "usTitle": "GPA 4.0 EUA",
+      "pctTitle": "Porcentagem",
+      "pctSub": "Mapeado pela faixa de aprovação",
+      "ukTitle": "UK Honours",
+      "frTitle": "França /20",
+      "inTitleTemplate": "Índia CGPA (/{mult})",
+      "inSub": "De 10.0 pontos"
+    }
+  },
+  "guide": {
+    "formulaHeading": "Como funciona a fórmula bávara modificada",
+    "formulaBody": "Universidades alemãs e portais de seleção costumam converter notas estrangeiras aprovadas pela fórmula bávara modificada: {formula}, onde P_max é a nota máxima possível, P_min é a nota mínima para aprovação e P é sua nota. 1.0 é a melhor nota alemã e 4.0 é a nota mínima de aprovação.",
+    "formulaExpr": "N = 1 + 3 × (P_max - P) / (P_max - P_min)",
+    "cvHeading": "Devo colocar a nota convertida no currículo?",
+    "cvBody": "Informe sempre primeiro sua nota oficial original e acrescente um contexto local curto se estiver se candidatando ao exterior — por exemplo: GPA 3.6/4.0 (aprox. 1.6 equivalente alemão) ou First-Class Honours (UK). Inclua notas apenas se forem recentes (menos de 5 anos) ou muito fortes."
+  }
+}

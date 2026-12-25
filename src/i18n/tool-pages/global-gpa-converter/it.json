@@ -1,0 +1,113 @@
+{
+  "code": "it",
+  "slug": "global-gpa-converter",
+  "meta": {
+    "title": "Convertitore Globale Voti (GPA) - US 4.0, Germania, Regno Unito, Francia e India",
+    "description": "Converti i voti in modo trasparente tra GPA 4.0 USA, formula bavarese modificata tedesca (1.0-5.0), UK Honours, Francia /20, CGPA India su 10, percentuale e scale personalizzate.",
+    "heading": "Convertitore Globale GPA e Voti Internazionali",
+    "summary": "Traduci il tuo voto universitario tra 6 sistemi accademici con formula visibile in tempo reale — pensato per master internazionali, borse di studio e CV europei.",
+    "breadcrumbLabel": "Convertitore Globale GPA",
+    "privacyNote": "Motore di formule 100% locale - mostra il calcolo bavarese esatto",
+    "nextStepHeading": "Prossimo passo consigliato",
+    "schemaName": "Convertitore Globale GPA e Voti",
+    "schemaDescription": "Converte i voti universitari tra GPA 4.0 USA, formula bavarese modificata tedesca (1.0-5.0), UK Honours, Francia /20, CGPA India 10 punti, percentuale e scale personalizzate."
+  },
+  "nextSteps": [
+    {
+      "key": "germany-cv-format",
+      "title": "Guida Lebenslauf Germania",
+      "desc": "Scopri come indicare voto tedesco, livelli QCER e tesi sul tuo CV."
+    },
+    {
+      "key": "pdf-dossier-merger",
+      "title": "Unione dossier di candidatura",
+      "desc": "Unisci CV, lettera motivazionale e certificati accademici in un unico PDF."
+    },
+    {
+      "key": "country-cv-checklist",
+      "title": "Checklist CV per paese",
+      "desc": "Verifica le regole di 30 mercati globali prima di inviare la candidatura."
+    }
+  ],
+  "workspace": {
+    "systemLabel": "Il tuo sistema di valutazione",
+    "systems": {
+      "us4": "Scala GPA 4.0 USA (Sufficienza: 2.0)",
+      "pct": "Percentuale (0 - 100%, Sufficienza: 50%)",
+      "de": "Voto tedesco (1.0 migliore - 4.0 sufficiente)",
+      "fr": "Scala Francia /20 (Sufficienza: 10/20)",
+      "in": "India CGPA su 10 punti (Sufficienza: 4.0)",
+      "custom": "Scala personalizzata (Max e sufficienza)"
+    },
+    "scoreLabel": "Il tuo voto / punteggio",
+    "hints": {
+      "us4": "Intervallo: da 0.00 a 4.00 (sufficienza stimata: 2.00)",
+      "pct": "Intervallo: da 0 a 100% (sufficienza stimata: 50%)",
+      "de": "Intervallo: 1.0 (migliore) - 4.0 (sufficiente) / 5.0 (insufficiente)",
+      "fr": "Intervallo: da 0 a 20 (sufficienza: 10/20)",
+      "in": "Intervallo: da 0.0 a 10.0 CGPA",
+      "custom": "Inserisci voto, punteggio massimo e soglia di sufficienza"
+    },
+    "indiaMultLabel": "Regola India CGPA -> %",
+    "indiaMult95": "CGPA × 9.5 (Formula indicativa CBSE)",
+    "indiaMult10": "CGPA × 10 (Scala lineare su 10 punti)",
+    "customMaxLabel": "Voto massimo possibile",
+    "customMinPassLabel": "Voto minimo per superare",
+    "formulaBoxTitle": "Formula bavarese modificata dal vivo (Germania)",
+    "disclaimerLead": "Nota importante su ECTS e ammissioni:",
+    "disclaimerBody": "Le conversioni sono stime indicative basate su formule lineari standard. Gli enti ufficiali (come uni-assist, WES o UK ENIC) possono applicare tabelle specifiche di ciascun ateneo. Non sostituire mai il voto originale del libretto — indica l'equivalente solo tra parentesi come contesto utile.",
+    "table": {
+      "thUs": "USA 4.0",
+      "thPct": "Percentuale",
+      "thDe": "Germania (1.0-4.0)",
+      "thUk": "UK Honours",
+      "thFr": "Francia /20",
+      "thIn": "India CGPA (x9.5)"
+    },
+    "germanBands": {
+      "sehrGut": "Sehr Gut (Ottimo)",
+      "gut": "Gut (Buono)",
+      "befriedigend": "Befriedigend (Discreto)",
+      "ausreichend": "Ausreichend (Sufficiente)",
+      "below": "Sotto la sufficienza (>4.0 / 5.0)"
+    },
+    "ukBands": {
+      "firstMain": "First Class",
+      "firstSub": "UK 1st (circa 70%+)",
+      "upperMain": "Upper Second (2:1)",
+      "upperSub": "Soglia tipica per MSc",
+      "lowerMain": "Lower Second (2:2)",
+      "lowerSub": "Fascia UK 2:2",
+      "thirdMain": "Third Class",
+      "thirdSub": "UK 3rd / Sufficiente",
+      "belowMain": "Insufficiente",
+      "belowSub": "Sotto la soglia del 40%"
+    },
+    "frBands": {
+      "tresBien": "Très Bien",
+      "bien": "Bien",
+      "assezBien": "Assez Bien",
+      "passable": "Passable",
+      "below": "Insufficiente"
+    },
+    "usBandTemplate": "Fascia approx. {letter}",
+    "directDeTemplate": "Inserimento diretto scala tedesca: {val} ({band})",
+    "cards": {
+      "deTitle": "Voto tedesco",
+      "usTitle": "GPA 4.0 USA",
+      "pctTitle": "Percentuale",
+      "pctSub": "Mappata sulla fascia sufficiente",
+      "ukTitle": "UK Honours",
+      "frTitle": "Francia /20",
+      "inTitleTemplate": "India CGPA (/{mult})",
+      "inSub": "Su 10.0 punti"
+    }
+  },
+  "guide": {
+    "formulaHeading": "Come funziona la formula bavarese modificata",
+    "formulaBody": "Le università tedesche e i portali di ammissione convertono spesso i voti esteri superati con la formula bavarese modificata: {formula}, dove P_max è il punteggio massimo possibile, P_min il voto minimo per laurearsi e P il tuo risultato. 1.0 rappresenta il massimo in Germania e 4.0 la sufficienza minima.",
+    "formulaExpr": "N = 1 + 3 × (P_max - P) / (P_max - P_min)",
+    "cvHeading": "Inserire il voto convertito nel curriculum?",
+    "cvBody": "Scrivi sempre per primo il voto ufficiale originale e aggiungi un breve riferimento locale solo per candidature estere — ad esempio GPA 3.6/4.0 (circa 1.6 equivalente tedesco) o First-Class Honours (UK). Inserisci i voti solo se recenti (meno di 5 anni) o particolarmente alti."
+  }
+}

@@ -86,4 +86,5 @@
 - [x] Phase 9D: Localize remaining 6 category hub pages (countries, resume-examples, cover-letters, email-scripts, interview-questions, guides) across 11 languages (251 pages, 143 reciprocal hreflang pages)
 - [x] Phase 9E: Localize cv-photo-cropper interactive tool (Canvas UI, presets, guide, FAQs) across 11 languages (261 pages, 154 reciprocal hreflang pages)
 - [x] Phase 9F: Localize salary-to-hourly-converter interactive tool (8 currencies, tax estimate, ToolLayout, RTL-safe numbers) across 11 languages (271 pages, 165 reciprocal hreflang pages)
-- [ ] Phase 9G: Localize next interactive tool (global-gpa-converter, ats-keyword-matcher, or pdf-ats-simulator) or add 12th language (uz)
+- [x] Phase 9G: Localize global-gpa-converter interactive tool (6 grading scales, live Modified Bavarian Formula, RTL-safe table/cards) across 11 languages (281 pages, 176 reciprocal hreflang pages)
+- [ ] Phase 9H: Localize next interactive tool (ats-keyword-matcher, notice-period-calculator, or pdf-ats-simulator) or add 12th language (uz)

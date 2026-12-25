@@ -4,6 +4,7 @@ import type { LocalizedToolSlug } from './toolPagesTypes';
 export const LOCALIZED_TOOL_SLUGS: LocalizedToolSlug[] = [
   'cv-photo-cropper',
   'salary-to-hourly-converter',
+  'global-gpa-converter',
 ];
 
 const toolPageModules = import.meta.glob<{ default?: unknown }>(

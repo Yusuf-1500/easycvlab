@@ -1,0 +1,113 @@
+{
+  "code": "fr",
+  "slug": "global-gpa-converter",
+  "meta": {
+    "title": "Convertisseur Mondial de Notes (GPA) - US 4.0, Bavière, UK, FR & Inde",
+    "description": "Convertissez vos notes en toute transparence entre GPA 4.0 US, formule bavaroise modifiée (1.0-5.0), UK Honours, France /20, CGPA Inde /10, pourcentage et échelles personnalisées.",
+    "heading": "Convertisseur Mondial de GPA et Notes Internationales",
+    "summary": "Traduisez votre moyenne universitaire entre 6 systèmes académiques avec formule visible en direct — pensé pour les candidatures en master, bourses et CV internationaux.",
+    "breadcrumbLabel": "Convertisseur GPA",
+    "privacyNote": "Moteur de formule 100% local - affiche le calcul bavarois exact",
+    "nextStepHeading": "Étape suivante recommandée",
+    "schemaName": "Convertisseur Mondial de GPA et Notes",
+    "schemaDescription": "Convertit les notes universitaires entre GPA 4.0 US, formule bavaroise allemande (1.0-5.0), UK Honours, France /20, CGPA Inde 10 points et échelles personnalisées."
+  },
+  "nextSteps": [
+    {
+      "key": "germany-cv-format",
+      "title": "Guide CV Allemagne (Lebenslauf)",
+      "desc": "Vérifiez comment présenter votre note allemande, niveaux CECRL et mémoire."
+    },
+    {
+      "key": "pdf-dossier-merger",
+      "title": "Fusion de dossier PDF",
+      "desc": "Réunissez CV, lettre de motivation et relevés de notes en un seul PDF."
+    },
+    {
+      "key": "country-cv-checklist",
+      "title": "Checklist CV par pays",
+      "desc": "Vérifiez les usages sur 30 marchés mondiaux avant d'envoyer votre dossier."
+    }
+  ],
+  "workspace": {
+    "systemLabel": "Votre système de notation",
+    "systems": {
+      "us4": "Échelle GPA 4.0 US (Validation : 2.0)",
+      "pct": "Pourcentage (0 - 100%, Validation : 50%)",
+      "de": "Note allemande (1.0 meilleure - 4.0 validé)",
+      "fr": "Échelle France /20 (Validation : 10/20)",
+      "in": "CGPA Inde sur 10 (Validation : 4.0)",
+      "custom": "Échelle personnalisée (Max & seuil)"
+    },
+    "scoreLabel": "Votre note / score",
+    "hints": {
+      "us4": "Plage : 0.00 à 4.00 (validation estimée : 2.00)",
+      "pct": "Plage : 0 à 100% (validation estimée : 50%)",
+      "de": "Plage : 1.0 (meilleure) à 4.0 (validé) / 5.0 (échec)",
+      "fr": "Plage : 0 à 20 (validation : 10/20)",
+      "in": "Plage : 0.0 à 10.0 CGPA",
+      "custom": "Saisissez votre note, le maximum et le seuil de validation"
+    },
+    "indiaMultLabel": "Règle Inde CGPA vers %",
+    "indiaMult95": "CGPA × 9.5 (Formule indicative CBSE)",
+    "indiaMult10": "CGPA × 10 (Échelle linéaire sur 10)",
+    "customMaxLabel": "Note maximale possible",
+    "customMinPassLabel": "Note minimale de validation",
+    "formulaBoxTitle": "Formule bavaroise modifiée en direct (Allemagne)",
+    "disclaimerLead": "Note importante sur ECTS et admissions :",
+    "disclaimerBody": "Les conversions sont des estimations indicatives fondées sur des formules linéaires standard. Les organismes officiels (uni-assist, WES, UK ENIC) peuvent utiliser des barèmes propres à chaque établissement. Ne remplacez jamais votre note officielle — ajoutez l'équivalent entre parenthèses à titre indicatif.",
+    "table": {
+      "thUs": "US 4.0",
+      "thPct": "Pourcentage",
+      "thDe": "Allemagne (1.0-4.0)",
+      "thUk": "UK Honours",
+      "thFr": "France /20",
+      "thIn": "Inde CGPA (x9.5)"
+    },
+    "germanBands": {
+      "sehrGut": "Sehr Gut (Très bien)",
+      "gut": "Gut (Bien)",
+      "befriedigend": "Befriedigend (Assez bien)",
+      "ausreichend": "Ausreichend (Passable)",
+      "below": "En dessous du seuil (>4.0 / 5.0)"
+    },
+    "ukBands": {
+      "firstMain": "First Class",
+      "firstSub": "UK 1st (env. 70%+)",
+      "upperMain": "Upper Second (2:1)",
+      "upperSub": "Seuil courant en Master",
+      "lowerMain": "Lower Second (2:2)",
+      "lowerSub": "Palier UK 2:2",
+      "thirdMain": "Third Class",
+      "thirdSub": "UK 3rd / Passable",
+      "belowMain": "Non validé",
+      "belowSub": "Sous le repère 40%"
+    },
+    "frBands": {
+      "tresBien": "Très Bien",
+      "bien": "Bien",
+      "assezBien": "Assez Bien",
+      "passable": "Passable",
+      "below": "Non validé"
+    },
+    "usBandTemplate": "Environ niveau {letter}",
+    "directDeTemplate": "Saisie allemande directe : {val} ({band})",
+    "cards": {
+      "deTitle": "Note allemande",
+      "usTitle": "GPA 4.0 US",
+      "pctTitle": "Pourcentage",
+      "pctSub": "Aligné sur la plage de validation",
+      "ukTitle": "UK Honours",
+      "frTitle": "France /20",
+      "inTitleTemplate": "Inde CGPA (/{mult})",
+      "inSub": "Sur 10.0 points"
+    }
+  },
+  "guide": {
+    "formulaHeading": "Comment fonctionne la formule bavaroise modifiée",
+    "formulaBody": "Les universités allemandes et portails d'admission convertissent fréquemment les notes étrangères validées grâce à la formule bavaroise modifiée : {formula}, où P_max est la note maximale possible, P_min la note minimale requise pour valider et P votre score. 1.0 est la meilleure note allemande et 4.0 le minimum de validation.",
+    "formulaExpr": "N = 1 + 3 × (P_max - P) / (P_max - P_min)",
+    "cvHeading": "Faut-il afficher la note convertie sur son CV ?",
+    "cvBody": "Indiquez toujours d'abord votre note officielle d'origine, puis ajoutez un repère local bref pour l'international — par exemple GPA 3.6/4.0 (env. 1.6 équivalent allemand) ou First-Class Honours (UK). Mentionnez les notes uniquement si elles sont récentes (moins de 5 ans) ou particulièrement solides."
+  }
+}
