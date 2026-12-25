@@ -1,0 +1,499 @@
+---
+import ToolLayout from '../../layouts/ToolLayout.astro';
+
+const schema = {
+  '@context': 'https://schema.org',
+  '@type': 'SoftwareApplication',
+  name: 'Application Dossier PDF Merger',
+  applicationCategory: 'BusinessApplication',
+  operatingSystem: 'Any (Web Browser)',
+  offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
+  url: 'https://easycvlab.com/tools/pdf-dossier-merger',
+  description: 'Merge PDF, JPG, and PNG job application documents (CV, cover letter, diplomas, references) into one single portal-ready PDF locally in your browser with image optimization.',
+};
+
+const nextSteps = [
+  {
+    title: 'PDF ATS Parser Simulator',
+    desc: 'Verify that your CV PDF stays 100% readable by ATS bots before merging.',
+    href: '/tools/pdf-ats-simulator',
+  },
+  {
+    title: 'Country CV Checklist',
+    desc: 'Confirm whether Germany, Switzerland, or your target country expects combined Anlagen.',
+    href: '/tools/country-cv-checklist',
+  },
+  {
+    title: 'Cover Letter Generator',
+    desc: 'Need a clean cover letter first? Draft and download one in seconds.',
+    href: '/tools/cover-letter-generator',
+  },
+];
+---
+
+<ToolLayout
+  title="Application Dossier PDF Merger - Combine CV, Letter & Diplomas"
+  description="Merge your CV PDF, cover letter, and JPG/PNG diploma scans into one ordered PDF dossier directly in your browser. Built-in size targets for Germany (Anlagen), Switzerland, and strict portals."
+  heading="Application Dossier PDF Merger"
+  summary="Combine your CV, cover letter, diplomas, and reference letters (Anlagen) into one clean, ordered PDF file. Includes built-in portal size limits and optional image downscaling."
+  breadcrumbLabel="Dossier PDF Merger"
+  privacyNote="100% client-side pdf-lib - diploma scans & CVs never leave your device"
+  nextSteps={nextSteps}
+  schema={schema}
+>
+  <div slot="workspace" class="space-y-6">
+    <div class="grid gap-6 lg:grid-cols-12">
+      <div class="space-y-5 lg:col-span-8">
+        <div
+          id="dm-dropzone"
+          class="flex flex-col items-center justify-center rounded-2xl border-2 border-dashed border-slate-300 bg-white px-6 py-9 text-center transition hover:border-blue-400 hover:bg-blue-50/20"
+        >
+          <p class="text-base font-bold text-slate-900">Add PDF, JPG, or PNG files to your dossier</p>
+          <p class="mt-1 text-xs text-slate-500">Recommended order: 1. Cover Letter, 2. CV, 3. Degrees &amp; Certificates, 4. Reference Letters.</p>
+          <label for="dm-input" class="mt-4 cursor-pointer rounded-lg bg-blue-600 px-5 py-2.5 text-sm font-semibold text-white hover:bg-blue-700 transition">
+            Select Files (Multi-Select)
+          </label>
+          <input id="dm-input" type="file" multiple accept="application/pdf,.pdf,image/jpeg,image/png,.jpg,.jpeg,.png" class="sr-only" />
+        </div>
+
+        <p id="dm-error" class="hidden rounded-lg bg-rose-50 px-4 py-2.5 text-xs font-semibold text-rose-700 ring-1 ring-rose-200"></p>
+
+        <div class="rounded-xl border border-slate-200 bg-white p-5 shadow-xs">
+          <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-100 pb-3">
+            <h2 class="text-sm font-bold text-slate-900">Document Queue (<span id="dm-count">0</span>)</h2>
+            <button id="dm-clear-btn" type="button" class="cursor-pointer rounded-md border border-slate-200 px-2.5 py-1 text-xs font-semibold text-slate-600 hover:bg-slate-50">
+              Clear All
+            </button>
+          </div>
+          <div id="dm-empty" class="py-8 text-center text-sm text-slate-500">
+            No files added yet. Select your CV and supporting certificates above.
+          </div>
+          <ul id="dm-list" class="mt-3 hidden space-y-2.5"></ul>
+        </div>
+      </div>
+
+      <aside class="space-y-4 lg:col-span-4">
+        <div class="space-y-4 rounded-xl border border-slate-200 bg-white p-5 shadow-xs">
+          <h2 class="text-sm font-bold text-slate-900">Output Settings</h2>
+
+          <div>
+            <label for="dm-filename" class="block text-xs font-bold text-slate-700">Output Filename</label>
+            <input id="dm-filename" type="text" value="application-dossier.pdf" class="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2 text-sm focus:border-blue-500 focus:outline-none" />
+          </div>
+
+          <div>
+            <label for="dm-limit" class="block text-xs font-bold text-slate-700">Portal File-Size Limit Check</label>
+            <select id="dm-limit" class="mt-1 w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm focus:border-blue-500 focus:outline-none">
+              <option value="2">Strict Portal (2 MB max)</option>
+              <option value="5" selected>Germany / Switzerland / EU (5 MB max)</option>
+              <option value="10">Standard Portal (10 MB max)</option>
+              <option value="0">No Size Limit</option>
+            </select>
+          </div>
+
+          <div>
+            <label for="dm-pagesize" class="block text-xs font-bold text-slate-700">Page Size for JPG/PNG Scans</label>
+            <select id="dm-pagesize" class="mt-1 w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm focus:border-blue-500 focus:outline-none">
+              <option value="a4" selected>A4 Portrait (EU / DE / CH / UK / Asia)</option>
+              <option value="letter">US Letter (US / Canada)</option>
+              <option value="fit">Fit to Image Dimensions</option>
+            </select>
+          </div>
+
+          <div>
+            <label for="dm-imgquality" class="block text-xs font-bold text-slate-700">Image Scan Optimization (JPG/PNG)</label>
+            <select id="dm-imgquality" class="mt-1 w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm focus:border-blue-500 focus:outline-none">
+              <option value="balanced" selected>Balanced (Max 1600px, 78% JPEG)</option>
+              <option value="compact">Compact (Max 1200px, 64% JPEG)</option>
+              <option value="original">Original Quality (No Resize)</option>
+            </select>
+            <p class="mt-1 text-[11px] text-slate-500">Applies to image scans only; PDF text layers stay crisp and selectable.</p>
+          </div>
+
+          <div class="rounded-lg border border-slate-200 bg-slate-50 p-3.5 text-xs">
+            <div class="flex items-center justify-between font-semibold text-slate-700">
+              <span>Total Input Size</span>
+              <span id="dm-total-size">0 KB</span>
+            </div>
+            <div class="mt-1 flex items-center justify-between font-semibold text-slate-700">
+              <span>Estimated Total Pages</span>
+              <span id="dm-total-pages">0</span>
+            </div>
+            <p id="dm-limit-status" class="mt-2 text-[11px] font-semibold text-slate-500">Add files to check against portal limit.</p>
+          </div>
+
+          <button id="dm-merge-btn" type="button" disabled class="w-full cursor-pointer rounded-lg bg-blue-600 px-4 py-3 text-sm font-bold text-white shadow-xs hover:bg-blue-700 disabled:cursor-not-allowed disabled:bg-slate-300 transition">
+            Merge &amp; Download PDF
+          </button>
+
+          <p id="dm-result-msg" class="hidden rounded-lg bg-emerald-50 px-3 py-2.5 text-xs font-semibold text-emerald-800 ring-1 ring-emerald-200"></p>
+        </div>
+      </aside>
+    </div>
+  </div>
+
+  <div slot="guide" class="space-y-8">
+    <section>
+      <h2 class="text-2xl font-bold text-slate-900">Why Employers Ask for One Combined Application Dossier</h2>
+      <p class="mt-2">
+        Across Germany (<em>Bewerbungsmappe / Anlagen</em>), Switzerland, Austria, and many European universities, recruiters often ask candidates to upload a single PDF file instead of five separate attachments. Bundling your cover letter, CV, diplomas, and employer reference letters in logical order makes printing and panel review effortless—and keeps strict 2 MB to 5 MB portal caps from rejecting your application.
+      </p>
+    </section>
+
+    <section>
+      <h2 class="text-2xl font-bold text-slate-900">Recommended Order Inside a Combined PDF</h2>
+      <ol class="mt-3 list-decimal space-y-1.5 pl-5">
+        <li><strong>Cover Letter</strong> (<em>Anschreiben / Lettre de motivation</em>) — optional 1-page opener tailored to the role.</li>
+        <li><strong>CV / Resume</strong> — clean 1 to 2 pages in reverse-chronological order.</li>
+        <li><strong>Key Licenses &amp; Degrees</strong> — most relevant university diploma or professional license first.</li>
+        <li><strong>Employer Reference Letters &amp; Certificates</strong> — recent <em>Arbeitszeugnisse</em> or certifications supporting the role.</li>
+      </ol>
+    </section>
+
+    <section>
+      <h2 class="text-2xl font-bold text-slate-900">Frequently Asked Questions</h2>
+      <div class="mt-4 space-y-3">
+        <details class="rounded-xl border border-slate-200 bg-white p-4">
+          <summary class="cursor-pointer font-bold text-slate-900">Does merging destroy the selectable text inside my CV PDF?</summary>
+          <p class="mt-2 text-sm text-slate-600">No. Existing PDF pages are copied natively using pdf-lib, preserving searchable text, vector fonts, and ATS compatibility. Image downscaling only affects JPG/PNG certificate scans.</p>
+        </details>
+        <details class="rounded-xl border border-slate-200 bg-white p-4">
+          <summary class="cursor-pointer font-bold text-slate-900">Are my degree scans or passport copies uploaded anywhere?</summary>
+          <p class="mt-2 text-sm text-slate-600">Never. Everything executes locally in browser memory. Once you close the tab, your files are completely cleared.</p>
+        </details>
+        <details class="rounded-xl border border-slate-200 bg-white p-4">
+          <summary class="cursor-pointer font-bold text-slate-900">What if my merged PDF of already-compressed PDFs is still over 5 MB?</summary>
+          <p class="mt-2 text-sm text-slate-600">Large scanned diploma PDFs can be re-exported at 150 DPI from your scanner or printed to JPG/PNG before dropping them in here with the Compact preset enabled.</p>
+        </details>
+      </div>
+    </section>
+  </div>
+
+  <script>
+    import { PDFDocument } from 'pdf-lib';
+
+    interface QueueItem {
+      id: string;
+      file: File;
+      kind: 'pdf' | 'image';
+      bytes: ArrayBuffer;
+      pages: number;
+    }
+
+    const dropzone = document.getElementById('dm-dropzone') as HTMLDivElement;
+    const inputEl = document.getElementById('dm-input') as HTMLInputElement;
+    const errEl = document.getElementById('dm-error') as HTMLParagraphElement;
+    const countEl = document.getElementById('dm-count') as HTMLSpanElement;
+    const clearBtn = document.getElementById('dm-clear-btn') as HTMLButtonElement;
+    const emptyEl = document.getElementById('dm-empty') as HTMLDivElement;
+    const listEl = document.getElementById('dm-list') as HTMLUListElement;
+
+    const filenameEl = document.getElementById('dm-filename') as HTMLInputElement;
+    const limitEl = document.getElementById('dm-limit') as HTMLSelectElement;
+    const pageSizeEl = document.getElementById('dm-pagesize') as HTMLSelectElement;
+    const imgQualityEl = document.getElementById('dm-imgquality') as HTMLSelectElement;
+    const totalSizeEl = document.getElementById('dm-total-size') as HTMLSpanElement;
+    const totalPagesEl = document.getElementById('dm-total-pages') as HTMLSpanElement;
+    const limitStatusEl = document.getElementById('dm-limit-status') as HTMLParagraphElement;
+    const mergeBtn = document.getElementById('dm-merge-btn') as HTMLButtonElement;
+    const resultMsg = document.getElementById('dm-result-msg') as HTMLParagraphElement;
+
+    let queue: QueueItem[] = [];
+
+    const fmtSize = (b: number) => {
+      if (b < 1024) return `${b} B`;
+      if (b < 1024 * 1024) return `${(b / 1024).toFixed(1)} KB`;
+      return `${(b / (1024 * 1024)).toFixed(2)} MB`;
+    };
+
+    const showErr = (msg: string) => {
+      errEl.textContent = msg;
+      errEl.classList.remove('hidden');
+    };
+
+    const updateSummary = () => {
+      const totalBytes = queue.reduce((s, it) => s + it.file.size, 0);
+      const totalPages = queue.reduce((s, it) => s + it.pages, 0);
+      const limitMb = Number(limitEl.value) || 0;
+
+      countEl.textContent = String(queue.length);
+      totalSizeEl.textContent = fmtSize(totalBytes);
+      totalPagesEl.textContent = String(totalPages);
+      mergeBtn.disabled = queue.length === 0;
+
+      if (queue.length === 0) {
+        limitStatusEl.textContent = 'Add files to check against portal limit.';
+        limitStatusEl.className = 'mt-2 text-[11px] font-semibold text-slate-500';
+      } else if (limitMb === 0) {
+        limitStatusEl.textContent = 'No portal cap selected.';
+        limitStatusEl.className = 'mt-2 text-[11px] font-semibold text-slate-600';
+      } else if (totalBytes <= limitMb * 1024 * 1024) {
+        limitStatusEl.textContent = `Under the ${limitMb} MB portal cap.`;
+        limitStatusEl.className = 'mt-2 text-[11px] font-semibold text-emerald-700';
+      } else {
+        limitStatusEl.textContent = `Input exceeds ${limitMb} MB cap. Try Compact image mode or smaller PDF scans.`;
+        limitStatusEl.className = 'mt-2 text-[11px] font-semibold text-amber-700';
+      }
+    };
+
+    const renderList = () => {
+      emptyEl.classList.toggle('hidden', queue.length > 0);
+      listEl.classList.toggle('hidden', queue.length === 0);
+      listEl.replaceChildren();
+
+      queue.forEach((item, idx) => {
+        const li = document.createElement('li');
+        li.className = 'flex flex-wrap items-center justify-between gap-3 rounded-lg border border-slate-200 bg-slate-50/70 p-3';
+
+        const left = document.createElement('div');
+        left.className = 'flex min-w-0 flex-1 items-center gap-3';
+
+        const num = document.createElement('span');
+        num.className = 'flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-blue-600 text-[11px] font-bold text-white';
+        num.textContent = String(idx + 1);
+
+        const info = document.createElement('div');
+        info.className = 'min-w-0';
+        const name = document.createElement('p');
+        name.className = 'truncate text-sm font-bold text-slate-900';
+        name.textContent = item.file.name;
+        const meta = document.createElement('p');
+        meta.className = 'text-[11px] text-slate-500';
+        meta.textContent = `${item.kind.toUpperCase()} - ${item.pages} page${item.pages === 1 ? '' : 's'} - ${fmtSize(item.file.size)}`;
+        info.appendChild(name);
+        info.appendChild(meta);
+
+        left.appendChild(num);
+        left.appendChild(info);
+
+        const actions = document.createElement('div');
+        actions.className = 'flex shrink-0 items-center gap-1.5';
+
+        const up = document.createElement('button');
+        up.type = 'button';
+        up.textContent = 'Up';
+        up.disabled = idx === 0;
+        up.className = 'cursor-pointer rounded border border-slate-300 bg-white px-2.5 py-1 text-[11px] font-semibold text-slate-700 hover:bg-slate-100 disabled:opacity-35';
+        up.addEventListener('click', () => {
+          [queue[idx - 1], queue[idx]] = [queue[idx], queue[idx - 1]];
+          renderList();
+        });
+
+        const down = document.createElement('button');
+        down.type = 'button';
+        down.textContent = 'Down';
+        down.disabled = idx === queue.length - 1;
+        down.className = 'cursor-pointer rounded border border-slate-300 bg-white px-2.5 py-1 text-[11px] font-semibold text-slate-700 hover:bg-slate-100 disabled:opacity-35';
+        down.addEventListener('click', () => {
+          [queue[idx + 1], queue[idx]] = [queue[idx], queue[idx + 1]];
+          renderList();
+        });
+
+        const rem = document.createElement('button');
+        rem.type = 'button';
+        rem.textContent = 'Remove';
+        rem.className = 'cursor-pointer rounded border border-rose-200 bg-white px-2.5 py-1 text-[11px] font-semibold text-rose-700 hover:bg-rose-50';
+        rem.addEventListener('click', () => {
+          queue = queue.filter((q) => q.id !== item.id);
+          renderList();
+        });
+
+        actions.appendChild(up);
+        actions.appendChild(down);
+        actions.appendChild(rem);
+
+        li.appendChild(left);
+        li.appendChild(actions);
+        listEl.appendChild(li);
+      });
+
+      updateSummary();
+    };
+
+    const addFiles = async (fileList: FileList | null) => {
+      if (!fileList || fileList.length === 0) return;
+      errEl.classList.add('hidden');
+      resultMsg.classList.add('hidden');
+
+      const errors: string[] = [];
+      for (const file of Array.from(fileList)) {
+        const lower = file.name.toLowerCase();
+        const isPdf = lower.endsWith('.pdf') || file.type === 'application/pdf';
+        const isImg = /\.(jpe?g|png)$/.test(lower) || file.type === 'image/jpeg' || file.type === 'image/png';
+
+        if (!isPdf && !isImg) {
+          errors.push(`Skipped unsupported file: ${file.name}`);
+          continue;
+        }
+
+        const bytes = await file.arrayBuffer();
+        if (isPdf) {
+          try {
+            const doc = await PDFDocument.load(bytes);
+            queue.push({
+              id: `${Date.now()}-${Math.random().toString(36).slice(2)}`,
+              file,
+              kind: 'pdf',
+              bytes,
+              pages: doc.getPageCount(),
+            });
+          } catch {
+            errors.push(`Could not load "${file.name}" (it may be encrypted/password-protected or corrupted).`);
+          }
+        } else {
+          queue.push({
+            id: `${Date.now()}-${Math.random().toString(36).slice(2)}`,
+            file,
+            kind: 'image',
+            bytes,
+            pages: 1,
+          });
+        }
+      }
+
+      if (errors.length > 0) showErr(errors.join(' '));
+      renderList();
+    };
+
+    const optimizeImageToJpeg = async (file: File, maxDim: number, quality: number): Promise<Uint8Array> => {
+      const objUrl = URL.createObjectURL(file);
+      try {
+        const img = await new Promise<HTMLImageElement>((resolve, reject) => {
+          const el = new Image();
+          el.onload = () => resolve(el);
+          el.onerror = () => reject(new Error('Image decode failed'));
+          el.src = objUrl;
+        });
+
+        const ratio = Math.min(1, maxDim / Math.max(img.naturalWidth, img.naturalHeight));
+        const w = Math.max(1, Math.round(img.naturalWidth * ratio));
+        const h = Math.max(1, Math.round(img.naturalHeight * ratio));
+
+        const canvas = document.createElement('canvas');
+        canvas.width = w;
+        canvas.height = h;
+        const ctx = canvas.getContext('2d');
+        if (!ctx) throw new Error('Canvas unavailable');
+
+        ctx.fillStyle = '#ffffff';
+        ctx.fillRect(0, 0, w, h);
+        ctx.drawImage(img, 0, 0, w, h);
+
+        const blob = await new Promise<Blob>((resolve, reject) => {
+          canvas.toBlob((b) => (b ? resolve(b) : reject(new Error('JPEG encode failed'))), 'image/jpeg', quality);
+        });
+        return new Uint8Array(await blob.arrayBuffer());
+      } finally {
+        URL.revokeObjectURL(objUrl);
+      }
+    };
+
+    mergeBtn.addEventListener('click', async () => {
+      if (queue.length === 0) return;
+      errEl.classList.add('hidden');
+      resultMsg.classList.add('hidden');
+      mergeBtn.disabled = true;
+      mergeBtn.textContent = 'Merging locally...';
+
+      try {
+        const merged = await PDFDocument.create();
+        const pageMode = pageSizeEl.value;
+        const qualityMode = imgQualityEl.value;
+
+        for (const item of queue) {
+          if (item.kind === 'pdf') {
+            const src = await PDFDocument.load(item.bytes);
+            const copied = await merged.copyPages(src, src.getPageIndices());
+            copied.forEach((p) => merged.addPage(p));
+          } else {
+            let embedded;
+            if (qualityMode === 'balanced') {
+              const jpgBytes = await optimizeImageToJpeg(item.file, 1600, 0.78);
+              embedded = await merged.embedJpg(jpgBytes);
+            } else if (qualityMode === 'compact') {
+              const jpgBytes = await optimizeImageToJpeg(item.file, 1200, 0.64);
+              embedded = await merged.embedJpg(jpgBytes);
+            } else {
+              const isPng = item.file.type === 'image/png' || item.file.name.toLowerCase().endsWith('.png');
+              embedded = isPng ? await merged.embedPng(item.bytes) : await merged.embedJpg(item.bytes);
+            }
+
+            if (pageMode === 'fit') {
+              const p = merged.addPage([embedded.width, embedded.height]);
+              p.drawImage(embedded, { x: 0, y: 0, width: embedded.width, height: embedded.height });
+            } else {
+              const pw = pageMode === 'letter' ? 612 : 595.28;
+              const ph = pageMode === 'letter' ? 792 : 841.89;
+              const margin = 28;
+              const maxW = pw - margin * 2;
+              const maxH = ph - margin * 2;
+              const scale = Math.min(maxW / embedded.width, maxH / embedded.height);
+              const dw = embedded.width * scale;
+              const dh = embedded.height * scale;
+              const p = merged.addPage([pw, ph]);
+              p.drawImage(embedded, {
+                x: (pw - dw) / 2,
+                y: (ph - dh) / 2,
+                width: dw,
+                height: dh,
+              });
+            }
+          }
+        }
+
+        const outBytes = await merged.save();
+        const outBuf = outBytes.slice().buffer as ArrayBuffer;
+        const blob = new Blob([outBuf], { type: 'application/pdf' });
+        const rawName = (filenameEl.value.trim() || 'application-dossier.pdf').replace(/[^a-zA-Z0-9._-]/g, '-');
+        const safeName = rawName.toLowerCase().endsWith('.pdf') ? rawName : `${rawName}.pdf`;
+
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = safeName;
+        a.click();
+        setTimeout(() => URL.revokeObjectURL(url), 3000);
+
+        const limitMb = Number(limitEl.value) || 0;
+        const overCap = limitMb > 0 && outBytes.byteLength > limitMb * 1024 * 1024;
+        resultMsg.textContent = `Downloaded ${safeName} (${merged.getPageCount()} pages, ${fmtSize(outBytes.byteLength)}).${overCap ? ` Still above ${limitMb} MB cap - switch Image Optimization to Compact.` : ''}`;
+        resultMsg.className = `rounded-lg px-3 py-2.5 text-xs font-semibold ring-1 ${
+          overCap ? 'bg-amber-50 text-amber-800 ring-amber-200' : 'bg-emerald-50 text-emerald-800 ring-emerald-200'
+        }`;
+      } catch (err) {
+        showErr(`Merge failed: ${err instanceof Error ? err.message : String(err)}`);
+      } finally {
+        mergeBtn.disabled = queue.length === 0;
+        mergeBtn.textContent = 'Merge & Download PDF';
+      }
+    });
+
+    inputEl.addEventListener('change', async () => {
+      await addFiles(inputEl.files);
+      inputEl.value = '';
+    });
+    limitEl.addEventListener('change', updateSummary);
+
+    dropzone.addEventListener('dragover', (e) => {
+      e.preventDefault();
+      dropzone.classList.add('border-blue-500', 'bg-blue-50/40');
+    });
+    dropzone.addEventListener('dragleave', () => {
+      dropzone.classList.remove('border-blue-500', 'bg-blue-50/40');
+    });
+    dropzone.addEventListener('drop', async (e) => {
+      e.preventDefault();
+      dropzone.classList.remove('border-blue-500', 'bg-blue-50/40');
+      await addFiles(e.dataTransfer?.files ?? null);
+    });
+
+    clearBtn.addEventListener('click', () => {
+      queue = [];
+      errEl.classList.add('hidden');
+      resultMsg.classList.add('hidden');
+      renderList();
+    });
+
+    renderList();
+  </script>
+</ToolLayout>

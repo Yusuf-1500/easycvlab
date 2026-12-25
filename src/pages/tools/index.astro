@@ -1,31 +1,19 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
-
-const tools = [
-  { href: '/tools/ats-keyword-matcher', cat: 'Resume & ATS', title: 'ATS Keyword Matcher', desc: 'Compare your resume against any job description to find match score, missing skills, and essential section checks.' },
-  { href: '/tools/country-cv-checklist', cat: 'Global Standards', title: 'Country CV Compliance Checklist', desc: 'Interactive pre-submission checker covering 15 countries: photo rules, length, paper size, dates, and ID privacy.' },
-  { href: '/tools/cover-letter-generator', cat: 'Letters & Scripts', title: 'Cover Letter Generator', desc: 'Build a tailored cover letter in 5 tones (standard, entry-level, career pivot, internal, cold outreach) and download .txt.' },
-  { href: '/tools/star-interview-builder', cat: 'Interviews', title: 'STAR Interview Answer Builder', desc: 'Structure behavioral stories using Situation, Task, Action, and Result with live speaking-time estimates.' },
-  { href: '/tools/action-verb-finder', cat: 'Resume & ATS', title: 'Action Verb Finder', desc: 'Search 80 recruiter-approved verbs across 8 skill categories with weak-phrase replacements and copy-ready bullets.' },
-  { href: '/tools/resume-summary-generator', cat: 'Resume & ATS', title: 'Resume Summary Generator', desc: 'Generate 3 tailored opening summaries in US/Canada Summary or UK/Europe Personal Profile style.' },
-  { href: '/tools/cv-readability-checker', cat: 'Resume & ATS', title: 'CV Length & Readability Checker', desc: 'Audit word count, page estimate, skim time, weak openers, first-person pronouns, numbers, and buzzwords.' },
-  { href: '/tools/salary-to-hourly-converter', cat: 'Offers & Transitions', title: 'Salary to Hourly Converter', desc: 'Convert annual, monthly, bi-weekly, semi-monthly, weekly, daily, and hourly pay across 8 currencies.' },
-  { href: '/tools/notice-period-calculator', cat: 'Offers & Transitions', title: 'Notice Period Calculator', desc: 'Find your exact final working day, remaining weekdays, and next-role start date for 2 weeks to 3 months.' },
-  { href: '/tools/resignation-letter-generator', cat: 'Letters & Scripts', title: 'Resignation Letter Generator', desc: 'Create a polite, respectful resignation letter in 5 scenarios and download cleanly as a .txt file.' },
-];
+import { TOOL_CATALOG, TOOL_CATEGORIES } from '../../data/site';
 
 const schema = {
   '@context': 'https://schema.org',
   '@type': 'CollectionPage',
-  name: '10 Free Career Tools - EasyCVLab',
+  name: `${TOOL_CATALOG.length} Free Career Tools - EasyCVLab`,
   url: 'https://easycvlab.com/tools',
-  description: 'Ten privacy-first, browser-based career tools for job seekers: ATS matcher, country checklist, cover letter builder, STAR builder, salary and notice calculators, and more.',
+  description: 'Privacy-first, browser-based career tools for job seekers: PDF ATS simulator, dossier PDF merger, ATS matcher, country checklist, cover letter builder, STAR builder, salary and notice calculators.',
 };
 ---
 
 <BaseLayout
-  title="10 Free Career Tools - Privacy-First Resume & Job Search Lab"
-  description="Use 10 free browser-based career tools with zero uploads: ATS Matcher, 15-Country CV Checklist, Cover Letter Generator, STAR Interview Builder, Salary Converter, and more."
+  title={`${TOOL_CATALOG.length} Free Career Tools - Privacy-First Resume & PDF Lab`}
+  description={`Use ${TOOL_CATALOG.length} free browser-based career tools with zero uploads: PDF ATS Parser Simulator, Dossier PDF Merger, ATS Keyword Matcher, Country CV Checklist, Salary Converter, and more.`}
   schema={schema}
 >
   <section class="border-b border-slate-200 bg-white">
@@ -36,10 +24,10 @@ const schema = {
         <span class="text-slate-800">Free Tools</span>
       </nav>
       <h1 class="mt-3 text-3xl font-extrabold tracking-tight text-slate-900 sm:text-4xl">
-        Free Career Tools Lab (10 Utilities)
+        Free Career Tools Lab ({TOOL_CATALOG.length} Utilities)
       </h1>
       <p class="mt-3 max-w-2xl text-base leading-relaxed text-slate-600 sm:text-lg">
-        Every tool runs locally inside your browser tab. Your resume text, cover letters, interview stories, and salary inputs never leave your device.
+        Every tool runs locally inside your browser tab. Your PDF resumes, diploma scans, letters, and salary inputs never leave your device.
       </p>
       <div class="mt-5 flex flex-wrap gap-2 text-xs font-semibold text-emerald-700">
         <span class="rounded-full bg-emerald-50 px-3 py-1 ring-1 ring-emerald-200">100% Free Forever</span>
@@ -50,13 +38,28 @@ const schema = {
   </section>
 
   <section class="mx-auto max-w-6xl px-4 py-12 sm:px-6">
-    <div id="tool-filters" class="mb-6 flex flex-wrap gap-2"></div>
+    <div id="tool-filters" class="mb-6 flex flex-wrap gap-2">
+      <button type="button" data-cat="All" class="tool-filter-btn cursor-pointer rounded-full bg-blue-600 px-3.5 py-1.5 text-xs font-semibold text-white shadow-xs transition">
+        All ({TOOL_CATALOG.length})
+      </button>
+      {TOOL_CATEGORIES.map((cat) => (
+        <button type="button" data-cat={cat} class="tool-filter-btn cursor-pointer rounded-full border border-slate-200 bg-white px-3.5 py-1.5 text-xs font-semibold text-slate-700 hover:border-blue-300 transition">
+          {cat}
+        </button>
+      ))}
+    </div>
+
     <div id="tool-grid" class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-      {tools.map((tool) => (
+      {TOOL_CATALOG.map((tool) => (
         <article data-cat={tool.cat} class="tool-card flex flex-col rounded-xl border border-slate-200 bg-white p-6 shadow-xs transition hover:border-blue-300 hover:shadow-md">
-          <span class="w-fit rounded-md bg-blue-50 px-2.5 py-1 text-xs font-semibold text-blue-700">{tool.cat}</span>
+          <div class="flex items-center justify-between gap-2">
+            <span class="rounded-md bg-blue-50 px-2.5 py-1 text-xs font-semibold text-blue-700">{tool.cat}</span>
+            {tool.badge && (
+              <span class="rounded-md bg-emerald-50 px-2 py-0.5 text-[11px] font-semibold text-emerald-700 ring-1 ring-emerald-200">{tool.badge}</span>
+            )}
+          </div>
           <h2 class="mt-4 text-xl font-bold text-slate-900">{tool.title}</h2>
-          <p class="mt-2 flex-1 text-sm leading-relaxed text-slate-600">{tool.desc}</p>
+          <p class="mt-2 flex-1 text-sm leading-relaxed text-slate-600">{tool.shortDesc}</p>
           <a href={tool.href} class="mt-6 inline-flex w-fit items-center rounded-lg bg-blue-600 px-4 py-2 text-sm font-semibold text-white hover:bg-blue-700 transition">
             Open Tool &rarr;
           </a>
@@ -66,32 +69,24 @@ const schema = {
   </section>
 
   <script>
+    const buttons = Array.from(document.querySelectorAll('.tool-filter-btn')) as HTMLButtonElement[];
     const cards = Array.from(document.querySelectorAll('.tool-card')) as HTMLElement[];
-    const filterBar = document.getElementById('tool-filters') as HTMLDivElement;
-    const cats = ['All', ...Array.from(new Set(cards.map((c) => c.dataset.cat ?? '')))];
-    let active = 'All';
 
-    const renderFilters = () => {
-      filterBar.replaceChildren();
-      cats.forEach((cat) => {
-        const btn = document.createElement('button');
-        btn.type = 'button';
-        btn.textContent = cat;
-        btn.className = `cursor-pointer rounded-full px-3.5 py-1.5 text-xs font-semibold transition ${
-          cat === active
-            ? 'bg-blue-600 text-white shadow-xs'
-            : 'border border-slate-200 bg-white text-slate-700 hover:border-blue-300'
-        }`;
-        btn.addEventListener('click', () => {
-          active = cat;
-          cards.forEach((card) => {
-            card.classList.toggle('hidden', active !== 'All' && card.dataset.cat !== active);
-          });
-          renderFilters();
+    buttons.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const active = btn.dataset.cat ?? 'All';
+        buttons.forEach((b) => {
+          const on = b === btn;
+          b.className = `tool-filter-btn cursor-pointer rounded-full px-3.5 py-1.5 text-xs font-semibold transition ${
+            on
+              ? 'bg-blue-600 text-white shadow-xs'
+              : 'border border-slate-200 bg-white text-slate-700 hover:border-blue-300'
+          }`;
         });
-        filterBar.appendChild(btn);
+        cards.forEach((card) => {
+          card.classList.toggle('hidden', active !== 'All' && card.dataset.cat !== active);
+        });
       });
-    };
-    renderFilters();
+    });
   </script>
 </BaseLayout>

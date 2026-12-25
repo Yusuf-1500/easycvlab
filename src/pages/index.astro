@@ -10,18 +10,19 @@ const resumes = await getCollection('resumes');
 const regions = ['All', ...Array.from(new Set(countries.map((c) => c.data.region)))];
 
 const quickChips = [
-  { label: 'ATS Keyword Matcher', href: '/tools/ats-keyword-matcher' },
+  { label: 'PDF ATS Simulator', href: '/tools/pdf-ats-simulator' },
+  { label: 'Dossier PDF Merger', href: '/tools/pdf-dossier-merger' },
   { label: 'Country Checklist', href: '/tools/country-cv-checklist' },
   { label: 'Cover Letter Builder', href: '/tools/cover-letter-generator' },
   { label: 'STAR Interview Prep', href: '/tools/star-interview-builder' },
   { label: 'Salary Converter', href: '/tools/salary-to-hourly-converter' },
-  { label: 'Notice Calculator', href: '/tools/notice-period-calculator' },
+  { label: 'ATS Keyword Matcher', href: '/tools/ats-keyword-matcher' },
 ];
 ---
 
 <BaseLayout
   title="EasyCVLab - Global CV Standards, Resume Examples & Free Career Tools"
-  description="Free privacy-first career lab featuring 10 browser-based tools, 15 international CV standards, and profession-specific resume examples with zero sign-up."
+  description="Free privacy-first career lab featuring 12 browser-based tools including PDF ATS Simulator and Dossier Merger, 15 international CV standards, and resume examples."
 >
   <section class="border-b border-slate-200 bg-white">
     <div class="mx-auto max-w-6xl px-4 py-12 sm:px-6 lg:py-16">

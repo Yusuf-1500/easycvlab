@@ -8,13 +8,33 @@ export const SITE = {
 
 export interface ToolCatalogItem {
   href: string;
-  cat: 'Resume & ATS' | 'Global Standards' | 'Letters & Scripts' | 'Offers & Transitions' | 'Interviews';
+  cat:
+    | 'PDF & Files'
+    | 'Resume & ATS'
+    | 'Global Standards'
+    | 'Letters & Scripts'
+    | 'Offers & Transitions'
+    | 'Interviews';
   title: string;
   shortDesc: string;
   badge?: string;
 }
 
 export const TOOL_CATALOG: ToolCatalogItem[] = [
+  {
+    href: '/tools/pdf-ats-simulator',
+    cat: 'PDF & Files',
+    title: 'PDF ATS Parser Simulator',
+    shortDesc: 'Drop a real PDF resume to compare visual layout vs. raw text ATS bots read.',
+    badge: 'New',
+  },
+  {
+    href: '/tools/pdf-dossier-merger',
+    cat: 'PDF & Files',
+    title: 'Application Dossier Merger',
+    shortDesc: 'Combine PDF/JPG/PNG CV, cover letter, and diplomas into one portal-ready PDF.',
+    badge: 'New',
+  },
   {
     href: '/tools/ats-keyword-matcher',
     cat: 'Resume & ATS',
@@ -83,6 +103,7 @@ export const TOOL_CATALOG: ToolCatalogItem[] = [
 ];
 
 export const TOOL_CATEGORIES = [
+  'PDF & Files',
   'Resume & ATS',
   'Global Standards',
   'Offers & Transitions',

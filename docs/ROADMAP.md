@@ -35,9 +35,9 @@
 - [x] Create CLS-safe AdSlot.astro placeholder component (activated only after AdSense approval)
 - [x] Add sticky desktop Table of Contents (TOC) to Country and Resume guide templates
 
-### Phase 4: File, PDF & Photo Lab (Tracks 1-2)
-- [ ] Real PDF "What ATS Sees" Simulator (pdfjs-dist client-side extraction + layout warning check)
-- [ ] Application Dossier PDF/JPG Merger & Page Reorderer (pdf-lib, max-size indicator for DE/CH/EU)
+### Phase 4: File, PDF & Photo Lab (Tracks 1-2) (4A DONE)
+- [x] Real PDF "What ATS Sees" Simulator (pdfjs-dist client-side extraction + layout warning check)
+- [x] Application Dossier PDF/JPG Merger & Page Reorderer (pdf-lib, max-size indicator for DE/CH/EU)
 - [ ] Country CV Photo Cropper & Size Guide (Canvas, mm/px presets for DE, JP, EU, US/CA)
 - [ ] HTML Email Signature + QR vCard (.vcf) Generator
 
