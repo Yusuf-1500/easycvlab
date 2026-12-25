@@ -1,0 +1,128 @@
+{
+  "code": "ja",
+  "slug": "interview-cheat-sheet",
+  "meta": {
+    "title": "印刷用1枚面接カンペ作成ツール（PDF対応）",
+    "description": "自己紹介・企業メモ・STARエピソード3選・希望年収・逆質問を入力し、きれいな1ページの面接準備シートとして印刷・PDF保存できます。",
+    "heading": "1枚でまとまる面接準備シート（印刷対応）",
+    "summary": "面接に必要な情報をすべて1枚のすっきりしたシートに集約。オンライン面接中にタブを切り替える必要はありません。「印刷 / PDF保存」からシートだけ出力できます。",
+    "breadcrumbLabel": "面接カンペシート",
+    "privacyNote": "ローカル自動保存（localStorage）— ヘッダー・フッターなしのクリーン印刷",
+    "nextStepHeading": "次におすすめのステップ",
+    "schemaName": "1ページ面接準備シート作成ツール",
+    "schemaDescription": "自己紹介・企業リサーチ・3つのSTARフック・希望給与・質問を1枚にまとめて印刷できる無料ローカルツール。"
+  },
+  "nextSteps": [
+    {
+      "key": "star-interview-builder",
+      "title": "STAR回答ビルダー＆タイマー",
+      "desc": "印刷する前に各エピソードを60〜120秒に整えて練習します。"
+    },
+    {
+      "key": "job-offer-comparator",
+      "title": "オファー条件比較ツール",
+      "desc": "条件交渉の前に実質時給や通勤コストを確認します。"
+    },
+    {
+      "key": "job-application-tracker",
+      "title": "Kanban応募管理ボード",
+      "desc": "面接日程やフォローアップの記録をブラウザ内に整理します。"
+    }
+  ],
+  "workspace": {
+    "editHeading": "準備シートを編集",
+    "sampleBtn": "サンプル読込",
+    "clearBtn": "クリア",
+    "companyLabel": "企業名",
+    "roleLabel": "募集職種",
+    "whenLabel": "日時",
+    "whenPlaceholder": "火曜 14:00 (45分)",
+    "whoLabel": "面接官",
+    "whoPlaceholder": "佐藤様（採用責任者）",
+    "pitchLabel": "30秒自己紹介（「自己紹介をお願いします」）",
+    "researchLabel": "企業メモ / 志望理由",
+    "storiesHeading": "STARエピソード3選（見出し＋数値）",
+    "s1Placeholder": "話1：タイトな納期・完遂...",
+    "s2Placeholder": "話2：意見対立・調整...",
+    "s3Placeholder": "話3：業務改善・主体性...",
+    "compLabel": "希望年収レンジ",
+    "compPlaceholder": "EUR 58k - 66k",
+    "noticeLabel": "退職予告 / 入社可能時期",
+    "noticePlaceholder": "1か月前通知",
+    "questionsLabel": "逆質問リスト（1行に1問）",
+    "qChips": [
+      {
+        "chip": "+ 90日後の成功像",
+        "text": "入社後90日間で期待される成果・成功の基準は何ですか？"
+      },
+      {
+        "chip": "+ 業務負荷",
+        "text": "優先順位が競合する繁忙期はどのように調整していますか？"
+      },
+      {
+        "chip": "+ 最優先課題",
+        "text": "このポジションでまず解消したい最大のボトルネックは何ですか？"
+      },
+      {
+        "chip": "+ 今後の流れ",
+        "text": "今後の選考ステップと想定される入社時期を教えていただけますか？"
+      }
+    ],
+    "toolbarNote": "1ページリアルタイムプレビュー（ローカル自動保存）",
+    "copyBtn": "テキストをコピー",
+    "copiedBtn": "コピー完了！",
+    "dlBtn": ".txt をダウンロード",
+    "printBtn": "印刷 / PDFとして保存",
+    "sheetEyebrow": "面接準備シート",
+    "previewTitleDefault": "企業名 - 職種",
+    "previewCompanyFallback": "企業名",
+    "previewRoleFallback": "職種",
+    "previewWhenFallback": "日時未定",
+    "previewWhoFallback": "面接官未定",
+    "previewPitchHeading": "30秒自己紹介ピッチ",
+    "previewPitchFallback": "簡潔な30秒の自己紹介を入力してください。",
+    "previewResearchHeading": "企業メモ・マッチポイント",
+    "previewResearchFallback": "企業の優先課題やマッチする点を2〜3点メモしましょう。",
+    "previewStoriesHeading": "主要STARエピソード3選（各2分以内）",
+    "previewStoryFallback": "見出し＋キーワードとなる数値",
+    "previewCompHeading": "希望報酬",
+    "previewCompFallback": "希望レンジを入力",
+    "previewNoticeHeading": "予告期間 / 入社時期",
+    "previewNoticeFallback": "入社可能な目安を入力",
+    "previewQuestionsHeading": "聞きたい逆質問",
+    "previewQuestionsFallback": "上から3〜4つの質問を追加してください。",
+    "txtTitleTemplate": "面接準備シート: {company} - {role}",
+    "txtWhenWhoTemplate": "日時: {when} | 面接官: {who}",
+    "txtPitchHeading": "30秒自己紹介:",
+    "txtResearchHeading": "企業メモ:",
+    "txtStoriesHeading": "STARエピソード:",
+    "txtCompNoticeTemplate": "希望報酬: {comp} | 予告期間: {notice}",
+    "txtQuestionsHeading": "逆質問:",
+    "sample": {
+      "company": "Northbridge Logistics",
+      "role": "シニアデータアナリスト",
+      "when": "木曜 14:00 CET (Zoom 45分)",
+      "who": "Elena Mayer (分析リード)",
+      "pitch": "4年以上の実務で業務・請求データをSQL/Power BIの自動ダッシュボードへ統合。管理層の工数を週12時間削減し配送遅延を17%抑えたデータアナリストです。",
+      "research": "欧州倉庫網の拡大に伴い8拠点の配送SLAレポート統合を推進中。複数データソースのETL品質管理経験を訴求。",
+      "s1": "役員会納期：主要KPI 4項目へ絞りSQL検証を並列化 -> 2日前倒し・エラー0件・契約更新。",
+      "s2": "運営と財務の指標対立：共通SQLビューを定義 -> 毎週の数値認識ズレを解消。",
+      "s3": "手動CSV混乱：40社超の自動検証スクリプト作成 -> 照合エラー92%削減。",
+      "comp": "EUR 58,000 - 66,000 / 年（税込）+ 賞与",
+      "notice": "4週間前通知（翌月入社可）",
+      "questions": "入社後90日間で期待される成果は何ですか？\n現在チームで最も課題となっているデータソースはどれですか？\nアナリストは現場責任者とどのように連携しますか？\nこの面接後の選考ステップと予定スケジュールを教えてください。"
+    }
+  },
+  "guide": {
+    "sections": [
+      {
+        "heading": "台本ではなくキーワードだけを書く",
+        "body": "オンライン面接中に長文をそのまま読み上げると不自然になり、カメラ目線も途切れます。各STAR欄は短い見出しと数値だけ（「配送遅延監査 — 遅延17%減」など）に留めると、1秒チラ見するだけで自然に話せます。"
+      },
+      {
+        "heading": "ちょうど1ページのPDFで保存するコツ",
+        "body": "「印刷 / PDFとして保存」をクリックし、Chrome・Edge・Firefoxで送信先を「PDFに保存」に選択。詳細設定で「ヘッダーとフッター」のチェックを外すと最もきれいに仕上がります。"
+      }
+    ]
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "code": "en",
+  "slug": "interview-cheat-sheet",
+  "meta": {
+    "title": "Printable 1-Page Interview Cheat Sheet Builder (PDF Ready)",
+    "description": "Fill in your pitch, company research, 3 STAR story cues, salary target, and interviewer questions to print or save a spotless 1-page interview prep sheet. Auto-saves locally.",
+    "heading": "Printable 1-Page Interview Cheat Sheet",
+    "summary": "Put everything you need for an interview onto a single clean desk sheet — zero tab switching during video calls. Click Print / Save as PDF to output only the formatted sheet.",
+    "breadcrumbLabel": "Interview Cheat Sheet",
+    "privacyNote": "Auto-saves locally (localStorage) - prints clean with zero header/footer clutter",
+    "nextStepHeading": "Suggested Next Step",
+    "schemaName": "Printable 1-Page Interview Cheat Sheet Builder",
+    "schemaDescription": "Build a clean 1-page printable interview prep sheet with pitch, company notes, 3 STAR story cues, salary targets, and thoughtful questions. Auto-saves in localStorage."
+  },
+  "nextSteps": [
+    {
+      "key": "star-interview-builder",
+      "title": "STAR Builder & Pace Timer",
+      "desc": "Refine and time each story cue before printing your prep sheet."
+    },
+    {
+      "key": "job-offer-comparator",
+      "title": "Job Offer Comparator",
+      "desc": "Check real hourly pay and commute costs ahead of compensation talks."
+    },
+    {
+      "key": "job-application-tracker",
+      "title": "Kanban Application Tracker",
+      "desc": "Keep notes and follow-up dates synced on your private local board."
+    }
+  ],
+  "workspace": {
+    "editHeading": "Edit Your Prep Sheet",
+    "sampleBtn": "Load Sample",
+    "clearBtn": "Clear",
+    "companyLabel": "Company",
+    "roleLabel": "Role Title",
+    "whenLabel": "Date & Time",
+    "whenPlaceholder": "Tue 14:00 CET (45 min)",
+    "whoLabel": "Interviewer(s)",
+    "whoPlaceholder": "Elena (Hiring Mgr)",
+    "pitchLabel": "30-Second Intro (\"Tell me about yourself\")",
+    "researchLabel": "Company Notes / Why This Role",
+    "storiesHeading": "3 Go-To STAR Story Cues (Title + Metric)",
+    "s1Placeholder": "Story 1: Deadline / Delivery...",
+    "s2Placeholder": "Story 2: Conflict / Stakeholder...",
+    "s3Placeholder": "Story 3: Process Fix / Ownership...",
+    "compLabel": "Target Salary Range",
+    "compPlaceholder": "EUR 58k - 66k",
+    "noticeLabel": "Notice / Start Date",
+    "noticePlaceholder": "4 weeks notice",
+    "questionsLabel": "Questions to Ask Them (1 per line)",
+    "qChips": [
+      {
+        "chip": "+ 90-day success",
+        "text": "What does success look like in the first 90 days?"
+      },
+      {
+        "chip": "+ Workload",
+        "text": "How does the team handle competing priorities or crunch weeks?"
+      },
+      {
+        "chip": "+ Bottleneck",
+        "text": "What is the biggest bottleneck this role will help remove first?"
+      },
+      {
+        "chip": "+ Next steps",
+        "text": "What are the remaining interview stages and target start timeline?"
+      }
+    ],
+    "toolbarNote": "Live 1-Page Sheet Preview (auto-saved locally)",
+    "copyBtn": "Copy Text",
+    "copiedBtn": "Copied!",
+    "dlBtn": "Download .txt",
+    "printBtn": "Print / Save as PDF",
+    "sheetEyebrow": "Interview Prep Sheet",
+    "previewTitleDefault": "Company - Role",
+    "previewCompanyFallback": "Company",
+    "previewRoleFallback": "Role",
+    "previewWhenFallback": "Date & Time TBD",
+    "previewWhoFallback": "Interviewer TBD",
+    "previewPitchHeading": "30-Second Intro Pitch",
+    "previewPitchFallback": "Add your concise 30-second intro here.",
+    "previewResearchHeading": "Company Notes & Alignment",
+    "previewResearchFallback": "Add 2-3 facts about company priorities and why this role fits.",
+    "previewStoriesHeading": "3 Core STAR Stories (Keep Under 2 Min Each)",
+    "previewStoryFallback": "Headline + key metric cue",
+    "previewCompHeading": "Target Compensation",
+    "previewCompFallback": "Define your target range",
+    "previewNoticeHeading": "Notice / Availability",
+    "previewNoticeFallback": "Define your start window",
+    "previewQuestionsHeading": "Questions I Want to Ask",
+    "previewQuestionsFallback": "Add 3-4 thoughtful questions above.",
+    "txtTitleTemplate": "INTERVIEW PREP SHEET: {company} - {role}",
+    "txtWhenWhoTemplate": "When: {when} | Interviewer: {who}",
+    "txtPitchHeading": "30-SECOND PITCH:",
+    "txtResearchHeading": "COMPANY NOTES:",
+    "txtStoriesHeading": "STAR STORIES:",
+    "txtCompNoticeTemplate": "COMP TARGET: {comp} | NOTICE: {notice}",
+    "txtQuestionsHeading": "QUESTIONS TO ASK:",
+    "sample": {
+      "company": "Northbridge Logistics",
+      "role": "Senior Data Analyst",
+      "when": "Thu 14:00 CET (45 min Zoom)",
+      "who": "Elena Mayer (Analytics Lead)",
+      "pitch": "Data analyst with 4+ years turning messy operations and billing feeds into automated SQL and Power BI dashboards — most recently saving leadership 12 hrs/week and cutting carrier delay spikes by 17%.",
+      "research": "Expanding regional EU warehouse network; hiring to unify carrier SLA reporting across 8 hubs. Mention experience with multi-source ETL checks.",
+      "s1": "Board deadline crunch: prioritized 4 core KPIs, parallel SQL checks -> shipped 2 days early, 0 errors, contract renewed.",
+      "s2": "Ops vs Finance metric conflict: defined single shared retention/margin SQL view -> ended weekly number disputes.",
+      "s3": "Manual CSV chaos: built validation script across 40+ supplier feeds -> cut reconciliation errors by 92%.",
+      "comp": "EUR 58,000 - 66,000 gross / yr + bonus",
+      "notice": "4 weeks notice (available next month)",
+      "questions": "What does success look like in the first 90 days?\nWhich data source currently causes the most friction for the team?\nHow do analysts partner with operations leads on action items?\nWhat are the next stages and target timeline after this call?"
+    }
+  },
+  "guide": {
+    "sections": [
+      {
+        "heading": "Use Keywords, Not Full Scripts",
+        "body": "During a live video call, reading full paragraphs word-for-word sounds stiff and breaks eye contact. Keep each STAR box down to a single headline plus its anchor metric (for example, \"Carrier delay audit - cut late deliveries 17%\") so a 1-second glance reminds you of the full story without sounding rehearsed."
+      },
+      {
+        "heading": "How to Save Strictly as a 1-Page PDF",
+        "body": "Click Print / Save as PDF, choose Save as PDF as the destination in Chrome, Edge, or Firefox, and uncheck Headers and footers under More Settings for the cleanest possible handout."
+      }
+    ]
+  }
+}

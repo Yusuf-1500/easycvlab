@@ -1,0 +1,128 @@
+{
+  "code": "tr",
+  "slug": "interview-cheat-sheet",
+  "meta": {
+    "title": "Yazdırılabilir 1 Sayfalık Mülakat Not Kağıdı (PDF)",
+    "description": "30 saniyelik giriş, şirket notları, 3 STAR hikâye ipucu, maaş hedefi ve sorularınızı doldurup tek sayfalık temiz bir mülakat hazırlık PDF'i yazdırın.",
+    "heading": "1 Sayfalık Yazdırılabilir Mülakat Özeti",
+    "summary": "Mülakatta ihtiyacınız olan her şeyi tek bir temiz sayfada toplayın — görüşme sırasında sekme değiştirmeye son. Yalnızca hazır özeti almak için Yazdır / PDF Kaydet'e tıklayın.",
+    "breadcrumbLabel": "Mülakat Not Kağıdı",
+    "privacyNote": "Tarayıcıda otomatik kaydedilir (localStorage) - başlık/altbilgi olmadan temiz yazdırılır",
+    "nextStepHeading": "Önerilen Sonraki Adım",
+    "schemaName": "1 Sayfalık Mülakat Hazırlık Kağıdı Oluşturucu",
+    "schemaDescription": "Giriş konuşması, şirket notları, 3 STAR ipucu, maaş beklentisi ve sorularla yazdırılabilir tek sayfalık mülakat özeti."
+  },
+  "nextSteps": [
+    {
+      "key": "star-interview-builder",
+      "title": "STAR Hikâye ve Süre Aracı",
+      "desc": "Not kağıdını yazdırmadan önce her hikâyeyi süreli prova edin."
+    },
+    {
+      "key": "job-offer-comparator",
+      "title": "İş Teklifi Karşılaştırıcı",
+      "desc": "Ücret görüşmesinden önce gerçek saatlik ücreti ve yol maliyetini kontrol edin."
+    },
+    {
+      "key": "job-application-tracker",
+      "title": "Kanban Başvuru Takip Panosu",
+      "desc": "Mülakat tarihlerini ve takip notlarını yerel panonuzda tutun."
+    }
+  ],
+  "workspace": {
+    "editHeading": "Hazırlık Kağıdını Düzenle",
+    "sampleBtn": "Örnek Yükle",
+    "clearBtn": "Temizle",
+    "companyLabel": "Şirket",
+    "roleLabel": "Pozisyon",
+    "whenLabel": "Tarih ve Saat",
+    "whenPlaceholder": "Salı 14:00 TRT (45 dk)",
+    "whoLabel": "Görüşmeci(ler)",
+    "whoPlaceholder": "Elif (Analitik Yöneticisi)",
+    "pitchLabel": "30 Saniyelik Giriş (\"Kendinizden bahseder misiniz?\")",
+    "researchLabel": "Şirket Notları / Neden Bu Rol",
+    "storiesHeading": "3 Temel STAR Hikâye İpucu (Başlık + Rakam)",
+    "s1Placeholder": "Hikâye 1: Sıkı Teslim Tarihi...",
+    "s2Placeholder": "Hikâye 2: Anlaşmazlık / Paydaş...",
+    "s3Placeholder": "Hikâye 3: Süreç İyileştirme...",
+    "compLabel": "Hedef Maaş Aralığı",
+    "compPlaceholder": "58.000 - 66.000 EUR",
+    "noticeLabel": "İhbar Süresi / Başlangıç",
+    "noticePlaceholder": "4 hafta ihbar",
+    "questionsLabel": "Onlara Sorulacak Sorular (her satıra 1 soru)",
+    "qChips": [
+      {
+        "chip": "+ İlk 90 gün başarısı",
+        "text": "İlk 90 günde bu rolde başarı nasıl ölçülüyor?"
+      },
+      {
+        "chip": "+ İş yükü",
+        "text": "Ekip çakışan öncelikleri ve yoğun haftaları nasıl yönetiyor?"
+      },
+      {
+        "chip": "+ En büyük darboğaz",
+        "text": "Bu pozisyonun öncelikle çözmesi beklenen en büyük darboğaz nedir?"
+      },
+      {
+        "chip": "+ Sonraki adımlar",
+        "text": "Kalan mülakat aşamaları ve hedef başlangıç takvimi nedir?"
+      }
+    ],
+    "toolbarNote": "Canlı 1 Sayfalık Önizleme (yerel otomatik kayıt)",
+    "copyBtn": "Metni Kopyala",
+    "copiedBtn": "Kopyalandı!",
+    "dlBtn": ".txt İndir",
+    "printBtn": "Yazdır / PDF Kaydet",
+    "sheetEyebrow": "Mülakat Hazırlık Kağıdı",
+    "previewTitleDefault": "Şirket - Pozisyon",
+    "previewCompanyFallback": "Şirket",
+    "previewRoleFallback": "Pozisyon",
+    "previewWhenFallback": "Tarih ve saat belirlenecek",
+    "previewWhoFallback": "Görüşmeci belirlenecek",
+    "previewPitchHeading": "30 Saniyelik Tanıtım",
+    "previewPitchFallback": "Kısa 30 saniyelik girişinizi buraya yazın.",
+    "previewResearchHeading": "Şirket Notları ve Uyum",
+    "previewResearchFallback": "Şirketin öncelikleri ve bu rolün neden uyduğuna dair 2-3 not ekleyin.",
+    "previewStoriesHeading": "3 Temel STAR Hikâyesi (Her Biri 2 Dk Altı)",
+    "previewStoryFallback": "Başlık + temel sayısal ipucu",
+    "previewCompHeading": "Hedef Ücret",
+    "previewCompFallback": "Hedef aralığınızı yazın",
+    "previewNoticeHeading": "İhbar / Müsaitlik",
+    "previewNoticeFallback": "Başlama tarihinizi yazın",
+    "previewQuestionsHeading": "Soracağım Sorular",
+    "previewQuestionsFallback": "Yukarıya 3-4 nitelikli soru ekleyin.",
+    "txtTitleTemplate": "MÜLAKAT HAZIRLIK ÖZETİ: {company} - {role}",
+    "txtWhenWhoTemplate": "Zaman: {when} | Görüşmeci: {who}",
+    "txtPitchHeading": "30 SANİYELİK GİRİŞ:",
+    "txtResearchHeading": "ŞİRKET NOTLARI:",
+    "txtStoriesHeading": "STAR HİKÂYELERİ:",
+    "txtCompNoticeTemplate": "HEDEF ÜCRET: {comp} | İHBAR: {notice}",
+    "txtQuestionsHeading": "SORULACAK SORULAR:",
+    "sample": {
+      "company": "Northbridge Lojistik",
+      "role": "Kıdemli Veri Analisti",
+      "when": "Per 14:00 TRT (45 dk Zoom)",
+      "who": "Elena Mayer (Analitik Lideri)",
+      "pitch": "4+ yıldır karmaşık operasyon ve fatura verilerini otomatik SQL ve Power BI panolarına dönüştüren veri analistiyim; yönetime haftada 12 saat kazandırdım ve taşıyıcı gecikmelerini %17 azalttım.",
+      "research": "Bölgesel Avrupa depo ağını büyütüyorlar; 8 merkezde taşıyıcı SLA raporlamasını birleştirmek için alım yapıyorlar. Çok kaynaklı ETL kontrol deneyiminden söz et.",
+      "s1": "Yönetim kurulu teslim krizi: 4 ana KPI'ya odaklanıp paralel SQL kontrolleri kurdum -> 2 gün erken, 0 hata, sözleşme yenilendi.",
+      "s2": "Operasyon-Finans metrik çatışması: ortak SQL görünümü oluşturdum -> haftalık sayı tartışmaları bitti.",
+      "s3": "Manuel CSV karmaşası: 40+ tedarikçi dosyası için doğrulama betiği -> mutabakat hataları %92 düştü.",
+      "comp": "58.000 - 66.000 EUR brüt / yıl + prim",
+      "notice": "4 hafta ihbar (gelecek ay müsait)",
+      "questions": "İlk 90 günde bu rolde başarı nasıl ölçülüyor?\nŞu an ekipte en çok sürtünme yaratan veri kaynağı hangisi?\nAnalistler operasyon liderleriyle aksiyon planlarında nasıl birlikte çalışıyor?\nBu görüşmeden sonraki aşamalar ve hedef takvim nedir?"
+    }
+  },
+  "guide": {
+    "sections": [
+      {
+        "heading": "Uzun Metin Değil, Anahtar Kelime Kullanın",
+        "body": "Canlı görüntülü görüşmede paragraf okumak yapay durur ve göz temasını keser. Her STAR kutusunu tek bir başlık ve rakamla sınırlandırın (ör. \"Taşıyıcı gecikme analizi - teslimatlar %17 hızlandı\"); 1 saniyelik bakış tüm hikâyeyi hatırlatır."
+      },
+      {
+        "heading": "Tam 1 Sayfalık PDF Olarak Nasıl Kaydedilir?",
+        "body": "Yazdır / PDF Kaydet butonuna basın, Chrome, Edge veya Firefox'ta hedef olarak PDF Olarak Kaydet seçeneğini belirleyin ve en temiz çıktı için Diğer Ayarlar altındaki Üstbilgi ve altbilgiler işaretini kaldırın."
+      }
+    ]
+  }
+}

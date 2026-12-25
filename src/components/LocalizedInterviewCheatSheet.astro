@@ -1,0 +1,427 @@
+---
+import ToolLayout from '../layouts/ToolLayout.astro';
+import { SITE } from '../data/site';
+import { getToolPageHref, getToolPageMessages } from '../i18n/toolPages';
+import type { Locale } from '../i18n/config';
+import type { InterviewCheatSheetMessages } from '../i18n/toolPagesTypes';
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const m = getToolPageMessages<InterviewCheatSheetMessages>('interview-cheat-sheet', locale);
+const isDefault = locale === 'en';
+const pageUrl = isDefault
+  ? `${SITE.url}/tools/interview-cheat-sheet/`
+  : `${SITE.url}/${locale}/tools/interview-cheat-sheet/`;
+
+const schema = {
+  '@context': 'https://schema.org',
+  '@type': 'SoftwareApplication',
+  name: m.meta.schemaName,
+  applicationCategory: 'ProductivityApplication',
+  operatingSystem: 'Any (Web Browser)',
+  inLanguage: locale,
+  offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
+  url: pageUrl,
+  description: m.meta.schemaDescription,
+};
+
+const nextSteps = m.nextSteps.map((s) => ({
+  title: s.title,
+  desc: s.desc,
+  href: getToolPageHref(s.key, locale),
+}));
+
+const clientI18n = {
+  copyBtn: m.workspace.copyBtn,
+  copiedBtn: m.workspace.copiedBtn,
+  previewCompanyFallback: m.workspace.previewCompanyFallback,
+  previewRoleFallback: m.workspace.previewRoleFallback,
+  previewWhenFallback: m.workspace.previewWhenFallback,
+  previewWhoFallback: m.workspace.previewWhoFallback,
+  previewPitchFallback: m.workspace.previewPitchFallback,
+  previewResearchFallback: m.workspace.previewResearchFallback,
+  previewStoryFallback: m.workspace.previewStoryFallback,
+  previewCompFallback: m.workspace.previewCompFallback,
+  previewNoticeFallback: m.workspace.previewNoticeFallback,
+  previewQuestionsFallback: m.workspace.previewQuestionsFallback,
+  txtTitleTemplate: m.workspace.txtTitleTemplate,
+  txtWhenWhoTemplate: m.workspace.txtWhenWhoTemplate,
+  txtPitchHeading: m.workspace.txtPitchHeading,
+  txtResearchHeading: m.workspace.txtResearchHeading,
+  txtStoriesHeading: m.workspace.txtStoriesHeading,
+  txtCompNoticeTemplate: m.workspace.txtCompNoticeTemplate,
+  txtQuestionsHeading: m.workspace.txtQuestionsHeading,
+  sample: m.workspace.sample,
+};
+---
+
+<ToolLayout
+  lang={locale}
+  title={m.meta.title}
+  description={m.meta.description}
+  heading={m.meta.heading}
+  summary={m.meta.summary}
+  breadcrumbLabel={m.meta.breadcrumbLabel}
+  privacyNote={m.meta.privacyNote}
+  nextStepHeading={m.meta.nextStepHeading}
+  nextSteps={nextSteps}
+  schema={schema}
+>
+  <style is:global>
+    @media print {
+      @page {
+        margin: 10mm;
+      }
+      main > section:first-of-type,
+      main > section:nth-of-type(2) > article,
+      .ic-hide-print {
+        display: none !important;
+      }
+      main > section:nth-of-type(2) {
+        padding: 0 !important;
+        max-width: 100% !important;
+      }
+      .ic-grid {
+        display: block !important;
+      }
+      #ic-print-area {
+        border: 1px solid #cbd5e1 !important;
+        box-shadow: none !important;
+        border-radius: 8px !important;
+        padding: 16px 20px !important;
+        width: 100% !important;
+        max-width: 100% !important;
+        background: #ffffff !important;
+      }
+    }
+  </style>
+
+  <div slot="workspace" class="ic-grid grid gap-8 lg:grid-cols-12">
+    <form class="ic-hide-print space-y-4 rounded-2xl border border-slate-200 bg-white p-6 shadow-xs lg:col-span-5">
+      <div class="flex flex-wrap items-center justify-between gap-2">
+        <h2 class="text-sm font-bold text-slate-900">{m.workspace.editHeading}</h2>
+        <div class="flex gap-2">
+          <button id="ic-sample-btn" type="button" class="cursor-pointer rounded border border-slate-200 px-2.5 py-1 text-[11px] font-semibold text-slate-700 hover:bg-slate-50">
+            {m.workspace.sampleBtn}
+          </button>
+          <button id="ic-clear-btn" type="button" class="cursor-pointer rounded border border-rose-200 px-2.5 py-1 text-[11px] font-semibold text-rose-700 hover:bg-rose-50">
+            {m.workspace.clearBtn}
+          </button>
+        </div>
+      </div>
+
+      <div class="grid gap-3 sm:grid-cols-2">
+        <div>
+          <label for="ic-company" class="block text-xs font-bold text-slate-700">{m.workspace.companyLabel}</label>
+          <input id="ic-company" type="text" dir="auto" class="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2 text-sm" />
+        </div>
+        <div>
+          <label for="ic-role" class="block text-xs font-bold text-slate-700">{m.workspace.roleLabel}</label>
+          <input id="ic-role" type="text" dir="auto" class="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2 text-sm" />
+        </div>
+      </div>
+
+      <div class="grid gap-3 sm:grid-cols-2">
+        <div>
+          <label for="ic-when" class="block text-xs font-bold text-slate-700">{m.workspace.whenLabel}</label>
+          <input id="ic-when" type="text" dir="auto" placeholder={m.workspace.whenPlaceholder} class="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2 text-sm" />
+        </div>
+        <div>
+          <label for="ic-who" class="block text-xs font-bold text-slate-700">{m.workspace.whoLabel}</label>
+          <input id="ic-who" type="text" dir="auto" placeholder={m.workspace.whoPlaceholder} class="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2 text-sm" />
+        </div>
+      </div>
+
+      <div>
+        <label for="ic-pitch" class="block text-xs font-bold text-slate-700">{m.workspace.pitchLabel}</label>
+        <textarea id="ic-pitch" dir="auto" rows="2" class="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2 text-sm"></textarea>
+      </div>
+
+      <div>
+        <label for="ic-research" class="block text-xs font-bold text-slate-700">{m.workspace.researchLabel}</label>
+        <textarea id="ic-research" dir="auto" rows="2" class="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2 text-sm"></textarea>
+      </div>
+
+      <div class="space-y-2 border-t border-slate-100 pt-3">
+        <p class="text-xs font-bold uppercase tracking-wider text-slate-500">{m.workspace.storiesHeading}</p>
+        <input id="ic-s1" type="text" dir="auto" placeholder={m.workspace.s1Placeholder} class="w-full rounded-lg border border-slate-300 px-3 py-2 text-xs" />
+        <input id="ic-s2" type="text" dir="auto" placeholder={m.workspace.s2Placeholder} class="w-full rounded-lg border border-slate-300 px-3 py-2 text-xs" />
+        <input id="ic-s3" type="text" dir="auto" placeholder={m.workspace.s3Placeholder} class="w-full rounded-lg border border-slate-300 px-3 py-2 text-xs" />
+      </div>
+
+      <div class="grid gap-3 sm:grid-cols-2">
+        <div>
+          <label for="ic-comp" class="block text-xs font-bold text-slate-700">{m.workspace.compLabel}</label>
+          <input id="ic-comp" type="text" dir="auto" placeholder={m.workspace.compPlaceholder} class="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2 text-xs" />
+        </div>
+        <div>
+          <label for="ic-notice" class="block text-xs font-bold text-slate-700">{m.workspace.noticeLabel}</label>
+          <input id="ic-notice" type="text" dir="auto" placeholder={m.workspace.noticePlaceholder} class="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2 text-xs" />
+        </div>
+      </div>
+
+      <div>
+        <label for="ic-questions" class="block text-xs font-bold text-slate-700">{m.workspace.questionsLabel}</label>
+        <textarea id="ic-questions" dir="auto" rows="4" class="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2 text-xs"></textarea>
+        <div class="mt-2 flex flex-wrap gap-1.5">
+          {m.workspace.qChips.map((item) => (
+            <button type="button" data-q={item.text} class="ic-q-chip cursor-pointer rounded bg-blue-50 px-2 py-1 text-[10px] font-semibold text-blue-700 hover:bg-blue-100">
+              {item.chip}
+            </button>
+          ))}
+        </div>
+      </div>
+    </form>
+
+    <div class="space-y-4 lg:col-span-7">
+      <div class="ic-hide-print flex flex-wrap items-center justify-between gap-2 rounded-xl border border-slate-200 bg-white px-4 py-3 shadow-xs">
+        <span class="text-xs font-semibold text-slate-600">{m.workspace.toolbarNote}</span>
+        <div class="flex flex-wrap gap-2">
+          <button id="ic-copy-btn" type="button" class="cursor-pointer rounded-lg border border-slate-300 bg-white px-3 py-1.5 text-xs font-semibold text-slate-700 hover:bg-slate-50">
+            {m.workspace.copyBtn}
+          </button>
+          <button id="ic-dl-btn" type="button" class="cursor-pointer rounded-lg border border-slate-300 bg-white px-3 py-1.5 text-xs font-semibold text-slate-700 hover:bg-slate-50">
+            {m.workspace.dlBtn}
+          </button>
+          <button id="ic-print-btn" type="button" class="cursor-pointer rounded-lg bg-blue-600 px-4 py-1.5 text-xs font-bold text-white hover:bg-blue-700 transition">
+            {m.workspace.printBtn}
+          </button>
+        </div>
+      </div>
+
+      <section id="ic-print-area" class="rounded-2xl border border-slate-300 bg-white p-7 shadow-xs">
+        <header class="flex flex-wrap items-start justify-between gap-3 border-b-2 border-slate-900 pb-4">
+          <div>
+            <p class="text-[10px] font-bold uppercase tracking-widest text-blue-600">{m.workspace.sheetEyebrow}</p>
+            <h2 id="p-title" dir="auto" class="mt-0.5 text-start text-2xl font-extrabold text-slate-900">{m.workspace.previewTitleDefault}</h2>
+          </div>
+          <div class="text-xs text-slate-600 sm:text-end">
+            <p id="p-when" dir="auto" class="font-bold text-slate-900">-</p>
+            <p id="p-who" dir="auto">-</p>
+          </div>
+        </header>
+
+        <div class="mt-5 grid gap-5 sm:grid-cols-2">
+          <div class="sm:col-span-2">
+            <h3 class="text-[11px] font-bold uppercase tracking-wider text-slate-500">{m.workspace.previewPitchHeading}</h3>
+            <p id="p-pitch" dir="auto" class="mt-1.5 text-start text-sm leading-relaxed text-slate-800">-</p>
+          </div>
+
+          <div class="rounded-lg bg-slate-50 p-3.5 ring-1 ring-slate-200 sm:col-span-2">
+            <h3 class="text-[11px] font-bold uppercase tracking-wider text-slate-500">{m.workspace.previewResearchHeading}</h3>
+            <p id="p-research" dir="auto" class="mt-1 text-start text-xs leading-relaxed text-slate-800">-</p>
+          </div>
+
+          <div class="sm:col-span-2">
+            <h3 class="text-[11px] font-bold uppercase tracking-wider text-slate-500">{m.workspace.previewStoriesHeading}</h3>
+            <ol id="p-stories" class="mt-2 space-y-2 text-xs text-slate-800"></ol>
+          </div>
+
+          <div class="rounded-lg border border-blue-200 bg-blue-50/40 p-3.5">
+            <h3 class="text-[10px] font-bold uppercase tracking-wider text-blue-700">{m.workspace.previewCompHeading}</h3>
+            <p id="p-comp" dir="auto" class="mt-1 text-start text-sm font-extrabold text-slate-900">-</p>
+          </div>
+
+          <div class="rounded-lg border border-emerald-200 bg-emerald-50/40 p-3.5">
+            <h3 class="text-[10px] font-bold uppercase tracking-wider text-emerald-700">{m.workspace.previewNoticeHeading}</h3>
+            <p id="p-notice" dir="auto" class="mt-1 text-start text-sm font-extrabold text-slate-900">-</p>
+          </div>
+
+          <div class="border-t border-slate-200 pt-4 sm:col-span-2">
+            <h3 class="text-[11px] font-bold uppercase tracking-wider text-slate-500">{m.workspace.previewQuestionsHeading}</h3>
+            <ul id="p-questions" class="mt-2 list-disc space-y-1.5 ps-5 text-xs leading-relaxed text-slate-800"></ul>
+          </div>
+        </div>
+      </section>
+    </div>
+  </div>
+
+  <div slot="guide" class="space-y-8">
+    {m.guide.sections.map((sec) => (
+      <section>
+        <h2 class="text-2xl font-bold text-slate-900">{sec.heading}</h2>
+        <p class="mt-2">{sec.body}</p>
+      </section>
+    ))}
+  </div>
+
+  <script type="application/json" id="ic-i18n" set:html={JSON.stringify(clientI18n).replaceAll('<', '\\u003c')} />
+
+  <script>
+    const KEY = 'easycvlab_interview_sheet_v1';
+    const fields = ['company', 'role', 'when', 'who', 'pitch', 'research', 's1', 's2', 's3', 'comp', 'notice', 'questions'] as const;
+    type FieldKey = typeof fields[number];
+
+    interface CheatSheetI18n {
+      copyBtn: string;
+      copiedBtn: string;
+      previewCompanyFallback: string;
+      previewRoleFallback: string;
+      previewWhenFallback: string;
+      previewWhoFallback: string;
+      previewPitchFallback: string;
+      previewResearchFallback: string;
+      previewStoryFallback: string;
+      previewCompFallback: string;
+      previewNoticeFallback: string;
+      previewQuestionsFallback: string;
+      txtTitleTemplate: string;
+      txtWhenWhoTemplate: string;
+      txtPitchHeading: string;
+      txtResearchHeading: string;
+      txtStoriesHeading: string;
+      txtCompNoticeTemplate: string;
+      txtQuestionsHeading: string;
+      sample: Record<FieldKey, string>;
+    }
+
+    const i18n = JSON.parse(document.getElementById('ic-i18n')?.textContent || '{}') as CheatSheetI18n;
+    const getEl = (k: FieldKey) => document.getElementById(`ic-${k}`) as HTMLInputElement | HTMLTextAreaElement;
+
+    const readData = (): Record<FieldKey, string> => {
+      const out = {} as Record<FieldKey, string>;
+      fields.forEach((k) => { out[k] = getEl(k).value; });
+      return out;
+    };
+
+    const writeData = (d: Partial<Record<FieldKey, string>>) => {
+      fields.forEach((k) => { getEl(k).value = String(d[k] ?? ''); });
+    };
+
+    const saveLocal = (d: Record<FieldKey, string>) => {
+      try {
+        localStorage.setItem(KEY, JSON.stringify(d));
+      } catch {
+        // ignore restricted storage
+      }
+    };
+
+    const buildPlainText = (d: Record<FieldKey, string>) =>
+      [
+        i18n.txtTitleTemplate
+          .replaceAll('{company}', d.company || `[${i18n.previewCompanyFallback}]`)
+          .replaceAll('{role}', d.role || `[${i18n.previewRoleFallback}]`),
+        i18n.txtWhenWhoTemplate
+          .replaceAll('{when}', d.when || '-')
+          .replaceAll('{who}', d.who || '-'),
+        '',
+        `${i18n.txtPitchHeading}\n${d.pitch || '-'}`,
+        '',
+        `${i18n.txtResearchHeading}\n${d.research || '-'}`,
+        '',
+        `${i18n.txtStoriesHeading}\n1. ${d.s1 || '-'}\n2. ${d.s2 || '-'}\n3. ${d.s3 || '-'}`,
+        '',
+        i18n.txtCompNoticeTemplate
+          .replaceAll('{comp}', d.comp || '-')
+          .replaceAll('{notice}', d.notice || '-'),
+        '',
+        `${i18n.txtQuestionsHeading}\n${d.questions || '-'}`,
+      ].join('\n');
+
+    const renderPreview = () => {
+      const d = readData();
+      saveLocal(d);
+
+      (document.getElementById('p-title') as HTMLHeadingElement).textContent =
+        [d.company || i18n.previewCompanyFallback, d.role || i18n.previewRoleFallback].join(' - ');
+      (document.getElementById('p-when') as HTMLParagraphElement).textContent = d.when || i18n.previewWhenFallback;
+      (document.getElementById('p-who') as HTMLParagraphElement).textContent = d.who || i18n.previewWhoFallback;
+      (document.getElementById('p-pitch') as HTMLParagraphElement).textContent = d.pitch || i18n.previewPitchFallback;
+      (document.getElementById('p-research') as HTMLParagraphElement).textContent = d.research || i18n.previewResearchFallback;
+      (document.getElementById('p-comp') as HTMLParagraphElement).textContent = d.comp || i18n.previewCompFallback;
+      (document.getElementById('p-notice') as HTMLParagraphElement).textContent = d.notice || i18n.previewNoticeFallback;
+
+      const storiesList = document.getElementById('p-stories') as HTMLOListElement;
+      storiesList.replaceChildren();
+      [d.s1, d.s2, d.s3].forEach((s, idx) => {
+        const li = document.createElement('li');
+        li.className = 'flex gap-2.5 rounded-md border border-slate-200 px-3 py-2';
+        const num = document.createElement('span');
+        num.className = 'font-bold text-blue-600';
+        num.textContent = `${idx + 1}.`;
+        const txt = document.createElement('span');
+        txt.dir = 'auto';
+        txt.className = 'flex-1 text-start';
+        txt.textContent = s.trim() || i18n.previewStoryFallback;
+        li.appendChild(num);
+        li.appendChild(txt);
+        storiesList.appendChild(li);
+      });
+
+      const qList = document.getElementById('p-questions') as HTMLUListElement;
+      qList.replaceChildren();
+      const qs = d.questions.split(/\r?\n/).map((l) => l.trim()).filter(Boolean);
+      if (qs.length === 0) {
+        const li = document.createElement('li');
+        li.textContent = i18n.previewQuestionsFallback;
+        qList.appendChild(li);
+      } else {
+        qs.forEach((q) => {
+          const li = document.createElement('li');
+          li.dir = 'auto';
+          li.className = 'text-start';
+          li.textContent = q;
+          qList.appendChild(li);
+        });
+      }
+    };
+
+    try {
+      const saved = localStorage.getItem(KEY);
+      if (saved) writeData(JSON.parse(saved));
+      else writeData(i18n.sample);
+    } catch {
+      writeData(i18n.sample);
+    }
+    renderPreview();
+
+    fields.forEach((k) => {
+      getEl(k).addEventListener('input', renderPreview);
+    });
+
+    document.querySelectorAll('.ic-q-chip').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const q = (btn as HTMLButtonElement).dataset.q ?? '';
+        const qEl = getEl('questions');
+        if (!qEl.value.includes(q)) {
+          qEl.value = qEl.value.trim() ? `${qEl.value.trim()}\n${q}` : q;
+          renderPreview();
+        }
+      });
+    });
+
+    (document.getElementById('ic-sample-btn') as HTMLButtonElement).addEventListener('click', () => {
+      writeData(i18n.sample);
+      renderPreview();
+    });
+
+    (document.getElementById('ic-clear-btn') as HTMLButtonElement).addEventListener('click', () => {
+      writeData({});
+      renderPreview();
+    });
+
+    (document.getElementById('ic-print-btn') as HTMLButtonElement).addEventListener('click', () => {
+      window.print();
+    });
+
+    const copyBtn = document.getElementById('ic-copy-btn') as HTMLButtonElement;
+    copyBtn.addEventListener('click', () => {
+      navigator.clipboard?.writeText(buildPlainText(readData()));
+      copyBtn.textContent = i18n.copiedBtn;
+      setTimeout(() => { copyBtn.textContent = i18n.copyBtn; }, 1200);
+    });
+
+    (document.getElementById('ic-dl-btn') as HTMLButtonElement).addEventListener('click', () => {
+      const blob = new Blob([buildPlainText(readData())], { type: 'text/plain;charset=utf-8' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = 'interview-cheat-sheet.txt';
+      a.click();
+      setTimeout(() => URL.revokeObjectURL(url), 2000);
+    });
+  </script>
+</ToolLayout>

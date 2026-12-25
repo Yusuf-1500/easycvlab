@@ -1,0 +1,128 @@
+{
+  "code": "es",
+  "slug": "interview-cheat-sheet",
+  "meta": {
+    "title": "Hoja de Apoyo para Entrevista (1 Página PDF)",
+    "description": "Completa tu presentación, notas de empresa, 3 historias STAR, rango salarial y preguntas para imprimir o guardar una hoja limpia de 1 página.",
+    "heading": "Hoja de Preparación de Entrevista (1 Página)",
+    "summary": "Reúne todo lo esencial de tu entrevista en una sola hoja limpia — sin cambiar de pestaña en videollamadas. Pulsa Imprimir / Guardar PDF para exportar solo la ficha.",
+    "breadcrumbLabel": "Hoja de Entrevista",
+    "privacyNote": "Autoguardado local (localStorage) - impresión limpia sin encabezados",
+    "nextStepHeading": "Siguiente paso sugerido",
+    "schemaName": "Creador de Hoja de Apoyo para Entrevista",
+    "schemaDescription": "Ficha imprimible de 1 página con presentación, investigación de empresa, 3 historias STAR, salario objetivo y preguntas."
+  },
+  "nextSteps": [
+    {
+      "key": "star-interview-builder",
+      "title": "Creador STAR y temporizador",
+      "desc": "Pulir y cronometrar cada historia antes de imprimir tu ficha."
+    },
+    {
+      "key": "job-offer-comparator",
+      "title": "Comparador de ofertas laborales",
+      "desc": "Calcula el valor real por hora y desplazamientos antes de hablar de sueldo."
+    },
+    {
+      "key": "job-application-tracker",
+      "title": "Tablero Kanban de candidaturas",
+      "desc": "Mantén fechas de entrevista y seguimientos sincronizados en local."
+    }
+  ],
+  "workspace": {
+    "editHeading": "Edita tu ficha",
+    "sampleBtn": "Cargar ejemplo",
+    "clearBtn": "Limpiar",
+    "companyLabel": "Empresa",
+    "roleLabel": "Puesto",
+    "whenLabel": "Fecha y hora",
+    "whenPlaceholder": "Mar 14:00 CET (45 min)",
+    "whoLabel": "Entrevistador(es)",
+    "whoPlaceholder": "Elena (Responsable)",
+    "pitchLabel": "Presentación de 30 s (\"Háblame de ti\")",
+    "researchLabel": "Notas de la empresa / por qué este rol",
+    "storiesHeading": "3 historias STAR clave (título + cifra)",
+    "s1Placeholder": "Historia 1: Plazo / entrega...",
+    "s2Placeholder": "Historia 2: Conflicto / equipo...",
+    "s3Placeholder": "Historia 3: Mejora de proceso...",
+    "compLabel": "Rango salarial objetivo",
+    "compPlaceholder": "58.000 - 66.000 EUR",
+    "noticeLabel": "Preaviso / disponibilidad",
+    "noticePlaceholder": "4 semanas de preaviso",
+    "questionsLabel": "Preguntas para hacerles (1 por línea)",
+    "qChips": [
+      {
+        "chip": "+ Éxito en 90 días",
+        "text": "¿Cómo se mide el éxito en los primeros 90 días?"
+      },
+      {
+        "chip": "+ Carga de trabajo",
+        "text": "¿Cómo gestiona el equipo las prioridades en semanas intensas?"
+      },
+      {
+        "chip": "+ Cuello de botella",
+        "text": "¿Qué obstáculo principal ayudará a resolver este puesto primero?"
+      },
+      {
+        "chip": "+ Próximos pasos",
+        "text": "¿Qué etapas quedan y cuál es la fecha objetivo de inicio?"
+      }
+    ],
+    "toolbarNote": "Vista previa en vivo de 1 página (guardado local)",
+    "copyBtn": "Copiar texto",
+    "copiedBtn": "¡Copiado!",
+    "dlBtn": "Descargar .txt",
+    "printBtn": "Imprimir / Guardar PDF",
+    "sheetEyebrow": "Ficha de entrevista",
+    "previewTitleDefault": "Empresa - Puesto",
+    "previewCompanyFallback": "Empresa",
+    "previewRoleFallback": "Puesto",
+    "previewWhenFallback": "Fecha y hora pendientes",
+    "previewWhoFallback": "Entrevistador pendiente",
+    "previewPitchHeading": "Presentación de 30 segundos",
+    "previewPitchFallback": "Añade aquí tu introducción concisa de 30 segundos.",
+    "previewResearchHeading": "Notas de empresa y encaje",
+    "previewResearchFallback": "Añade 2-3 datos sobre las prioridades de la empresa.",
+    "previewStoriesHeading": "3 historias STAR principales (menos de 2 min c/u)",
+    "previewStoryFallback": "Título + cifra clave",
+    "previewCompHeading": "Compensación objetivo",
+    "previewCompFallback": "Define tu rango salarial",
+    "previewNoticeHeading": "Preaviso / disponibilidad",
+    "previewNoticeFallback": "Define tu fecha de inicio",
+    "previewQuestionsHeading": "Preguntas que quiero hacer",
+    "previewQuestionsFallback": "Añade 3-4 preguntas arriba.",
+    "txtTitleTemplate": "FICHA DE ENTREVISTA: {company} - {role}",
+    "txtWhenWhoTemplate": "Cuándo: {when} | Entrevistador: {who}",
+    "txtPitchHeading": "PRESENTACIÓN (30 S):",
+    "txtResearchHeading": "NOTAS DE EMPRESA:",
+    "txtStoriesHeading": "HISTORIAS STAR:",
+    "txtCompNoticeTemplate": "SALARIO OBJETIVO: {comp} | PREAVISO: {notice}",
+    "txtQuestionsHeading": "PREGUNTAS A REALIZAR:",
+    "sample": {
+      "company": "Northbridge Logistics",
+      "role": "Analista de Datos Sénior",
+      "when": "Jue 14:00 CET (45 min Zoom)",
+      "who": "Elena Mayer (Líder de Analítica)",
+      "pitch": "Analista de datos con 4+ años transformando flujos operativos en paneles SQL y Power BI automatizados, ahorrando 12 h/semana y reduciendo retrasos un 17%.",
+      "research": "Expansión de red europea de almacenes; buscan unificar informes SLA de transportistas en 8 centros.",
+      "s1": "Entrega ante junta: prioricé 4 KPI clave y controles SQL paralelos -> 2 días antes, 0 errores, contrato renovado.",
+      "s2": "Conflicto Operaciones vs Finanzas: vista SQL compartida de margen -> fin a las discrepancias semanales.",
+      "s3": "Caos CSV manual: script de validación en 40+ proveedores -> errores de conciliación -92%.",
+      "comp": "EUR 58.000 - 66.000 brutos / año + bonus",
+      "notice": "4 semanas de preaviso",
+      "questions": "¿Cómo se mide el éxito en los primeros 90 días?\n¿Qué fuente de datos genera más fricción hoy?\n¿Cómo colaboran los analistas con operaciones?\n¿Cuáles son las siguientes fases del proceso?"
+    }
+  },
+  "guide": {
+    "sections": [
+      {
+        "heading": "Usa palabras clave, no guiones completos",
+        "body": "Leer párrafos enteros en videollamada suena rígido y rompe el contacto visual. Limita cada recuadro STAR a un titular y una cifra clave para recordarlo en un vistazo de un segundo."
+      },
+      {
+        "heading": "Cómo guardar exactamente en 1 página PDF",
+        "body": "Pulsa Imprimir / Guardar PDF, elige Guardar como PDF en Chrome, Edge o Firefox y desmarca Encabezados y pies de página en Más ajustes."
+      }
+    ]
+  }
+}

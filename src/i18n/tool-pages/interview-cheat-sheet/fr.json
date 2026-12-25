@@ -1,0 +1,128 @@
+{
+  "code": "fr",
+  "slug": "interview-cheat-sheet",
+  "meta": {
+    "title": "Fiche Mémo Entretien Imprimable (1 Page PDF)",
+    "description": "Préparez pitch, notes entreprise, 3 histoires STAR, fourchette salariale et questions pour imprimer une fiche entretien propre en 1 page.",
+    "heading": "Fiche Mémo d'Entretien Imprimable (1 Page)",
+    "summary": "Regroupez l'essentiel de votre entretien sur une seule feuille claire — fini les changements d'onglets en visio. Cliquez sur Imprimer / PDF pour n'exporter que la fiche.",
+    "breadcrumbLabel": "Fiche Mémo Entretien",
+    "privacyNote": "Sauvegarde locale auto (localStorage) - impression nette sans en-tête ni pied de page",
+    "nextStepHeading": "Étape suivante recommandée",
+    "schemaName": "Créateur de Fiche Mémo d'Entretien",
+    "schemaDescription": "Fiche de préparation d'entretien imprimable sur 1 page avec pitch, notes, 3 repères STAR, salaire et questions."
+  },
+  "nextSteps": [
+    {
+      "key": "star-interview-builder",
+      "title": "Constructeur STAR & chrono",
+      "desc": "Structurez et chronométrez chaque histoire avant impression."
+    },
+    {
+      "key": "job-offer-comparator",
+      "title": "Comparateur d'offres d'emploi",
+      "desc": "Vérifiez le taux horaire réel avant d'évoquer la rémunération."
+    },
+    {
+      "key": "job-application-tracker",
+      "title": "Suivi de candidatures Kanban",
+      "desc": "Centralisez dates d'entretiens et relances en local."
+    }
+  ],
+  "workspace": {
+    "editHeading": "Modifier votre fiche",
+    "sampleBtn": "Charger l'exemple",
+    "clearBtn": "Effacer",
+    "companyLabel": "Entreprise",
+    "roleLabel": "Poste",
+    "whenLabel": "Date et heure",
+    "whenPlaceholder": "Mar 14:00 CET (45 min)",
+    "whoLabel": "Interlocuteur(s)",
+    "whoPlaceholder": "Elena (Manager)",
+    "pitchLabel": "Pitch 30 s (\"Parlez-moi de vous\")",
+    "researchLabel": "Notes entreprise / pourquoi ce poste",
+    "storiesHeading": "3 repères STAR (titre + chiffre clé)",
+    "s1Placeholder": "Histoire 1 : Délai / livraison...",
+    "s2Placeholder": "Histoire 2 : Conflit / équipe...",
+    "s3Placeholder": "Histoire 3 : Amélioration process...",
+    "compLabel": "Fourchette salariale visée",
+    "compPlaceholder": "58 000 - 66 000 EUR",
+    "noticeLabel": "Préavis / disponibilité",
+    "noticePlaceholder": "4 semaines de préavis",
+    "questionsLabel": "Questions à poser (1 par ligne)",
+    "qChips": [
+      {
+        "chip": "+ Réussite à 90 j",
+        "text": "À quoi ressemble la réussite sur les 90 premiers jours ?"
+      },
+      {
+        "chip": "+ Charge de travail",
+        "text": "Comment l'équipe gère-t-elle les pics de priorités ?"
+      },
+      {
+        "chip": "+ Frein principal",
+        "text": "Quel est le principal blocage que ce poste doit lever en premier ?"
+      },
+      {
+        "chip": "+ Suite du process",
+        "text": "Quelles sont les prochaines étapes et l'échéance cible ?"
+      }
+    ],
+    "toolbarNote": "Aperçu 1 page en direct (sauvegarde locale)",
+    "copyBtn": "Copier le texte",
+    "copiedBtn": "Copié !",
+    "dlBtn": "Télécharger .txt",
+    "printBtn": "Imprimer / Enregistrer PDF",
+    "sheetEyebrow": "Fiche de préparation",
+    "previewTitleDefault": "Entreprise - Poste",
+    "previewCompanyFallback": "Entreprise",
+    "previewRoleFallback": "Poste",
+    "previewWhenFallback": "Date à confirmer",
+    "previewWhoFallback": "Interlocuteur à confirmer",
+    "previewPitchHeading": "Pitch d'introduction (30 s)",
+    "previewPitchFallback": "Ajoutez ici votre présentation de 30 secondes.",
+    "previewResearchHeading": "Notes entreprise & adéquation",
+    "previewResearchFallback": "Notez 2-3 priorités de l'entreprise.",
+    "previewStoriesHeading": "3 histoires STAR clés (< 2 min chacune)",
+    "previewStoryFallback": "Titre + chiffre repère",
+    "previewCompHeading": "Rémunération cible",
+    "previewCompFallback": "Définissez votre fourchette",
+    "previewNoticeHeading": "Préavis / disponibilité",
+    "previewNoticeFallback": "Indiquez votre délai d'entrée",
+    "previewQuestionsHeading": "Questions à poser",
+    "previewQuestionsFallback": "Ajoutez 3-4 questions ci-dessus.",
+    "txtTitleTemplate": "FICHE ENTRETIEN : {company} - {role}",
+    "txtWhenWhoTemplate": "Quand : {when} | Interlocuteur : {who}",
+    "txtPitchHeading": "PITCH 30 SECONDES :",
+    "txtResearchHeading": "NOTES ENTREPRISE :",
+    "txtStoriesHeading": "HISTOIRES STAR :",
+    "txtCompNoticeTemplate": "SALAIRE CIBLE : {comp} | PRÉAVIS : {notice}",
+    "txtQuestionsHeading": "QUESTIONS À POSER :",
+    "sample": {
+      "company": "Northbridge Logistics",
+      "role": "Data Analyst Senior",
+      "when": "Jeu 14:00 CET (45 min Zoom)",
+      "who": "Elena Mayer (Lead Analytics)",
+      "pitch": "Data analyst (4+ ans) transformant les flux opérations en tableaux de bord SQL et Power BI automatisés : 12 h/semaine gagnées et retards réduits de 17%.",
+      "research": "Expansion du réseau d'entrepôts européen ; unification du reporting SLA transporteurs sur 8 hubs.",
+      "s1": "Urgence comité : 4 KPI prioritaires, contrôles SQL parallèles -> livré 2 jours avant, 0 erreur, contrat renouvelé.",
+      "s2": "Conflit Ops/Finance : vue SQL unique de marge -> fin des débats hebdomadaires.",
+      "s3": "Chaos CSV : script de contrôle sur 40+ fournisseurs -> erreurs réduites de 92%.",
+      "comp": "58 000 - 66 000 EUR brut / an + bonus",
+      "notice": "4 semaines de préavis",
+      "questions": "À quoi ressemble la réussite sur les 90 premiers jours ?\nQuelle source de données pose le plus de souci aujourd'hui ?\nComment collaborez-vous avec les responsables opérations ?\nQuelles sont les prochaines étapes après cet entretien ?"
+    }
+  },
+  "guide": {
+    "sections": [
+      {
+        "heading": "Privilégiez des mots-clés, pas des phrases rédigées",
+        "body": "Lire des paragraphes complets en visio paraît artificiel et coupe le contact visuel. Résumez chaque case STAR à un titre et un chiffre repère pour tout retrouver en un clin d'œil."
+      },
+      {
+        "heading": "Enregistrer proprement sur 1 seule page PDF",
+        "body": "Cliquez sur Imprimer / Enregistrer PDF, choisissez Enregistrer au format PDF dans Chrome, Edge ou Firefox et décochez En-têtes et pieds de page dans Plus de paramètres."
+      }
+    ]
+  }
+}

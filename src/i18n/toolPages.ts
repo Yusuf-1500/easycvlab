@@ -17,6 +17,7 @@ export const LOCALIZED_TOOL_SLUGS: LocalizedToolSlug[] = [
   'country-cv-comparator',
   'cover-letter-generator',
   'resume-summary-generator',
+  'interview-cheat-sheet',
 ];
 
 const toolPageModules = import.meta.glob<{ default?: unknown }>(

@@ -1,0 +1,128 @@
+{
+  "code": "de",
+  "slug": "interview-cheat-sheet",
+  "meta": {
+    "title": "Druckbarer 1-Seiten-Interview-Spickzettel (PDF)",
+    "description": "Erstelle deinen persönlichen Vorbereitungsbogen mit Kurzvorstellung, Unternehmensnotizen, 3 STAR-Beispielen, Gehaltsziel und Fragen — lokal gespeichert.",
+    "heading": "1-Seiten-Interview-Spickzettel (Druckbar)",
+    "summary": "Halte alles Wichtige für dein Gespräch auf einer sauberen Seite bereit — kein Tab-Wechsel im Video-Call. Mit Drucken / Als PDF speichern exportierst du nur das Blatt.",
+    "breadcrumbLabel": "Interview-Spickzettel",
+    "privacyNote": "Lokal automatisch gespeichert (localStorage) - sauberer Druck ohne Kopf-/Fußzeilen",
+    "nextStepHeading": "Empfohlener nächster Schritt",
+    "schemaName": "1-Seiten-Interview-Spickzettel-Builder",
+    "schemaDescription": "Druckbare 1-Seiten-Vorbereitung für Vorstellungsgespräche mit Pitch, Notizen, 3 STAR-Cues, Gehaltsziel und Fragen."
+  },
+  "nextSteps": [
+    {
+      "key": "star-interview-builder",
+      "title": "STAR-Builder & Sprech-Timer",
+      "desc": "Formuliere und stoppe jede Story vor dem Druck."
+    },
+    {
+      "key": "job-offer-comparator",
+      "title": "Jobangebots-Vergleich",
+      "desc": "Prüfe echten Stundenlohn und Pendelzeit vor der Gehaltsverhandlung."
+    },
+    {
+      "key": "job-application-tracker",
+      "title": "Kanban-Bewerbungstracker",
+      "desc": "Halte Termine und Follow-ups lokal an einem Ort fest."
+    }
+  ],
+  "workspace": {
+    "editHeading": "Vorbereitungsblatt bearbeiten",
+    "sampleBtn": "Beispiel laden",
+    "clearBtn": "Leeren",
+    "companyLabel": "Unternehmen",
+    "roleLabel": "Position",
+    "whenLabel": "Datum & Uhrzeit",
+    "whenPlaceholder": "Di 14:00 MEZ (45 Min.)",
+    "whoLabel": "Gesprächspartner",
+    "whoPlaceholder": "Elena (Teamleitung)",
+    "pitchLabel": "30-Sekunden-Pitch (\"Erzählen Sie von sich\")",
+    "researchLabel": "Unternehmensnotizen / Warum diese Rolle",
+    "storiesHeading": "3 STAR-Story-Stichpunkte (Titel + Kennzahl)",
+    "s1Placeholder": "Story 1: Deadline / Lieferung...",
+    "s2Placeholder": "Story 2: Konflikt / Stakeholder...",
+    "s3Placeholder": "Story 3: Prozessverbesserung...",
+    "compLabel": "Gehaltsziel",
+    "compPlaceholder": "58.000 - 66.000 EUR",
+    "noticeLabel": "Kündigungsfrist / Start",
+    "noticePlaceholder": "4 Wochen Frist",
+    "questionsLabel": "Eigene Fragen (1 pro Zeile)",
+    "qChips": [
+      {
+        "chip": "+ 90-Tage-Erfolg",
+        "text": "Woran erkennen Sie Erfolg in den ersten 90 Tagen?"
+      },
+      {
+        "chip": "+ Auslastung",
+        "text": "Wie geht das Team mit konkurrierenden Prioritäten um?"
+      },
+      {
+        "chip": "+ Engpass",
+        "text": "Welchen Engpass soll diese Position zuerst lösen?"
+      },
+      {
+        "chip": "+ Nächste Schritte",
+        "text": "Welche Gesprächsrunden folgen und wann ist der Zielstart?"
+      }
+    ],
+    "toolbarNote": "Live-Vorschau (1 Seite, lokal gespeichert)",
+    "copyBtn": "Text kopieren",
+    "copiedBtn": "Kopiert!",
+    "dlBtn": ".txt herunterladen",
+    "printBtn": "Drucken / Als PDF speichern",
+    "sheetEyebrow": "Interview-Vorbereitung",
+    "previewTitleDefault": "Unternehmen - Position",
+    "previewCompanyFallback": "Unternehmen",
+    "previewRoleFallback": "Position",
+    "previewWhenFallback": "Termin offen",
+    "previewWhoFallback": "Gesprächspartner offen",
+    "previewPitchHeading": "30-Sekunden-Vorstellung",
+    "previewPitchFallback": "Trage hier deine kurze Vorstellung ein.",
+    "previewResearchHeading": "Unternehmensnotizen & Fit",
+    "previewResearchFallback": "Ergänze 2-3 Fakten zu Prioritäten des Unternehmens.",
+    "previewStoriesHeading": "3 zentrale STAR-Storys (unter 2 Min.)",
+    "previewStoryFallback": "Titel + Kennzahl",
+    "previewCompHeading": "Gehaltsrahmen",
+    "previewCompFallback": "Zielrahmen festlegen",
+    "previewNoticeHeading": "Verfügbarkeit / Frist",
+    "previewNoticeFallback": "Startfenster festlegen",
+    "previewQuestionsHeading": "Meine Fragen",
+    "previewQuestionsFallback": "Ergänze oben 3-4 gute Fragen.",
+    "txtTitleTemplate": "INTERVIEW-SPICKZETTEL: {company} - {role}",
+    "txtWhenWhoTemplate": "Wann: {when} | Kontakt: {who}",
+    "txtPitchHeading": "30-SEKUNDEN-PITCH:",
+    "txtResearchHeading": "UNTERNEHMENSNOTIZEN:",
+    "txtStoriesHeading": "STAR-STORYS:",
+    "txtCompNoticeTemplate": "GEHALTSZIEL: {comp} | FRIST: {notice}",
+    "txtQuestionsHeading": "EIGENE FRAGEN:",
+    "sample": {
+      "company": "Northbridge Logistics",
+      "role": "Senior Data Analyst",
+      "when": "Do 14:00 MEZ (45 Min. Zoom)",
+      "who": "Elena Mayer (Analytics Lead)",
+      "pitch": "Data Analyst mit 4+ Jahren Erfahrung in automatisierten SQL- und Power-BI-Dashboards — zuletzt 12 Std./Woche gespart und Lieferverzögerungen um 17% gesenkt.",
+      "research": "Ausbau des europäischen Lagernetzes; sucht einheitliches SLA-Reporting über 8 Hubs.",
+      "s1": "Board-Deadline: 4 Kern-KPIs priorisiert, parallele SQL-Checks -> 2 Tage früher, 0 Fehler, Vertrag verlängert.",
+      "s2": "Ops-vs.-Finance-Konflikt: gemeinsame SQL-Kennzahl definiert -> wöchentliche Diskussionen beendet.",
+      "s3": "CSV-Chaos: Prüfskript für 40+ Lieferanten -> Abstimmungsfehler um 92% reduziert.",
+      "comp": "EUR 58.000 - 66.000 brutto / Jahr + Bonus",
+      "notice": "4 Wochen Frist (ab nächstem Monat)",
+      "questions": "Woran erkennen Sie Erfolg in den ersten 90 Tagen?\nWelche Datenquelle verursacht aktuell die meiste Reibung?\nWie arbeiten Analysten mit den Operations-Leads zusammen?\nWie sehen die weiteren Schritte und der Zeitplan aus?"
+    }
+  },
+  "guide": {
+    "sections": [
+      {
+        "heading": "Stichworte statt voller Skripte nutzen",
+        "body": "Im Video-Call wirkt wörtliches Ablesen starr und nimmt den Blickkontakt. Begrenze jede STAR-Zeile auf einen kurzen Titel samt Kennzahl, sodass ein Sekundenblick genügt."
+      },
+      {
+        "heading": "So speicherst du sauber auf genau 1 PDF-Seite",
+        "body": "Klicke auf Drucken / Als PDF speichern, wähle Als PDF speichern in Chrome, Edge oder Firefox und deaktiviere unter Weitere Einstellungen die Option Kopf- und Fußzeilen."
+      }
+    ]
+  }
+}

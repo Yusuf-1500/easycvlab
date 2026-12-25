@@ -25,6 +25,7 @@ const LOCALIZED_TOOL_SLUGS = [
   'country-cv-comparator',
   'cover-letter-generator',
   'resume-summary-generator',
+  'interview-cheat-sheet',
 ];
 const ORIGIN = 'https://www.easycvlab.com';
 
@@ -481,6 +482,18 @@ for (const slug of LOCALIZED_TOOL_SLUGS) {
       const i2 = b2.indexOf('{tool2}');
       if (i1 === -1 || i2 === -1 || i2 < i1) {
         errors.push(`[PLACEHOLDER] tool-pages/${slug}/${f} guide.compareItems[2].body icinde {tool1} sonra {tool2} olmali`);
+      }
+    }
+    if (slug === 'interview-cheat-sheet') {
+      const w = parsed.workspace ?? {};
+      if (!w.txtTitleTemplate?.includes('{company}') || !w.txtTitleTemplate?.includes('{role}')) {
+        errors.push(`[PLACEHOLDER] tool-pages/${slug}/${f} txtTitleTemplate icinde {company}/{role} olmali`);
+      }
+      if (!w.txtWhenWhoTemplate?.includes('{when}') || !w.txtWhenWhoTemplate?.includes('{who}')) {
+        errors.push(`[PLACEHOLDER] tool-pages/${slug}/${f} txtWhenWhoTemplate icinde {when}/{who} olmali`);
+      }
+      if (!w.txtCompNoticeTemplate?.includes('{comp}') || !w.txtCompNoticeTemplate?.includes('{notice}')) {
+        errors.push(`[PLACEHOLDER] tool-pages/${slug}/${f} txtCompNoticeTemplate icinde {comp}/{notice} olmali`);
       }
     }
   });

@@ -1,0 +1,128 @@
+{
+  "code": "it",
+  "slug": "interview-cheat-sheet",
+  "meta": {
+    "title": "Scheda Riassuntiva Colloquio (1 Pagina PDF Stampabile)",
+    "description": "Inserisci presentazione, note sull'azienda, 3 storie STAR, fascia salariale e domande per stampare o salvare una scheda colloquio pulita su 1 pagina.",
+    "heading": "Scheda Colloquio Stampabile (1 Pagina)",
+    "summary": "Raccogli tutto ciò che serve per il colloquio su un'unica pagina ordinata — senza cambiare scheda durante la videochiamata. Clicca Stampa / Salva PDF.",
+    "breadcrumbLabel": "Scheda Colloquio",
+    "privacyNote": "Salvataggio automatico locale (localStorage) - stampa pulita senza intestazioni",
+    "nextStepHeading": "Prossimo passo consigliato",
+    "schemaName": "Generatore Scheda Colloquio da 1 Pagina",
+    "schemaDescription": "Scheda preparatoria stampabile su 1 pagina con pitch, note aziendali, 3 spunti STAR, obiettivo retributivo e domande."
+  },
+  "nextSteps": [
+    {
+      "key": "star-interview-builder",
+      "title": "Creatore STAR e timer",
+      "desc": "Perfeziona e cronometra ogni storia prima di stampare la scheda."
+    },
+    {
+      "key": "job-offer-comparator",
+      "title": "Comparatore offerte di lavoro",
+      "desc": "Verifica la paga oraria reale e i costi di spostamento prima di trattare."
+    },
+    {
+      "key": "job-application-tracker",
+      "title": "Tracker Kanban candidature",
+      "desc": "Tieni sincronizzate date dei colloqui e note di follow-up in locale."
+    }
+  ],
+  "workspace": {
+    "editHeading": "Modifica la tua scheda",
+    "sampleBtn": "Carica esempio",
+    "clearBtn": "Pulisci",
+    "companyLabel": "Azienda",
+    "roleLabel": "Ruolo",
+    "whenLabel": "Data e ora",
+    "whenPlaceholder": "Mar 14:00 CET (45 min)",
+    "whoLabel": "Intervistatore/i",
+    "whoPlaceholder": "Elena (Responsabile)",
+    "pitchLabel": "Introduzione di 30 s (\"Mi parli di lei\")",
+    "researchLabel": "Note sull'azienda / perché questo ruolo",
+    "storiesHeading": "3 spunti STAR chiave (titolo + dato numerico)",
+    "s1Placeholder": "Storia 1: Scadenza / consegna...",
+    "s2Placeholder": "Storia 2: Conflitto / stakeholder...",
+    "s3Placeholder": "Storia 3: Miglioramento processo...",
+    "compLabel": "Fascia retributiva target",
+    "compPlaceholder": "58.000 - 66.000 EUR",
+    "noticeLabel": "Preavviso / disponibilità",
+    "noticePlaceholder": "4 settimane di preavviso",
+    "questionsLabel": "Domande da fare (1 per riga)",
+    "qChips": [
+      {
+        "chip": "+ Successo 90 giorni",
+        "text": "Come viene misurato il successo nei primi 90 giorni?"
+      },
+      {
+        "chip": "+ Carico di lavoro",
+        "text": "Come gestisce il team priorità concorrenti o settimane intense?"
+      },
+      {
+        "chip": "+ Collo di bottiglia",
+        "text": "Qual è il principale ostacolo che questo ruolo aiuterà a sbloccare?"
+      },
+      {
+        "chip": "+ Prossimi passi",
+        "text": "Quali sono le fasi successive del colloquio e le tempistiche previste?"
+      }
+    ],
+    "toolbarNote": "Anteprima dal vivo su 1 pagina (salvataggio locale)",
+    "copyBtn": "Copia testo",
+    "copiedBtn": "Copiato!",
+    "dlBtn": "Scarica .txt",
+    "printBtn": "Stampa / Salva come PDF",
+    "sheetEyebrow": "Scheda di preparazione",
+    "previewTitleDefault": "Azienda - Ruolo",
+    "previewCompanyFallback": "Azienda",
+    "previewRoleFallback": "Ruolo",
+    "previewWhenFallback": "Data e ora da definire",
+    "previewWhoFallback": "Intervistatore da definire",
+    "previewPitchHeading": "Presentazione di 30 secondi",
+    "previewPitchFallback": "Inserisci qui la tua introduzione sintetica di 30 secondi.",
+    "previewResearchHeading": "Note aziendali e allineamento",
+    "previewResearchFallback": "Aggiungi 2-3 fatti sulle priorità aziendali e perché sei adatto.",
+    "previewStoriesHeading": "3 storie STAR principali (sotto i 2 min ciascuna)",
+    "previewStoryFallback": "Titolo + metrica chiave",
+    "previewCompHeading": "Compenso obiettivo",
+    "previewCompFallback": "Definisci la tua fascia",
+    "previewNoticeHeading": "Preavviso / disponibilità",
+    "previewNoticeFallback": "Indica la finestra di inizio",
+    "previewQuestionsHeading": "Domande che voglio fare",
+    "previewQuestionsFallback": "Aggiungi 3-4 domande mirate qui sopra.",
+    "txtTitleTemplate": "SCHEDA COLLOQUIO: {company} - {role}",
+    "txtWhenWhoTemplate": "Quando: {when} | Intervistatore: {who}",
+    "txtPitchHeading": "PRESENTAZIONE 30 SECONDI:",
+    "txtResearchHeading": "NOTE AZIENDALI:",
+    "txtStoriesHeading": "STORIE STAR:",
+    "txtCompNoticeTemplate": "TARGET RAL: {comp} | PREAVVISO: {notice}",
+    "txtQuestionsHeading": "DOMANDE DA FARE:",
+    "sample": {
+      "company": "Northbridge Logistics",
+      "role": "Senior Data Analyst",
+      "when": "Gio 14:00 CET (45 min Zoom)",
+      "who": "Elena Mayer (Analytics Lead)",
+      "pitch": "Analista dati con 4+ anni nel trasformare flussi operativi grezzi in dashboard SQL e Power BI automatizzate — risparmiando 12 ore/settimana e riducendo i ritardi del 17%.",
+      "research": "Espansione della rete europea di magazzini; ricerca per unificare il reporting SLA vettori su 8 hub.",
+      "s1": "Scadenza board: priorità su 4 KPI e controlli SQL paralleli -> consegnato 2 giorni prima, 0 errori.",
+      "s2": "Conflitto Ops/Finance: vista SQL condivisa sul margine -> eliminate le discussioni settimanali sui numeri.",
+      "s3": "Caos CSV manuale: script di validazione su 40+ fornitori -> errori di riconciliazione ridotti del 92%.",
+      "comp": "EUR 58.000 - 66.000 lordi / anno + bonus",
+      "notice": "4 settimane di preavviso",
+      "questions": "Come viene misurato il successo nei primi 90 giorni?\nQuale fonte dati crea oggi più attrito al team?\nCome collaborano gli analisti con i responsabili operativi?\nQuali sono i prossimi step e i tempi stimati?"
+    }
+  },
+  "guide": {
+    "sections": [
+      {
+        "heading": "Usa parole chiave, non copioni completi",
+        "body": "Durante una videochiamata, leggere interi paragrafi suona rigido e spezza il contatto visivo. Limita ogni riquadro STAR a un titolo breve più la sua cifra di riferimento: basterà un secondo per ricordare l'intera storia."
+      },
+      {
+        "heading": "Come salvare esattamente su 1 pagina PDF",
+        "body": "Clicca Stampa / Salva come PDF, scegli Salva come PDF in Chrome, Edge o Firefox e deseleziona Intestazioni e piè di pagina in Altre impostazioni per il risultato più pulito."
+      }
+    ]
+  }
+}

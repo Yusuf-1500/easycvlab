@@ -13,7 +13,8 @@ export type LocalizedToolSlug =
   | 'country-cv-checklist'
   | 'country-cv-comparator'
   | 'cover-letter-generator'
-  | 'resume-summary-generator';
+  | 'resume-summary-generator'
+  | 'interview-cheat-sheet';
 
 export interface PhotoCropperPresetText {
   optionLabel: string;
@@ -1125,5 +1126,102 @@ export interface ResumeSummaryMessages {
     compareItems: { lead: string; body: string }[];
     readabilityToolText: string;
     matcherToolText: string;
+  };
+}
+
+export interface InterviewCheatSheetMessages {
+  code: string;
+  slug: 'interview-cheat-sheet';
+  meta: {
+    title: string;
+    description: string;
+    heading: string;
+    summary: string;
+    breadcrumbLabel: string;
+    privacyNote: string;
+    nextStepHeading: string;
+    schemaName: string;
+    schemaDescription: string;
+  };
+  nextSteps: {
+    key: 'star-interview-builder' | 'job-offer-comparator' | 'job-application-tracker';
+    title: string;
+    desc: string;
+  }[];
+  workspace: {
+    editHeading: string;
+    sampleBtn: string;
+    clearBtn: string;
+    companyLabel: string;
+    roleLabel: string;
+    whenLabel: string;
+    whenPlaceholder: string;
+    whoLabel: string;
+    whoPlaceholder: string;
+    pitchLabel: string;
+    researchLabel: string;
+    storiesHeading: string;
+    s1Placeholder: string;
+    s2Placeholder: string;
+    s3Placeholder: string;
+    compLabel: string;
+    compPlaceholder: string;
+    noticeLabel: string;
+    noticePlaceholder: string;
+    questionsLabel: string;
+    qChips: {
+      chip: string;
+      text: string;
+    }[];
+    toolbarNote: string;
+    copyBtn: string;
+    copiedBtn: string;
+    dlBtn: string;
+    printBtn: string;
+    sheetEyebrow: string;
+    previewTitleDefault: string;
+    previewCompanyFallback: string;
+    previewRoleFallback: string;
+    previewWhenFallback: string;
+    previewWhoFallback: string;
+    previewPitchHeading: string;
+    previewPitchFallback: string;
+    previewResearchHeading: string;
+    previewResearchFallback: string;
+    previewStoriesHeading: string;
+    previewStoryFallback: string;
+    previewCompHeading: string;
+    previewCompFallback: string;
+    previewNoticeHeading: string;
+    previewNoticeFallback: string;
+    previewQuestionsHeading: string;
+    previewQuestionsFallback: string;
+    txtTitleTemplate: string;
+    txtWhenWhoTemplate: string;
+    txtPitchHeading: string;
+    txtResearchHeading: string;
+    txtStoriesHeading: string;
+    txtCompNoticeTemplate: string;
+    txtQuestionsHeading: string;
+    sample: {
+      company: string;
+      role: string;
+      when: string;
+      who: string;
+      pitch: string;
+      research: string;
+      s1: string;
+      s2: string;
+      s3: string;
+      comp: string;
+      notice: string;
+      questions: string;
+    };
+  };
+  guide: {
+    sections: {
+      heading: string;
+      body: string;
+    }[];
   };
 }

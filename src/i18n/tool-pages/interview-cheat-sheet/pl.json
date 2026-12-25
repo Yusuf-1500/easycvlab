@@ -1,0 +1,128 @@
+{
+  "code": "pl",
+  "slug": "interview-cheat-sheet",
+  "meta": {
+    "title": "Ściągawka na Rozmowę Kwalifikacyjną (1 Strona PDF)",
+    "description": "Wpisz krótkie przedstawienie, notatki o firmie, 3 historie STAR, widełki płacowe i pytania, aby wydrukować czystą kartę 1-stronicową.",
+    "heading": "1-Stronicowa Karta na Rozmowę (Do Druku)",
+    "summary": "Zbierz wszystko, czego potrzebujesz na rozmowie, na jednej czystej kartce — bez przełączania zakładek podczas wideorozmowy. Kliknij Drukuj / Zapisz PDF.",
+    "breadcrumbLabel": "Karta na Rozmowę",
+    "privacyNote": "Autozapis lokalny (localStorage) - czysty wydruk bez nagłówków",
+    "nextStepHeading": "Sugerowany kolejny krok",
+    "schemaName": "Kreator 1-Stronicowej Karty na Rozmowę",
+    "schemaDescription": "Karta przygotowawcza do druku na 1 stronie z pitch, notatkami o firmie, 3 wskazówkami STAR, oczekiwaniami finansowymi i pytaniami."
+  },
+  "nextSteps": [
+    {
+      "key": "star-interview-builder",
+      "title": "Kreator STAR i stoper",
+      "desc": "Dopracuj i zmierz czas każdej historii przed wydrukowaniem karty."
+    },
+    {
+      "key": "job-offer-comparator",
+      "title": "Porównywarka ofert pracy",
+      "desc": "Sprawdź realną stawkę godzinową i dojazdy przed rozmową o pensji."
+    },
+    {
+      "key": "job-application-tracker",
+      "title": "Tablica Kanban aplikacji",
+      "desc": "Zapisuj terminy rozmów i notatki follow-up prywatnie w przeglądarce."
+    }
+  ],
+  "workspace": {
+    "editHeading": "Edytuj kartę przygotowawczą",
+    "sampleBtn": "Załaduj przykład",
+    "clearBtn": "Wyczyść",
+    "companyLabel": "Firma",
+    "roleLabel": "Stanowisko",
+    "whenLabel": "Data i godzina",
+    "whenPlaceholder": "Wt 14:00 CET (45 min)",
+    "whoLabel": "Rozmówca(y)",
+    "whoPlaceholder": "Elena (Manager)",
+    "pitchLabel": "30-sekundowe przedstawienie (\"Opowiedz o sobie\")",
+    "researchLabel": "Notatki o firmie / dlaczego ta rola",
+    "storiesHeading": "3 główne historie STAR (tytuł + liczba)",
+    "s1Placeholder": "Historia 1: Termin / wdrożenie...",
+    "s2Placeholder": "Historia 2: Konflikt / zespół...",
+    "s3Placeholder": "Historia 3: Usprawnienie procesu...",
+    "compLabel": "Oczekiwania finansowe",
+    "compPlaceholder": "58 000 - 66 000 EUR",
+    "noticeLabel": "Okres wypowiedzenia / start",
+    "noticePlaceholder": "4 tygodnie wypowiedzenia",
+    "questionsLabel": "Pytania do rekrutera (1 w linii)",
+    "qChips": [
+      {
+        "chip": "+ Sukces po 90 dniach",
+        "text": "Jak będzie mierzony sukces na tym stanowisku po 90 dniach?"
+      },
+      {
+        "chip": "+ Obciążenie pracą",
+        "text": "Jak zespół radzi sobie z konkurującymi priorytetami?"
+      },
+      {
+        "chip": "+ Wąskie gardło",
+        "text": "Jakie największe wyzwanie ta rola ma rozwiązać w pierwszej kolejności?"
+      },
+      {
+        "chip": "+ Kolejne etapy",
+        "text": "Jakie etapy rekrutacji pozostały i kiedy planowany jest start?"
+      }
+    ],
+    "toolbarNote": "Podgląd 1 strony na żywo (autozapis lokalny)",
+    "copyBtn": "Kopiuj tekst",
+    "copiedBtn": "Skopiowano!",
+    "dlBtn": "Pobierz .txt",
+    "printBtn": "Drukuj / Zapisz PDF",
+    "sheetEyebrow": "Karta przygotowawcza",
+    "previewTitleDefault": "Firma - Stanowisko",
+    "previewCompanyFallback": "Firma",
+    "previewRoleFallback": "Stanowisko",
+    "previewWhenFallback": "Termin do ustalenia",
+    "previewWhoFallback": "Rozmówca do ustalenia",
+    "previewPitchHeading": "Przedstawienie (30 sekund)",
+    "previewPitchFallback": "Wpisz tutaj krótkie 30-sekundowe przedstawienie.",
+    "previewResearchHeading": "Notatki o firmie i dopasowanie",
+    "previewResearchFallback": "Dodaj 2-3 fakty o priorytetach firmy.",
+    "previewStoriesHeading": "3 kluczowe historie STAR (poniżej 2 min każda)",
+    "previewStoryFallback": "Tytuł + kluczowa liczba",
+    "previewCompHeading": "Docelowe wynagrodzenie",
+    "previewCompFallback": "Określ swoje widełki",
+    "previewNoticeHeading": "Wypowiedzenie / dostępność",
+    "previewNoticeFallback": "Określ możliwy termin startu",
+    "previewQuestionsHeading": "Pytania, które chcę zadać",
+    "previewQuestionsFallback": "Dodaj 3-4 przemyślane pytania powyżej.",
+    "txtTitleTemplate": "KARTA NA ROZMOWĘ: {company} - {role}",
+    "txtWhenWhoTemplate": "Kiedy: {when} | Rozmówca: {who}",
+    "txtPitchHeading": "PRZEDSTAWIENIE (30 S):",
+    "txtResearchHeading": "NOTATKI O FIRMIE:",
+    "txtStoriesHeading": "HISTORIE STAR:",
+    "txtCompNoticeTemplate": "WYNAGRODZENIE: {comp} | WYPOWIEDZENIE: {notice}",
+    "txtQuestionsHeading": "PYTANIA DO ZADANIA:",
+    "sample": {
+      "company": "Northbridge Logistics",
+      "role": "Senior Data Analyst",
+      "when": "Czw 14:00 CET (45 min Zoom)",
+      "who": "Elena Mayer (Analytics Lead)",
+      "pitch": "Analityk danych z 4+ lat doświadczenia w przekształcaniu surowych danych operacyjnych w automatyczne dashboardy SQL i Power BI — 12 godz./tydz. oszczędności i spadek opóźnień o 17%.",
+      "research": "Rozwój europejskiej sieci magazynów; ujednolicenie raportowania SLA przewoźników w 8 hubach.",
+      "s1": "Pilny termin zarządu: 4 kluczowe KPI i równoległe testy SQL -> oddane 2 dni wcześniej, 0 błędów.",
+      "s2": "Konflikt Ops/Finance: wspólny widok SQL marży -> koniec cotygodniowych sporów o liczby.",
+      "s3": "Ręczne pliki CSV: skrypt walidacji dla 40+ dostawców -> spadek błędów uzgodnień o 92%.",
+      "comp": "EUR 58 000 - 66 000 brutto / rok + premia",
+      "notice": "4 tygodnie wypowiedzenia",
+      "questions": "Jak będzie mierzony sukces po 90 dniach?\nKtóre źródło danych sprawia obecnie najwięcej trudności?\nJak analitycy współpracują z liderami operacji?\nJakie są kolejne etapy i planowany termin decyzji?"
+    }
+  },
+  "guide": {
+    "sections": [
+      {
+        "heading": "Używaj słów kluczowych zamiast pełnych skryptów",
+        "body": "Czytanie całych akapitów podczas wideorozmowy brzmi nienaturalnie i zabiera kontakt wzrokowy. Ogranicz każdy punkt STAR do krótkiego tytułu i konkretnej liczby — jedno spojrzenie wystarczy."
+      },
+      {
+        "heading": "Jak zapisać plik dokładnie na 1 stronie PDF",
+        "body": "Kliknij Drukuj / Zapisz PDF, wybierz Zapisz jako PDF w Chrome, Edge lub Firefox i odznacz Nagłówki i stopki w sekcji Więcej ustawień."
+      }
+    ]
+  }
+}

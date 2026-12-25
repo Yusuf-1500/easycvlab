@@ -1,0 +1,128 @@
+{
+  "code": "pt",
+  "slug": "interview-cheat-sheet",
+  "meta": {
+    "title": "Folha de Apoio para Entrevista (1 Página PDF)",
+    "description": "Organize apresentação, notas da empresa, 3 histórias STAR, faixa salarial e perguntas para imprimir ou salvar uma folha limpa de 1 página.",
+    "heading": "Folha de Entrevista Imprimível (1 Página)",
+    "summary": "Reúna tudo o que precisa para sua entrevista em uma única folha limpa — sem trocar abas durante videochamadas. Clique em Imprimir / Salvar PDF.",
+    "breadcrumbLabel": "Folha de Entrevista",
+    "privacyNote": "Salvo automaticamente no navegador (localStorage) - impressão limpa",
+    "nextStepHeading": "Próximo passo sugerido",
+    "schemaName": "Criador de Folha de Apoio para Entrevista",
+    "schemaDescription": "Folha imprimível de 1 página com apresentação, pesquisa sobre a empresa, 3 dicas STAR, meta salarial e perguntas."
+  },
+  "nextSteps": [
+    {
+      "key": "star-interview-builder",
+      "title": "Construtor STAR e cronômetro",
+      "desc": "Ensaie e cronometre cada história antes de imprimir."
+    },
+    {
+      "key": "job-offer-comparator",
+      "title": "Comparador de propostas",
+      "desc": "Confira o valor real por hora e custos antes da negociação."
+    },
+    {
+      "key": "job-application-tracker",
+      "title": "Quadro Kanban de candidaturas",
+      "desc": "Acompanhe datas de entrevista e retornos localmente."
+    }
+  ],
+  "workspace": {
+    "editHeading": "Editar sua folha",
+    "sampleBtn": "Carregar exemplo",
+    "clearBtn": "Limpar",
+    "companyLabel": "Empresa",
+    "roleLabel": "Cargo",
+    "whenLabel": "Data e horário",
+    "whenPlaceholder": "Ter 14:00 BRT (45 min)",
+    "whoLabel": "Entrevistador(es)",
+    "whoPlaceholder": "Elena (Gestora)",
+    "pitchLabel": "Apresentação de 30 s (\"Fale sobre você\")",
+    "researchLabel": "Notas da empresa / por que esta vaga",
+    "storiesHeading": "3 dicas de histórias STAR (título + número)",
+    "s1Placeholder": "História 1: Prazo / entrega...",
+    "s2Placeholder": "História 2: Conflito / equipe...",
+    "s3Placeholder": "História 3: Melhoria de processo...",
+    "compLabel": "Faixa salarial desejada",
+    "compPlaceholder": "58k - 66k EUR",
+    "noticeLabel": "Aviso prévio / início",
+    "noticePlaceholder": "4 semanas de aviso",
+    "questionsLabel": "Perguntas para fazer (1 por linha)",
+    "qChips": [
+      {
+        "chip": "+ Sucesso em 90 dias",
+        "text": "Como será medido o sucesso nos primeiros 90 dias?"
+      },
+      {
+        "chip": "+ Ritmo de trabalho",
+        "text": "Como a equipe lida com prioridades concorrentes em semanas intensas?"
+      },
+      {
+        "chip": "+ Gargalo principal",
+        "text": "Qual é o maior gargalo que esta vaga ajudará a destravar primeiro?"
+      },
+      {
+        "chip": "+ Próximos passos",
+        "text": "Quais são as próximas etapas e o prazo previsto de início?"
+      }
+    ],
+    "toolbarNote": "Prévia de 1 página ao vivo (salvo localmente)",
+    "copyBtn": "Copiar texto",
+    "copiedBtn": "Copiado!",
+    "dlBtn": "Baixar .txt",
+    "printBtn": "Imprimir / Salvar PDF",
+    "sheetEyebrow": "Folha de preparação",
+    "previewTitleDefault": "Empresa - Cargo",
+    "previewCompanyFallback": "Empresa",
+    "previewRoleFallback": "Cargo",
+    "previewWhenFallback": "Data a definir",
+    "previewWhoFallback": "Entrevistador a definir",
+    "previewPitchHeading": "Apresentação de 30 segundos",
+    "previewPitchFallback": "Adicione aqui sua introdução objetiva de 30 segundos.",
+    "previewResearchHeading": "Notas da empresa e aderência",
+    "previewResearchFallback": "Registre 2-3 prioridades da empresa.",
+    "previewStoriesHeading": "3 histórias STAR principais (< 2 min cada)",
+    "previewStoryFallback": "Título + métrica chave",
+    "previewCompHeading": "Meta de remuneração",
+    "previewCompFallback": "Defina sua faixa alvo",
+    "previewNoticeHeading": "Aviso / disponibilidade",
+    "previewNoticeFallback": "Defina sua janela de início",
+    "previewQuestionsHeading": "Perguntas que quero fazer",
+    "previewQuestionsFallback": "Adicione 3-4 perguntas acima.",
+    "txtTitleTemplate": "FOLHA DE ENTREVISTA: {company} - {role}",
+    "txtWhenWhoTemplate": "Quando: {when} | Entrevistador: {who}",
+    "txtPitchHeading": "APRESENTAÇÃO DE 30 S:",
+    "txtResearchHeading": "NOTAS DA EMPRESA:",
+    "txtStoriesHeading": "HISTÓRIAS STAR:",
+    "txtCompNoticeTemplate": "SALÁRIO ALVO: {comp} | AVISO: {notice}",
+    "txtQuestionsHeading": "PERGUNTAS A FAZER:",
+    "sample": {
+      "company": "Northbridge Logistics",
+      "role": "Analista de Dados Sênior",
+      "when": "Qui 14:00 BRT (45 min Zoom)",
+      "who": "Elena Mayer (Líder de Analytics)",
+      "pitch": "Analista de dados com 4+ anos transformando bases operacionais em painéis SQL e Power BI — economizando 12 h/semana e reduzindo atrasos em 17%.",
+      "research": "Expansão da rede europeia de armazéns; unificando relatórios SLA em 8 centros.",
+      "s1": "Prazo do conselho: priorizei 4 KPIs e checks SQL paralelos -> entrega 2 dias antes, 0 erros.",
+      "s2": "Conflito Operações vs Finanças: visão SQL única de margem -> fim das divergências semanais.",
+      "s3": "Caos em CSVs: script de validação para 40+ fornecedores -> queda de 92% nos erros.",
+      "comp": "EUR 58.000 - 66.000 bruto / ano + bônus",
+      "notice": "4 semanas de aviso prévio",
+      "questions": "Como será medido o sucesso nos primeiros 90 dias?\nQual fonte de dados gera mais atrito hoje?\nComo analistas colaboram com lideranças de operações?\nQuais são as próximas fases após esta conversa?"
+    }
+  },
+  "guide": {
+    "sections": [
+      {
+        "heading": "Use palavras-chave, não roteiros inteiros",
+        "body": "Durante uma videochamada, ler parágrafos completos soa engessado. Resuma cada bloco STAR em um título curto mais a métrica principal para lembrar da história em 1 segundo."
+      },
+      {
+        "heading": "Como salvar estritamente em 1 página PDF",
+        "body": "Clique em Imprimir / Salvar PDF, escolha Salvar como PDF no Chrome, Edge ou Firefox e desmarque Cabeçalhos e rodapés em Mais definições."
+      }
+    ]
+  }
+}
