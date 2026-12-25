@@ -41,13 +41,13 @@
 - [x] Country CV Photo Cropper & Size Guide (Canvas, mm/px presets for DE, JP, EU, US/CA)
 - [x] HTML Email Signature + QR vCard (.vcf) Generator
 
-### Phase 5: Decision, Finance & Academic Calculators (Tracks 3-4, High CPC) (NEXT)
-- [ ] Job Offer Comparator (Offer A vs Offer B: base, bonus, commute, remote savings, PTO, real hourly value)
-- [ ] Freelance Minimum Hourly/Day Rate Calculator (unpaid leave, tax estimate, non-billable hours)
-- [ ] Job Search Cash Runway Planner (savings, severance, monthly essentials)
-- [ ] Global GPA Converter (US 4.0, UK, German Modified Bavarian Formula, France /20, India CGPA/%, ECTS)
+### Phase 5: Decision, Finance & Academic Calculators (Tracks 3-4, High CPC) (COMPLETED) (COMPLETED)
+- [x] Job Offer Comparator (Offer A vs Offer B: base, bonus, commute, remote savings, PTO, real hourly value)
+- [x] Freelance Minimum Hourly/Day Rate Calculator (unpaid leave, tax estimate, non-billable hours)
+- [x] Job Search Cash Runway Planner (savings, severance, monthly essentials)
+- [x] Global GPA Converter (US 4.0, UK, German Modified Bavarian Formula, France /20, India CGPA/%, ECTS)
 
-### Phase 6: Safety, Local-First Mini Apps & Interview Lab (Tracks 5-7)
+### Phase 6: Safety, Local-First Mini Apps & Interview Lab (Tracks 5-7) (NEXT)
 - [ ] Job Posting Red-Flag & Scam Scanner (pattern rules: upfront fee scams, Telegram/WhatsApp red flags, unrealistic experience traps)
 - [ ] Kanban Job Application Tracker (localStorage columns + search + CSV/JSON import & export)
 - [ ] STAR Interview Answer Builder + Speaking Pace Timer

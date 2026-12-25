@@ -1,0 +1,259 @@
+---
+import ToolLayout from '../../layouts/ToolLayout.astro';
+
+const schema = {
+  '@context': 'https://schema.org',
+  '@type': 'SoftwareApplication',
+  name: 'Job Search Cash Runway Planner',
+  applicationCategory: 'FinanceApplication',
+  operatingSystem: 'Any (Web Browser)',
+  offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
+  url: 'https://easycvlab.com/tools/cash-runway-planner',
+  description: 'Calculate how many months and weeks your savings and severance cover during a job search, comparing Standard vs. Lean expense budgets with a visual cash depletion timeline.',
+};
+
+const nextSteps = [
+  {
+    title: 'Freelance Rate Calculator',
+    desc: 'Estimate what interim contracting rate covers your monthly burn.',
+    href: '/tools/freelance-rate-calculator',
+  },
+  {
+    title: 'Notice Period Calculator',
+    desc: 'Confirm your final paycheck timeline and transition dates.',
+    href: '/tools/notice-period-calculator',
+  },
+  {
+    title: 'ATS Keyword Matcher',
+    desc: 'Shorten your job search by tailoring your resume to every high-fit role.',
+    href: '/tools/ats-keyword-matcher',
+  },
+];
+---
+
+<ToolLayout
+  title="Job Search Cash Runway Planner - Standard vs. Lean Budget"
+  description="Plan your job search financially. Calculate how long savings and severance last under Standard vs. Lean spending with month-by-month runway bars. 100% private."
+  heading="Job Search Cash Runway Planner"
+  summary="Knowing your real financial cushion lowers stress and stops you from accepting a poor-fit offer too early. Compare your current burn rate against a trimmed Lean budget."
+  breadcrumbLabel="Cash Runway Planner"
+  privacyNote="100% local calculation - your savings never leave this browser"
+  nextSteps={nextSteps}
+  schema={schema}
+>
+  <div slot="workspace" class="grid gap-8 lg:grid-cols-12">
+    <form class="space-y-4 rounded-2xl border border-slate-200 bg-white p-6 shadow-xs lg:col-span-5">
+      <div>
+        <label for="rp-currency" class="block text-xs font-bold uppercase tracking-wider text-slate-700">Currency</label>
+        <select id="rp-currency" class="mt-1 w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm font-semibold">
+          <option value="USD">USD ($)</option>
+          <option value="EUR">EUR (&euro;)</option>
+          <option value="GBP">GBP (&pound;)</option>
+          <option value="CAD">CAD (CA$)</option>
+          <option value="AUD">AUD (A$)</option>
+          <option value="CHF">CHF</option>
+          <option value="JPY">JPY (&yen;)</option>
+          <option value="TRY">TRY (&#8378;)</option>
+        </select>
+      </div>
+
+      <div class="grid gap-3 sm:grid-cols-2">
+        <div>
+          <label for="rp-savings" class="block text-xs font-bold text-slate-700">Liquid Savings</label>
+          <input id="rp-savings" type="number" min="0" step="any" value="18000" class="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2 text-sm font-bold" />
+        </div>
+        <div>
+          <label for="rp-severance" class="block text-xs font-bold text-slate-700">Severance / Payout</label>
+          <input id="rp-severance" type="number" min="0" step="any" value="6000" class="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2 text-sm font-bold" />
+        </div>
+      </div>
+
+      <div class="grid gap-3 sm:grid-cols-2">
+        <div>
+          <label for="rp-essentials" class="block text-xs font-bold text-slate-700">Monthly Essentials</label>
+          <input id="rp-essentials" type="number" min="0" step="any" value="2400" class="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2 text-sm" />
+          <p class="mt-1 text-[10px] text-slate-500">Rent, food, utilities, debt, insurance.</p>
+        </div>
+        <div>
+          <label for="rp-optional" class="block text-xs font-bold text-slate-700">Monthly Discretionary</label>
+          <input id="rp-optional" type="number" min="0" step="any" value="900" class="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2 text-sm" />
+          <p class="mt-1 text-[10px] text-slate-500">Dining, subscriptions, travel, shopping.</p>
+        </div>
+      </div>
+
+      <div>
+        <label for="rp-income" class="block text-xs font-bold text-slate-700">Monthly Inflows (Benefits, Side Gigs, Partner)</label>
+        <input id="rp-income" type="number" min="0" step="any" value="600" class="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2 text-sm" />
+      </div>
+
+      <div class="border-t border-slate-100 pt-3">
+        <div class="flex justify-between text-xs font-bold text-slate-700">
+          <label for="rp-cut">Lean Mode: Cut Discretionary Spending By</label>
+          <span id="rp-cut-val" class="text-emerald-700">70%</span>
+        </div>
+        <input id="rp-cut" type="range" min="10" max="100" step="5" value="70" class="mt-1.5 w-full accent-emerald-600" />
+      </div>
+    </form>
+
+    <div class="space-y-5 lg:col-span-7">
+      <div class="grid gap-4 sm:grid-cols-2">
+        <div class="rounded-2xl border-2 border-blue-200 bg-blue-50/40 p-5 shadow-xs">
+          <p class="text-[11px] font-bold uppercase tracking-wider text-blue-700">Standard Spending Runway</p>
+          <p id="rp-std-months" class="mt-2 text-3xl font-extrabold text-slate-900">-</p>
+          <p id="rp-std-sub" class="mt-1 text-xs text-slate-600">-</p>
+        </div>
+        <div class="rounded-2xl border-2 border-emerald-200 bg-emerald-50/40 p-5 shadow-xs">
+          <p class="text-[11px] font-bold uppercase tracking-wider text-emerald-700">Lean Mode Runway</p>
+          <p id="rp-lean-months" class="mt-2 text-3xl font-extrabold text-slate-900">-</p>
+          <p id="rp-lean-sub" class="mt-1 text-xs text-slate-600">-</p>
+        </div>
+      </div>
+
+      <div class="rounded-2xl border border-slate-200 bg-white p-5 shadow-xs">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <h2 class="text-sm font-bold text-slate-900">12-Month Balance Projection</h2>
+          <div class="flex items-center gap-3 text-[11px] font-semibold">
+            <span class="flex items-center gap-1.5"><span class="inline-block h-2.5 w-2.5 rounded-full bg-blue-600"></span>Standard</span>
+            <span class="flex items-center gap-1.5"><span class="inline-block h-2.5 w-2.5 rounded-full bg-emerald-500"></span>Lean</span>
+          </div>
+        </div>
+        <div id="rp-chart" class="mt-4 space-y-2.5"></div>
+        <p class="mt-4 text-[11px] text-slate-500">
+          Disclaimer: Simple linear cash-flow projection ignoring interest, inflation, unexpected medical bills, or tax timing on severance payouts. Not personal financial advice.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <div slot="guide" class="space-y-8">
+    <section>
+      <h2 class="text-2xl font-bold text-slate-900">Why Small Discretionary Cuts Add Months</h2>
+      <p class="mt-2">
+        Lowering optional spending during a transition does two things simultaneously: it lowers your monthly net burn and stretches your existing cash reserve exponentially—especially when partial unemployment benefits or freelance side gigs offset part of your essential bills.
+      </p>
+    </section>
+
+    <section>
+      <h2 class="text-2xl font-bold text-slate-900">Action Milestones by Remaining Runway</h2>
+      <ul class="mt-3 list-disc space-y-2 pl-5">
+        <li><strong>6+ months remaining:</strong> Target high-fit roles selectively, invest in portfolio projects, and negotiate offers firmly.</li>
+        <li><strong>3 to 6 months remaining:</strong> Switch into Lean Mode spending, increase weekly tailored applications, and activate warm networking outreach.</li>
+        <li><strong>Under 3 months remaining:</strong> Add interim contract, temp, or bridge-income work immediately so you preserve housing and essentials cushion.</li>
+      </ul>
+    </section>
+  </div>
+
+  <script>
+    const curEl = document.getElementById('rp-currency') as HTMLSelectElement;
+    const savEl = document.getElementById('rp-savings') as HTMLInputElement;
+    const sevEl = document.getElementById('rp-severance') as HTMLInputElement;
+    const essEl = document.getElementById('rp-essentials') as HTMLInputElement;
+    const optEl = document.getElementById('rp-optional') as HTMLInputElement;
+    const incEl = document.getElementById('rp-income') as HTMLInputElement;
+    const cutEl = document.getElementById('rp-cut') as HTMLInputElement;
+    const cutVal = document.getElementById('rp-cut-val') as HTMLSpanElement;
+
+    const stdMonths = document.getElementById('rp-std-months') as HTMLParagraphElement;
+    const stdSub = document.getElementById('rp-std-sub') as HTMLParagraphElement;
+    const leanMonths = document.getElementById('rp-lean-months') as HTMLParagraphElement;
+    const leanSub = document.getElementById('rp-lean-sub') as HTMLParagraphElement;
+    const chartEl = document.getElementById('rp-chart') as HTMLDivElement;
+
+    const fmt = (v: number, c: string) =>
+      new Intl.NumberFormat('en-US', {
+        style: 'currency',
+        currency: c,
+        maximumFractionDigits: 0,
+      }).format(v);
+
+    const addMonthsLabel = (offset: number) => {
+      const d = new Date();
+      d.setDate(1);
+      d.setMonth(d.getMonth() + offset);
+      return d.toLocaleDateString('en-US', { month: 'short', year: 'numeric' });
+    };
+
+    const calc = () => {
+      const c = curEl.value;
+      const pool = Math.max(0, Number(savEl.value) || 0) + Math.max(0, Number(sevEl.value) || 0);
+      const essentials = Math.max(0, Number(essEl.value) || 0);
+      const optional = Math.max(0, Number(optEl.value) || 0);
+      const income = Math.max(0, Number(incEl.value) || 0);
+      const cutPct = Math.max(10, Math.min(100, Number(cutEl.value) || 70));
+
+      cutVal.textContent = `${cutPct}%`;
+
+      const stdBurn = essentials + optional - income;
+      const leanBurn = essentials + optional * (1 - cutPct / 100) - income;
+
+      if (stdBurn <= 0) {
+        stdMonths.textContent = 'Sustainable';
+        stdSub.textContent = `Income covers bills (+${fmt(Math.abs(stdBurn), c)}/mo surplus).`;
+      } else {
+        const m = pool / stdBurn;
+        const wk = Math.round(m * 4.345);
+        stdMonths.textContent = `${m.toFixed(1)} months`;
+        stdSub.textContent = `Burn ${fmt(stdBurn, c)}/mo (~${wk} wks, est. ${addMonthsLabel(Math.floor(m))}).`;
+      }
+
+      if (leanBurn <= 0) {
+        leanMonths.textContent = 'Sustainable';
+        leanSub.textContent = `Lean budget stays cash-positive (+${fmt(Math.abs(leanBurn), c)}/mo).`;
+      } else {
+        const m = pool / leanBurn;
+        const bonus = stdBurn > 0 ? m - pool / stdBurn : 0;
+        leanMonths.textContent = `${m.toFixed(1)} months`;
+        leanSub.textContent = `Burn ${fmt(leanBurn, c)}/mo${bonus > 0.1 ? ` (+${bonus.toFixed(1)} extra mos)` : ''}.`;
+      }
+
+      chartEl.replaceChildren();
+      const maxBar = Math.max(1, pool);
+      for (let m = 1; m <= 12; m++) {
+        const stdBal = Math.max(0, pool - stdBurn * m);
+        const leanBal = Math.max(0, pool - leanBurn * m);
+
+        const row = document.createElement('div');
+        row.className = 'grid grid-cols-[64px_minmax(0,1fr)_88px] items-center gap-3 text-[11px]';
+
+        const lbl = document.createElement('span');
+        lbl.className = 'font-semibold text-slate-600';
+        lbl.textContent = `M${m} (${addMonthsLabel(m).split(' ')[0]})`;
+
+        const bars = document.createElement('div');
+        bars.className = 'space-y-1';
+
+        const t1 = document.createElement('div');
+        t1.className = 'h-2 w-full overflow-hidden rounded-full bg-slate-100';
+        const f1 = document.createElement('div');
+        f1.className = 'h-full rounded-full bg-blue-600 transition-all duration-300';
+        f1.style.width = `${Math.min(100, Math.round((stdBal / maxBar) * 100))}%`;
+        t1.appendChild(f1);
+
+        const t2 = document.createElement('div');
+        t2.className = 'h-2 w-full overflow-hidden rounded-full bg-slate-100';
+        const f2 = document.createElement('div');
+        f2.className = 'h-full rounded-full bg-emerald-500 transition-all duration-300';
+        f2.style.width = `${Math.min(100, Math.round((leanBal / maxBar) * 100))}%`;
+        t2.appendChild(f2);
+
+        bars.appendChild(t1);
+        bars.appendChild(t2);
+
+        const val = document.createElement('span');
+        val.className = 'text-right font-semibold text-slate-700';
+        val.textContent = fmt(leanBal, c);
+
+        row.appendChild(lbl);
+        row.appendChild(bars);
+        row.appendChild(val);
+        chartEl.appendChild(row);
+      }
+    };
+
+    [curEl, savEl, sevEl, essEl, optEl, incEl, cutEl].forEach((el) => {
+      el.addEventListener('input', calc);
+      el.addEventListener('change', calc);
+    });
+    calc();
+  </script>
+</ToolLayout>

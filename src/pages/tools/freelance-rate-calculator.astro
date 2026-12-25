@@ -1,0 +1,254 @@
+---
+import ToolLayout from '../../layouts/ToolLayout.astro';
+
+const schema = {
+  '@context': 'https://schema.org',
+  '@type': 'SoftwareApplication',
+  name: 'Freelance Minimum Rate Calculator',
+  applicationCategory: 'FinanceApplication',
+  operatingSystem: 'Any (Web Browser)',
+  offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
+  url: 'https://easycvlab.com/tools/freelance-rate-calculator',
+  description: 'Calculate your minimum freelance hourly rate, day rate, and monthly retainer target based on take-home income goal, overhead, tax reserve, unpaid leave, and billable utilization.',
+};
+
+const nextSteps = [
+  {
+    title: 'Job Offer Comparator',
+    desc: 'Weigh a full-time package with PTO and match against contract independence.',
+    href: '/tools/job-offer-comparator',
+  },
+  {
+    title: 'Job Search Runway Planner',
+    desc: 'Verify how many months your savings cover while building freelance client flow.',
+    href: '/tools/cash-runway-planner',
+  },
+  {
+    title: 'Salary to Hourly Converter',
+    desc: 'Convert an annual full-time salary across all 7 pay schedules.',
+    href: '/tools/salary-to-hourly-converter',
+  },
+];
+---
+
+<ToolLayout
+  title="Freelance Minimum Rate Calculator - Hourly, Day & Monthly"
+  description="Find the true minimum hourly and day rate you must bill as a freelancer to match a full-time income after business costs, taxes, unpaid leave, and non-billable sales hours."
+  heading="Freelance Minimum Rate Calculator"
+  summary="A common contractor mistake is dividing a target salary by 2,080 hours. Use this calculator to factor in unpaid time off, overhead, taxes, and non-billable admin time."
+  breadcrumbLabel="Freelance Rate Calculator"
+  privacyNote="100% local calculation - zero data stored or transmitted"
+  nextSteps={nextSteps}
+  schema={schema}
+>
+  <div slot="workspace" class="grid gap-8 lg:grid-cols-12">
+    <form class="space-y-4 rounded-2xl border border-slate-200 bg-white p-6 shadow-xs lg:col-span-5">
+      <div class="grid gap-3 sm:grid-cols-2">
+        <div>
+          <label for="fr-currency" class="block text-xs font-bold uppercase tracking-wider text-slate-700">Currency</label>
+          <select id="fr-currency" class="mt-1 w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm font-semibold">
+            <option value="USD">USD ($)</option>
+            <option value="EUR">EUR (&euro;)</option>
+            <option value="GBP">GBP (&pound;)</option>
+            <option value="CAD">CAD (CA$)</option>
+            <option value="AUD">AUD (A$)</option>
+            <option value="CHF">CHF</option>
+            <option value="JPY">JPY (&yen;)</option>
+            <option value="TRY">TRY (&#8378;)</option>
+          </select>
+        </div>
+        <div>
+          <label for="fr-takehome" class="block text-xs font-bold uppercase tracking-wider text-slate-700">Desired Annual Net</label>
+          <input id="fr-takehome" type="number" min="0" step="any" value="60000" class="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2 text-sm font-bold" />
+        </div>
+      </div>
+
+      <div>
+        <label for="fr-overhead" class="block text-xs font-bold text-slate-700">Annual Business Costs &amp; Insurance</label>
+        <input id="fr-overhead" type="number" min="0" step="any" value="10000" class="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2 text-sm" />
+        <p class="mt-1 text-[11px] text-slate-500">Software, laptop, health insurance, accounting, liability cover, coworking.</p>
+      </div>
+
+      <div>
+        <div class="flex justify-between text-xs font-bold text-slate-700">
+          <label for="fr-tax">Estimated Tax &amp; Social Contrib. Reserve (%)</label>
+          <span id="fr-tax-val" class="text-blue-600">25%</span>
+        </div>
+        <input id="fr-tax" type="range" min="0" max="55" step="1" value="25" class="mt-1.5 w-full accent-blue-600" />
+      </div>
+
+      <div class="grid gap-3 sm:grid-cols-2">
+        <div>
+          <label for="fr-unpaid" class="block text-xs font-bold text-slate-700">Unpaid Weeks Off / Yr</label>
+          <input id="fr-unpaid" type="number" min="0" max="30" step="1" value="5" class="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2 text-sm" />
+        </div>
+        <div>
+          <label for="fr-hours" class="block text-xs font-bold text-slate-700">Total Hours / Week</label>
+          <input id="fr-hours" type="number" min="5" max="80" step="1" value="40" class="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2 text-sm" />
+        </div>
+      </div>
+
+      <div>
+        <div class="flex justify-between text-xs font-bold text-slate-700">
+          <label for="fr-billable">Billable Utilization (%)</label>
+          <span id="fr-billable-val" class="text-blue-600">65%</span>
+        </div>
+        <input id="fr-billable" type="range" min="25" max="95" step="5" value="65" class="mt-1.5 w-full accent-blue-600" />
+        <p class="mt-1 text-[11px] text-slate-500">Typical solo freelancers bill 55%-70%; the rest covers pitches, admin, and invoicing.</p>
+      </div>
+    </form>
+
+    <div class="space-y-4 lg:col-span-7">
+      <div class="grid gap-4 sm:grid-cols-3">
+        <div class="rounded-2xl border-2 border-blue-300 bg-blue-50/50 p-5 shadow-xs">
+          <p class="text-[11px] font-bold uppercase tracking-wider text-blue-700">Minimum Hourly</p>
+          <p id="fr-out-hour" class="mt-2 text-3xl font-extrabold text-slate-900">-</p>
+          <p class="mt-1 text-[11px] text-slate-600">Floor rate to break even</p>
+        </div>
+        <div class="rounded-2xl border border-slate-200 bg-white p-5 shadow-xs">
+          <p class="text-[11px] font-bold uppercase tracking-wider text-slate-500">Day Rate (8h)</p>
+          <p id="fr-out-day" class="mt-2 text-2xl font-extrabold text-slate-900">-</p>
+          <p class="mt-1 text-[11px] text-slate-500">8 billable hours</p>
+        </div>
+        <div class="rounded-2xl border border-slate-200 bg-white p-5 shadow-xs">
+          <p class="text-[11px] font-bold uppercase tracking-wider text-slate-500">Monthly Billing</p>
+          <p id="fr-out-month" class="mt-2 text-2xl font-extrabold text-slate-900">-</p>
+          <p class="mt-1 text-[11px] text-slate-500">Avg. across 12 months</p>
+        </div>
+      </div>
+
+      <div class="rounded-2xl border border-slate-200 bg-white p-6 shadow-xs">
+        <h2 class="text-sm font-bold text-slate-900">Why You Must Bill More Than a Salaried Hourly Rate</h2>
+        <div class="mt-4 grid gap-4 sm:grid-cols-2">
+          <div class="rounded-xl bg-slate-50 p-4">
+            <p class="text-[11px] font-bold uppercase tracking-wider text-slate-500">Annual Revenue Required</p>
+            <p id="fr-out-rev" class="mt-1 text-xl font-extrabold text-slate-900">-</p>
+            <p id="fr-out-rev-note" class="mt-1 text-xs text-slate-600">-</p>
+          </div>
+          <div class="rounded-xl bg-slate-50 p-4">
+            <p class="text-[11px] font-bold uppercase tracking-wider text-slate-500">Billable Hours / Year</p>
+            <p id="fr-out-bhrs" class="mt-1 text-xl font-extrabold text-slate-900">-</p>
+            <p id="fr-out-bhrs-note" class="mt-1 text-xs text-slate-600">-</p>
+          </div>
+        </div>
+
+        <div class="mt-4 rounded-xl border border-emerald-200 bg-emerald-50/50 p-4">
+          <p class="text-xs font-bold text-emerald-900">Suggested Rate Ladder</p>
+          <div id="fr-ladder" class="mt-2 grid gap-2 text-xs sm:grid-cols-3"></div>
+        </div>
+
+        <p class="mt-4 text-[11px] text-slate-500">
+          Disclaimer: Flat-rate planning estimate only. Tax rules, deductible expenses, VAT/GST registration thresholds, and mandatory self-employment contributions vary by country. Consult a qualified accountant before setting official tax reserves.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <div slot="guide" class="space-y-8">
+    <section>
+      <h2 class="text-2xl font-bold text-slate-900">Formula Behind Your Minimum Freelance Rate</h2>
+      <p class="mt-2">
+        To preserve your target net take-home after tax, we gross up desired take-home using <strong>Pre-Tax Profit = Desired Net / (1 - Tax Reserve)</strong>, add annual business overhead to get <strong>Required Annual Revenue</strong>, and divide by realistic billable hours: <strong>(52 - Unpaid Weeks) &times; Weekly Hours &times; Billable Utilization</strong>.
+      </p>
+    </section>
+
+    <section>
+      <h2 class="text-2xl font-bold text-slate-900">Why 100% Billable Utilization Is Unrealistic</h2>
+      <p class="mt-2">
+        Independent consultants spend significant weekly time writing proposals, chasing invoices, learning new tools, and handling bookkeeping. Planning around <strong>60% to 70% billable hours</strong> keeps income realistic instead of forcing permanent overtime.
+      </p>
+    </section>
+  </div>
+
+  <script>
+    const curEl = document.getElementById('fr-currency') as HTMLSelectElement;
+    const netEl = document.getElementById('fr-takehome') as HTMLInputElement;
+    const overEl = document.getElementById('fr-overhead') as HTMLInputElement;
+    const taxEl = document.getElementById('fr-tax') as HTMLInputElement;
+    const taxVal = document.getElementById('fr-tax-val') as HTMLSpanElement;
+    const unpaidEl = document.getElementById('fr-unpaid') as HTMLInputElement;
+    const hrsEl = document.getElementById('fr-hours') as HTMLInputElement;
+    const billEl = document.getElementById('fr-billable') as HTMLInputElement;
+    const billVal = document.getElementById('fr-billable-val') as HTMLSpanElement;
+
+    const outHour = document.getElementById('fr-out-hour') as HTMLParagraphElement;
+    const outDay = document.getElementById('fr-out-day') as HTMLParagraphElement;
+    const outMonth = document.getElementById('fr-out-month') as HTMLParagraphElement;
+    const outRev = document.getElementById('fr-out-rev') as HTMLParagraphElement;
+    const outRevNote = document.getElementById('fr-out-rev-note') as HTMLParagraphElement;
+    const outBhrs = document.getElementById('fr-out-bhrs') as HTMLParagraphElement;
+    const outBhrsNote = document.getElementById('fr-out-bhrs-note') as HTMLParagraphElement;
+    const ladderEl = document.getElementById('fr-ladder') as HTMLDivElement;
+
+    const fmt = (v: number, c: string, dec = 0) =>
+      new Intl.NumberFormat('en-US', {
+        style: 'currency',
+        currency: c,
+        minimumFractionDigits: c === 'JPY' ? 0 : dec,
+        maximumFractionDigits: c === 'JPY' ? 0 : dec,
+      }).format(v);
+
+    const calc = () => {
+      const c = curEl.value;
+      const desiredNet = Math.max(0, Number(netEl.value) || 0);
+      const overhead = Math.max(0, Number(overEl.value) || 0);
+      const taxPct = Math.max(0, Math.min(55, Number(taxEl.value) || 0));
+      const unpaidWks = Math.max(0, Math.min(30, Number(unpaidEl.value) || 0));
+      const weeklyHrs = Math.max(5, Number(hrsEl.value) || 40);
+      const billPct = Math.max(25, Math.min(95, Number(billEl.value) || 65));
+
+      taxVal.textContent = `${taxPct}%`;
+      billVal.textContent = `${billPct}%`;
+
+      const preTaxProfit = desiredNet / Math.max(0.1, 1 - taxPct / 100);
+      const taxReserve = preTaxProfit - desiredNet;
+      const annualRev = preTaxProfit + overhead;
+      const workWks = Math.max(1, 52 - unpaidWks);
+      const totalWorkHrs = workWks * weeklyHrs;
+      const billableHrs = Math.max(1, totalWorkHrs * (billPct / 100));
+
+      const minHr = annualRev / billableHrs;
+      const dayRate = minHr * 8;
+      const monthRev = annualRev / 12;
+      const naivHr = desiredNet / Math.max(1, 52 * weeklyHrs);
+      const mult = naivHr > 0 ? (minHr / naivHr).toFixed(2) : '1.00';
+
+      outHour.textContent = `${fmt(minHr, c, 2)}/hr`;
+      outDay.textContent = fmt(dayRate, c, 0);
+      outMonth.textContent = fmt(monthRev, c, 0);
+      outRev.textContent = fmt(annualRev, c, 0);
+      outRevNote.textContent = `Includes ${fmt(taxReserve, c, 0)} tax reserve + ${fmt(overhead, c, 0)} costs.`;
+      outBhrs.textContent = `${Math.round(billableHrs).toLocaleString('en-US')} hrs`;
+      outBhrsNote.textContent = `${workWks} working wks (${mult}x naive 2,080h baseline).`;
+
+      ladderEl.replaceChildren();
+      [
+        { label: 'Floor (Break-even)', rate: minHr, note: 'Minimum sustainable quote' },
+        { label: 'Target (+20% margin)', rate: minHr * 1.2, note: 'Healthy cushion & savings' },
+        { label: 'Stretch / Rush (+40%)', rate: minHr * 1.4, note: 'Short-term or urgent work' },
+      ].forEach((tier) => {
+        const box = document.createElement('div');
+        box.className = 'rounded-lg bg-white p-2.5 ring-1 ring-emerald-200';
+        const l = document.createElement('p');
+        l.className = 'font-semibold text-slate-600';
+        l.textContent = tier.label;
+        const r = document.createElement('p');
+        r.className = 'mt-0.5 text-sm font-extrabold text-emerald-800';
+        r.textContent = `${fmt(tier.rate, c, 2)}/hr`;
+        const n = document.createElement('p');
+        n.className = 'text-[10px] text-slate-500';
+        n.textContent = tier.note;
+        box.appendChild(l);
+        box.appendChild(r);
+        box.appendChild(n);
+        ladderEl.appendChild(box);
+      });
+    };
+
+    [curEl, netEl, overEl, taxEl, unpaidEl, hrsEl, billEl].forEach((el) => {
+      el.addEventListener('input', calc);
+      el.addEventListener('change', calc);
+    });
+    calc();
+  </script>
+</ToolLayout>

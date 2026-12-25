@@ -11,9 +11,9 @@ export interface ToolCatalogItem {
   cat:
     | 'PDF, Photo & Files'
     | 'Resume & ATS'
-    | 'Global Standards'
+    | 'Offers & Finance'
+    | 'Global & Academic'
     | 'Letters & Scripts'
-    | 'Offers & Transitions'
     | 'Interviews';
   title: string;
   shortDesc: string;
@@ -39,14 +39,12 @@ export const TOOL_CATALOG: ToolCatalogItem[] = [
     cat: 'PDF, Photo & Files',
     title: 'Country CV Photo Cropper',
     shortDesc: 'Crop portraits to DE, JP 3x4 cm, EU 35x45 mm, LinkedIn, or 4:5 headshot sizes.',
-    badge: 'New',
   },
   {
     href: '/tools/email-signature-vcard',
     cat: 'PDF, Photo & Files',
     title: 'Email Signature & QR vCard',
     shortDesc: 'Create Gmail/Outlook signatures and scannable QR digital contact cards (.vcf).',
-    badge: 'New',
   },
   {
     href: '/tools/ats-keyword-matcher',
@@ -74,11 +72,52 @@ export const TOOL_CATALOG: ToolCatalogItem[] = [
     shortDesc: 'Generate 3 opening summaries in US Summary or UK/EU Personal Profile style.',
   },
   {
+    href: '/tools/job-offer-comparator',
+    cat: 'Offers & Finance',
+    title: 'Job Offer Comparator',
+    shortDesc: 'Compare Offer A vs. B including bonus, PTO, remote savings, and commute hours.',
+    badge: 'New',
+  },
+  {
+    href: '/tools/freelance-rate-calculator',
+    cat: 'Offers & Finance',
+    title: 'Freelance Rate Calculator',
+    shortDesc: 'Calculate minimum hourly and day rates from target take-home and billable hours.',
+    badge: 'New',
+  },
+  {
+    href: '/tools/cash-runway-planner',
+    cat: 'Offers & Finance',
+    title: 'Job Search Runway Planner',
+    shortDesc: 'See how many months savings and severance last across Standard vs. Lean budgets.',
+    badge: 'New',
+  },
+  {
+    href: '/tools/salary-to-hourly-converter',
+    cat: 'Offers & Finance',
+    title: 'Salary to Hourly Converter',
+    shortDesc: 'Convert annual, monthly, bi-weekly, daily, and hourly pay across 8 currencies.',
+    badge: 'Popular',
+  },
+  {
+    href: '/tools/notice-period-calculator',
+    cat: 'Offers & Finance',
+    title: 'Notice Period Calculator',
+    shortDesc: 'Find your exact last working day, remaining weekdays, and next start date.',
+  },
+  {
     href: '/tools/country-cv-checklist',
-    cat: 'Global Standards',
+    cat: 'Global & Academic',
     title: 'Country CV Checklist',
     shortDesc: 'Interactive pre-send checker across 15 global markets (photo, length, paper, IDs).',
     badge: 'Popular',
+  },
+  {
+    href: '/tools/global-gpa-converter',
+    cat: 'Global & Academic',
+    title: 'Global GPA Converter',
+    shortDesc: 'Convert US 4.0, German Bavarian, UK Honours, French /20, India CGPA & custom scales.',
+    badge: 'New',
   },
   {
     href: '/tools/cover-letter-generator',
@@ -94,19 +133,6 @@ export const TOOL_CATALOG: ToolCatalogItem[] = [
     shortDesc: 'Create a polite resignation letter in 5 scenarios and download as .txt.',
   },
   {
-    href: '/tools/salary-to-hourly-converter',
-    cat: 'Offers & Transitions',
-    title: 'Salary to Hourly Converter',
-    shortDesc: 'Convert annual, monthly, bi-weekly, daily, and hourly pay across 8 currencies.',
-    badge: 'Popular',
-  },
-  {
-    href: '/tools/notice-period-calculator',
-    cat: 'Offers & Transitions',
-    title: 'Notice Period Calculator',
-    shortDesc: 'Find your exact last working day, remaining weekdays, and next start date.',
-  },
-  {
     href: '/tools/star-interview-builder',
     cat: 'Interviews',
     title: 'STAR Interview Builder',
@@ -118,8 +144,8 @@ export const TOOL_CATALOG: ToolCatalogItem[] = [
 export const TOOL_CATEGORIES = [
   'PDF, Photo & Files',
   'Resume & ATS',
-  'Global Standards',
-  'Offers & Transitions',
+  'Offers & Finance',
+  'Global & Academic',
   'Letters & Scripts',
   'Interviews',
 ] as const;
