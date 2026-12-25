@@ -1,6 +1,7 @@
 import { SITE } from '../data/site';
 import { DEFAULT_LOCALE, type Locale } from './config';
 import { ACTIVE_LOCALES } from './index';
+import { ACTIVE_TOOL_LOCALES } from './tools';
 
 export interface AlternateLink {
   hreflang: string;
@@ -28,12 +29,32 @@ const HOME_PATHS: Record<Locale, string> = {
   ja: '/ja/',
 };
 
+const TOOLS_PATHS: Record<Locale, string> = {
+  en: '/tools/',
+  tr: '/tr/tools/',
+  es: '/es/tools/',
+  de: '/de/tools/',
+  fr: '/fr/tools/',
+  pt: '/pt/tools/',
+  it: '/it/tools/',
+  pl: '/pl/tools/',
+  ru: '/ru/tools/',
+  ar: '/ar/tools/',
+  ja: '/ja/tools/',
+};
+
 export function getTranslatedRouteMap(): Record<string, Partial<Record<Locale, string>>> {
   const home: Partial<Record<Locale, string>> = {};
   for (const loc of ACTIVE_LOCALES) {
     home[loc] = HOME_PATHS[loc];
   }
-  return { home };
+
+  const tools: Partial<Record<Locale, string>> = {};
+  for (const loc of ACTIVE_TOOL_LOCALES) {
+    tools[loc] = TOOLS_PATHS[loc];
+  }
+
+  return { home, tools };
 }
 
 export function getLocaleFromPath(pathname: string): Locale {

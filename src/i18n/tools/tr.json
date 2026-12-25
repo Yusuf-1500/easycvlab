@@ -1,0 +1,128 @@
+{
+  "code": "tr",
+  "ui": {
+    "pageTitle": "23 Ücretsiz Kariyer Aracı - Gizlilik Odaklı CV ve PDF Laboratuvarı",
+    "pageDescription": "Yükleme yapmadan tarayıcıda çalışan 23 ücretsiz kariyer aracı: PDF ATS Simülatörü, PDF dosya birleştirici, ATS anahtar kelime eşleştirici, ülke CV kontrol listesi ve maaş hesaplayıcı.",
+    "schemaName": "23 Ücretsiz Kariyer Aracı - EasyCVLab",
+    "schemaDescription": "PDF ATS simülatörü, dosya birleştirici, ATS eşleştirici, ülke kontrol listesi, ön yazı oluşturucu, STAR mülakat aracı ve maaş hesaplayıcılar.",
+    "homeBreadcrumb": "Ana Sayfa",
+    "toolsBreadcrumb": "Ücretsiz Araçlar",
+    "heading": "Ücretsiz Kariyer Araçları Laboratuvarı (23 Araç)",
+    "subtitle": "Tüm araçlar doğrudan tarayıcı sekmenizde yerel olarak çalışır. PDF özgeçmişleriniz, diploma taramalarınız, mektuplarınız ve maaş verileriniz cihazınızdan çıkmaz.",
+    "pillFree": "%100 Ücretsiz",
+    "pillNoAccount": "Üyelik Gerekmez",
+    "pillNoUploads": "Sunucuya Yükleme Yok",
+    "allFilter": "Tümü",
+    "openTool": "Aracı Aç",
+    "enBadge": "EN",
+    "enToolNote": "Not: Tıkladığınız interaktif araç ekranları yerelleştirme tamamlanana kadar İngilizce (EN etiketiyle) açılır."
+  },
+  "categories": {
+    "PDF, Photo & Files": "PDF, Fotoğraf ve Dosyalar",
+    "Resume & ATS": "CV ve ATS",
+    "Offers & Finance": "Teklifler ve Finans",
+    "Safety & Workspace": "Güvenlik ve Çalışma Alanı",
+    "Global & Academic": "Küresel ve Akademik",
+    "Letters & Scripts": "Mektuplar ve Şablonlar",
+    "Interviews": "Mülakatlar"
+  },
+  "badges": {
+    "Popular": "Popüler",
+    "New": "Yeni",
+    "Updated": "Güncellendi"
+  },
+  "tools": {
+    "pdf-ats-simulator": {
+      "title": "PDF ATS Ayrıştırma Simülatörü",
+      "desc": "Gerçek bir PDF CV bırakarak görsel düzeni ATS botlarının okuduğu ham metinle karşılaştırın."
+    },
+    "pdf-dossier-merger": {
+      "title": "Başvuru Dosyası Birleştirici",
+      "desc": "PDF/JPG/PNG CV, ön yazı ve diplomaları portala hazır tek bir PDF dosyasında birleştirin."
+    },
+    "cv-photo-cropper": {
+      "title": "Ülke CV Fotoğraf Kırpıcı",
+      "desc": "Portreleri Almanya, Japonya 3x4 cm, AB 35x45 mm, LinkedIn veya 4:5 ölçülerine kırpın."
+    },
+    "email-signature-vcard": {
+      "title": "E-posta İmzası ve QR vCard",
+      "desc": "Gmail/Outlook imzaları ve taranabilir dijital QR kartvizit (.vcf) oluşturun."
+    },
+    "ats-keyword-matcher": {
+      "title": "ATS Anahtar Kelime Eşleştirici",
+      "desc": "CV'nizi iş ilanıyla karşılaştırıp eşleşme skorunu ve eksik becerileri görün."
+    },
+    "cv-readability-checker": {
+      "title": "CV Okunabilirlik Denetleyici",
+      "desc": "Kelime sayısı, sayfa tahmini, edilgen başlangıçlar, metrikler ve klişeleri analiz edin."
+    },
+    "action-verb-finder": {
+      "title": "Güçlü Fiil Bulucu",
+      "desc": "İK uzmanlarının onayladığı 80 eylem fiilini zayıf ifade değişimleriyle arayın."
+    },
+    "resume-summary-generator": {
+      "title": "CV Özet Oluşturucu",
+      "desc": "ABD Summary veya İngiltere/AB Kişisel Profil tarzında 3 giriş özeti üretin."
+    },
+    "job-offer-comparator": {
+      "title": "İş Teklifi Karşılaştırıcı",
+      "desc": "A ve B tekliflerini prim, izin, uzaktan tasarruf ve yol süresiyle kıyaslayın."
+    },
+    "freelance-rate-calculator": {
+      "title": "Freelance Ücret Hesaplayıcı",
+      "desc": "Hedef net gelir ve faturalanabilir saatlerden minimum saatlik ve günlük ücreti bulun."
+    },
+    "cash-runway-planner": {
+      "title": "İş Arama Bütçe Planlayıcı",
+      "desc": "Birikim ve tazminatın Standart ve Tasarruflu bütçede kaç ay yeteceğini hesaplayın."
+    },
+    "salary-to-hourly-converter": {
+      "title": "Maaş - Saatlik Ücret Dönüştürücü",
+      "desc": "Yıllık, aylık, iki haftalık, günlük ve saatlik ücreti 8 para biriminde çevirin."
+    },
+    "notice-period-calculator": {
+      "title": "İhbar Süresi Hesaplayıcı",
+      "desc": "Son iş gününüzü, kalan iş günlerini ve yeni başlangıç tarihini net olarak bulun."
+    },
+    "job-scam-scanner": {
+      "title": "Sahte İlan ve Risk Tarayıcı",
+      "desc": "İlanlardaki ön ödeme tuzaklarını, Telegram dolandırıcılıklarını ve riskleri tarayın."
+    },
+    "job-application-tracker": {
+      "title": "Kanban Başvuru Takipçisi",
+      "desc": "Kaydedilen, başvurulan, mülakat ve teklif aşamalarını CSV/JSON yedeğiyle izleyin."
+    },
+    "country-cv-checklist": {
+      "title": "Ülke CV Kontrol Listesi",
+      "desc": "30 küresel pazar için gönderim öncesi fotoğraf, uzunluk, kâğıt ve kimlik kontrolü."
+    },
+    "country-cv-comparator": {
+      "title": "Ülke CV Karşılaştırıcı",
+      "desc": "30 ülkeden herhangi ikisini fotoğraf, uzunluk, kâğıt ve gizlilik açısından yan yana kıyaslayın."
+    },
+    "global-gpa-converter": {
+      "title": "Küresel Not Ortalaması (GPA) Çevirici",
+      "desc": "ABD 4.0, Alman Bavyera, İngiltere Honours, Fransa /20, Hindistan CGPA ve özel sistemler."
+    },
+    "cover-letter-generator": {
+      "title": "Ön Yazı Oluşturucu",
+      "desc": "5 farklı tonda temiz ön yazı oluşturun, anında kopyalayın veya .txt olarak indirin."
+    },
+    "resignation-letter-generator": {
+      "title": "İstifa Dilekçesi Oluşturucu",
+      "desc": "5 senaryo için nazik istifa mektubu hazırlayıp .txt dosyası olarak kaydedin."
+    },
+    "star-interview-builder": {
+      "title": "STAR Oluşturucu ve Tempo Sayacı",
+      "desc": "Hikâyelerinizi canlı kronometre ve isteğe bağlı dolgu kelime sayacıyla yapılandırın."
+    },
+    "remote-timezone-planner": {
+      "title": "Uzaktan Saat Dilimi Planlayıcı",
+      "desc": "3 saat dilimi arasında yaz/kış saati uyumlu mülakat saatlerini bulup metni kopyalayın."
+    },
+    "interview-cheat-sheet": {
+      "title": "Mülakat Kopya Kâğıdı (Yazdır)",
+      "desc": "Tarayıcıda yerel saklanan temiz 1 sayfalık mülakat hazırlık sayfası hazırlayıp yazdırın."
+    }
+  }
+}

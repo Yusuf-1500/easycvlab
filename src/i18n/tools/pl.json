@@ -1,0 +1,128 @@
+{
+  "code": "pl",
+  "ui": {
+    "pageTitle": "23 Darmowe Narzędzia Kariery - Prywatne Laboratorium CV i PDF",
+    "pageDescription": "Użyj 23 bezpłatnych narzędzi w przeglądarce bez wysyłania plików: symulator ATS PDF, łączenie dokumentów PDF, dopasowanie słów ATS, lista kontrolna i przelicznik pensji.",
+    "schemaName": "23 Darmowe Narzędzia Kariery - EasyCVLab",
+    "schemaDescription": "Prywatne narzędzia przeglądarkowe dla kandydatów: symulator ATS PDF, łączenie PDF, matcher ATS, listy motywacyjne, STAR oraz kalkulatory wynagrodzeń.",
+    "homeBreadcrumb": "Strona główna",
+    "toolsBreadcrumb": "Darmowe narzędzia",
+    "heading": "Laboratorium Narzędzi Kariery (23 Narzędzia)",
+    "subtitle": "Każde narzędzie działa lokalnie w karcie przeglądarki. Twoje pliki PDF, dyplomy, listy i dane o wynagrodzeniu nigdy nie opuszczają urządzenia.",
+    "pillFree": "100% Za darmo",
+    "pillNoAccount": "Bez konta",
+    "pillNoUploads": "Zero wysyłania plików",
+    "allFilter": "Wszystkie",
+    "openTool": "Otwórz narzędzie",
+    "enBadge": "EN",
+    "enToolNote": "Uwaga: Interaktywne narzędzia otwierają się obecnie w języku angielskim (oznaczenie EN), podczas gdy trwają tłumaczenia."
+  },
+  "categories": {
+    "PDF, Photo & Files": "PDF, zdjęcia i pliki",
+    "Resume & ATS": "CV i ATS",
+    "Offers & Finance": "Oferty i finanse",
+    "Safety & Workspace": "Bezpieczeństwo i praca",
+    "Global & Academic": "Świat i studia",
+    "Letters & Scripts": "Listy i szablony",
+    "Interviews": "Rozmowy"
+  },
+  "badges": {
+    "Popular": "Popularne",
+    "New": "Nowe",
+    "Updated": "Zaktualizowano"
+  },
+  "tools": {
+    "pdf-ats-simulator": {
+      "title": "Symulator parsera ATS PDF",
+      "desc": "Wrzuć prawdziwy plik PDF, aby porównać układ wizualny z tekstem czytanym przez ATS."
+    },
+    "pdf-dossier-merger": {
+      "title": "Łączenie pakietu aplikacji PDF",
+      "desc": "Połącz CV, list motywacyjny i dyplomy (PDF/JPG/PNG) w jeden gotowy plik PDF."
+    },
+    "cv-photo-cropper": {
+      "title": "Kadrowanie zdjęcia do CV",
+      "desc": "Przytnij portrety do formatów DE, JP 3x4 cm, UE 35x45 mm, LinkedIn lub 4:5."
+    },
+    "email-signature-vcard": {
+      "title": "Podpis e-mail i vCard QR",
+      "desc": "Twórz podpisy Gmail/Outlook oraz cyfrowe wizytówki z kodem QR (.vcf)."
+    },
+    "ats-keyword-matcher": {
+      "title": "Dopasowanie słów kluczowych ATS",
+      "desc": "Porównaj CV z ogłoszeniem, aby sprawdzić wynik dopasowania i brakujące umiejętności."
+    },
+    "cv-readability-checker": {
+      "title": "Kontrola czytelności CV",
+      "desc": "Sprawdź liczbę słów, szacunkową liczbę stron, stronę bierną, metryki i klisze."
+    },
+    "action-verb-finder": {
+      "title": "Wyszukiwarka czasowników akcji",
+      "desc": "Przeszukuj 80 mocnych czasowników z zamiennikami słabych fraz i przykładami."
+    },
+    "resume-summary-generator": {
+      "title": "Generator podsumowania CV",
+      "desc": "Wygeneruj 3 wstępy w stylu US Summary lub europejskiego profilu zawodowego."
+    },
+    "job-offer-comparator": {
+      "title": "Porównywarka ofert pracy",
+      "desc": "Porównaj ofertę A i B z premią, urlopem, oszczędnością zdalną i dojazdem."
+    },
+    "freelance-rate-calculator": {
+      "title": "Kalkulator stawki freelance",
+      "desc": "Oblicz minimalną stawkę godzinową i dzienną na podstawie celu netto i godzin."
+    },
+    "cash-runway-planner": {
+      "title": "Planer poduszki finansowej",
+      "desc": "Sprawdź, na ile miesięcy wystarczą oszczędności i odprawa w budżecie standard i oszczędnym."
+    },
+    "salary-to-hourly-converter": {
+      "title": "Przelicznik pensji na godzinę",
+      "desc": "Przeliczaj stawki roczne, miesięczne, dwutygodniowe, dzienne i godzinowe w 8 walutach."
+    },
+    "notice-period-calculator": {
+      "title": "Kalkulator okresu wypowiedzenia",
+      "desc": "Oblicz ostatni dzień pracy, pozostałe dni robocze i nową datę rozpoczęcia."
+    },
+    "job-scam-scanner": {
+      "title": "Skaner oszustw w ofertach",
+      "desc": "Wykrywaj opłaty z góry, pułapki na Telegramie i czerwone flagi w ogłoszeniach."
+    },
+    "job-application-tracker": {
+      "title": "Śledzenie aplikacji Kanban",
+      "desc": "Prywatnie śledź etapy rekrutacji z lokalną kopią zapasową CSV i JSON."
+    },
+    "country-cv-checklist": {
+      "title": "Lista kontrolna CV dla kraju",
+      "desc": "Interaktywna weryfikacja dla 30 rynków (zdjęcie, długość, papier, dokumenty)."
+    },
+    "country-cv-comparator": {
+      "title": "Porównywarka CV między krajami",
+      "desc": "Porównaj dowolne 2 z 30 krajów pod kątem zdjęcia, długości, papieru i prywatności."
+    },
+    "global-gpa-converter": {
+      "title": "Globalny przelicznik ocen (GPA)",
+      "desc": "Przeliczaj skale US 4.0, niemiecką, brytyjską Honours, francuską /20 i indyjską CGPA."
+    },
+    "cover-letter-generator": {
+      "title": "Generator listu motywacyjnego",
+      "desc": "Stwórz list w 5 tonach z szybkim kopiowaniem i eksportem do pliku .txt."
+    },
+    "resignation-letter-generator": {
+      "title": "Generator wypowiedzenia",
+      "desc": "Przygotuj uprzejme wypowiedzenie w 5 scenariuszach i pobierz jako .txt."
+    },
+    "star-interview-builder": {
+      "title": "Kreator STAR i stoper",
+      "desc": "Układaj odpowiedzi ze stoperem i opcjonalnym licznikiem wypełniaczy głosowych."
+    },
+    "remote-timezone-planner": {
+      "title": "Planer stref czasowych (Remote)",
+      "desc": "Znajdź okna czasowe między 3 strefami z uwzględnieniem DST i skopiuj propozycję."
+    },
+    "interview-cheat-sheet": {
+      "title": "Ściągawka na rozmowę (Druk)",
+      "desc": "Stwórz i wydrukuj jednostronicowy arkusz zapisany lokalnie w przeglądarce."
+    }
+  }
+}

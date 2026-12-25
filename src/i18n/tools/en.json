@@ -1,0 +1,128 @@
+{
+  "code": "en",
+  "ui": {
+    "pageTitle": "23 Free Career Tools - Privacy-First Resume & PDF Lab",
+    "pageDescription": "Use 23 free browser-based career tools with zero uploads: PDF ATS Parser Simulator, Dossier PDF Merger, ATS Keyword Matcher, Country CV Checklist, Salary Converter, and more.",
+    "schemaName": "23 Free Career Tools - EasyCVLab",
+    "schemaDescription": "Privacy-first, browser-based career tools for job seekers: PDF ATS simulator, dossier PDF merger, ATS matcher, country checklist, cover letter builder, STAR builder, salary and notice calculators.",
+    "homeBreadcrumb": "Home",
+    "toolsBreadcrumb": "Free Tools",
+    "heading": "Free Career Tools Lab (23 Utilities)",
+    "subtitle": "Every tool runs locally inside your browser tab. Your PDF resumes, diploma scans, letters, and salary inputs never leave your device.",
+    "pillFree": "100% Free Forever",
+    "pillNoAccount": "No Account Required",
+    "pillNoUploads": "Zero Server Uploads",
+    "allFilter": "All",
+    "openTool": "Open Tool",
+    "enBadge": "EN",
+    "enToolNote": "All 23 interactive tool workspaces run in English directly in your browser."
+  },
+  "categories": {
+    "PDF, Photo & Files": "PDF, Photo & Files",
+    "Resume & ATS": "Resume & ATS",
+    "Offers & Finance": "Offers & Finance",
+    "Safety & Workspace": "Safety & Workspace",
+    "Global & Academic": "Global & Academic",
+    "Letters & Scripts": "Letters & Scripts",
+    "Interviews": "Interviews"
+  },
+  "badges": {
+    "Popular": "Popular",
+    "New": "New",
+    "Updated": "Updated"
+  },
+  "tools": {
+    "pdf-ats-simulator": {
+      "title": "PDF ATS Parser Simulator",
+      "desc": "Drop a real PDF resume to compare visual layout vs. raw text ATS bots read."
+    },
+    "pdf-dossier-merger": {
+      "title": "Application Dossier Merger",
+      "desc": "Combine PDF/JPG/PNG CV, cover letter, and diplomas into one portal-ready PDF."
+    },
+    "cv-photo-cropper": {
+      "title": "Country CV Photo Cropper",
+      "desc": "Crop portraits to DE, JP 3x4 cm, EU 35x45 mm, LinkedIn, or 4:5 headshot sizes."
+    },
+    "email-signature-vcard": {
+      "title": "Email Signature & QR vCard",
+      "desc": "Create Gmail/Outlook signatures and scannable QR digital contact cards (.vcf)."
+    },
+    "ats-keyword-matcher": {
+      "title": "ATS Keyword Matcher",
+      "desc": "Compare your resume against a job posting for match score and missing skills."
+    },
+    "cv-readability-checker": {
+      "title": "CV Readability Checker",
+      "desc": "Audit word count, page estimate, passive openers, metrics, and buzzwords."
+    },
+    "action-verb-finder": {
+      "title": "Action Verb Finder",
+      "desc": "Search 80 recruiter-approved verbs with weak-phrase replacements and bullets."
+    },
+    "resume-summary-generator": {
+      "title": "Resume Summary Generator",
+      "desc": "Generate 3 opening summaries in US Summary or UK/EU Personal Profile style."
+    },
+    "job-offer-comparator": {
+      "title": "Job Offer Comparator",
+      "desc": "Compare Offer A vs. B including bonus, PTO, remote savings, and commute hours."
+    },
+    "freelance-rate-calculator": {
+      "title": "Freelance Rate Calculator",
+      "desc": "Calculate minimum hourly and day rates from target take-home and billable hours."
+    },
+    "cash-runway-planner": {
+      "title": "Job Search Runway Planner",
+      "desc": "See how many months savings and severance last across Standard vs. Lean budgets."
+    },
+    "salary-to-hourly-converter": {
+      "title": "Salary to Hourly Converter",
+      "desc": "Convert annual, monthly, bi-weekly, daily, and hourly pay across 8 currencies."
+    },
+    "notice-period-calculator": {
+      "title": "Notice Period Calculator",
+      "desc": "Find your exact last working day, remaining weekdays, and next start date."
+    },
+    "job-scam-scanner": {
+      "title": "Job Scam & Red-Flag Scanner",
+      "desc": "Scan job postings for upfront-fee scams, Telegram traps, and culture red flags."
+    },
+    "job-application-tracker": {
+      "title": "Kanban Application Tracker",
+      "desc": "Track saved, applied, interview, and offer stages privately with CSV/JSON backup."
+    },
+    "country-cv-checklist": {
+      "title": "Country CV Checklist",
+      "desc": "Interactive pre-send checker across 30 global markets (photo, length, paper, IDs)."
+    },
+    "country-cv-comparator": {
+      "title": "Country CV Comparator",
+      "desc": "Compare any 2 of 30 countries side by side on photo, length, paper, and privacy."
+    },
+    "global-gpa-converter": {
+      "title": "Global GPA Converter",
+      "desc": "Convert US 4.0, German Bavarian, UK Honours, French /20, India CGPA & custom scales."
+    },
+    "cover-letter-generator": {
+      "title": "Cover Letter Generator",
+      "desc": "Build a clean cover letter in 5 tones with instant copy and .txt export."
+    },
+    "resignation-letter-generator": {
+      "title": "Resignation Letter Generator",
+      "desc": "Create a polite resignation letter in 5 scenarios and download as .txt."
+    },
+    "star-interview-builder": {
+      "title": "STAR Builder & Pace Timer",
+      "desc": "Structure stories with live stopwatch and optional voice filler-word counter."
+    },
+    "remote-timezone-planner": {
+      "title": "Remote Timezone Planner",
+      "desc": "Find DST-accurate interview overlap across 3 timezones and copy proposal text."
+    },
+    "interview-cheat-sheet": {
+      "title": "Interview Cheat Sheet (Print)",
+      "desc": "Build and print a clean 1-page interview prep sheet saved locally in your browser."
+    }
+  }
+}

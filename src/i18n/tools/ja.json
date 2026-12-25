@@ -1,0 +1,128 @@
+{
+  "code": "ja",
+  "ui": {
+    "pageTitle": "無料キャリアツール23選 - プライバシー重視の履歴書・PDFラボ",
+    "pageDescription": "サーバー送信なしでブラウザ完結の無料キャリアツール23種類。PDF ATSシミュレーター、書類結合、キーワード照合、国別チェックリスト、年収換算など。",
+    "schemaName": "無料キャリアツール23選 - EasyCVLab",
+    "schemaDescription": "求職者向けの安全なブラウザ完結ツール：PDF ATS解析、書類結合、ATS照合、国別チェック、カバーレター作成、STAR面接準備、給与計算。",
+    "homeBreadcrumb": "ホーム",
+    "toolsBreadcrumb": "無料ツール",
+    "heading": "無料キャリアツールラボ（全23ツール）",
+    "subtitle": "すべてのツールはお使いのブラウザタブ内でローカル動作します。PDF履歴書、卒業証明書、手紙、給与データが端末の外へ送信されることはありません。",
+    "pillFree": "ずっと100%無料",
+    "pillNoAccount": "登録不要",
+    "pillNoUploads": "サーバー送信ゼロ",
+    "allFilter": "すべて",
+    "openTool": "ツールを開く",
+    "enBadge": "EN",
+    "enToolNote": "※現在、各ツール画面は英語（EN表示）で開きます。順次ローカライズ対応を進めています。"
+  },
+  "categories": {
+    "PDF, Photo & Files": "PDF・写真・ファイル",
+    "Resume & ATS": "履歴書・ATS対策",
+    "Offers & Finance": "オファー・報酬計算",
+    "Safety & Workspace": "安全性・応募管理",
+    "Global & Academic": "国別基準・学歴",
+    "Letters & Scripts": "レター・文面作成",
+    "Interviews": "面接対策"
+  },
+  "badges": {
+    "Popular": "人気",
+    "New": "新着",
+    "Updated": "更新"
+  },
+  "tools": {
+    "pdf-ats-simulator": {
+      "title": "PDF ATS解析シミュレーター",
+      "desc": "実際のPDFレジュメをドロップし、見た目とATSが読み取る生テキストを比較します。"
+    },
+    "pdf-dossier-merger": {
+      "title": "応募書類PDF結合ツール",
+      "desc": "CV・カバーレター・証明書（PDF/JPG/PNG）を提出用1ファイルに結合します。"
+    },
+    "cv-photo-cropper": {
+      "title": "国別CV証明写真トリミング",
+      "desc": "ドイツ、日本3×4cm、EU 35×45mm、LinkedIn、4:5サイズにローカルで切り抜きます。"
+    },
+    "email-signature-vcard": {
+      "title": "メール署名＆QR vCard作成",
+      "desc": "Gmail/Outlook用署名と読み取り可能なQRデジタル名刺（.vcf）を作成します。"
+    },
+    "ats-keyword-matcher": {
+      "title": "ATSキーワード照合ツール",
+      "desc": "求人票とレジュメを比較し、一致スコアと不足スキルをすぐ確認できます。"
+    },
+    "cv-readability-checker": {
+      "title": "CV可読性チェッカー",
+      "desc": "語数、推定ページ数、受動表現、数値実績、常套句の有無を診断します。"
+    },
+    "action-verb-finder": {
+      "title": "アクション動詞検索",
+      "desc": "採用担当者に好まれる80の英語動詞を、弱い表現の言い換え例付きで検索できます。"
+    },
+    "resume-summary-generator": {
+      "title": "レジュメ要約ジェネレーター",
+      "desc": "米国式サマリーや英国・EU式パーソナルプロフィールを3案自動生成します。"
+    },
+    "job-offer-comparator": {
+      "title": "オファー条件比較ツール",
+      "desc": "賞与、有給、リモート節約分、通勤時間を含めてA社とB社の条件を比較します。"
+    },
+    "freelance-rate-calculator": {
+      "title": "フリーランス単価計算機",
+      "desc": "目標手取り額と稼働時間から最低時給・日額単価を算出します。"
+    },
+    "cash-runway-planner": {
+      "title": "転職資金ランウェイ計算",
+      "desc": "貯蓄と退職金が標準予算・節約予算で何か月持つか試算します。"
+    },
+    "salary-to-hourly-converter": {
+      "title": "年収・時給換算ツール",
+      "desc": "年俸・月給・隔週給・日給・時給を主要8通貨で相互換算します。"
+    },
+    "notice-period-calculator": {
+      "title": "退職予告期間計算機",
+      "desc": "最終出社日、残りの平日日数、次の転職先への入社日を正確に計算します。"
+    },
+    "job-scam-scanner": {
+      "title": "危険求人・詐欺スキャナー",
+      "desc": "事前費用の請求、Telegram誘導、危険な社風表現を求人票から検出します。"
+    },
+    "job-application-tracker": {
+      "title": "カンバン応募管理ボード",
+      "desc": "保存・応募・面接・内定をプライベート管理し、CSV/JSONでバックアップできます。"
+    },
+    "country-cv-checklist": {
+      "title": "国別CVチェックリスト",
+      "desc": "世界30市場の提出前チェック（写真・ページ数・用紙・個人情報）。"
+    },
+    "country-cv-comparator": {
+      "title": "国別CV基準比較ツール",
+      "desc": "30か国から任意の2か国を選び、写真・長さ・用紙・プライバシーを比較します。"
+    },
+    "global-gpa-converter": {
+      "title": "世界GPA換算ツール",
+      "desc": "米国4.0、ドイツ式、英国Honours、仏20点満点、印CGPAなどを相互変換します。"
+    },
+    "cover-letter-generator": {
+      "title": "カバーレター作成ツール",
+      "desc": "5種類のトーンで整ったカバーレターを作成し、コピーや.txt保存ができます。"
+    },
+    "resignation-letter-generator": {
+      "title": "退職届・レター作成ツール",
+      "desc": "5つの状況に合わせた丁寧な英語退職レターを作成し、.txtでダウンロードできます。"
+    },
+    "star-interview-builder": {
+      "title": "STAR構成＆ペースタイマー",
+      "desc": "ストップウォッチと任意の音声フィラー語カウントで面接回答を磨きます。"
+    },
+    "remote-timezone-planner": {
+      "title": "時差調整プランナー",
+      "desc": "サマータイム対応で3つのタイムゾーンの候補時間を抽出し、提案文をコピーします。"
+    },
+    "interview-cheat-sheet": {
+      "title": "面接チートシート（印刷用）",
+      "desc": "ブラウザにローカル保存される1枚構成の面接対策シートを作成・印刷します。"
+    }
+  }
+}

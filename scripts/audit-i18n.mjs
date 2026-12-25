@@ -3,45 +3,11 @@ import path from 'node:path';
 
 const DIST = path.resolve('dist');
 const MSG_DIR = path.resolve('src/i18n/messages');
+const TOOLS_DIR = path.resolve('src/i18n/tools');
 const ORIGIN = 'https://www.easycvlab.com';
 
 const errors = [];
 const warnings = [];
-
-// 1. Validate message JSON schema parity and character encoding
-const en = JSON.parse(fs.readFileSync(path.join(MSG_DIR, 'en.json'), 'utf8'));
-
-function compareShape(ref, target, p, loc) {
-  if (Array.isArray(ref)) {
-    if (!Array.isArray(target)) {
-      errors.push(`[SCHEMA] ${loc} ${p} dizi olmali`);
-      return;
-    }
-    if (ref.length !== target.length) {
-      errors.push(`[SCHEMA] ${loc} ${p} uzunluk farkli: ${target.length} vs ${ref.length}`);
-      return;
-    }
-    ref.forEach((item, idx) => compareShape(item, target[idx], `${p}[${idx}]`, loc));
-    return;
-  }
-  if (ref && typeof ref === 'object') {
-    if (!target || typeof target !== 'object' || Array.isArray(target)) {
-      errors.push(`[SCHEMA] ${loc} ${p} nesne olmali`);
-      return;
-    }
-    for (const k of Object.keys(ref)) {
-      if (!(k in target)) errors.push(`[EKSIK KEY] ${loc} ${p}.${k}`);
-      else compareShape(ref[k], target[k], `${p}.${k}`, loc);
-    }
-    for (const k of Object.keys(target)) {
-      if (!(k in ref)) warnings.push(`[FAZLA KEY] ${loc} ${p}.${k}`);
-    }
-    return;
-  }
-  if (typeof target !== typeof ref || (typeof target === 'string' && !target.trim())) {
-    errors.push(`[BOS/TIP HATASI] ${loc} ${p}`);
-  }
-}
 
 const scriptRules = {
   tr: /[\u011f\u015f\u0131\u0130\u00f6\u00fc\u00e7\u011e\u015e\u00d6\u00dc\u00c7]/,
@@ -56,33 +22,78 @@ const scriptRules = {
   ja: /[\u3040-\u30FF\u4E00-\u9FFF]/,
 };
 
-const jsonFiles = fs.readdirSync(MSG_DIR).filter((f) => f.endsWith('.json')).sort();
-const activeLocales = [];
-
-for (const f of jsonFiles) {
-  const code = f.replace(/\.json$/, '');
-  const raw = fs.readFileSync(path.join(MSG_DIR, f), 'utf8');
-  if (raw.includes('\uFFFD')) errors.push(`[U+FFFD] src/i18n/messages/${f}`);
-  if (/\u00C3[\u0080-\u00BF]|\u00E2\u0080|\u00C2[\u00A0-\u00BF]/.test(raw)) {
-    errors.push(`[MOJIBAKE] src/i18n/messages/${f}`);
+function compareShape(ref, target, p, label) {
+  if (Array.isArray(ref)) {
+    if (!Array.isArray(target)) {
+      errors.push(`[SCHEMA] ${label} ${p} dizi olmali`);
+      return;
+    }
+    if (ref.length !== target.length) {
+      errors.push(`[SCHEMA] ${label} ${p} uzunluk farkli: ${target.length} vs ${ref.length}`);
+      return;
+    }
+    ref.forEach((item, idx) => compareShape(item, target[idx], `${p}[${idx}]`, label));
+    return;
   }
-  let parsed;
-  try {
-    parsed = JSON.parse(raw);
-  } catch (e) {
-    errors.push(`[JSON BOZUK] ${f}: ${e.message}`);
-    continue;
+  if (ref && typeof ref === 'object') {
+    if (!target || typeof target !== 'object' || Array.isArray(target)) {
+      errors.push(`[SCHEMA] ${label} ${p} nesne olmali`);
+      return;
+    }
+    for (const k of Object.keys(ref)) {
+      if (!(k in target)) errors.push(`[EKSIK KEY] ${label} ${p}.${k}`);
+      else compareShape(ref[k], target[k], `${p}.${k}`, label);
+    }
+    for (const k of Object.keys(target)) {
+      if (!(k in ref)) warnings.push(`[FAZLA KEY] ${label} ${p}.${k}`);
+    }
+    return;
   }
-  if (code !== 'en') compareShape(en, parsed, 'root', code);
-  if (parsed.meta?.code !== code) errors.push(`[META CODE] ${f} meta.code=${parsed.meta?.code}`);
-  if (code === 'ar' && parsed.meta?.dir !== 'rtl') errors.push('[RTL] ar.json meta.dir rtl olmali');
-  if (scriptRules[code] && !scriptRules[code].test(raw)) {
-    errors.push(`[KARAKTER KONTROL] ${f} beklenen dil karakterlerini icermiyor`);
+  if (typeof target !== typeof ref || (typeof target === 'string' && !target.trim())) {
+    errors.push(`[BOS/TIP HATASI] ${label} ${p}`);
   }
-  activeLocales.push(code);
 }
 
-// 2. Scan dist HTML for hreflang reciprocity, canonical, lang/dir, and JSON-LD
+function validateJsonDir(dir, labelPrefix, extraCheck) {
+  if (!fs.existsSync(dir)) return [];
+  const en = JSON.parse(fs.readFileSync(path.join(dir, 'en.json'), 'utf8'));
+  const files = fs.readdirSync(dir).filter((f) => f.endsWith('.json')).sort();
+  const active = [];
+  for (const f of files) {
+    const code = f.replace(/\.json$/, '');
+    const raw = fs.readFileSync(path.join(dir, f), 'utf8');
+    if (raw.includes('\uFFFD')) errors.push(`[U+FFFD] ${labelPrefix}/${f}`);
+    if (/\u00C3[\u0080-\u00BF]|\u00E2\u0080|\u00C2[\u00A0-\u00BF]/.test(raw)) {
+      errors.push(`[MOJIBAKE] ${labelPrefix}/${f}`);
+    }
+    let parsed;
+    try {
+      parsed = JSON.parse(raw);
+    } catch (e) {
+      errors.push(`[JSON BOZUK] ${labelPrefix}/${f}: ${e.message}`);
+      continue;
+    }
+    if (code !== 'en') compareShape(en, parsed, 'root', `${labelPrefix}/${code}`);
+    extraCheck(parsed, code, f);
+    if (scriptRules[code] && !scriptRules[code].test(raw)) {
+      errors.push(`[KARAKTER KONTROL] ${labelPrefix}/${f} beklenen dil karakterlerini icermiyor`);
+    }
+    active.push(code);
+  }
+  return active;
+}
+
+const activeLocales = validateJsonDir(MSG_DIR, 'messages', (parsed, code, f) => {
+  if (parsed.meta?.code !== code) errors.push(`[META CODE] messages/${f} meta.code=${parsed.meta?.code}`);
+  if (code === 'ar' && parsed.meta?.dir !== 'rtl') errors.push('[RTL] messages/ar.json meta.dir rtl olmali');
+});
+
+const activeToolLocales = validateJsonDir(TOOLS_DIR, 'tools', (parsed, code, f) => {
+  if (parsed.code !== code) errors.push(`[TOOL CODE] tools/${f} code=${parsed.code}`);
+  const count = Object.keys(parsed.tools ?? {}).length;
+  if (count !== 23) errors.push(`[TOOL SAYI] tools/${f} icinde ${count} arac var (23 olmali)`);
+});
+
 if (!fs.existsSync(DIST)) {
   errors.push('[DIST YOK] Once npm run build calistirin.');
 } else {
@@ -129,10 +140,13 @@ if (!fs.existsSync(DIST)) {
     }
 
     if (html.includes('\uFFFD')) errors.push(`[HTML U+FFFD] ${route}`);
-    if (route === '/ar/' && dir !== 'rtl') errors.push('[HTML RTL EKSIK] /ar/');
-    if (route !== '/ar/' && lang === 'ar') errors.push(`[YANLIS AR LANG] ${route}`);
+    if ((route === '/ar/' || route === '/ar/tools/') && dir !== 'rtl') {
+      errors.push(`[HTML RTL EKSIK] ${route}`);
+    }
+    if (route !== '/ar/' && route !== '/ar/tools/' && lang === 'ar') {
+      errors.push(`[YANLIS AR LANG] ${route}`);
+    }
 
-    // Verify JSON-LD parses cleanly
     const ldRx = /<script\b[^>]*type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/gi;
     let m;
     while ((m = ldRx.exec(html)) !== null) {
@@ -146,7 +160,6 @@ if (!fs.existsSync(DIST)) {
     pageInfo.set(url, { route, lang, dir, canonical, alternates });
   }
 
-  // Reciprocity, self, x-default
   let hreflangPageCount = 0;
   for (const [url, info] of pageInfo.entries()) {
     if (info.alternates.length === 0) continue;
@@ -158,10 +171,8 @@ if (!fs.existsSync(DIST)) {
     }
 
     const xDef = info.alternates.find((a) => a.hreflang === 'x-default');
-    if (!xDef) {
-      errors.push(`[X-DEFAULT EKSIK] ${info.route}`);
-    } else if (!pageInfo.has(xDef.href)) {
-      errors.push(`[X-DEFAULT KIRIK] ${info.route} -> ${xDef.href}`);
+    if (!xDef || !pageInfo.has(xDef.href)) {
+      errors.push(`[X-DEFAULT HATASI] ${info.route}`);
     }
 
     for (const alt of info.alternates) {
@@ -181,9 +192,32 @@ if (!fs.existsSync(DIST)) {
     }
   }
 
+  // Verify exact hreflang counts for home and tools hubs
+  for (const loc of activeLocales) {
+    const u = `${ORIGIN}${loc === 'en' ? '/' : `/${loc}/`}`;
+    const info = pageInfo.get(u);
+    if (!info || info.alternates.length !== activeLocales.length + 1) {
+      errors.push(`[HOME HREFLANG SAYI] ${u} -> ${info?.alternates.length ?? 'YOK'} (beklenen ${activeLocales.length + 1})`);
+    }
+  }
+  for (const loc of activeToolLocales) {
+    const u = `${ORIGIN}${loc === 'en' ? '/tools/' : `/${loc}/tools/`}`;
+    const info = pageInfo.get(u);
+    if (!info || info.alternates.length !== activeToolLocales.length + 1) {
+      errors.push(`[TOOLS HREFLANG SAYI] ${u} -> ${info?.alternates.length ?? 'YOK'} (beklenen ${activeToolLocales.length + 1})`);
+    }
+  }
+
+  const smPath = path.join(DIST, 'sitemap-0.xml');
+  const smCount = fs.existsSync(smPath)
+    ? (fs.readFileSync(smPath, 'utf8').match(/<loc>/g) ?? []).length
+    : 0;
+
   console.log('=== EASYCVLAB I18N & HREFLANG AUDIT ===');
-  console.log(`Aktif dil sayisi       : ${activeLocales.length} (${activeLocales.join(', ')})`);
+  console.log(`Ana sayfa dilleri      : ${activeLocales.length} (${activeLocales.join(', ')})`);
+  console.log(`Tools hub dilleri      : ${activeToolLocales.length} (${activeToolLocales.join(', ')})`);
   console.log(`Taranan HTML sayfa     : ${pageInfo.size}`);
+  console.log(`Sitemap URL sayisi     : ${smCount}`);
   console.log(`Hreflang iceren sayfa  : ${hreflangPageCount}`);
   console.log(`HATA                   : ${errors.length}`);
   console.log(`UYARI                  : ${warnings.length}`);

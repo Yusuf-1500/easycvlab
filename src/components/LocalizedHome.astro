@@ -2,6 +2,7 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { SITE } from '../data/site';
 import { getMessages } from '../i18n/index';
+import { hasToolsLocale } from '../i18n/tools';
 import type { Locale } from '../i18n/config';
 
 interface Props {
@@ -11,6 +12,7 @@ interface Props {
 const { locale } = Astro.props;
 const msg = getMessages(locale);
 const pageUrl = `${SITE.url}/${locale}/`;
+const toolsHubHref = hasToolsLocale(locale) ? `/${locale}/tools/` : '/tools/';
 
 const toolHrefMap: Record<string, string> = {
   'pdf-ats-simulator': '/tools/pdf-ats-simulator',
@@ -73,7 +75,7 @@ const schema = {
         {msg.home.heroSubtitle}
       </p>
       <div class="mt-7 flex flex-wrap gap-3">
-        <a href="/tools" class="rounded-lg bg-blue-600 px-5 py-3 text-sm font-semibold text-white hover:bg-blue-700 transition">
+        <a href={toolsHubHref} class="rounded-lg bg-blue-600 px-5 py-3 text-sm font-semibold text-white hover:bg-blue-700 transition">
           {msg.home.ctaPrimary} &rarr;
         </a>
         <a href="/countries" class="rounded-lg border border-slate-300 bg-white px-5 py-3 text-sm font-semibold text-slate-700 hover:bg-slate-50 transition">
@@ -100,7 +102,7 @@ const schema = {
         <h2 class="text-2xl font-bold text-slate-900 sm:text-3xl">{msg.home.featuredTitle}</h2>
         <p class="mt-1.5 text-sm text-slate-600">{msg.home.featuredSubtitle}</p>
       </div>
-      <a href="/tools" class="text-sm font-semibold text-blue-600 hover:underline">
+      <a href={toolsHubHref} class="text-sm font-semibold text-blue-600 hover:underline">
         {msg.nav.viewAllTools} &rarr;
       </a>
     </div>
