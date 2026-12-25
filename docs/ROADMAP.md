@@ -96,4 +96,5 @@
 - [x] Phase 9N: Localize cover-letter-generator & resume-summary-generator interactive tools (ToolLayout, 5 cover letter templates, 3 summary options, ja Intl.Segmenter, RTL-safe dir="auto" previews, UTF-8 .txt export) across 11 languages (401 pages, 308 reciprocal hreflang pages)
 - [x] Phase 9O-1: Localize interview-cheat-sheet interactive tool (localStorage preserved, @media print layout, RTL-safe dir="auto", .txt export) across 11 languages (411 pages, 319 reciprocal hreflang pages)
 - [x] Phase 9O-2: Localize star-interview-builder interactive tool (Web Speech API, Unicode/CJK filler words, pace timer, ja Segmenter, RTL-safe timer/transcript) across 11 languages (421 pages, 330 reciprocal hreflang pages)
-- [ ] Phase 9P: Localize next interactive tools (e.g. cash-runway-planner & remote-timezone-planner) or add 12th language (uz)
+- [x] Phase 9P-1: Localize cash-runway-planner interactive tool (Intl currency/month formatting, Standard vs. Lean comparison, RTL-safe bars & values) across 11 languages (431 pages, 341 reciprocal hreflang pages)
+- [ ] Phase 9P-2: Localize remote-timezone-planner interactive tool (IANA DST-accurate overlap finder, 3-timezone scheduling reply) across 11 languages

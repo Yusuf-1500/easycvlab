@@ -1,0 +1,76 @@
+{
+  "code": "pl",
+  "slug": "cash-runway-planner",
+  "meta": {
+    "title": "Kalkulator Poduszki Finansowej na Czas Szukania Pracy",
+    "description": "Policz lokalnie, na ile miesięcy wystarczą oszczędności i odprawa podczas poszukiwania pracy, porównując budżet Standardowy i Oszczędny.",
+    "heading": "Planer Rezerwy Gotówkowej (Runway)",
+    "summary": "Znajomość realnej poduszki finansowej obniża stres i chroni przed zbyt wczesnym przyjęciem słabej oferty. Porównaj obecne wydatki z trybem oszczędnym.",
+    "breadcrumbLabel": "Planer Rezerwy",
+    "privacyNote": "Obliczenia w 100% lokalne - Twoje oszczędności zostają w przeglądarce",
+    "nextStepHeading": "Sugerowany kolejny krok",
+    "schemaName": "Planer Rezerwy Gotówkowej na Czas Rekrutacji",
+    "schemaDescription": "Oblicza na ile miesięcy i tygodni wystarczą oszczędności oraz odprawa w budżecie Standardowym i Oszczędnym."
+  },
+  "nextSteps": [
+    {
+      "key": "freelance-rate-calculator",
+      "title": "Kalkulator Stawki Freelance",
+      "desc": "Oszacuj stawkę tymczasową pokrywającą Twoje miesięczne koszty."
+    },
+    {
+      "key": "notice-period-calculator",
+      "title": "Kalkulator Okresu Wypowiedzenia",
+      "desc": "Potwierdź datę ostatniej wypłaty i czas przejścia."
+    },
+    {
+      "key": "ats-keyword-matcher",
+      "title": "Dopasowanie Słów Kluczowych ATS",
+      "desc": "Skróć szukanie pracy, dopasowując CV do każdego ogłoszenia."
+    }
+  ],
+  "workspace": {
+    "currencyLabel": "Waluta",
+    "savingsLabel": "Płynne oszczędności",
+    "severanceLabel": "Odprawa / wypłata",
+    "essentialsLabel": "Miesięczne wydatki stałe",
+    "essentialsHint": "Czynsz, jedzenie, rachunki, długi, ubezpieczenie.",
+    "optionalLabel": "Miesięczne wydatki opcjonalne",
+    "optionalHint": "Gastronomia, subskrypcje, podróże, zakupy.",
+    "incomeLabel": "Miesięczne wpływy (zasiłek, zlecenia, partner)",
+    "leanCutLabel": "Tryb oszczędny: obetnij opcjonalne o",
+    "stdHeading": "Zapas w trybie standardowym",
+    "leanHeading": "Zapas w trybie oszczędnym",
+    "chartHeading": "Prognoza salda na 12 miesięcy",
+    "legendStd": "Standard",
+    "legendLean": "Oszczędny",
+    "disclaimer": "Uwaga: prosta prognoza liniowa bez odsetek, inflacji, nagłych wydatków medycznych i podatków od odprawy. To nie jest porada finansowa.",
+    "sustainableLabel": "Stabilnie",
+    "surplusStdTemplate": "Przychody pokrywają wydatki (+{amount}/mies. nadwyżki).",
+    "burnStdTemplate": "Spalanie {burn}/mies. (~{weeks} tyg., ok. {date}).",
+    "surplusLeanTemplate": "Budżet oszczędny na plusie (+{amount}/mies.).",
+    "burnLeanTemplate": "Spalanie {burn}/mies.{bonus}.",
+    "bonusTemplate": " (+{months} mies. więcej)",
+    "monthsValueTemplate": "{months} mies.",
+    "rowLabelTemplate": "M{m} ({month})"
+  },
+  "guide": {
+    "whyHeading": "Dlaczego drobne cięcia dają dodatkowe miesiące",
+    "whyBody": "Ograniczenie wydatków opcjonalnych obniża miesięczny odpływ gotówki i znacząco wydłuża rezerwę — szczególnie gdy zasiłek lub dorywcze zlecenia pokrywają część kosztów stałych.",
+    "milestonesHeading": "Plan działania według pozostałego zapasu",
+    "milestones": [
+      {
+        "lead": "Powyżej 6 miesięcy:",
+        "body": "Aplikuj wybiórczo na najlepiej dopasowane role, rozwijaj portfolio i twardo negocjuj warunki."
+      },
+      {
+        "lead": "Od 3 do 6 miesięcy:",
+        "body": "Włącz tryb oszczędny, zwiększ liczbę dopasowanych aplikacji i uruchom sieć kontaktów."
+      },
+      {
+        "lead": "Poniżej 3 miesięcy:",
+        "body": "Od razu dołóż zlecenia przejściowe lub pracę tymczasową, aby zabezpieczyć mieszkanie i podstawowe rachunki."
+      }
+    ]
+  }
+}

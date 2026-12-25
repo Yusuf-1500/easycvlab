@@ -1,0 +1,76 @@
+{
+  "code": "ja",
+  "slug": "cash-runway-planner",
+  "meta": {
+    "title": "転職活動の生活資金ランウェイ計算ツール",
+    "description": "貯蓄と退職金で何か月生活できるかを、標準予算と節約モードで月別に比較シミュレーションします。完全ローカル処理でプライバシー保護。",
+    "heading": "転職活動キャッシュ・ランウェイ計算機",
+    "summary": "本当の資金余力を把握すると焦りが減り、合わない内定を急いで承諾するリスクを防げます。現在の支出ペースと節約予算を比較しましょう。",
+    "breadcrumbLabel": "資金ランウェイ計算機",
+    "privacyNote": "100%ローカル計算 — 貯蓄額などの情報はブラウザ外に送信されません",
+    "nextStepHeading": "次におすすめのステップ",
+    "schemaName": "転職活動キャッシュ・ランウェイ計算機",
+    "schemaDescription": "貯蓄と退職金が転職活動中に何か月・何週間持つかを標準予算と節約モードのグラフで比較計算します。"
+  },
+  "nextSteps": [
+    {
+      "key": "freelance-rate-calculator",
+      "title": "フリーランス単価計算ツール",
+      "desc": "月間の支出を賄うために必要な暫定契約単価を試算します。"
+    },
+    {
+      "key": "notice-period-calculator",
+      "title": "退職予告期間計算ツール",
+      "desc": "最終給与の時期と転職の切り替えスケジュールを確認します。"
+    },
+    {
+      "key": "ats-keyword-matcher",
+      "title": "ATSキーワード照合ツール",
+      "desc": "応募求人ごとにCVを最適化し転職期間を短縮します。"
+    }
+  ],
+  "workspace": {
+    "currencyLabel": "通貨",
+    "savingsLabel": "流動貯蓄（現金・預金）",
+    "severanceLabel": "退職金・一時金",
+    "essentialsLabel": "毎月の必須支出",
+    "essentialsHint": "家賃・食費・光熱費・ローン・保険。",
+    "optionalLabel": "毎月の変動・嗜好支出",
+    "optionalHint": "外食・サブスク・旅行・買い物。",
+    "incomeLabel": "毎月の収入（失業給付・副業・配偶者収入など）",
+    "leanCutLabel": "節約モード：嗜好支出の削減率",
+    "stdHeading": "標準支出での持続期間",
+    "leanHeading": "節約モードでの持続期間",
+    "chartHeading": "12か月残高推移シミュレーション",
+    "legendStd": "標準",
+    "legendLean": "節約",
+    "disclaimer": "免責事項：利息・インフレ・突発的な医療費・退職金課税等を考慮しない簡易的な線形試算です。個人の投資・資産助言ではありません。",
+    "sustainableLabel": "持続可能",
+    "surplusStdTemplate": "収入が支出を上回っています（月+{amount}の黒字）。",
+    "burnStdTemplate": "月間減少 {burn}（約{weeks}週間・目安 {date}）。",
+    "surplusLeanTemplate": "節約モードで黒字維持（月+{amount}）。",
+    "burnLeanTemplate": "月間減少 {burn}{bonus}。",
+    "bonusTemplate": "（+{months}か月延長）",
+    "monthsValueTemplate": "{months}か月",
+    "rowLabelTemplate": "{m}か月目（{month}）"
+  },
+  "guide": {
+    "whyHeading": "小さな支出削減が数か月の余裕を生む理由",
+    "whyBody": "移行期に嗜好支出を減らすと、月間の純減少額が下がり、手元資金の寿命が想定以上に延びます。特に給付金や副業収入が必須支出の一部を補う場合、その効果は大きくなります。",
+    "milestonesHeading": "残り期間別の行動目安",
+    "milestones": [
+      {
+        "lead": "残り6か月以上：",
+        "body": "適合度の高い求人を厳選して応募し、ポートフォリオ強化と強気の条件交渉に取り組みましょう。"
+      },
+      {
+        "lead": "残り3〜6か月：",
+        "body": "節約モードへ切り替え、週あたりのカスタマイズ応募数を増やし、知人経由のリファラルも活用しましょう。"
+      },
+      {
+        "lead": "残り3か月未満：",
+        "body": "住居費と生活防衛資金を守るため、短期業務委託や派遣などのつなぎ収入をすぐに取り入れましょう。"
+      }
+    ]
+  }
+}

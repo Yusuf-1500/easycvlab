@@ -19,6 +19,7 @@ export const LOCALIZED_TOOL_SLUGS: LocalizedToolSlug[] = [
   'resume-summary-generator',
   'interview-cheat-sheet',
   'star-interview-builder',
+  'cash-runway-planner',
 ];
 
 const toolPageModules = import.meta.glob<{ default?: unknown }>(

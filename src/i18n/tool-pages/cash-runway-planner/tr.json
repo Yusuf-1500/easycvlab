@@ -1,0 +1,76 @@
+{
+  "code": "tr",
+  "slug": "cash-runway-planner",
+  "meta": {
+    "title": "İş Arama Nakit Süresi Planlayıcı - Standart vs. Tasarruflu",
+    "description": "Birikim ve kıdem tazminatınızın iş arama sürecinde kaç ay yeteceğini hesaplayın. Standart ve Tasarruflu bütçeyi aylık grafikle karşılaştırın.",
+    "heading": "İş Arama Nakit Süresi (Runway) Planlayıcı",
+    "summary": "Gerçek finansal yastığınızı bilmek stresi azaltır ve size uymayan bir teklifi erken kabul etmenizi engeller. Mevcut harcama hızınızı kısılmış bütçeyle kıyaslayın.",
+    "breadcrumbLabel": "Nakit Süresi Planlayıcı",
+    "privacyNote": "%100 yerel hesaplama - birikim bilgileriniz bu tarayıcıdan çıkmaz",
+    "nextStepHeading": "Önerilen Sonraki Adım",
+    "schemaName": "İş Arama Nakit Süresi Planlayıcı",
+    "schemaDescription": "Birikim ve tazminatınızın iş arama döneminde kaç ay ve hafta yeteceğini Standart ve Tasarruflu bütçelerle hesaplar."
+  },
+  "nextSteps": [
+    {
+      "key": "freelance-rate-calculator",
+      "title": "Freelance Ücret Hesaplayıcı",
+      "desc": "Aylık harcamanızı karşılayacak geçici danışmanlık ücretini hesaplayın."
+    },
+    {
+      "key": "notice-period-calculator",
+      "title": "İhbar Süresi Hesaplayıcı",
+      "desc": "Son maaş ve geçiş tarihlerinizi netleştirin."
+    },
+    {
+      "key": "ats-keyword-matcher",
+      "title": "ATS Anahtar Kelime Eşleştirici",
+      "desc": "Her uygun ilana CV'nizi uyarlayarak iş bulma süresini kısaltın."
+    }
+  ],
+  "workspace": {
+    "currencyLabel": "Para Birimi",
+    "savingsLabel": "Nakit Birikim",
+    "severanceLabel": "Tazminat / Toplu Ödeme",
+    "essentialsLabel": "Aylık Zorunlu Gider",
+    "essentialsHint": "Kira, mutfak, fatura, borç, sigorta.",
+    "optionalLabel": "Aylık İsteğe Bağlı Gider",
+    "optionalHint": "Dışarıda yemek, abonelik, gezi, alışveriş.",
+    "incomeLabel": "Aylık Girişler (İşsizlik Maaşı, Ek İş, Eş Geliri)",
+    "leanCutLabel": "Tasarruf Modu: İsteğe Bağlı Harcama Kesintisi",
+    "stdHeading": "Standart Harcama Süresi",
+    "leanHeading": "Tasarruflu Mod Süresi",
+    "chartHeading": "12 Aylık Bakiye Projeksiyonu",
+    "legendStd": "Standart",
+    "legendLean": "Tasarruflu",
+    "disclaimer": "Uyarı: Bu araç faiz, enflasyon, beklenmedik sağlık giderleri veya tazminat vergilerini hesaba katmayan basit doğrusal bir projeksiyondur. Kişisel finans tavsiyesi değildir.",
+    "sustainableLabel": "Sürdürülebilir",
+    "surplusStdTemplate": "Gelir giderleri karşılıyor (+{amount}/ay fazla).",
+    "burnStdTemplate": "Aylık net kayıp {burn} (~{weeks} hafta, tahm. {date}).",
+    "surplusLeanTemplate": "Tasarruflu bütçe artıda kalıyor (+{amount}/ay).",
+    "burnLeanTemplate": "Aylık net kayıp {burn}{bonus}.",
+    "bonusTemplate": " (+{months} ek ay)",
+    "monthsValueTemplate": "{months} ay",
+    "rowLabelTemplate": "A{m} ({month})"
+  },
+  "guide": {
+    "whyHeading": "Küçük Kesintiler Neden Aylar Kazandırır?",
+    "whyBody": "Geçiş döneminde isteğe bağlı harcamaları azaltmak hem aylık net erimeyi düşürür hem de nakit rezervinizi katlayarak uzatır — özellikle kısmi destek veya serbest ek gelir temel giderlerin bir bölümünü karşıladığında.",
+    "milestonesHeading": "Kalan Süreye Göre Eylem Planı",
+    "milestones": [
+      {
+        "lead": "6+ ay kaldıysa:",
+        "body": "Yüksek uyumlu rollere seçici başvurun, portföy projelerine yatırım yapın ve tekliflerde sağlam pazarlık edin."
+      },
+      {
+        "lead": "3-6 ay kaldıysa:",
+        "body": "Tasarruf moduna geçin, haftalık özelleştirilmiş başvuru sayısını artırın ve tanıdık ağını harekete geçirin."
+      },
+      {
+        "lead": "3 ayın altıysa:",
+        "body": "Barınma ve temel gider yastığınızı korumak için hemen geçici, sözleşmeli veya köprü gelir işleri ekleyin."
+      }
+    ]
+  }
+}

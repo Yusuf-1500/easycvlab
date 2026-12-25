@@ -1327,3 +1327,58 @@ export interface StarInterviewMessages {
     }[];
   };
 }
+
+export interface CashRunwayMessages {
+  code: string;
+  slug: 'cash-runway-planner';
+  meta: {
+    title: string;
+    description: string;
+    heading: string;
+    summary: string;
+    breadcrumbLabel: string;
+    privacyNote: string;
+    nextStepHeading: string;
+    schemaName: string;
+    schemaDescription: string;
+  };
+  nextSteps: {
+    key: 'freelance-rate-calculator' | 'notice-period-calculator' | 'ats-keyword-matcher';
+    title: string;
+    desc: string;
+  }[];
+  workspace: {
+    currencyLabel: string;
+    savingsLabel: string;
+    severanceLabel: string;
+    essentialsLabel: string;
+    essentialsHint: string;
+    optionalLabel: string;
+    optionalHint: string;
+    incomeLabel: string;
+    leanCutLabel: string;
+    stdHeading: string;
+    leanHeading: string;
+    chartHeading: string;
+    legendStd: string;
+    legendLean: string;
+    disclaimer: string;
+    sustainableLabel: string;
+    surplusStdTemplate: string;
+    burnStdTemplate: string;
+    surplusLeanTemplate: string;
+    burnLeanTemplate: string;
+    bonusTemplate: string;
+    monthsValueTemplate: string;
+    rowLabelTemplate: string;
+  };
+  guide: {
+    whyHeading: string;
+    whyBody: string;
+    milestonesHeading: string;
+    milestones: {
+      lead: string;
+      body: string;
+    }[];
+  };
+}

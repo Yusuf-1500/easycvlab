@@ -1,0 +1,76 @@
+{
+  "code": "en",
+  "slug": "cash-runway-planner",
+  "meta": {
+    "title": "Job Search Cash Runway Planner - Standard vs. Lean Budget",
+    "description": "Plan your job search financially. Calculate how long savings and severance last under Standard vs. Lean spending with month-by-month runway bars. 100% private.",
+    "heading": "Job Search Cash Runway Planner",
+    "summary": "Knowing your real financial cushion lowers stress and stops you from accepting a poor-fit offer too early. Compare your current burn rate against a trimmed Lean budget.",
+    "breadcrumbLabel": "Cash Runway Planner",
+    "privacyNote": "100% local calculation - your savings never leave this browser",
+    "nextStepHeading": "Suggested Next Step",
+    "schemaName": "Job Search Cash Runway Planner",
+    "schemaDescription": "Calculate how many months and weeks your savings and severance cover during a job search, comparing Standard vs. Lean expense budgets with a visual cash depletion timeline."
+  },
+  "nextSteps": [
+    {
+      "key": "freelance-rate-calculator",
+      "title": "Freelance Rate Calculator",
+      "desc": "Estimate what interim contracting rate covers your monthly burn."
+    },
+    {
+      "key": "notice-period-calculator",
+      "title": "Notice Period Calculator",
+      "desc": "Confirm your final paycheck timeline and transition dates."
+    },
+    {
+      "key": "ats-keyword-matcher",
+      "title": "ATS Keyword Matcher",
+      "desc": "Shorten your job search by tailoring your resume to every high-fit role."
+    }
+  ],
+  "workspace": {
+    "currencyLabel": "Currency",
+    "savingsLabel": "Liquid Savings",
+    "severanceLabel": "Severance / Payout",
+    "essentialsLabel": "Monthly Essentials",
+    "essentialsHint": "Rent, food, utilities, debt, insurance.",
+    "optionalLabel": "Monthly Discretionary",
+    "optionalHint": "Dining, subscriptions, travel, shopping.",
+    "incomeLabel": "Monthly Inflows (Benefits, Side Gigs, Partner)",
+    "leanCutLabel": "Lean Mode: Cut Discretionary Spending By",
+    "stdHeading": "Standard Spending Runway",
+    "leanHeading": "Lean Mode Runway",
+    "chartHeading": "12-Month Balance Projection",
+    "legendStd": "Standard",
+    "legendLean": "Lean",
+    "disclaimer": "Disclaimer: Simple linear cash-flow projection ignoring interest, inflation, unexpected medical bills, or tax timing on severance payouts. Not personal financial advice.",
+    "sustainableLabel": "Sustainable",
+    "surplusStdTemplate": "Income covers bills (+{amount}/mo surplus).",
+    "burnStdTemplate": "Burn {burn}/mo (~{weeks} wks, est. {date}).",
+    "surplusLeanTemplate": "Lean budget stays cash-positive (+{amount}/mo).",
+    "burnLeanTemplate": "Burn {burn}/mo{bonus}.",
+    "bonusTemplate": " (+{months} extra mos)",
+    "monthsValueTemplate": "{months} months",
+    "rowLabelTemplate": "M{m} ({month})"
+  },
+  "guide": {
+    "whyHeading": "Why Small Discretionary Cuts Add Months",
+    "whyBody": "Lowering optional spending during a transition does two things simultaneously: it lowers your monthly net burn and stretches your existing cash reserve exponentially — especially when partial unemployment benefits or freelance side gigs offset part of your essential bills.",
+    "milestonesHeading": "Action Milestones by Remaining Runway",
+    "milestones": [
+      {
+        "lead": "6+ months remaining:",
+        "body": "Target high-fit roles selectively, invest in portfolio projects, and negotiate offers firmly."
+      },
+      {
+        "lead": "3 to 6 months remaining:",
+        "body": "Switch into Lean Mode spending, increase weekly tailored applications, and activate warm networking outreach."
+      },
+      {
+        "lead": "Under 3 months remaining:",
+        "body": "Add interim contract, temp, or bridge-income work immediately so you preserve housing and essentials cushion."
+      }
+    ]
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "code": "fr",
+  "slug": "cash-runway-planner",
+  "meta": {
+    "title": "Calculateur d'Autonomie Financière (Recherche d'Emploi)",
+    "description": "Calculez combien de mois durent votre épargne et vos indemnités en comparant budget Standard et budget Réduit mois par mois.",
+    "heading": "Planificateur de Trésorerie (Runway)",
+    "summary": "Connaître votre vrai coussin financier réduit le stress et vous évite d'accepter un poste inadapté trop vite. Comparez vos dépenses actuelles au mode réduit.",
+    "breadcrumbLabel": "Planificateur de Trésorerie",
+    "privacyNote": "Calcul 100% local - votre épargne reste dans le navigateur",
+    "nextStepHeading": "Étape suivante recommandée",
+    "schemaName": "Planificateur de Trésorerie Recherche d'Emploi",
+    "schemaDescription": "Estime combien de mois et semaines couvrent votre épargne et vos indemnités, budget Standard vs Réduit."
+  },
+  "nextSteps": [
+    {
+      "key": "freelance-rate-calculator",
+      "title": "Calculateur Tarif Freelance",
+      "desc": "Estimez le tarif journalier nécessaire pour couvrir vos charges."
+    },
+    {
+      "key": "notice-period-calculator",
+      "title": "Calculateur de Préavis",
+      "desc": "Vérifiez la date de votre dernier salaire et de votre transition."
+    },
+    {
+      "key": "ats-keyword-matcher",
+      "title": "Comparateur de Mots-clés ATS",
+      "desc": "Accélérez votre recherche en adaptant chaque CV à l'offre."
+    }
+  ],
+  "workspace": {
+    "currencyLabel": "Devise",
+    "savingsLabel": "Épargne disponible",
+    "severanceLabel": "Indemnités de départ",
+    "essentialsLabel": "Charges essentielles / mois",
+    "essentialsHint": "Loyer, courses, factures, crédits, assurance.",
+    "optionalLabel": "Dépenses plaisir / mois",
+    "optionalHint": "Sorties, abonnements, voyages, achats.",
+    "incomeLabel": "Revenus mensuels (allocations, missions, conjoint)",
+    "leanCutLabel": "Mode réduit : baisser les dépenses plaisir de",
+    "stdHeading": "Autonomie budget standard",
+    "leanHeading": "Autonomie mode réduit",
+    "chartHeading": "Projection du solde sur 12 mois",
+    "legendStd": "Standard",
+    "legendLean": "Réduit",
+    "disclaimer": "Avertissement : projection linéaire simple hors intérêts, inflation, frais médicaux imprévus ou fiscalité des indemnités. Ne constitue pas un conseil financier.",
+    "sustainableLabel": "Équilibré",
+    "surplusStdTemplate": "Les revenus couvrent les charges (+{amount}/mois).",
+    "burnStdTemplate": "Déficit {burn}/mois (~{weeks} sem., env. {date}).",
+    "surplusLeanTemplate": "Le mode réduit reste positif (+{amount}/mois).",
+    "burnLeanTemplate": "Déficit {burn}/mois{bonus}.",
+    "bonusTemplate": " (+{months} mois gagnés)",
+    "monthsValueTemplate": "{months} mois",
+    "rowLabelTemplate": "M{m} ({month})"
+  },
+  "guide": {
+    "whyHeading": "Pourquoi de petits ajustements ajoutent des mois",
+    "whyBody": "Réduire vos dépenses non essentielles diminue la perte nette mensuelle tout en prolongeant fortement votre réserve — surtout si des indemnités ou missions couvrent une part des charges fixes.",
+    "milestonesHeading": "Jalons d'action selon votre marge restante",
+    "milestones": [
+      {
+        "lead": "6+ mois devant vous :",
+        "body": "Ciblez sélectivement les postes pertinents, enrichissez votre portfolio et négociez fermement."
+      },
+      {
+        "lead": "3 à 6 mois restants :",
+        "body": "Passez en mode réduit, intensifiez les candidatures ciblées et activez votre réseau proche."
+      },
+      {
+        "lead": "Moins de 3 mois :",
+        "body": "Ajoutez sans attendre une mission courte, intérim ou revenu d'appoint pour protéger logement et essentiels."
+      }
+    ]
+  }
+}

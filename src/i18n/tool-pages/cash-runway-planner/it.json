@@ -1,0 +1,76 @@
+{
+  "code": "it",
+  "slug": "cash-runway-planner",
+  "meta": {
+    "title": "Pianificatore di Autonomia Finanziaria (Standard vs. Ridotto)",
+    "description": "Calcola localmente quanti mesi durano risparmi e buonuscita durante la ricerca lavoro, confrontando budget Standard e Ridotto mese per mese.",
+    "heading": "Pianificatore di Liquidità (Runway)",
+    "summary": "Conoscere il tuo vero margine finanziario riduce lo stress ed evita di accettare troppo presto un'offerta inadatta. Confronta le spese attuali con un budget ridotto.",
+    "breadcrumbLabel": "Pianificatore di Liquidità",
+    "privacyNote": "Calcolo 100% locale - i tuoi risparmi non lasciano il browser",
+    "nextStepHeading": "Prossimo passo consigliato",
+    "schemaName": "Pianificatore di Liquidità per Ricerca Lavoro",
+    "schemaDescription": "Calcola per quanti mesi e settimane coprono risparmi e buonuscita confrontando budget Standard e Ridotto con grafico mensile."
+  },
+  "nextSteps": [
+    {
+      "key": "freelance-rate-calculator",
+      "title": "Calcolatore Tariffa Freelance",
+      "desc": "Stima quale tariffa temporanea copre le tue spese mensili."
+    },
+    {
+      "key": "notice-period-calculator",
+      "title": "Calcolatore Periodo di Preavviso",
+      "desc": "Conferma la data dell'ultimo stipendio e la finestra di transizione."
+    },
+    {
+      "key": "ats-keyword-matcher",
+      "title": "Confronto Parole Chiave ATS",
+      "desc": "Accorcia la ricerca adattando il CV a ogni posizione in linea."
+    }
+  ],
+  "workspace": {
+    "currencyLabel": "Valuta",
+    "savingsLabel": "Risparmi liquidi",
+    "severanceLabel": "Buonuscita / Indennità",
+    "essentialsLabel": "Spese essenziali mensili",
+    "essentialsHint": "Affitto, spesa, bollette, rate, assicurazione.",
+    "optionalLabel": "Spese discrezionali mensili",
+    "optionalHint": "Ristoranti, abbonamenti, viaggi, shopping.",
+    "incomeLabel": "Entrate mensili (indennità, extra, partner)",
+    "leanCutLabel": "Modalità ridotta: taglia spese extra del",
+    "stdHeading": "Durata budget standard",
+    "leanHeading": "Durata modalità ridotta",
+    "chartHeading": "Proiezione saldo a 12 mesi",
+    "legendStd": "Standard",
+    "legendLean": "Ridotto",
+    "disclaimer": "Nota: proiezione lineare semplice che esclude interessi, inflazione, spese mediche impreviste o tassazione sulla buonuscita. Non costituisce consulenza finanziaria.",
+    "sustainableLabel": "Sostenibile",
+    "surplusStdTemplate": "Le entrate coprono le spese (+{amount}/mese di avanzo).",
+    "burnStdTemplate": "Consumo {burn}/mese (~{weeks} sett., stima {date}).",
+    "surplusLeanTemplate": "Il budget ridotto resta positivo (+{amount}/mese).",
+    "burnLeanTemplate": "Consumo {burn}/mese{bonus}.",
+    "bonusTemplate": " (+{months} mesi extra)",
+    "monthsValueTemplate": "{months} mesi",
+    "rowLabelTemplate": "M{m} ({month})"
+  },
+  "guide": {
+    "whyHeading": "Perché piccoli tagli aggiungono mesi interi",
+    "whyBody": "Ridurre le spese non essenziali durante una transizione abbassa il consumo netto mensile e allunga esponenzialmente la riserva — soprattutto quando sussidi o incarichi freelance coprono parte dei costi fissi.",
+    "milestonesHeading": "Azioni consigliate in base ai mesi residui",
+    "milestones": [
+      {
+        "lead": "Oltre 6 mesi residui:",
+        "body": "Candidati selettivamente a ruoli molto affini, cura il portfolio e negozia con sicurezza."
+      },
+      {
+        "lead": "Da 3 a 6 mesi residui:",
+        "body": "Passa alla modalità ridotta, aumenta le candidature mirate settimanali e attiva la tua rete di contatti."
+      },
+      {
+        "lead": "Meno di 3 mesi residui:",
+        "body": "Aggiungi subito contratti temporanei o lavori ponte per proteggere casa e spese essenziali."
+      }
+    ]
+  }
+}

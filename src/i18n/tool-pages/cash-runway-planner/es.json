@@ -1,0 +1,76 @@
+{
+  "code": "es",
+  "slug": "cash-runway-planner",
+  "meta": {
+    "title": "Planificador de Liquidez para Búsqueda de Empleo",
+    "description": "Calcula cuántos meses te duran tus ahorros e indemnización buscando empleo, comparando presupuesto Estándar y Ajustado mes a mes.",
+    "heading": "Planificador de Liquidez (Runway) Laboral",
+    "summary": "Conocer tu colchón financiero reduce el estrés y evita aceptar una mala oferta demasiado pronto. Compara tu gasto habitual con un modo ajustado.",
+    "breadcrumbLabel": "Planificador de Liquidez",
+    "privacyNote": "Cálculo 100% local - tus ahorros nunca salen del navegador",
+    "nextStepHeading": "Siguiente paso sugerido",
+    "schemaName": "Planificador de Liquidez para Búsqueda de Empleo",
+    "schemaDescription": "Calcula cuántos meses y semanas cubren tus ahorros e indemnización comparando gasto Estándar y Ajustado con gráfico mensual."
+  },
+  "nextSteps": [
+    {
+      "key": "freelance-rate-calculator",
+      "title": "Calculadora de Tarifa Freelance",
+      "desc": "Estima qué tarifa temporal cubre tu gasto mensual."
+    },
+    {
+      "key": "notice-period-calculator",
+      "title": "Calculadora de Preaviso",
+      "desc": "Confirma la fecha de tu última nómina y transición."
+    },
+    {
+      "key": "ats-keyword-matcher",
+      "title": "Comparador ATS de Palabras Clave",
+      "desc": "Acorta tu búsqueda adaptando tu CV a cada puesto ideal."
+    }
+  ],
+  "workspace": {
+    "currencyLabel": "Moneda",
+    "savingsLabel": "Ahorros líquidos",
+    "severanceLabel": "Indemnización / Finiquito",
+    "essentialsLabel": "Gastos esenciales mensuales",
+    "essentialsHint": "Alquiler, comida, suministros, deudas, seguro.",
+    "optionalLabel": "Gastos prescindibles mensuales",
+    "optionalHint": "Ocio, suscripciones, viajes, compras.",
+    "incomeLabel": "Ingresos mensuales (prestaciones, extras, pareja)",
+    "leanCutLabel": "Modo ajustado: recortar ocio y extras en",
+    "stdHeading": "Duración gasto estándar",
+    "leanHeading": "Duración modo ajustado",
+    "chartHeading": "Proyección de saldo a 12 meses",
+    "legendStd": "Estándar",
+    "legendLean": "Ajustado",
+    "disclaimer": "Aviso: Proyección lineal simple sin intereses, inflación, gastos médicos imprevistos ni impuestos sobre indemnizaciones. No es asesoramiento financiero personal.",
+    "sustainableLabel": "Sostenible",
+    "surplusStdTemplate": "Los ingresos cubren los gastos (+{amount}/mes de superávit).",
+    "burnStdTemplate": "Consumo {burn}/mes (~{weeks} sem., aprox. {date}).",
+    "surplusLeanTemplate": "El presupuesto ajustado es positivo (+{amount}/mes).",
+    "burnLeanTemplate": "Consumo {burn}/mes{bonus}.",
+    "bonusTemplate": " (+{months} meses extra)",
+    "monthsValueTemplate": "{months} meses",
+    "rowLabelTemplate": "M{m} ({month})"
+  },
+  "guide": {
+    "whyHeading": "Por qué pequeños recortes suman meses",
+    "whyBody": "Reducir el gasto opcional durante una transición logra dos efectos a la vez: baja tu consumo neto mensual y alarga tu reserva exponencialmente — sobre todo si alguna prestación o ingreso extra cubre parte de los gastos básicos.",
+    "milestonesHeading": "Plan de acción según los meses restantes",
+    "milestones": [
+      {
+        "lead": "6+ meses restantes:",
+        "body": "Postula de forma selectiva a roles de alto encaje, mejora tu portafolio y negocia ofertas con calma."
+      },
+      {
+        "lead": "3 a 6 meses restantes:",
+        "body": "Activa el modo ajustado, aumenta las candidaturas adaptadas por semana y reactiva tu red de contactos."
+      },
+      {
+        "lead": "Menos de 3 meses:",
+        "body": "Incorpora trabajos temporales, proyectos freelance o ingresos puente de inmediato para proteger tus gastos básicos."
+      }
+    ]
+  }
+}

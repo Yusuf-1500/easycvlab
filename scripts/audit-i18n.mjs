@@ -27,6 +27,7 @@ const LOCALIZED_TOOL_SLUGS = [
   'resume-summary-generator',
   'interview-cheat-sheet',
   'star-interview-builder',
+  'cash-runway-planner',
 ];
 const ORIGIN = 'https://www.easycvlab.com';
 
@@ -511,6 +512,32 @@ for (const slug of LOCALIZED_TOOL_SLUGS) {
       }
       if (!parsed.guide?.bankBody?.includes('{tool}')) {
         errors.push(`[PLACEHOLDER] tool-pages/${slug}/${f} guide.bankBody icinde {tool} olmali`);
+      }
+    }
+    if (slug === 'cash-runway-planner') {
+      const w = parsed.workspace ?? {};
+      if (!w.surplusStdTemplate?.includes('{amount}')) {
+        errors.push(`[PLACEHOLDER] tool-pages/${slug}/${f} surplusStdTemplate icinde {amount} olmali`);
+      }
+      for (const tok of ['{burn}', '{weeks}', '{date}']) {
+        if (!w.burnStdTemplate?.includes(tok)) {
+          errors.push(`[PLACEHOLDER] tool-pages/${slug}/${f} burnStdTemplate icinde ${tok} olmali`);
+        }
+      }
+      if (!w.surplusLeanTemplate?.includes('{amount}')) {
+        errors.push(`[PLACEHOLDER] tool-pages/${slug}/${f} surplusLeanTemplate icinde {amount} olmali`);
+      }
+      if (!w.burnLeanTemplate?.includes('{burn}') || !w.burnLeanTemplate?.includes('{bonus}')) {
+        errors.push(`[PLACEHOLDER] tool-pages/${slug}/${f} burnLeanTemplate icinde {burn}/{bonus} olmali`);
+      }
+      if (!w.bonusTemplate?.includes('{months}')) {
+        errors.push(`[PLACEHOLDER] tool-pages/${slug}/${f} bonusTemplate icinde {months} olmali`);
+      }
+      if (!w.monthsValueTemplate?.includes('{months}')) {
+        errors.push(`[PLACEHOLDER] tool-pages/${slug}/${f} monthsValueTemplate icinde {months} olmali`);
+      }
+      if (!w.rowLabelTemplate?.includes('{m}') || !w.rowLabelTemplate?.includes('{month}')) {
+        errors.push(`[PLACEHOLDER] tool-pages/${slug}/${f} rowLabelTemplate icinde {m}/{month} olmali`);
       }
     }
   });

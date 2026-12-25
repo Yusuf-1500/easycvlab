@@ -1,0 +1,76 @@
+{
+  "code": "pt",
+  "slug": "cash-runway-planner",
+  "meta": {
+    "title": "Calculadora de Reserva Financeira na Busca por Emprego",
+    "description": "Calcule quantos meses suas economias e rescisão duram durante a busca de emprego, comparando orçamento Padrão e Enxuto mês a mês.",
+    "heading": "Planejador de Reserva de Caixa (Runway)",
+    "summary": "Saber quanto tempo sua reserva aguenta reduz o estresse e evita aceitar uma proposta ruim cedo demais. Compare seus gastos atuais com um modo enxuto.",
+    "breadcrumbLabel": "Reserva de Caixa",
+    "privacyNote": "Cálculo 100% local - seus valores nunca saem do navegador",
+    "nextStepHeading": "Próximo passo sugerido",
+    "schemaName": "Planejador de Reserva Financeira na Busca por Emprego",
+    "schemaDescription": "Calcula quantos meses e semanas suas reservas e rescisão cobrem comparando orçamento Padrão e Enxuto."
+  },
+  "nextSteps": [
+    {
+      "key": "freelance-rate-calculator",
+      "title": "Calculadora de Valor Freelance",
+      "desc": "Estime qual valor por hora cobre seu custo mensal."
+    },
+    {
+      "key": "notice-period-calculator",
+      "title": "Calculadora de Aviso Prévio",
+      "desc": "Confirme a data do último pagamento e transição."
+    },
+    {
+      "key": "ats-keyword-matcher",
+      "title": "Comparador ATS de Palavras-chave",
+      "desc": "Encurte sua busca adaptando o currículo a cada vaga."
+    }
+  ],
+  "workspace": {
+    "currencyLabel": "Moeda",
+    "savingsLabel": "Economias líquidas",
+    "severanceLabel": "Rescisão / Verbas",
+    "essentialsLabel": "Essenciais por mês",
+    "essentialsHint": "Aluguel, mercado, contas, dívidas, seguro.",
+    "optionalLabel": "Gastos opcionais por mês",
+    "optionalHint": "Lazer, assinaturas, viagens, compras.",
+    "incomeLabel": "Entradas mensais (benefícios, freelas, cônjuge)",
+    "leanCutLabel": "Modo enxuto: cortar gastos opcionais em",
+    "stdHeading": "Fôlego no modo padrão",
+    "leanHeading": "Fôlego no modo enxuto",
+    "chartHeading": "Projeção de saldo em 12 meses",
+    "legendStd": "Padrão",
+    "legendLean": "Enxuto",
+    "disclaimer": "Aviso: projeção linear simples sem juros, inflação, emergências médicas ou impostos sobre rescisão. Não é consultoria financeira pessoal.",
+    "sustainableLabel": "Sustentável",
+    "surplusStdTemplate": "A renda cobre as contas (+{amount}/mês de sobra).",
+    "burnStdTemplate": "Queima {burn}/mês (~{weeks} sem., prev. {date}).",
+    "surplusLeanTemplate": "Orçamento enxuto fica positivo (+{amount}/mês).",
+    "burnLeanTemplate": "Queima {burn}/mês{bonus}.",
+    "bonusTemplate": " (+{months} meses extras)",
+    "monthsValueTemplate": "{months} meses",
+    "rowLabelTemplate": "M{m} ({month})"
+  },
+  "guide": {
+    "whyHeading": "Por que pequenos cortes ganham meses",
+    "whyBody": "Reduzir gastos opcionais na transição diminui a saída líquida mensal e estica sua reserva exponencialmente — ainda mais quando seguro-desemprego ou freelas cobrem parte das contas fixas.",
+    "milestonesHeading": "Ações recomendadas conforme o prazo restante",
+    "milestones": [
+      {
+        "lead": "6+ meses restantes:",
+        "body": "Foque em vagas de alta aderência, fortaleça seu portfólio e negocie propostas com firmeza."
+      },
+      {
+        "lead": "3 a 6 meses restantes:",
+        "body": "Ative o modo enxuto, aumente candidaturas personalizadas por semana e acione sua rede de contatos."
+      },
+      {
+        "lead": "Abaixo de 3 meses:",
+        "body": "Inclua contratos temporários ou renda ponte imediatamente para proteger moradia e despesas básicas."
+      }
+    ]
+  }
+}

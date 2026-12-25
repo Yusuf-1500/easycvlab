@@ -1,0 +1,76 @@
+{
+  "code": "de",
+  "slug": "cash-runway-planner",
+  "meta": {
+    "title": "Finanzpuffer-Rechner für die Jobsuche (Standard vs. Sparmodus)",
+    "description": "Berechne lokal, wie viele Monate Ersparnisse und Abfindung bei der Jobsuche reichen — im direkten Vergleich zwischen Standard- und Sparbudget.",
+    "heading": "Cash-Runway-Planer für die Jobsuche",
+    "summary": "Wer seinen echten Finanzpuffer kennt, bleibt ruhiger und nimmt kein unpassendes Angebot zu früh an. Vergleiche deine aktuellen Ausgaben mit einem schlanken Sparbudget.",
+    "breadcrumbLabel": "Cash-Runway-Planer",
+    "privacyNote": "100% lokale Berechnung - deine Ersparnisse bleiben im Browser",
+    "nextStepHeading": "Empfohlener nächster Schritt",
+    "schemaName": "Cash-Runway-Planer für die Jobsuche",
+    "schemaDescription": "Berechnet, wie viele Monate und Wochen Ersparnisse und Abfindung reichen — Standard vs. Sparmodus mit Monatsverlauf."
+  },
+  "nextSteps": [
+    {
+      "key": "freelance-rate-calculator",
+      "title": "Freelance-Stundensatz-Rechner",
+      "desc": "Ermittle, welcher Tagessatz deine laufenden Kosten deckt."
+    },
+    {
+      "key": "notice-period-calculator",
+      "title": "Kündigungsfrist-Rechner",
+      "desc": "Prüfe dein letztes Gehalt und deinen Übergangszeitraum."
+    },
+    {
+      "key": "ats-keyword-matcher",
+      "title": "ATS-Keyword-Abgleich",
+      "desc": "Verkürze die Suche, indem du deinen CV gezielt anpasst."
+    }
+  ],
+  "workspace": {
+    "currencyLabel": "Währung",
+    "savingsLabel": "Flüssige Ersparnisse",
+    "severanceLabel": "Abfindung / Auszahlung",
+    "essentialsLabel": "Monatliche Fixkosten",
+    "essentialsHint": "Miete, Lebensmittel, Nebenkosten, Raten, Versicherung.",
+    "optionalLabel": "Optionale Monatsausgaben",
+    "optionalHint": "Gastronomie, Abos, Reisen, Shopping.",
+    "incomeLabel": "Monatliche Einnahmen (Arbeitslosengeld, Nebenjob, Partner)",
+    "leanCutLabel": "Sparmodus: Optionale Ausgaben kürzen um",
+    "stdHeading": "Reichweite Standardbudget",
+    "leanHeading": "Reichweite Sparmodus",
+    "chartHeading": "12-Monats-Kontoverlauf",
+    "legendStd": "Standard",
+    "legendLean": "Sparmodus",
+    "disclaimer": "Hinweis: Vereinfachte lineare Prognose ohne Zinsen, Inflation, unerwartete Krankheitskosten oder Steuern auf Abfindungen. Keine persönliche Finanzberatung.",
+    "sustainableLabel": "Nachhaltig",
+    "surplusStdTemplate": "Einnahmen decken die Kosten (+{amount}/Mon. Überschuss).",
+    "burnStdTemplate": "Verbrauch {burn}/Mon. (~{weeks} Wo., ca. {date}).",
+    "surplusLeanTemplate": "Sparbudget bleibt im Plus (+{amount}/Mon.).",
+    "burnLeanTemplate": "Verbrauch {burn}/Mon.{bonus}.",
+    "bonusTemplate": " (+{months} Mon. extra)",
+    "monthsValueTemplate": "{months} Monate",
+    "rowLabelTemplate": "M{m} ({month})"
+  },
+  "guide": {
+    "whyHeading": "Warum kleine Kürzungen Monate bringen",
+    "whyBody": "Weniger optionale Ausgaben senken deinen monatlichen Nettoverbrauch und strecken die vorhandene Reserve deutlich — besonders wenn Leistungen oder Nebenprojekte einen Teil der Fixkosten abfangen.",
+    "milestonesHeading": "Handlungsschritte nach verbleibendem Puffer",
+    "milestones": [
+      {
+        "lead": "6+ Monate Puffer:",
+        "body": "Bewirb dich gezielt auf Top-Stellen, pflege Portfolio-Projekte und verhandle selbstbewusst."
+      },
+      {
+        "lead": "3 bis 6 Monate Puffer:",
+        "body": "Wechsle in den Sparmodus, erhöhe die wöchentliche Zahl angepasster Bewerbungen und aktiviere dein Netzwerk."
+      },
+      {
+        "lead": "Unter 3 Monaten:",
+        "body": "Nimm kurzfristig Projekt-, Teilzeit- oder Übergangsarbeit an, um Miete und Fixkosten abzusichern."
+      }
+    ]
+  }
+}
