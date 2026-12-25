@@ -1,0 +1,222 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+
+const schema = {
+  '@context': 'https://schema.org',
+  '@type': 'SoftwareApplication',
+  name: 'Resignation Letter Generator',
+  applicationCategory: 'BusinessApplication',
+  operatingSystem: 'Any (Web Browser)',
+  offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
+  url: 'https://easycvlab.com/tools/resignation-letter-generator',
+  description: 'Free browser-based resignation letter builder with 5 professional tones, live preview, instant copy, and .txt download.',
+};
+---
+
+<BaseLayout
+  title="Free Resignation Letter Generator — Copy or Download (.txt)"
+  description="Write a professional resignation letter in seconds. Choose from standard two-week notice, grateful, short & direct, relocation, or immediate departure templates."
+  schema={schema}
+>
+  <section class="border-b border-slate-200 bg-white">
+    <div class="mx-auto max-w-6xl px-4 py-10 sm:px-6">
+      <nav class="text-xs font-medium text-slate-500">
+        <a href="/" class="hover:text-blue-600">Home</a>
+        <span class="mx-2">/</span>
+        <a href="/tools" class="hover:text-blue-600">Free Tools</a>
+        <span class="mx-2">/</span>
+        <span class="text-slate-800">Resignation Letter Generator</span>
+      </nav>
+      <h1 class="mt-3 text-3xl font-extrabold tracking-tight text-slate-900 sm:text-4xl">
+        Resignation Letter Generator
+      </h1>
+      <p class="mt-2 max-w-3xl text-slate-600">
+        Fill in the details below to generate a respectful, ready-to-send resignation letter directly inside your browser. Copy the text or download a clean `.txt` file with zero sign-up.
+      </p>
+    </div>
+  </section>
+
+  <section class="mx-auto max-w-6xl px-4 py-10 sm:px-6">
+    <div class="grid gap-8 lg:grid-cols-12">
+      <form id="resig-form" class="space-y-4 rounded-xl border border-slate-200 bg-white p-6 shadow-xs lg:col-span-5">
+        <div>
+          <label for="f-tone" class="block text-xs font-bold uppercase tracking-wider text-slate-700">Letter Tone</label>
+          <select id="f-tone" class="mt-1.5 w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm focus:border-blue-500 focus:outline-none">
+            <option value="standard">Standard Professional (2 Weeks Notice)</option>
+            <option value="grateful">Warm &amp; Grateful</option>
+            <option value="short">Short &amp; Direct</option>
+            <option value="growth">Career Growth / New Opportunity</option>
+            <option value="immediate">Immediate Departure (No Notice)</option>
+          </select>
+        </div>
+
+        <div class="grid gap-4 sm:grid-cols-2">
+          <div>
+            <label for="f-name" class="block text-xs font-bold text-slate-700">Your Full Name</label>
+            <input id="f-name" type="text" placeholder="Jordan Taylor" class="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2 text-sm focus:border-blue-500 focus:outline-none" />
+          </div>
+          <div>
+            <label for="f-title" class="block text-xs font-bold text-slate-700">Your Job Title</label>
+            <input id="f-title" type="text" placeholder="Operations Analyst" class="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2 text-sm focus:border-blue-500 focus:outline-none" />
+          </div>
+        </div>
+
+        <div class="grid gap-4 sm:grid-cols-2">
+          <div>
+            <label for="f-manager" class="block text-xs font-bold text-slate-700">Manager's Name</label>
+            <input id="f-manager" type="text" placeholder="Sarah Chen" class="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2 text-sm focus:border-blue-500 focus:outline-none" />
+          </div>
+          <div>
+            <label for="f-company" class="block text-xs font-bold text-slate-700">Company Name</label>
+            <input id="f-company" type="text" placeholder="Acme Corp" class="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2 text-sm focus:border-blue-500 focus:outline-none" />
+          </div>
+        </div>
+
+        <div>
+          <label for="f-lastday" class="block text-xs font-bold text-slate-700">Last Working Day</label>
+          <input id="f-lastday" type="date" class="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2 text-sm focus:border-blue-500 focus:outline-none" />
+        </div>
+
+        <div>
+          <label for="f-note" class="block text-xs font-bold text-slate-700">Optional Positive Note</label>
+          <textarea id="f-note" rows="2" placeholder="e.g. I especially valued mentoring new team members during last year's expansion." class="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2 text-sm focus:border-blue-500 focus:outline-none"></textarea>
+        </div>
+
+        <label class="flex items-center gap-2 text-sm text-slate-700">
+          <input id="f-handoff" type="checkbox" checked class="h-4 w-4 rounded border-slate-300 text-blue-600" />
+          <span>Offer help with transition and handoff notes</span>
+        </label>
+      </form>
+
+      <div class="flex flex-col rounded-xl border border-slate-200 bg-white p-6 shadow-xs lg:col-span-7">
+        <div class="flex flex-wrap items-center justify-between gap-3 border-b border-slate-100 pb-4">
+          <h2 class="text-base font-bold text-slate-900">Live Letter Preview</h2>
+          <div class="flex gap-2">
+            <button id="copy-letter-btn" type="button" class="cursor-pointer rounded-lg bg-blue-600 px-4 py-2 text-xs font-semibold text-white hover:bg-blue-700 transition">
+              Copy Letter
+            </button>
+            <button id="download-letter-btn" type="button" class="cursor-pointer rounded-lg border border-slate-300 bg-white px-4 py-2 text-xs font-semibold text-slate-700 hover:bg-slate-50 transition">
+              Download .txt
+            </button>
+          </div>
+        </div>
+        <pre id="letter-preview" class="mt-5 flex-1 whitespace-pre-wrap font-sans text-sm leading-relaxed text-slate-800"></pre>
+      </div>
+    </div>
+
+    <article class="mt-14 max-w-3xl space-y-6 text-slate-700 leading-relaxed">
+      <section>
+        <h2 class="text-2xl font-bold text-slate-900">Notice Periods Around the World</h2>
+        <ul class="mt-3 list-disc space-y-2 pl-5">
+          <li><strong>United States &amp; Canada:</strong> Two weeks notice is standard courtesy, though most contracts are at-will unless specified otherwise.</li>
+          <li><strong>United Kingdom, Germany &amp; EU:</strong> Statutory or contractual notice periods are commonly 1 to 3 months depending on tenure. Always double-check your signed agreement before setting your last day.</li>
+          <li><strong>When delivering by email:</strong> Use a neutral subject line such as <em>Resignation — [Your Name]</em> and share it with your manager before telling coworkers.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2 class="text-2xl font-bold text-slate-900">What to Leave Out</h2>
+        <p class="mt-2">
+          Remember that resignation letters remain permanently in your HR file. Keep yours brief, forward-looking, and free of complaints about management or pay. Save constructive feedback for an optional exit interview.
+        </p>
+      </section>
+    </article>
+  </section>
+
+  <script>
+    const toneEl = document.getElementById('f-tone') as HTMLSelectElement;
+    const nameEl = document.getElementById('f-name') as HTMLInputElement;
+    const titleEl = document.getElementById('f-title') as HTMLInputElement;
+    const managerEl = document.getElementById('f-manager') as HTMLInputElement;
+    const companyEl = document.getElementById('f-company') as HTMLInputElement;
+    const lastDayEl = document.getElementById('f-lastday') as HTMLInputElement;
+    const noteEl = document.getElementById('f-note') as HTMLTextAreaElement;
+    const handoffEl = document.getElementById('f-handoff') as HTMLInputElement;
+    const previewEl = document.getElementById('letter-preview') as HTMLPreElement;
+    const copyBtn = document.getElementById('copy-letter-btn') as HTMLButtonElement;
+    const downloadBtn = document.getElementById('download-letter-btn') as HTMLButtonElement;
+
+    const pad = (n: number) => String(n).padStart(2, '0');
+    const twoWeeks = new Date();
+    twoWeeks.setDate(twoWeeks.getDate() + 14);
+    lastDayEl.value = `${twoWeeks.getFullYear()}-${pad(twoWeeks.getMonth() + 1)}-${pad(twoWeeks.getDate())}`;
+
+    const formatDate = (iso: string) => {
+      if (!iso) return '[Last Working Day]';
+      const parts = iso.split('-').map(Number);
+      if (parts.length !== 3 || parts.some(isNaN)) return iso;
+      return new Date(parts[0], parts[1] - 1, parts[2]).toLocaleDateString('en-US', {
+        year: 'numeric',
+        month: 'long',
+        day: 'numeric',
+      });
+    };
+
+    const todayFormatted = new Date().toLocaleDateString('en-US', {
+      year: 'numeric',
+      month: 'long',
+      day: 'numeric',
+    });
+
+    const buildLetter = () => {
+      const name = nameEl.value.trim() || '[Your Full Name]';
+      const title = titleEl.value.trim() || '[Your Job Title]';
+      const manager = managerEl.value.trim() || '[Manager Name]';
+      const company = companyEl.value.trim() || '[Company Name]';
+      const lastDay = formatDate(lastDayEl.value);
+      const note = noteEl.value.trim();
+      const handoff = handoffEl.checked;
+      const tone = toneEl.value;
+
+      let body = '';
+      if (tone === 'standard') {
+        body = `Please accept this letter as formal notice that I am resigning from my position as ${title} at ${company}. My last working day will be ${lastDay}.\n\nI want to thank you and the team for the support and opportunities I have had during my time here. I have valued working alongside everyone and learning from this experience.`;
+      } else if (tone === 'grateful') {
+        body = `I am writing to formally announce my resignation as ${title} at ${company}, effective ${lastDay}.\n\nThis was not an easy decision. Working with you and the entire team has been genuinely rewarding, and I am deeply grateful for the trust, mentorship, and career growth you supported during my tenure.`;
+      } else if (tone === 'short') {
+        body = `Please accept this letter as formal notification of my resignation from the role of ${title} at ${company}. My final day of employment will be ${lastDay}.\n\nThank you for the opportunity to contribute to the team.`;
+      } else if (tone === 'growth') {
+        body = `Please accept this letter as my formal resignation from my position as ${title} at ${company}. My final working day will be ${lastDay}.\n\nI have accepted a new opportunity that aligns closely with my long-term career goals. I sincerely appreciate the skills and friendships I gained while working at ${company}, and I wish you and the team continued success.`;
+      } else {
+        body = `Please accept this letter as formal notice of my resignation from my position as ${title} at ${company}, effective immediately (${todayFormatted}).\n\nI apologize for the short notice caused by unforeseen circumstances and appreciate your understanding. Please let me know the best way to return any company property and complete final paperwork.`;
+      }
+
+      if (note) {
+        body += `\n\n${note}`;
+      }
+
+      if (handoff && tone !== 'immediate') {
+        body += `\n\nBetween now and ${lastDay}, I am committed to ensuring a smooth transition and am happy to document ongoing tasks or help train a replacement.`;
+      }
+
+      return `${todayFormatted}\n\nDear ${manager},\n\n${body}\n\nSincerely,\n${name}`;
+    };
+
+    const render = () => {
+      previewEl.textContent = buildLetter();
+    };
+
+    [toneEl, nameEl, titleEl, managerEl, companyEl, lastDayEl, noteEl, handoffEl].forEach((el) => {
+      el.addEventListener('input', render);
+      el.addEventListener('change', render);
+    });
+
+    copyBtn.addEventListener('click', () => {
+      navigator.clipboard?.writeText(buildLetter());
+      copyBtn.textContent = 'Copied!';
+      setTimeout(() => { copyBtn.textContent = 'Copy Letter'; }, 1200);
+    });
+
+    downloadBtn.addEventListener('click', () => {
+      const blob = new Blob([buildLetter()], { type: 'text/plain;charset=utf-8' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = 'resignation-letter.txt';
+      a.click();
+      URL.revokeObjectURL(url);
+    });
+
+    render();
+  </script>
+</BaseLayout>

@@ -3,6 +3,13 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 
 const hubs = [
   {
+    badge: 'Live Now',
+    title: 'Browser-Based Career Tools',
+    desc: 'ATS keyword matcher, action verb finder, and resignation letter generator that run 100% locally in your browser with zero sign-up.',
+    href: '/tools',
+    cta: 'Open Free Tools',
+  },
+  {
     badge: 'Global Standards',
     title: 'Country CV Formats',
     desc: 'Photo rules, page length, personal details, and hiring norms across the US, UK, Germany, Canada, Japan, UAE, and 35+ countries.',
@@ -21,11 +28,6 @@ const hubs = [
     badge: 'STAR Method',
     title: 'Interview Preparation Lab',
     desc: 'Technical and behavioral interview questions with structured answer frameworks and salary negotiation scripts.',
-  },
-  {
-    badge: '100% Free & Private',
-    title: 'Browser-Based Career Tools',
-    desc: 'ATS keyword matcher, action verb finder, readability analyzer, and salary converters that run locally in your browser.',
   },
   {
     badge: 'Deep Dives',
@@ -48,14 +50,14 @@ const hubs = [
         Practical CV standards, resume guides, and free job-search tools for every country.
       </h1>
       <p class="mt-5 max-w-2xl text-lg leading-relaxed text-slate-600">
-        EasyCVLab helps job seekers navigate international hiring norms without paywalls or sign-up traps. Explore country-specific CV rules, role-based examples, and client-side career utilities.
+        EasyCVLab helps job seekers navigate international hiring norms without paywalls or sign-up traps. Start right now with our privacy-first browser tools or explore our upcoming career research hubs.
       </p>
       <div class="mt-8 flex flex-wrap gap-3">
-        <a href="#hubs" class="rounded-lg bg-blue-600 px-5 py-3 text-sm font-semibold text-white shadow-sm hover:bg-blue-700 transition">
-          Explore Research Hubs
+        <a href="/tools" class="rounded-lg bg-blue-600 px-5 py-3 text-sm font-semibold text-white shadow-sm hover:bg-blue-700 transition">
+          Try Free Career Tools
         </a>
-        <a href="/editorial-policy" class="rounded-lg border border-slate-300 bg-white px-5 py-3 text-sm font-semibold text-slate-700 hover:bg-slate-50 transition">
-          How We Verify Guides
+        <a href="#hubs" class="rounded-lg border border-slate-300 bg-white px-5 py-3 text-sm font-semibold text-slate-700 hover:bg-slate-50 transition">
+          Explore Research Hubs
         </a>
       </div>
     </div>
@@ -72,9 +74,16 @@ const hubs = [
     <div class="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
       {hubs.map((hub) => (
         <article class="flex flex-col rounded-xl border border-slate-200 bg-white p-6 shadow-xs transition hover:border-blue-300 hover:shadow-md">
-          <span class="w-fit rounded-md bg-slate-100 px-2.5 py-1 text-xs font-semibold text-slate-700">{hub.badge}</span>
+          <span class={`w-fit rounded-md px-2.5 py-1 text-xs font-semibold ${hub.href ? 'bg-emerald-50 text-emerald-700 ring-1 ring-emerald-200' : 'bg-slate-100 text-slate-700'}`}>
+            {hub.badge}
+          </span>
           <h3 class="mt-4 text-lg font-bold text-slate-900">{hub.title}</h3>
-          <p class="mt-2 text-sm leading-relaxed text-slate-600">{hub.desc}</p>
+          <p class="mt-2 flex-1 text-sm leading-relaxed text-slate-600">{hub.desc}</p>
+          {hub.href && (
+            <a href={hub.href} class="mt-5 inline-flex items-center text-sm font-semibold text-blue-600 hover:text-blue-700">
+              {hub.cta} &rarr;
+            </a>
+          )}
         </article>
       ))}
     </div>
