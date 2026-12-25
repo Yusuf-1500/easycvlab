@@ -1,0 +1,139 @@
+{
+  "code": "ja",
+  "slug": "cv-photo-cropper",
+  "meta": {
+    "title": "国別CV証明写真トリミング - ドイツ・日本3x4・EU・LinkedIn",
+    "description": "ドイツ（45×60mm）、日本の履歴書（30×40mm）、EU/UAE（35×45mm）、LinkedIn用の証明写真を300 DPI設定でブラウザ内にローカル保存して切り抜き。",
+    "heading": "国別CV証明写真トリミング＆サイズガイド",
+    "summary": "画像を外部サーバーへ送信せず、各国の応募規格に合った縦横比へ証明写真を調整できます。プレビュー上でドラッグし、目の位置と肩のバランスを整えてください。",
+    "breadcrumbLabel": "CV証明写真トリミング",
+    "privacyNote": "100%ローカル HTML5 Canvas — 写真は端末外へ送信されません",
+    "nextStepHeading": "次におすすめのステップ",
+    "schemaName": "国別CV証明写真トリミング",
+    "schemaDescription": "ドイツ（45×60mm）、日本の履歴書（30×40mm）、EU/スイス/UAE（35×45mm）、LinkedIn正方形、4:5ポートレートに対応した無料ブラウザ完結トリミングツール。"
+  },
+  "nextSteps": [
+    {
+      "key": "pdf-dossier-merger",
+      "title": "応募書類PDF結合ツール",
+      "desc": "CV・カバーレター・各種証明書を提出用の1つのPDFにまとめます。"
+    },
+    {
+      "key": "country-cv-checklist",
+      "title": "国別CVチェックリスト",
+      "desc": "応募先の国で証明写真が必須・任意・非推奨のどれに当たるか確認できます。"
+    },
+    {
+      "key": "email-signature-vcard",
+      "title": "メール署名＆QR vCard作成",
+      "desc": "統一感のあるメール署名とスキャン可能なデジタル名刺を作成します。"
+    }
+  ],
+  "workspace": {
+    "presetLabel": "応募先の国・プラットフォーム規格",
+    "presets": {
+      "de": {
+        "optionLabel": "ドイツ - Bewerbungsfoto（45 × 60 mm, 3:4）",
+        "mmLabel": "45 x 60 mm @ 300 DPI",
+        "note": "ドイツ定番のBewerbungsfoto比率（AGG法上は任意ですが伝統的企業では一般的）。"
+      },
+      "jp": {
+        "optionLabel": "日本 - 履歴書（30 × 40 mm, 3:4）",
+        "mmLabel": "30 x 40 mm @ 300 DPI",
+        "note": "スーツ着用・無地の明るい背景で撮影する日本の履歴書標準サイズです。"
+      },
+      "eu": {
+        "optionLabel": "EU / スイス / UAE（35 × 45 mm, 7:9）",
+        "mmLabel": "35 x 45 mm @ 300 DPI",
+        "note": "欧州・スイス・湾岸諸国のCVで広く受け入れられる7:9の証明写真比率です。"
+      },
+      "li": {
+        "optionLabel": "LinkedIn / プロフィールアイコン（600 × 600 px, 1:1）",
+        "mmLabel": "1:1 正方形",
+        "note": "LinkedIn・GitHub・Slack用の鮮明な正方形高解像度ポートレート。"
+      },
+      "us": {
+        "optionLabel": "ポートフォリオ / 登壇者写真（800 × 1000 px, 4:5）",
+        "mmLabel": "4:5 縦長",
+        "note": "個人サイトやプロフィール欄向け（米国・英国の企業応募レジュメには写真非推奨）。"
+      }
+    },
+    "uploadBtn": "写真をアップロード（JPG / PNG / WebP）",
+    "sampleBtn": "サンプル写真を読み込む",
+    "zoomLabel": "拡大率",
+    "panXLabel": "横位置",
+    "panYLabel": "縦位置",
+    "brightLabel": "明るさ",
+    "contrastLabel": "コントラスト",
+    "guideToggleLabel": "位置合わせガイドを表示",
+    "bwLabel": "クラシック白黒",
+    "formatLabel": "保存形式",
+    "formatJpg": "JPEG（.jpg — 軽量でCV・PDF提出に最適）",
+    "formatPng": "PNG（.png — 可逆・高画質）",
+    "downloadBtn": "切り抜いた写真をダウンロード",
+    "resetBtn": "調整をリセット",
+    "previewHeading": "ライブプレビュー（ドラッグして位置調整）",
+    "overlayNote": "青い楕円と緑の肩ガイドはプレビュー表示専用で、ダウンロードしたファイルには{never}保存されません。本ツールは履歴書・プロフィール写真向けであり、パスポートやビザの公式生体認証審査には対応していません。",
+    "overlayNever": "一切",
+    "sampleCanvasLabel": "サンプル写真",
+    "errDecode": "この画像を読み込めませんでした。JPG・PNG・WebP形式をお試しください。",
+    "errNoImage": "先に写真をアップロードするか、サンプル写真を読み込んでください。",
+    "dlStatusTemplate": "{file} をダウンロードしました（{size} KB）。"
+  },
+  "guide": {
+    "tableHeading": "早見表：CV・履歴書に写真は必要？",
+    "thMarket": "国・地域",
+    "thNorm": "写真の慣行",
+    "thSize": "主な写真サイズ",
+    "markets": {
+      "us": "米国",
+      "ca": "カナダ",
+      "uk": "英国",
+      "ie": "アイルランド",
+      "au": "オーストラリア",
+      "de": "ドイツ",
+      "jp": "日本（履歴書）",
+      "ch": "スイス",
+      "ae": "UAE",
+      "euRegional": "EU地域"
+    },
+    "row1Norm": "CVへの添付は避ける",
+    "row1Size": "写真はLinkedInプロフィール（1:1）のみに使用します。",
+    "row2Norm": "任意（伝統的には一般的）",
+    "row2Size": "45 × 60 mm（縦3:4、531 × 709 px @ 300 DPI）",
+    "row3Norm": "必要（伝統的標準）",
+    "row3Size": "30 × 40 mm（縦3:4、354 × 472 px @ 300 DPI）",
+    "row4Norm": "任意（よく使われる）",
+    "row4Size": "35 × 45 mm（縦7:9、413 × 531 px @ 300 DPI）",
+    "tipsHeading": "信頼感を与える証明写真フレーミングのコツ",
+    "tips": [
+      {
+        "lead": "光源に向かって立つ：",
+        "body": "間接的な自然光が入る窓の正面に立ち、頭上からの強い影や逆光を避けてください。"
+      },
+      {
+        "lead": "無地ですっきりした背景：",
+        "body": "淡いグレーやオフホワイト、控えめにぼかしたオフィス背景なら表情に視線が集まります。"
+      },
+      {
+        "lead": "目の高さを揃える：",
+        "body": "横の破線付近に目を合わせ、頭上に適度な余白を残しつつ下部に肩が入るように配置します。"
+      },
+      {
+        "lead": "パスポート写真ほど硬くしない：",
+        "body": "生体認証用の身分証と違い、ドイツ・スイス・LinkedInでは落ち着いた自然な微笑みが好印象です（日本の履歴書では引き締まった姿勢を意識）。"
+      }
+    ],
+    "faqHeading": "よくある質問",
+    "faqs": [
+      {
+        "q": "トリミング中に写真がサーバーへ送信されますか？",
+        "a": "いいえ。拡大縮小・位置調整・色補正・JPEG/PNG書き出しはすべてHTML5 Canvasによりブラウザ内だけで実行されます。"
+      },
+      {
+        "q": "パスポートやビザの公式申請に使えますか？",
+        "a": "いいえ。公的機関の申請では厳格な生体認証規格（mm単位の頭部比率、影の閾値、メタデータ等）が求められます。必ずCV・履歴書・SNSプロフィール用としてお使いください。"
+      }
+    ]
+  }
+}

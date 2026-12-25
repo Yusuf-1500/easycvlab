@@ -1,0 +1,139 @@
+{
+  "code": "en",
+  "slug": "cv-photo-cropper",
+  "meta": {
+    "title": "Country CV Photo Cropper - Germany, Japan 3x4, EU & LinkedIn",
+    "description": "Crop your CV headshot locally in your browser with 300 DPI presets for Germany (45x60 mm), Japan (30x40 mm), EU/UAE (35x45 mm), and LinkedIn.",
+    "heading": "Country CV Photo Cropper & Size Guide",
+    "summary": "Resize and align your job-application headshot to exact country portrait ratios without uploading your photo to any external server. Drag directly on the canvas to frame your shoulders and eye line.",
+    "breadcrumbLabel": "CV Photo Cropper",
+    "privacyNote": "100% local HTML5 Canvas - your portrait never leaves your device",
+    "nextStepHeading": "Suggested Next Step",
+    "schemaName": "Country CV Photo Cropper",
+    "schemaDescription": "Free browser-based CV headshot cropper with presets for Germany (45x60 mm), Japan Rirekisho (30x40 mm), EU/Switzerland/UAE (35x45 mm), LinkedIn square, and 4:5 portfolio portraits."
+  },
+  "nextSteps": [
+    {
+      "key": "pdf-dossier-merger",
+      "title": "Application Dossier Merger",
+      "desc": "Combine your CV, cover letter, and certificates into one single PDF dossier."
+    },
+    {
+      "key": "country-cv-checklist",
+      "title": "Country CV Checklist",
+      "desc": "Check whether your target country expects a photo or discourages it."
+    },
+    {
+      "key": "email-signature-vcard",
+      "title": "Email Signature & QR vCard",
+      "desc": "Build a matching professional email signature and scannable digital contact card."
+    }
+  ],
+  "workspace": {
+    "presetLabel": "Target Country / Platform Preset",
+    "presets": {
+      "de": {
+        "optionLabel": "Germany - Bewerbungsfoto (45 x 60 mm, 3:4)",
+        "mmLabel": "45 x 60 mm @ 300 DPI",
+        "note": "Classic German Bewerbungsfoto portrait ratio (optional under AGG, common in traditional firms)."
+      },
+      "jp": {
+        "optionLabel": "Japan - Rirekisho (30 x 40 mm, 3:4)",
+        "mmLabel": "30 x 40 mm @ 300 DPI",
+        "note": "Standard Japanese Rirekisho ID portrait size in business attire with solid light background."
+      },
+      "eu": {
+        "optionLabel": "EU / Switzerland / UAE (35 x 45 mm, 7:9)",
+        "mmLabel": "35 x 45 mm @ 300 DPI",
+        "note": "Widely accepted European, Swiss, and Gulf CV portrait framing (7:9 aspect ratio)."
+      },
+      "li": {
+        "optionLabel": "LinkedIn / Profile Avatar (600 x 600 px, 1:1)",
+        "mmLabel": "1:1 Square",
+        "note": "Clean high-resolution square portrait suitable for LinkedIn, GitHub, and Slack avatars."
+      },
+      "us": {
+        "optionLabel": "Portfolio / Speaker Headshot (800 x 1000 px, 4:5)",
+        "mmLabel": "4:5 Portrait",
+        "note": "Ideal for personal websites, speaker bios, or portfolio headers (avoid photos on US/UK corporate resumes)."
+      }
+    },
+    "uploadBtn": "Upload Photo (JPG / PNG / WebP)",
+    "sampleBtn": "Load Sample Portrait",
+    "zoomLabel": "Zoom",
+    "panXLabel": "Horizontal Position",
+    "panYLabel": "Vertical Position",
+    "brightLabel": "Brightness",
+    "contrastLabel": "Contrast",
+    "guideToggleLabel": "Show alignment guide",
+    "bwLabel": "Classic black & white",
+    "formatLabel": "Export Format",
+    "formatJpg": "JPEG (.jpg - compact, best for CVs & PDFs)",
+    "formatPng": "PNG (.png - lossless)",
+    "downloadBtn": "Download Cropped Photo",
+    "resetBtn": "Reset Adjustments",
+    "previewHeading": "Live Crop Preview (drag image to adjust)",
+    "overlayNote": "The blue oval and green shoulder guide are preview overlays only and are {never} saved into your downloaded file. This tool is for CV/profile portraits, not official biometric passport or visa verification.",
+    "overlayNever": "never",
+    "sampleCanvasLabel": "SAMPLE PORTRAIT",
+    "errDecode": "Could not decode that image. Please try a JPG, PNG, or WebP portrait.",
+    "errNoImage": "Please upload a photo or load the sample portrait first.",
+    "dlStatusTemplate": "Downloaded {file} ({size} KB)."
+  },
+  "guide": {
+    "tableHeading": "Quick Reference: Should You Put a Photo on Your CV?",
+    "thMarket": "Market",
+    "thNorm": "Photo Norm",
+    "thSize": "Typical Portrait Size",
+    "markets": {
+      "us": "US",
+      "ca": "Canada",
+      "uk": "UK",
+      "ie": "Ireland",
+      "au": "Australia",
+      "de": "Germany",
+      "jp": "Japan (Rirekisho)",
+      "ch": "Switzerland",
+      "ae": "UAE",
+      "euRegional": "EU Regional"
+    },
+    "row1Norm": "Avoid on CV",
+    "row1Size": "Use your headshot on LinkedIn (1:1) only.",
+    "row2Norm": "Optional (Traditional)",
+    "row2Size": "45 x 60 mm (3:4 portrait, 531 x 709 px @ 300 DPI)",
+    "row3Norm": "Required (Traditional)",
+    "row3Size": "30 x 40 mm (3:4 portrait, 354 x 472 px @ 300 DPI)",
+    "row4Norm": "Optional (Common)",
+    "row4Size": "35 x 45 mm (7:9 portrait, 413 x 531 px @ 300 DPI)",
+    "tipsHeading": "Framing Tips for a Credible CV Headshot",
+    "tips": [
+      {
+        "lead": "Face the light source:",
+        "body": "Stand opposite a window with indirect daylight; avoid overhead harsh shadows or bright backlight behind your head."
+      },
+      {
+        "lead": "Plain, uncluttered backdrop:",
+        "body": "Soft gray, off-white, or gently blurred office tones keep attention squarely on your expression."
+      },
+      {
+        "lead": "Eye line alignment:",
+        "body": "Rest your eyes near the dashed horizontal line, leaving comfortable headroom above your hair and shoulders visible near the bottom."
+      },
+      {
+        "lead": "Zero passport-style grimness:",
+        "body": "Unlike biometric passport IDs, a warm, relaxed closed-lip smile works well on German, Swiss, and LinkedIn headshots (keep posture formal for Japanese Rirekisho)."
+      }
+    ],
+    "faqHeading": "Frequently Asked Questions",
+    "faqs": [
+      {
+        "q": "Is my portrait uploaded anywhere during cropping?",
+        "a": "No. All resizing, panning, color adjustments, and JPEG/PNG encoding execute strictly inside your own browser using HTML5 Canvas."
+      },
+      {
+        "q": "Can I use this for an official government passport or visa?",
+        "a": "No. Official government portals enforce strict biometric checks (exact head-height millimeter ratios, shadow thresholds, and metadata rules). Use this cropper specifically for CVs, resumes, and profile pictures."
+      }
+    ]
+  }
+}

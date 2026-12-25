@@ -1,0 +1,139 @@
+{
+  "code": "tr",
+  "slug": "cv-photo-cropper",
+  "meta": {
+    "title": "Ülke CV Fotoğraf Kırpıcı - Almanya, Japonya 3x4, AB ve LinkedIn",
+    "description": "CV fotoğrafınızı Almanya (45x60 mm), Japonya (30x40 mm), AB/BAE (35x45 mm) ve LinkedIn için 300 DPI ön ayarlarla tarayıcıda yerel kırpın.",
+    "heading": "Ülke CV Fotoğraf Kırpıcı ve Boyut Rehberi",
+    "summary": "İş başvuru fotoğrafınızı hiçbir sunucuya yüklemeden doğru ülke oranlarına göre boyutlandırın ve hizalayın. Omuz ve göz hizasını ayarlamak için tuval üzerinde sürükleyin.",
+    "breadcrumbLabel": "CV Fotoğraf Kırpıcı",
+    "privacyNote": "%100 yerel HTML5 Canvas - fotoğrafınız cihazınızdan hiç çıkmaz",
+    "nextStepHeading": "Önerilen Sonraki Adım",
+    "schemaName": "Ülke CV Fotoğraf Kırpıcı",
+    "schemaDescription": "Almanya (45x60 mm), Japonya Rirekisho (30x40 mm), AB/İsviçre/BAE (35x45 mm), LinkedIn kare ve 4:5 portfolyo ön ayarlarına sahip ücretsiz tarayıcı içi CV fotoğraf kırpıcı."
+  },
+  "nextSteps": [
+    {
+      "key": "pdf-dossier-merger",
+      "title": "Başvuru Dosyası Birleştirici",
+      "desc": "CV, ön yazı ve sertifikalarınızı tek bir PDF dosyasında birleştirin."
+    },
+    {
+      "key": "country-cv-checklist",
+      "title": "Ülke CV Kontrol Listesi",
+      "desc": "Hedef ülkenizin fotoğraf bekleyip beklemediğini hızlıca kontrol edin."
+    },
+    {
+      "key": "email-signature-vcard",
+      "title": "E-posta İmzası ve QR vCard",
+      "desc": "Profesyonel e-posta imzası ve taranabilir dijital kartvizit oluşturun."
+    }
+  ],
+  "workspace": {
+    "presetLabel": "Hedef Ülke / Platform Ön Ayarı",
+    "presets": {
+      "de": {
+        "optionLabel": "Almanya - Bewerbungsfoto (45 x 60 mm, 3:4)",
+        "mmLabel": "45 x 60 mm @ 300 DPI",
+        "note": "Klasik Alman Bewerbungsfoto portre oranı (AGG kapsamında isteğe bağlı, geleneksel firmalarda yaygın)."
+      },
+      "jp": {
+        "optionLabel": "Japonya - Rirekisho (30 x 40 mm, 3:4)",
+        "mmLabel": "30 x 40 mm @ 300 DPI",
+        "note": "İş kıyafetli ve düz açık arka planlı standart Japon Rirekisho kimlik portre ölçüsü."
+      },
+      "eu": {
+        "optionLabel": "AB / İsviçre / BAE (35 x 45 mm, 7:9)",
+        "mmLabel": "35 x 45 mm @ 300 DPI",
+        "note": "Avrupa, İsviçre ve Körfez CV'lerinde yaygın kabul gören portre çerçevesi (7:9 oranı)."
+      },
+      "li": {
+        "optionLabel": "LinkedIn / Profil Fotoğrafı (600 x 600 px, 1:1)",
+        "mmLabel": "1:1 Kare",
+        "note": "LinkedIn, GitHub ve Slack avatarları için yüksek çözünürlüklü temiz kare portre."
+      },
+      "us": {
+        "optionLabel": "Portfolyo / Konuşmacı Portresi (800 x 1000 px, 4:5)",
+        "mmLabel": "4:5 Dikey",
+        "note": "Kişisel web siteleri ve portfolyo başlıkları için idealdir (ABD/İngiltere kurumsal CV'lerinde fotoğraftan kaçının)."
+      }
+    },
+    "uploadBtn": "Fotoğraf Yükle (JPG / PNG / WebP)",
+    "sampleBtn": "Örnek Portreyi Yükle",
+    "zoomLabel": "Yakınlaştırma",
+    "panXLabel": "Yatay Konum",
+    "panYLabel": "Dikey Konum",
+    "brightLabel": "Parlaklık",
+    "contrastLabel": "Kontrast",
+    "guideToggleLabel": "Hizalama rehberini göster",
+    "bwLabel": "Klasik siyah-beyaz",
+    "formatLabel": "Dışa Aktarma Formatı",
+    "formatJpg": "JPEG (.jpg - hafif, CV ve PDF için en iyisi)",
+    "formatPng": "PNG (.png - kayıpsız)",
+    "downloadBtn": "Kırpılmış Fotoğrafı İndir",
+    "resetBtn": "Ayarları Sıfırla",
+    "previewHeading": "Canlı Kırpma Önizlemesi (ayarlamak için sürükleyin)",
+    "overlayNote": "Mavi oval ve yeşil omuz rehberi yalnızca önizleme katmanıdır ve indirilen dosyaya {never} kaydedilmez. Bu araç resmi biyometrik pasaport veya vize doğrulaması için değil, CV ve profil fotoğrafları içindir.",
+    "overlayNever": "asla",
+    "sampleCanvasLabel": "ÖRNEK PORTRE",
+    "errDecode": "Bu görsel çözümlenemedi. Lütfen JPG, PNG veya WebP formatında bir portre deneyin.",
+    "errNoImage": "Lütfen önce bir fotoğraf yükleyin veya örnek portreyi açın.",
+    "dlStatusTemplate": "{file} indirildi ({size} KB)."
+  },
+  "guide": {
+    "tableHeading": "Hızlı Referans: CV'nize Fotoğraf Koymalı mısınız?",
+    "thMarket": "Pazar",
+    "thNorm": "Fotoğraf Kuralı",
+    "thSize": "Tipik Portre Ölçüsü",
+    "markets": {
+      "us": "ABD",
+      "ca": "Kanada",
+      "uk": "İngiltere",
+      "ie": "İrlanda",
+      "au": "Avustralya",
+      "de": "Almanya",
+      "jp": "Japonya (Rirekisho)",
+      "ch": "İsviçre",
+      "ae": "BAE",
+      "euRegional": "AB Bölgesel"
+    },
+    "row1Norm": "CV'de kaçının",
+    "row1Size": "Portrenizi yalnızca LinkedIn'de (1:1) kullanın.",
+    "row2Norm": "İsteğe bağlı (Geleneksel)",
+    "row2Size": "45 x 60 mm (3:4 dikey, 531 x 709 px @ 300 DPI)",
+    "row3Norm": "Zorunlu (Geleneksel)",
+    "row3Size": "30 x 40 mm (3:4 dikey, 354 x 472 px @ 300 DPI)",
+    "row4Norm": "İsteğe bağlı (Yaygın)",
+    "row4Size": "35 x 45 mm (7:9 dikey, 413 x 531 px @ 300 DPI)",
+    "tipsHeading": "Güven Veren CV Portresi İçin Kadraj İpuçları",
+    "tips": [
+      {
+        "lead": "Işık kaynağına dönün:",
+        "body": "Dolaylı gün ışığı alan bir pencerenin karşısında durun; sert tepe gölgelerinden veya başınızın arkasındaki parlak arka ışıktan kaçının."
+      },
+      {
+        "lead": "Sade, dikkati dağıtmayan arka plan:",
+        "body": "Açık gri, kırık beyaz veya hafif bulanık ofis tonları dikkati doğrudan ifadenizde tutar."
+      },
+      {
+        "lead": "Göz hizası uyumu:",
+        "body": "Gözlerinizi kesikli yatay çizgiye yakın konumlandırın; saç üstünde rahat boşluk ve altta omuzlarınız görünsün."
+      },
+      {
+        "lead": "Pasaport sertliğinden uzak durun:",
+        "body": "Biyometrik pasaport aksine Almanya, İsviçre ve LinkedIn portrelerinde sıcak ve rahat bir tebessüm iyi etki bırakır (Japon Rirekisho için daha resmi duruş koruyun)."
+      }
+    ],
+    "faqHeading": "Sıkça Sorulan Sorular",
+    "faqs": [
+      {
+        "q": "Kırpma sırasında fotoğrafım bir yere yükleniyor mu?",
+        "a": "Hayır. Tüm boyutlandırma, kaydırma, renk ayarları ve JPEG/PNG dönüştürme HTML5 Canvas ile doğrudan tarayıcınızda gerçekleşir."
+      },
+      {
+        "q": "Bunu resmi pasaport veya vize başvurusunda kullanabilir miyim?",
+        "a": "Hayır. Resmi devlet portalları katı biyometrik kontroller (baş yüksekliği mm oranı, gölge sınırı ve meta veri kuralları) uygular. Bu aracı yalnızca CV, özgeçmiş ve profil fotoğrafları için kullanın."
+      }
+    ]
+  }
+}

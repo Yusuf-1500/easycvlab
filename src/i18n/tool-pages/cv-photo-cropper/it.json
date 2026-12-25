@@ -1,0 +1,139 @@
+{
+  "code": "it",
+  "slug": "cv-photo-cropper",
+  "meta": {
+    "title": "Ritaglio Foto CV - Germania, Giappone 3x4, UE e LinkedIn",
+    "description": "Ritaglia la foto del tuo CV localmente nel browser a 300 DPI per Germania (45x60 mm), Giappone (30x40 mm), UE/EAU (35x45 mm) e LinkedIn.",
+    "heading": "Ritaglio Foto CV e Guida ai Formati",
+    "summary": "Ridimensiona e allinea il tuo ritratto per candidatura ai formati esatti di ogni paese senza caricare la foto su alcun server esterno. Trascina direttamente sull'anteprima per inquadrare occhi e spalle.",
+    "breadcrumbLabel": "Ritaglio foto CV",
+    "privacyNote": "HTML5 Canvas 100% locale - il tuo ritratto non lascia mai il dispositivo",
+    "nextStepHeading": "Prossimo passo consigliato",
+    "schemaName": "Ritaglio Foto CV per Paese",
+    "schemaDescription": "Strumento gratuito nel browser per ritagliare foto CV con preset per Germania (45x60 mm), Giappone Rirekisho (30x40 mm), UE/Svizzera/EAU (35x45 mm), LinkedIn quadrato e ritratti 4:5."
+  },
+  "nextSteps": [
+    {
+      "key": "pdf-dossier-merger",
+      "title": "Unione dossier di candidatura",
+      "desc": "Unisci CV, lettera di presentazione e certificati in un unico PDF."
+    },
+    {
+      "key": "country-cv-checklist",
+      "title": "Checklist CV per paese",
+      "desc": "Verifica se il paese di destinazione prevede la foto o consiglia di evitarla."
+    },
+    {
+      "key": "email-signature-vcard",
+      "title": "Firma e-mail e vCard QR",
+      "desc": "Crea una firma e-mail coordinata e un biglietto da visita digitale con QR."
+    }
+  ],
+  "workspace": {
+    "presetLabel": "Preset Paese / Piattaforma",
+    "presets": {
+      "de": {
+        "optionLabel": "Germania - Bewerbungsfoto (45 x 60 mm, 3:4)",
+        "mmLabel": "45 x 60 mm @ 300 DPI",
+        "note": "Formato classico Bewerbungsfoto tedesco (facoltativo per la legge AGG, comune nelle aziende tradizionali)."
+      },
+      "jp": {
+        "optionLabel": "Giappone - Rirekisho (30 x 40 mm, 3:4)",
+        "mmLabel": "30 x 40 mm @ 300 DPI",
+        "note": "Misura standard del ritratto Rirekisho giapponese in abbigliamento formale su sfondo chiaro uniforme."
+      },
+      "eu": {
+        "optionLabel": "UE / Svizzera / EAU (35 x 45 mm, 7:9)",
+        "mmLabel": "35 x 45 mm @ 300 DPI",
+        "note": "Inquadratura ampiamente accettata per CV europei, svizzeri e del Golfo (rapporto 7:9)."
+      },
+      "li": {
+        "optionLabel": "LinkedIn / Avatar profilo (600 x 600 px, 1:1)",
+        "mmLabel": "1:1 Quadrato",
+        "note": "Ritratto quadrato ad alta risoluzione adatto per avatar su LinkedIn, GitHub e Slack."
+      },
+      "us": {
+        "optionLabel": "Portfolio / Relatore (800 x 1000 px, 4:5)",
+        "mmLabel": "4:5 Verticale",
+        "note": "Ideale per siti personali, bio di relatori e intestazioni portfolio (evita foto sui CV aziendali US/UK)."
+      }
+    },
+    "uploadBtn": "Carica foto (JPG / PNG / WebP)",
+    "sampleBtn": "Carica ritratto di esempio",
+    "zoomLabel": "Zoom",
+    "panXLabel": "Posizione orizzontale",
+    "panYLabel": "Posizione verticale",
+    "brightLabel": "Luminosità",
+    "contrastLabel": "Contrasto",
+    "guideToggleLabel": "Mostra guida di allineamento",
+    "bwLabel": "Bianco e nero classico",
+    "formatLabel": "Formato di esportazione",
+    "formatJpg": "JPEG (.jpg - compatto, ideale per CV e PDF)",
+    "formatPng": "PNG (.png - senza perdita)",
+    "downloadBtn": "Scarica foto ritagliata",
+    "resetBtn": "Reimposta regolazioni",
+    "previewHeading": "Anteprima dal vivo (trascina l'immagine per regolare)",
+    "overlayNote": "L'ovale blu e la guida verde delle spalle sono solo livelli di anteprima e non vengono {never} salvati nel file scaricato. Questo strumento è pensato per foto CV e profili, non per passaporti o visti biometrici ufficiali.",
+    "overlayNever": "mai",
+    "sampleCanvasLabel": "RITRATTO ESEMPIO",
+    "errDecode": "Impossibile decodificare l'immagine. Prova con un ritratto JPG, PNG o WebP.",
+    "errNoImage": "Carica prima una foto oppure apri il ritratto di esempio.",
+    "dlStatusTemplate": "Scaricato {file} ({size} KB)."
+  },
+  "guide": {
+    "tableHeading": "Riferimento rapido: inserire una foto nel CV?",
+    "thMarket": "Mercato",
+    "thNorm": "Norma foto",
+    "thSize": "Dimensione tipica",
+    "markets": {
+      "us": "USA",
+      "ca": "Canada",
+      "uk": "Regno Unito",
+      "ie": "Irlanda",
+      "au": "Australia",
+      "de": "Germania",
+      "jp": "Giappone (Rirekisho)",
+      "ch": "Svizzera",
+      "ae": "EAU",
+      "euRegional": "UE regionale"
+    },
+    "row1Norm": "Evitare nel CV",
+    "row1Size": "Usa la foto solo su LinkedIn (1:1).",
+    "row2Norm": "Facoltativa (Tradizionale)",
+    "row2Size": "45 x 60 mm (verticale 3:4, 531 x 709 px @ 300 DPI)",
+    "row3Norm": "Richiesta (Tradizionale)",
+    "row3Size": "30 x 40 mm (verticale 3:4, 354 x 472 px @ 300 DPI)",
+    "row4Norm": "Facoltativa (Comune)",
+    "row4Size": "35 x 45 mm (verticale 7:9, 413 x 531 px @ 300 DPI)",
+    "tipsHeading": "Consigli di inquadratura per una foto CV credibile",
+    "tips": [
+      {
+        "lead": "Guardare verso la luce:",
+        "body": "Posizionati davanti a una finestra con luce naturale indiretta; evita ombre dure dall'alto o controluce dietro la testa."
+      },
+      {
+        "lead": "Sfondo semplice e pulito:",
+        "body": "Grigio chiaro, bianco caldo o un ufficio leggermente sfocato mantengono l'attenzione sul tuo sguardo."
+      },
+      {
+        "lead": "Allineamento linea occhi:",
+        "body": "Posiziona gli occhi vicino alla linea orizzontale tratteggiata, lasciando margine sopra i capelli e mostrando le spalle in basso."
+      },
+      {
+        "lead": "Niente rigidità da passaporto:",
+        "body": "A differenza dei documenti biometrici, un sorriso naturale a labbra chiuse funziona molto bene in Germania, Svizzera e LinkedIn (postura formale per il Rirekisho)."
+      }
+    ],
+    "faqHeading": "Domande frequenti",
+    "faqs": [
+      {
+        "q": "La mia foto viene caricata da qualche parte durante il ritaglio?",
+        "a": "No. Ridimensionamento, spostamento, regolazioni cromatiche ed esportazione JPEG/PNG avvengono esclusivamente nel browser tramite HTML5 Canvas."
+      },
+      {
+        "q": "Posso usarla per un passaporto o visto ufficiale?",
+        "a": "No. I portali governativi applicano rigidi controlli biometrici (altezza esatta del viso in mm, soglie di ombra e metadati). Usa questo strumento solo per CV e immagini profilo."
+      }
+    ]
+  }
+}

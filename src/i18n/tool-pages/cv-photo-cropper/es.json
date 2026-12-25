@@ -1,0 +1,139 @@
+{
+  "code": "es",
+  "slug": "cv-photo-cropper",
+  "meta": {
+    "title": "Recortador de Foto para CV - Alemania, Japón 3x4, UE y LinkedIn",
+    "description": "Recorta tu foto de currículum localmente en el navegador con formatos a 300 DPI para Alemania (45x60 mm), Japón (30x40 mm), UE/EAU (35x45 mm) y LinkedIn.",
+    "heading": "Recortador de Foto para CV y Guía de Tamaños",
+    "summary": "Ajusta y encuadra tu retrato laboral al tamaño oficial de cada país sin subir la imagen a ningún servidor externo. Arrastra directamente sobre el lienzo para centrar ojos y hombros.",
+    "breadcrumbLabel": "Recortador de foto CV",
+    "privacyNote": "100% local con HTML5 Canvas: tu foto nunca sale de tu dispositivo",
+    "nextStepHeading": "Siguiente paso sugerido",
+    "schemaName": "Recortador de Foto para CV por País",
+    "schemaDescription": "Herramienta gratuita en el navegador para recortar fotos de CV con ajustes para Alemania (45x60 mm), Japón Rirekisho (30x40 mm), UE/Suiza/EAU (35x45 mm), LinkedIn y 4:5."
+  },
+  "nextSteps": [
+    {
+      "key": "pdf-dossier-merger",
+      "title": "Unificador de dossier PDF",
+      "desc": "Combina tu CV, carta de presentación y diplomas en un solo archivo PDF."
+    },
+    {
+      "key": "country-cv-checklist",
+      "title": "Lista de control por país",
+      "desc": "Comprueba si el país destino espera fotografía o recomienda evitarla."
+    },
+    {
+      "key": "email-signature-vcard",
+      "title": "Firma de correo y vCard QR",
+      "desc": "Crea una firma profesional a juego y una tarjeta digital escaneable."
+    }
+  ],
+  "workspace": {
+    "presetLabel": "Ajuste por país o plataforma",
+    "presets": {
+      "de": {
+        "optionLabel": "Alemania - Bewerbungsfoto (45 x 60 mm, 3:4)",
+        "mmLabel": "45 x 60 mm @ 300 DPI",
+        "note": "Proporción clásica de Bewerbungsfoto en Alemania (opcional según AGG, frecuente en empresas tradicionales)."
+      },
+      "jp": {
+        "optionLabel": "Japón - Rirekisho (30 x 40 mm, 3:4)",
+        "mmLabel": "30 x 40 mm @ 300 DPI",
+        "note": "Tamaño estándar de retrato Rirekisho en Japón con vestimenta formal y fondo claro liso."
+      },
+      "eu": {
+        "optionLabel": "UE / Suiza / EAU (35 x 45 mm, 7:9)",
+        "mmLabel": "35 x 45 mm @ 300 DPI",
+        "note": "Encuadre ampliamente aceptado en CV europeos, suizos y del Golfo (proporción 7:9)."
+      },
+      "li": {
+        "optionLabel": "LinkedIn / Avatar de perfil (600 x 600 px, 1:1)",
+        "mmLabel": "1:1 Cuadrada",
+        "note": "Retrato cuadrado limpio y de alta resolución para LinkedIn, GitHub y Slack."
+      },
+      "us": {
+        "optionLabel": "Portafolio / Ponente (800 x 1000 px, 4:5)",
+        "mmLabel": "4:5 Vertical",
+        "note": "Ideal para webs personales o bios de ponentes (evita fotos en CV corporativos de EE. UU. o Reino Unido)."
+      }
+    },
+    "uploadBtn": "Subir foto (JPG / PNG / WebP)",
+    "sampleBtn": "Cargar retrato de ejemplo",
+    "zoomLabel": "Zoom",
+    "panXLabel": "Posición horizontal",
+    "panYLabel": "Posición vertical",
+    "brightLabel": "Brillo",
+    "contrastLabel": "Contraste",
+    "guideToggleLabel": "Mostrar guía de alineación",
+    "bwLabel": "Blanco y negro clásico",
+    "formatLabel": "Formato de descarga",
+    "formatJpg": "JPEG (.jpg - ligero, ideal para CV y PDF)",
+    "formatPng": "PNG (.png - sin pérdida)",
+    "downloadBtn": "Descargar foto recortada",
+    "resetBtn": "Restablecer ajustes",
+    "previewHeading": "Vista previa en vivo (arrastra para ajustar)",
+    "overlayNote": "El óvalo azul y la guía verde de hombros son solo referencias visuales y {never} se guardan en el archivo descargado. Esta herramienta es para fotos de CV y perfil, no para pasaportes ni visados biométricos oficiales.",
+    "overlayNever": "nunca",
+    "sampleCanvasLabel": "RETRATO EJEMPLO",
+    "errDecode": "No se pudo leer esa imagen. Prueba con un retrato JPG, PNG o WebP.",
+    "errNoImage": "Por favor, sube una foto o carga el retrato de ejemplo primero.",
+    "dlStatusTemplate": "Descargado {file} ({size} KB)."
+  },
+  "guide": {
+    "tableHeading": "Referencia rápida: ¿Debes incluir foto en tu CV?",
+    "thMarket": "Mercado",
+    "thNorm": "Norma de foto",
+    "thSize": "Tamaño habitual",
+    "markets": {
+      "us": "EE. UU.",
+      "ca": "Canadá",
+      "uk": "Reino Unido",
+      "ie": "Irlanda",
+      "au": "Australia",
+      "de": "Alemania",
+      "jp": "Japón (Rirekisho)",
+      "ch": "Suiza",
+      "ae": "EAU",
+      "euRegional": "UE Regional"
+    },
+    "row1Norm": "Evitar en el CV",
+    "row1Size": "Usa tu retrato solo en LinkedIn (1:1).",
+    "row2Norm": "Opcional (Tradicional)",
+    "row2Size": "45 x 60 mm (vertical 3:4, 531 x 709 px @ 300 DPI)",
+    "row3Norm": "Requerida (Tradicional)",
+    "row3Size": "30 x 40 mm (vertical 3:4, 354 x 472 px @ 300 DPI)",
+    "row4Norm": "Opcional (Común)",
+    "row4Size": "35 x 45 mm (vertical 7:9, 413 x 531 px @ 300 DPI)",
+    "tipsHeading": "Consejos de encuadre para una foto profesional",
+    "tips": [
+      {
+        "lead": "Mira hacia la luz:",
+        "body": "Colócate frente a una ventana con luz natural indirecta; evita sombras duras desde arriba o contraluz fuerte detrás."
+      },
+      {
+        "lead": "Fondo liso y despejado:",
+        "body": "Tonos gris suave, blanco roto o una oficina ligeramente desenfocada mantienen la atención en tu expresión."
+      },
+      {
+        "lead": "Línea de los ojos:",
+        "body": "Sitúa los ojos cerca de la línea horizontal discontinua, dejando espacio cómodo sobre el cabello y mostrando los hombros abajo."
+      },
+      {
+        "lead": "Sin rigidez de pasaporte:",
+        "body": "A diferencia de los documentos biométricos, una sonrisa natural y cerrada funciona muy bien en Alemania, Suiza y LinkedIn (mantén postura formal para Rirekisho en Japón)."
+      }
+    ],
+    "faqHeading": "Preguntas frecuentes",
+    "faqs": [
+      {
+        "q": "¿Se sube mi fotografía a algún servidor al recortarla?",
+        "a": "No. Todo el recorte, encuadre, ajuste de color y codificación JPEG/PNG ocurre dentro de tu navegador mediante HTML5 Canvas."
+      },
+      {
+        "q": "¿Sirve para un pasaporte o visado oficial?",
+        "a": "No. Los portales gubernamentales exigen controles biométricos estrictos (altura exacta del rostro, umbrales de sombra y metadatos). Usa esta herramienta solo para CV y perfiles."
+      }
+    ]
+  }
+}

@@ -6,8 +6,10 @@ const MSG_DIR = path.resolve('src/i18n/messages');
 const TOOLS_DIR = path.resolve('src/i18n/tools');
 const LEGAL_DIR = path.resolve('src/i18n/legal');
 const HUBS_DIR = path.resolve('src/i18n/hubs');
+const TOOL_PAGES_DIR = path.resolve('src/i18n/tool-pages');
 const LEGAL_SLUGS = ['about', 'contact', 'editorial-policy', 'privacy-policy', 'terms'];
 const HUB_SLUGS = ['countries', 'resume-examples', 'cover-letters', 'email-scripts', 'interview-questions', 'guides'];
+const LOCALIZED_TOOL_SLUGS = ['cv-photo-cropper'];
 const ORIGIN = 'https://www.easycvlab.com';
 
 const errors = [];
@@ -140,6 +142,23 @@ const activeHubLocales = validateJsonDir(HUBS_DIR, 'hubs', (parsed, code, f) => 
   }
 });
 
+const activeToolPageLocales = {};
+for (const slug of LOCALIZED_TOOL_SLUGS) {
+  const dir = path.join(TOOL_PAGES_DIR, slug);
+  activeToolPageLocales[slug] = validateJsonDir(dir, `tool-pages/${slug}`, (parsed, code, f) => {
+    if (parsed.code !== code) errors.push(`[TOOL PAGE CODE] tool-pages/${slug}/${f} code=${parsed.code}`);
+    if (parsed.slug !== slug) errors.push(`[TOOL PAGE SLUG] tool-pages/${slug}/${f} slug=${parsed.slug}`);
+    if (slug === 'cv-photo-cropper') {
+      if (!parsed.workspace?.overlayNote?.includes('{never}')) {
+        errors.push(`[PLACEHOLDER] tool-pages/${slug}/${f} workspace.overlayNote icinde {never} olmali`);
+      }
+      if (!parsed.workspace?.dlStatusTemplate?.includes('{file}') || !parsed.workspace?.dlStatusTemplate?.includes('{size}')) {
+        errors.push(`[PLACEHOLDER] tool-pages/${slug}/${f} workspace.dlStatusTemplate icinde {file}/{size} olmali`);
+      }
+    }
+  });
+}
+
 if (!fs.existsSync(DIST)) {
   errors.push('[DIST YOK] Once npm run build calistirin.');
 } else {
@@ -269,6 +288,16 @@ if (!fs.existsSync(DIST)) {
       }
     }
   }
+  for (const slug of LOCALIZED_TOOL_SLUGS) {
+    const locs = activeToolPageLocales[slug] ?? [];
+    for (const loc of locs) {
+      const u = `${ORIGIN}${loc === 'en' ? `/tools/${slug}/` : `/${loc}/tools/${slug}/`}`;
+      const info = pageInfo.get(u);
+      if (!info || info.alternates.length !== locs.length + 1) {
+        errors.push(`[TOOL PAGE HREFLANG SAYI] ${u} -> ${info?.alternates.length ?? 'YOK'} (beklenen ${locs.length + 1})`);
+      }
+    }
+  }
 
   const smPath = path.join(DIST, 'sitemap-0.xml');
   const smCount = fs.existsSync(smPath)
@@ -280,6 +309,10 @@ if (!fs.existsSync(DIST)) {
   console.log(`Tools hub dilleri      : ${activeToolLocales.length} (${activeToolLocales.join(', ')})`);
   console.log(`Legal/Trust dilleri    : ${activeLegalLocales.length} (${activeLegalLocales.join(', ')})`);
   console.log(`Kategori hub dilleri   : ${activeHubLocales.length} (${activeHubLocales.join(', ')})`);
+  for (const slug of LOCALIZED_TOOL_SLUGS) {
+    const locs = activeToolPageLocales[slug] ?? [];
+    console.log(`Arac (${slug}): ${locs.length} (${locs.join(', ')})`);
+  }
   console.log(`Taranan HTML sayfa     : ${pageInfo.size}`);
   console.log(`Sitemap URL sayisi     : ${smCount}`);
   console.log(`Hreflang iceren sayfa  : ${hreflangPageCount}`);

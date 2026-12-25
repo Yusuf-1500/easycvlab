@@ -4,6 +4,7 @@ import { ACTIVE_LOCALES } from './index';
 import { ACTIVE_TOOL_LOCALES } from './tools';
 import { ACTIVE_LEGAL_LOCALES, LEGAL_SLUGS } from './legal';
 import { ACTIVE_HUB_LOCALES, HUB_SLUGS } from './hubs';
+import { LOCALIZED_TOOL_SLUGS, getToolPageLocales } from './toolPages';
 
 export interface AlternateLink {
   hreflang: string;
@@ -70,6 +71,16 @@ export function getTranslatedRouteMap(): Record<string, Partial<Record<Locale, s
       entry[loc] = loc === 'en' ? `/${slug}/` : `/${loc}/${slug}/`;
     }
     map[`hub:${slug}`] = entry;
+  }
+
+  for (const slug of LOCALIZED_TOOL_SLUGS) {
+    const locs = getToolPageLocales(slug);
+    if (locs.length === 0) continue;
+    const entry: Partial<Record<Locale, string>> = {};
+    for (const loc of locs) {
+      entry[loc] = loc === 'en' ? `/tools/${slug}/` : `/${loc}/tools/${slug}/`;
+    }
+    map[`tool:${slug}`] = entry;
   }
 
   return map;

@@ -4,6 +4,7 @@ import { SITE } from '../data/site';
 import { getMessages } from '../i18n/index';
 import { hasToolsLocale } from '../i18n/tools';
 import { getHubHref } from '../i18n/hubs';
+import { getToolPageHref, hasToolPageLocale } from '../i18n/toolPages';
 import type { Locale } from '../i18n/config';
 
 interface Props {
@@ -16,12 +17,12 @@ const pageUrl = `${SITE.url}/${locale}/`;
 const toolsHubHref = hasToolsLocale(locale) ? `/${locale}/tools/` : '/tools/';
 
 const toolHrefMap: Record<string, string> = {
-  'pdf-ats-simulator': '/tools/pdf-ats-simulator',
-  'ats-keyword-matcher': '/tools/ats-keyword-matcher',
-  'cv-photo-cropper': '/tools/cv-photo-cropper',
-  'job-offer-comparator': '/tools/job-offer-comparator',
-  'job-scam-scanner': '/tools/job-scam-scanner',
-  'job-application-tracker': '/tools/job-application-tracker',
+  'pdf-ats-simulator': getToolPageHref('pdf-ats-simulator', locale),
+  'ats-keyword-matcher': getToolPageHref('ats-keyword-matcher', locale),
+  'cv-photo-cropper': getToolPageHref('cv-photo-cropper', locale),
+  'job-offer-comparator': getToolPageHref('job-offer-comparator', locale),
+  'job-scam-scanner': getToolPageHref('job-scam-scanner', locale),
+  'job-application-tracker': getToolPageHref('job-application-tracker', locale),
 };
 
 const libraryHrefMap: Record<string, string> = {
@@ -115,9 +116,11 @@ const schema = {
         >
           <div class="flex items-center justify-between gap-2">
             <h3 class="text-base font-bold text-slate-900">{tool.title}</h3>
-            <span class="shrink-0 rounded bg-slate-100 px-1.5 py-0.5 text-[10px] font-bold text-slate-500">
-              {msg.home.enBadge}
-            </span>
+            {!hasToolPageLocale(tool.key, locale) && (
+              <span class="shrink-0 rounded bg-slate-100 px-1.5 py-0.5 text-[10px] font-bold text-slate-500">
+                {msg.home.enBadge}
+              </span>
+            )}
           </div>
           <p class="mt-2 flex-1 text-sm leading-relaxed text-slate-600">{tool.desc}</p>
           <span class="mt-4 text-xs font-semibold text-blue-600">{msg.home.openTool} &rarr;</span>

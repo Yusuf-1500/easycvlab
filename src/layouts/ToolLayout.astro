@@ -1,6 +1,8 @@
 ---
 import BaseLayout from './BaseLayout.astro';
 import AdSlot from '../components/AdSlot.astro';
+import { hasToolsLocale, getToolMessages } from '../i18n/tools';
+import type { Locale } from '../i18n/config';
 
 interface NextStep {
   title: string;
@@ -16,7 +18,9 @@ interface Props {
   breadcrumbLabel: string;
   privacyNote?: string;
   nextSteps?: NextStep[];
+  nextStepHeading?: string;
   schema?: Record<string, unknown>;
+  lang?: Locale;
 }
 
 const {
@@ -27,17 +31,27 @@ const {
   breadcrumbLabel,
   privacyNote = 'Runs 100% locally in your browser - zero file or text uploads',
   nextSteps = [],
+  nextStepHeading = 'Suggested Next Step',
   schema,
+  lang,
 } = Astro.props;
+
+const currentLocale: Locale = lang ?? 'en';
+const tm = getToolMessages(currentLocale);
+const homeHref = currentLocale === 'en' ? '/' : `/${currentLocale}/`;
+const toolsHref =
+  currentLocale !== 'en' && hasToolsLocale(currentLocale)
+    ? `/${currentLocale}/tools/`
+    : '/tools/';
 ---
 
-<BaseLayout title={title} description={description} schema={schema}>
+<BaseLayout lang={currentLocale} title={title} description={description} schema={schema}>
   <section class="border-b border-slate-200 bg-white">
     <div class="mx-auto max-w-6xl px-4 py-10 sm:px-6">
       <nav class="text-xs font-medium text-slate-500">
-        <a href="/" class="hover:text-blue-600">Home</a>
+        <a href={homeHref} class="hover:text-blue-600">{tm.ui.homeBreadcrumb}</a>
         <span class="mx-2">/</span>
-        <a href="/tools" class="hover:text-blue-600">Free Tools</a>
+        <a href={toolsHref} class="hover:text-blue-600">{tm.ui.toolsBreadcrumb}</a>
         <span class="mx-2">/</span>
         <span class="text-slate-800">{breadcrumbLabel}</span>
       </nav>
@@ -63,7 +77,7 @@ const {
 
     {nextSteps.length > 0 && (
       <div class="no-print mt-12 rounded-2xl border border-blue-200 bg-blue-50/50 p-6">
-        <p class="text-xs font-bold uppercase tracking-wider text-blue-700">Suggested Next Step</p>
+        <p class="text-xs font-bold uppercase tracking-wider text-blue-700">{nextStepHeading}</p>
         <div class="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {nextSteps.map((step) => (
             <a href={step.href} class="flex flex-col rounded-xl border border-slate-200 bg-white p-4 hover:border-blue-400 hover:shadow-xs transition">

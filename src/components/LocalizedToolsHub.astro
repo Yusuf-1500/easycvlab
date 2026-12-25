@@ -2,6 +2,7 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { SITE, TOOL_CATALOG, TOOL_CATEGORIES } from '../data/site';
 import { getToolMessages, getToolSlug } from '../i18n/tools';
+import { getToolPageHref, hasToolPageLocale } from '../i18n/toolPages';
 import type { Locale } from '../i18n/config';
 
 interface Props {
@@ -83,14 +84,14 @@ const schema = {
                 {badgeLabel && (
                   <span class="rounded-md bg-emerald-50 px-2 py-0.5 text-[11px] font-semibold text-emerald-700 ring-1 ring-emerald-200">{badgeLabel}</span>
                 )}
-                {!isDefault && (
+                {!isDefault && !hasToolPageLocale(slug, locale) && (
                   <span class="rounded bg-slate-100 px-1.5 py-0.5 text-[10px] font-bold text-slate-500">{tm.ui.enBadge}</span>
                 )}
               </div>
             </div>
             <h2 class="mt-4 text-xl font-bold text-slate-900">{title}</h2>
             <p class="mt-2 flex-1 text-sm leading-relaxed text-slate-600">{desc}</p>
-            <a href={tool.href} class="mt-6 inline-flex w-fit items-center rounded-lg bg-blue-600 px-4 py-2 text-sm font-semibold text-white hover:bg-blue-700 transition">
+            <a href={getToolPageHref(slug, locale)} class="mt-6 inline-flex w-fit items-center rounded-lg bg-blue-600 px-4 py-2 text-sm font-semibold text-white hover:bg-blue-700 transition">
               {tm.ui.openTool} &rarr;
             </a>
           </article>

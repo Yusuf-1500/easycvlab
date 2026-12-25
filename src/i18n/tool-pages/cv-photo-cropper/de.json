@@ -1,0 +1,139 @@
+{
+  "code": "de",
+  "slug": "cv-photo-cropper",
+  "meta": {
+    "title": "Bewerbungsfoto-Zuschnitt - Deutschland, Japan 3x4, EU & LinkedIn",
+    "description": "Schneide dein Bewerbungsfoto lokal im Browser auf 300 DPI für Deutschland (45x60 mm), Japan (30x40 mm), EU/VAE (35x45 mm) und LinkedIn zu.",
+    "heading": "Bewerbungsfoto-Zuschnitt & Größen-Guide",
+    "summary": "Passe dein Bewerbungsporträt ohne Server-Upload exakt an internationale Seitenverhältnisse an. Ziehe direkt auf der Vorschau, um Schultern und Augenlinie sauber auszurichten.",
+    "breadcrumbLabel": "Bewerbungsfoto-Zuschnitt",
+    "privacyNote": "100% lokales HTML5-Canvas - dein Foto verlässt niemals dein Gerät",
+    "nextStepHeading": "Empfohlener nächster Schritt",
+    "schemaName": "Bewerbungsfoto-Zuschnitt nach Land",
+    "schemaDescription": "Kostenloser Browser-Zuschnitt für Bewerbungsfotos mit Presets für Deutschland (45x60 mm), Japan Rirekisho (30x40 mm), EU/Schweiz/VAE (35x45 mm), LinkedIn und 4:5."
+  },
+  "nextSteps": [
+    {
+      "key": "pdf-dossier-merger",
+      "title": "Bewerbungsmappe zusammenfügen",
+      "desc": "Kombiniere Lebenslauf, Anschreiben und Zeugnisse in einer einzigen PDF-Datei."
+    },
+    {
+      "key": "country-cv-checklist",
+      "title": "Länder-CV-Checkliste",
+      "desc": "Prüfe, ob dein Zielland ein Foto erwartet oder davon abrät."
+    },
+    {
+      "key": "email-signature-vcard",
+      "title": "E-Mail-Signatur & QR-vCard",
+      "desc": "Erstelle eine passende geschäftliche E-Mail-Signatur und digitale Kontaktkarte."
+    }
+  ],
+  "workspace": {
+    "presetLabel": "Zielland / Plattform-Voreinstellung",
+    "presets": {
+      "de": {
+        "optionLabel": "Deutschland - Bewerbungsfoto (45 x 60 mm, 3:4)",
+        "mmLabel": "45 x 60 mm @ 300 DPI",
+        "note": "Klassisches deutsches Bewerbungsfoto-Format (nach AGG freiwillig, in traditionellen Branchen verbreitet)."
+      },
+      "jp": {
+        "optionLabel": "Japan - Rirekisho (30 x 40 mm, 3:4)",
+        "mmLabel": "30 x 40 mm @ 300 DPI",
+        "note": "Standardgröße für japanische Rirekisho-Porträts in Business-Kleidung vor hellem ruhigem Hintergrund."
+      },
+      "eu": {
+        "optionLabel": "EU / Schweiz / VAE (35 x 45 mm, 7:9)",
+        "mmLabel": "35 x 45 mm @ 300 DPI",
+        "note": "Weit verbreiteter Porträtzuschnitt für europäische, schweizerische und Golf-Lebensläufe (7:9)."
+      },
+      "li": {
+        "optionLabel": "LinkedIn / Profilbild (600 x 600 px, 1:1)",
+        "mmLabel": "1:1 Quadrat",
+        "note": "Hochauflösendes quadratisches Porträt für LinkedIn, GitHub und Slack-Avatare."
+      },
+      "us": {
+        "optionLabel": "Portfolio / Speaker-Foto (800 x 1000 px, 4:5)",
+        "mmLabel": "4:5 Hochformat",
+        "note": "Ideal für Websites und Speaker-Bios (Fotos in US-/UK-Lebensläufen bitte vermeiden)."
+      }
+    },
+    "uploadBtn": "Foto hochladen (JPG / PNG / WebP)",
+    "sampleBtn": "Beispielporträt laden",
+    "zoomLabel": "Zoom",
+    "panXLabel": "Horizontale Position",
+    "panYLabel": "Vertikale Position",
+    "brightLabel": "Helligkeit",
+    "contrastLabel": "Kontrast",
+    "guideToggleLabel": "Ausrichtungshilfe anzeigen",
+    "bwLabel": "Klassisch Schwarz-Weiß",
+    "formatLabel": "Exportformat",
+    "formatJpg": "JPEG (.jpg - kompakt, ideal für CV & PDF)",
+    "formatPng": "PNG (.png - verlustfrei)",
+    "downloadBtn": "Zugeschnittenes Foto herunterladen",
+    "resetBtn": "Anpassungen zurücksetzen",
+    "previewHeading": "Live-Vorschau (Bild zum Anpassen ziehen)",
+    "overlayNote": "Das blaue Oval und die grüne Schulterhilfe dienen nur zur Vorschau und werden {never} in die heruntergeladene Datei gespeichert. Nur für Bewerbungs- und Profilbilder gedacht, nicht für biometrische Pässe oder Visa.",
+    "overlayNever": "niemals",
+    "sampleCanvasLabel": "BEISPIELPORTRÄT",
+    "errDecode": "Dieses Bild konnte nicht geladen werden. Bitte wähle ein JPG-, PNG- oder WebP-Foto.",
+    "errNoImage": "Bitte lade zuerst ein Foto hoch oder nutze das Beispielporträt.",
+    "dlStatusTemplate": "{file} heruntergeladen ({size} KB)."
+  },
+  "guide": {
+    "tableHeading": "Kurzübersicht: Gehört ein Foto in deinen Lebenslauf?",
+    "thMarket": "Markt",
+    "thNorm": "Foto-Standard",
+    "thSize": "Typische Porträtgröße",
+    "markets": {
+      "us": "USA",
+      "ca": "Kanada",
+      "uk": "UK",
+      "ie": "Irland",
+      "au": "Australien",
+      "de": "Deutschland",
+      "jp": "Japan (Rirekisho)",
+      "ch": "Schweiz",
+      "ae": "VAE",
+      "euRegional": "EU-Region"
+    },
+    "row1Norm": "Im CV vermeiden",
+    "row1Size": "Porträt nur auf LinkedIn (1:1) nutzen.",
+    "row2Norm": "Optional (Traditionell)",
+    "row2Size": "45 x 60 mm (3:4 Hochformat, 531 x 709 px @ 300 DPI)",
+    "row3Norm": "Üblich / Pflicht (Traditionell)",
+    "row3Size": "30 x 40 mm (3:4 Hochformat, 354 x 472 px @ 300 DPI)",
+    "row4Norm": "Optional (Verbreitet)",
+    "row4Size": "35 x 45 mm (7:9 Hochformat, 413 x 531 px @ 300 DPI)",
+    "tipsHeading": "Tipps für ein glaubwürdiges Bewerbungsfoto",
+    "tips": [
+      {
+        "lead": "Blick Richtung Lichtquelle:",
+        "body": "Stelle dich gegenüber einem Fenster mit indirektem Tageslicht auf; vermeide harte Schatten von oben oder helles Gegenlicht."
+      },
+      {
+        "lead": "Ruhiger Hintergrund:",
+        "body": "Sanftes Grau, gebrochenes Weiß oder leicht unscharfe Bürofarben lenken den Blick direkt auf deine Ausstrahlung."
+      },
+      {
+        "lead": "Augenlinie ausrichten:",
+        "body": "Lege die Augen auf die gestrichelte Querlinie, mit ausreichend Platz über den Haaren und sichtbaren Schultern am unteren Rand."
+      },
+      {
+        "lead": "Kein strenger Passfoto-Blick:",
+        "body": "Anders als bei biometrischen Pässen wirkt ein freundliches, entspanntes Lächeln in Deutschland, der Schweiz und auf LinkedIn sehr gut (bei Rirekisho formell bleiben)."
+      }
+    ],
+    "faqHeading": "Häufige Fragen",
+    "faqs": [
+      {
+        "q": "Wird mein Foto beim Zuschneiden hochgeladen?",
+        "a": "Nein. Zuschnitt, Verschiebung, Helligkeit und JPEG/PNG-Export laufen ausschließlich in deinem Browser per HTML5-Canvas."
+      },
+      {
+        "q": "Kann ich das Foto für Reisepass oder Visum verwenden?",
+        "a": "Nein. Offizielle Behördenportale erzwingen strenge biometrische Prüfungen (exakte Kopfhöhe in mm, Schattenwerte, Metadaten). Nutze dieses Tool nur für Bewerbungen und Profile."
+      }
+    ]
+  }
+}
