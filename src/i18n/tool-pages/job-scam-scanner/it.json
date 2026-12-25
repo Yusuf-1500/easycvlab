@@ -1,0 +1,256 @@
+{
+  "code": "it",
+  "slug": "job-scam-scanner",
+  "meta": {
+    "title": "Scanner Annunci di Lavoro Sospetti e Truffe (Red Flags)",
+    "description": "Incolla un annuncio per rilevare localmente segnali di truffa (tasse anticipate, Telegram/WhatsApp, assegni falsi, furto documenti) e avvisi di cultura tossica.",
+    "heading": "Scanner di Truffe e Segnali d'Allarme negli Annunci",
+    "summary": "Prima di condividere telefono, CV o documenti d'identità con un nuovo datore, incolla l'annuncio per verificare schemi ricorrenti di frode e sovraccarico.",
+    "breadcrumbLabel": "Scanner Annunci Sospetti",
+    "privacyNote": "Controllo locale al 100% - gli annunci non vengono caricati né salvati",
+    "nextStepHeading": "Prossimo passo consigliato",
+    "schemaName": "Scanner Annunci di Lavoro Sospetti",
+    "schemaDescription": "Strumento gratuito nel browser che controlla annunci di lavoro alla ricerca di pagamenti anticipati, colloqui su Telegram/WhatsApp, richieste dati e segnali culturali."
+  },
+  "nextSteps": [
+    {
+      "key": "job-application-tracker",
+      "title": "Tracker Kanban Candidature",
+      "desc": "Salva gli annunci verificati nella tua bacheca locale privata con scadenze di follow-up."
+    },
+    {
+      "key": "ats-keyword-matcher",
+      "title": "Confronto Parole Chiave ATS",
+      "desc": "Adatta il tuo CV una volta confermato che l'annuncio appare legittimo."
+    },
+    {
+      "key": "job-offer-comparator",
+      "title": "Comparatore Offerte di Lavoro",
+      "desc": "Confronta paga oraria reale e costi di spostamento prima di firmare."
+    }
+  ],
+  "workspace": {
+    "inputLabel": "Incolla l'annuncio di lavoro o il messaggio del recruiter",
+    "inputPlaceholder": "Incolla qui il testo completo dell'annuncio, email o messaggio diretto...",
+    "scanBtn": "Scansiona annuncio",
+    "sampleScamBtn": "Esempio: Truffa",
+    "sampleCultureBtn": "Esempio: Cultura",
+    "sampleCleanBtn": "Esempio: Affidabile",
+    "clearBtn": "Pulisci",
+    "minLenError": "Incolla almeno un breve paragrafo dell'annuncio o del messaggio.",
+    "scoreHeading": "Punteggio di affidabilità",
+    "critHeading": "Allarmi critici / truffa",
+    "critSub": "Segnali ad alto rischio",
+    "warnHeading": "Prudenza / cultura",
+    "posCountTemplate": "{count} segnali positivi",
+    "posCountSingleTemplate": "{count} segnale positivo",
+    "findingsHeading": "Risultati dettagliati",
+    "copyBtn": "Copia report",
+    "copiedBtn": "Copiato!",
+    "verifyReminderLead": "Promemoria di verifica indipendente:",
+    "verifyReminderBody": "Nessun controllo automatico garantisce che un'azienda sia reale o fraudolenta. Verifica sempre la posizione sul dominio carriere ufficiale, non pagare mai in anticipo dispositivi o corsi e non inviare coordinate bancarie o documenti prima di un contratto firmato.",
+    "bandLow": "Basso rischio di allarme",
+    "verdictLow": "Nessun grave indizio di truffa rilevato. Verifica comunque il dominio ufficiale e le recensioni recenti.",
+    "bandHigh": "Alto rischio di truffa",
+    "verdictHigh": "Rilevati più indicatori gravi di frode. NON inviare denaro, assegni, dati bancari o copie di documenti.",
+    "bandElevated": "Prudenza elevata",
+    "verdictElevated": "Emerso almeno un segnale serio. Verifica il ruolo sul sito ufficiale dell'azienda prima di rispondere.",
+    "bandMixed": "Segnali misti",
+    "verdictMixed": "Sembra per lo più legittimo, ma alcuni dettagli meritano domande chiare durante il colloquio.",
+    "tagCritical": "RISCHIO TRUFFA",
+    "tagCaution": "PRUDENZA",
+    "tagCulture": "CHIEDERE AL COLLOQUIO",
+    "tagPositive": "POSITIVO",
+    "cuePrefixTemplate": "Indizio: \"{match}\"",
+    "noFindingsText": "Nessun segnale automatico rilevato. Verifica sempre il sito dell'azienda in autonomia.",
+    "exclamTitle": "Eccesso di punti esclamativi",
+    "exclamMatchTemplate": "{count} punti esclamativi rilevati",
+    "exclamAdvice": "Una punteggiatura esagerata è insolita negli annunci aziendali professionali.",
+    "missingPayTitle": "Nessuna fascia retributiva indicata",
+    "missingPayMatch": "Valuta / stipendio mancante",
+    "missingPayAdvice": "Non indica necessariamente una truffa, ma chiarire subito il budget fa risparmiare tempo.",
+    "reportTitleTemplate": "Report analisi annuncio - Punteggio: {score}/100 ({band})",
+    "reportStatsTemplate": "Critici: {crit} | Prudenza/Cultura: {warn} | Positivi: {pos}",
+    "samples": {
+      "scam": "ASSUNZIONE URGENTE OGGI!!! Soldi facili da casa!! Guadagna 600 EUR al giorno in 1-2 ore senza esperienza!\nNessun colloquio richiesto! Scrivici su Telegram o WhatsApp oppure a selezioni2026@gmail.com. Invieremo un assegno per comprare un laptop dal fornitore approvato; serve la tassa di iscrizione e una copia della carta d'identità!",
+      "culture": "Junior Marketing Coordinator (Prima Esperienza)\nStartup dinamica cerca un rockstar ninja tuttofare! Qui siamo come una famiglia.\nRequisiti: almeno 5+ anni di esperienza B2B, SEO e design. Reperibilità 24/7 e straordinari non pagati.",
+      "clean": "Data Analyst (Ibrido - Milano)\nRetribuzione: EUR 48.000 - 56.000 più bonus annuale, 25 giorni di ferie pagate e fondo pensione.\nIter: chiamata HR di 20 minuti, colloquio tecnico SQL di 45 minuti e incontro finale con il responsabile. Candidarsi tramite il portale ufficiale."
+    },
+    "rules": [
+      {
+        "id": "upfront_fee",
+        "title": "Richiesta di pagamento o tassa iniziale",
+        "severity": "critical",
+        "weight": 36,
+        "matchTerms": "tassa di iscrizione|quota di partecipazione|pagamento anticipato|deposito cauzionale|pagare per iniziare|corso a pagamento",
+        "advice": "Le aziende serie non chiedono mai denaro per candidarsi, formarsi o sbloccare incarichi."
+      },
+      {
+        "id": "equipment_check",
+        "title": "Truffa assegno / acquisto attrezzatura",
+        "severity": "critical",
+        "weight": 36,
+        "matchTerms": "fornitore approvato|acquistare attrezzatura|comprare un laptop|invieremo un assegno|assegno elettronico|rimborso successivo",
+        "advice": "Le aziende legittime spediscono direttamente i dispositivi invece di inviare assegni per terze parti."
+      },
+      {
+        "id": "crypto_wire",
+        "title": "Cripto, buoni regalo o bonifici",
+        "severity": "critical",
+        "weight": 35,
+        "matchTerms": "bitcoin|cripto|usdt|buono regalo|western union|moneygram|bonifico istantaneo",
+        "advice": "I truffatori preferiscono pagamenti irreversibili."
+      },
+      {
+        "id": "messaging_app",
+        "title": "Selezione solo via app di messaggistica",
+        "severity": "critical",
+        "weight": 30,
+        "matchTerms": "telegram|whatsapp|signal|colloquio solo testuale",
+        "advice": "Diffida dei processi svolti esclusivamente su Telegram o WhatsApp."
+      },
+      {
+        "id": "sensitive_id",
+        "title": "Richiesta anticipata documenti o conto",
+        "severity": "critical",
+        "weight": 32,
+        "matchTerms": "carta d'identità|copia del passaporto|iban|carta di credito|cvv|codice fiscale|coordinate bancarie",
+        "advice": "Non inviare mai dati bancari o scansioni di documenti prima della firma del contratto."
+      },
+      {
+        "id": "no_interview",
+        "title": "Assunzione immediata senza colloquio",
+        "severity": "critical",
+        "weight": 28,
+        "matchTerms": "senza colloquio|nessun colloquio|assunzione immediata|lavoro garantito|offerta garantita",
+        "advice": "Ogni azienda reale prevede almeno una conversazione dal vivo prima di fare un'offerta."
+      },
+      {
+        "id": "reshipping",
+        "title": "Rispedizione pacchi da casa",
+        "severity": "critical",
+        "weight": 34,
+        "matchTerms": "rispedire pacchi|ricevere pacchi|mystery shopper|ispezionare pacchi",
+        "advice": "Le offerte di inoltro pacchi da casa sono spesso collegate a frodi."
+      },
+      {
+        "id": "free_email",
+        "title": "Dominio email gratuito",
+        "severity": "caution",
+        "weight": 14,
+        "matchTerms": "gmail|yahoo|hotmail|outlook|yandex",
+        "advice": "I grandi brand raramente assumono utilizzando indirizzi email gratuiti."
+      },
+      {
+        "id": "unrealistic_pay",
+        "title": "Guadagni irrealistici o soldi facili",
+        "severity": "caution",
+        "weight": 18,
+        "matchTerms": "soldi facili|guadagni illimitati|pagamento giornaliero|1-2 ore al giorno",
+        "advice": "Stipendi altissimi con compiti minimi richiedono forte scetticismo."
+      },
+      {
+        "id": "urgency",
+        "title": "Urgenza artificiale o pressione",
+        "severity": "caution",
+        "weight": 10,
+        "matchTerms": "assunzione urgente|posti limitati|rispondi subito|non condividere",
+        "advice": "La fretta serve a scoraggiare le verifiche indipendenti."
+      },
+      {
+        "id": "vague_tasks",
+        "title": "Compiti vaghi / clic pagati",
+        "severity": "caution",
+        "weight": 8,
+        "matchTerms": "mettere like|cliccare link|valutare prodotti|semplici compiti online",
+        "advice": "Spesso associati a truffe basate su task a pagamento."
+      },
+      {
+        "id": "family_cue",
+        "title": "Espressione \"come una famiglia\"",
+        "severity": "culture",
+        "weight": 6,
+        "matchTerms": "come una famiglia|grande famiglia|work hard play hard",
+        "advice": "Chiedi al colloquio orari reali, ferie e confini fuori ufficio."
+      },
+      {
+        "id": "buzzwords",
+        "title": "Eccesso di buzzword / ruoli vaghi",
+        "severity": "culture",
+        "weight": 6,
+        "matchTerms": "rockstar|ninja|guru|tuttofare|tanti cappelli",
+        "advice": "Chiarisci quali sono le 3 priorità principali della posizione."
+      },
+      {
+        "id": "overtime_cue",
+        "title": "Straordinari / reperibilità continua",
+        "severity": "culture",
+        "weight": 8,
+        "matchTerms": "straordinari non pagati|24/7|reperibilità|fine settimana|sempre raggiungibile",
+        "advice": "Verifica orari contrattuali e compenso per eventuali reperibilità."
+      },
+      {
+        "id": "junior_senior_mismatch",
+        "title": "Disallineamento junior vs. senior",
+        "severity": "culture",
+        "weight": 7,
+        "matchTerms": "junior|prima esperienza|stage|neolaureato",
+        "advice": "Titolo junior abbinato a 5+ anni di esperienza segnala requisiti poco chiari."
+      },
+      {
+        "id": "salary_transparent",
+        "title": "Trasparenza salariale presente",
+        "severity": "positive",
+        "weight": 5,
+        "matchTerms": "EUR|USD|GBP|CHF",
+        "advice": "Indicare una fascia retributiva concreta è un ottimo segnale di trasparenza."
+      },
+      {
+        "id": "structured_interview",
+        "title": "Iter di selezione strutturato",
+        "severity": "positive",
+        "weight": 4,
+        "matchTerms": "colloquio tecnico|ferie pagate|fondo pensione|portale ufficiale|chiamata hr|welfare",
+        "advice": "Fasi chiare e benefit standard corrispondono a processi aziendali consolidati."
+      }
+    ]
+  },
+  "guide": {
+    "patternsHeading": "I 5 schemi di truffa lavorativa più frequenti",
+    "patterns": [
+      {
+        "lead": "Assegni falsi / attrezzatura:",
+        "body": "Promettono un assegno per comprare un portatile presso un \"fornitore approvato\"; poi l'assegno risulta scoperto."
+      },
+      {
+        "lead": "Colloqui solo via chat:",
+        "body": "Le aziende reali assumono raramente solo su Telegram o WhatsApp senza videochiamata."
+      },
+      {
+        "lead": "Pagamenti anticipati:",
+        "body": "Nessun datore serio chiede quote per candidature, corsi o sblocco di compiti."
+      },
+      {
+        "lead": "Rispedizione pacchi:",
+        "body": "Ricevere e inoltrare pacchi da casa è frequentemente legato a merce rubata."
+      },
+      {
+        "lead": "Email gratuite falsificate:",
+        "body": "Messaggi a nome di grandi aziende inviati da @gmail.com richiedono massima cautela."
+      }
+    ],
+    "vsHeading": "Segnali di truffa vs. cultura aziendale",
+    "vsBody": "Frasi come \"siamo come una famiglia\" o \"junior con 5+ anni di esperienza\" non indicano frode — segnalano solo aspetti da chiarire in sede di colloquio.",
+    "faqHeading": "Domande frequenti",
+    "faqs": [
+      {
+        "q": "Questo strumento inserisce aziende reali in lista nera?",
+        "a": "No. Analizza solo il testo incollato localmente nel browser senza salvare dati."
+      },
+      {
+        "q": "Una piccola impresa che usa Gmail è automaticamente una truffa?",
+        "a": "Non necessariamente. Per questo l'avviso è moderato. Verifica sede, telefono e fai un incontro in presenza o video."
+      }
+    ]
+  }
+}

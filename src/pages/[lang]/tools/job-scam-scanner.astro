@@ -1,0 +1,20 @@
+---
+import LocalizedJobScamScanner from '../../../components/LocalizedJobScamScanner.astro';
+import { getNonDefaultToolPageLocales } from '../../../i18n/toolPages';
+import type { Locale } from '../../../i18n/config';
+
+export function getStaticPaths() {
+  return getNonDefaultToolPageLocales('job-scam-scanner').map((lang) => ({
+    params: { lang },
+    props: { locale: lang },
+  }));
+}
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+---
+
+<LocalizedJobScamScanner locale={locale} />

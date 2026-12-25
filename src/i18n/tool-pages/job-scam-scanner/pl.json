@@ -1,0 +1,256 @@
+{
+  "code": "pl",
+  "slug": "job-scam-scanner",
+  "meta": {
+    "title": "Skaner Fałszywych Ofert Pracy i Red Flags (Lokalnie)",
+    "description": "Wklej ogłoszenie o pracę, aby lokalnie wykryć sygnały oszustwa (opłaty wstępne, Telegram/WhatsApp, fałszywe czeki, skan dowodu) oraz ostrzeżenia o kulturze.",
+    "heading": "Skaner Oszustw i Czerwonych Flag w Ogłoszeniach",
+    "summary": "Zanim podasz numer telefonu, CV lub dane dowodu, wklej treść oferty poniżej, aby sprawdzić typowe schematy wyłudzeń i sygnały wypalenia.",
+    "breadcrumbLabel": "Skaner Fałszywych Ofert",
+    "privacyNote": "100% lokalna analiza wzorców - ogłoszenia nie są wysyłane",
+    "nextStepHeading": "Sugerowany kolejny krok",
+    "schemaName": "Skaner Fałszywych Ofert Pracy",
+    "schemaDescription": "Darmowe narzędzie w przeglądarce sprawdzające oferty pracy pod kątem opłat wstępnych, rekrutacji na Telegram/WhatsApp, wyłudzeń danych i kultury pracy."
+  },
+  "nextSteps": [
+    {
+      "key": "job-application-tracker",
+      "title": "Tablica Kanban Aplikacji",
+      "desc": "Zapisuj zweryfikowane oferty w prywatnej tablicy lokalnej z terminami follow-up."
+    },
+    {
+      "key": "ats-keyword-matcher",
+      "title": "Dopasowanie Słów Kluczowych ATS",
+      "desc": "Dopasuj CV dopiero po potwierdzeniu, że ogłoszenie wygląda wiarygodnie."
+    },
+    {
+      "key": "job-offer-comparator",
+      "title": "Porównywarka Ofert Pracy",
+      "desc": "Porównaj realną stawkę godzinową i dojazdy przed podpisaniem umowy."
+    }
+  ],
+  "workspace": {
+    "inputLabel": "Wklej treść ogłoszenia lub wiadomość rekrutera",
+    "inputPlaceholder": "Wklej tutaj pełny tekst oferty, e-maila lub wiadomości bezpośredniej...",
+    "scanBtn": "Skanuj ogłoszenie",
+    "sampleScamBtn": "Przykład: Oszustwo",
+    "sampleCultureBtn": "Przykład: Kultura",
+    "sampleCleanBtn": "Przykład: Uczciwa",
+    "clearBtn": "Wyczyść",
+    "minLenError": "Wklej przynajmniej krótki akapit ogłoszenia lub wiadomości.",
+    "scoreHeading": "Wskaźnik wiarygodności",
+    "critHeading": "Krytyczne / ryzyko oszustwa",
+    "critSub": "Sygnały wysokiego ryzyka",
+    "warnHeading": "Ostrzeżenia / kultura",
+    "posCountTemplate": "{count} pozytywnych sygnałów",
+    "posCountSingleTemplate": "{count} pozytywny sygnał",
+    "findingsHeading": "Szczegółowe wyniki",
+    "copyBtn": "Kopiuj raport",
+    "copiedBtn": "Skopiowano!",
+    "verifyReminderLead": "Przypomnienie o samodzielnej weryfikacji:",
+    "verifyReminderBody": "Żadne automatyczne sprawdzanie nie gwarantuje uczciwości pracodawcy. Zawsze potwierdzaj ofertę na oficjalnej stronie kariery, nigdy nie płać z góry za sprzęt lub szkolenia i nie wysyłaj skanów dokumentów przed podpisaniem umowy.",
+    "bandLow": "Niskie ryzyko sygnałów",
+    "verdictLow": "Nie wykryto głównych wzorców oszustwa. Mimo to sprawdź oficjalną domenę i opinie pracowników.",
+    "bandHigh": "Wysokie ryzyko oszustwa",
+    "verdictHigh": "Wykryto kilka poważnych oznak wyłudzenia. NIE wysyłaj pieniędzy, danych bankowych ani skanów dowodu.",
+    "bandElevated": "Podwyższona ostrożność",
+    "verdictElevated": "Pojawił się co najmniej jeden poważny sygnał. Zweryfikuj stanowisko na oficjalnej stronie przed odpowiedzią.",
+    "bandMixed": "Sygnały mieszane",
+    "verdictMixed": "Oferta wygląda przeważnie wiarygodnie, ale część oczekiwań warto doprecyzować na rozmowie.",
+    "tagCritical": "RYZYKO OSZUSTWA",
+    "tagCaution": "OSTROŻNOŚĆ",
+    "tagCulture": "ZAPYTAJ NA ROZMOWIE",
+    "tagPositive": "POZYTYW",
+    "cuePrefixTemplate": "Sygnał: \"{match}\"",
+    "noFindingsText": "Nie znaleziono automatycznych czerwonych flag ani sygnałów przejrzystości. Zawsze weryfikuj firmę samodzielnie.",
+    "exclamTitle": "Nadmiar wykrzykników",
+    "exclamMatchTemplate": "Znaleziono {count} wykrzykników",
+    "exclamAdvice": "Przesadna interpunkcja rzadko pojawia się w profesjonalnych ogłoszeniach.",
+    "missingPayTitle": "Brak widełek płacowych",
+    "missingPayMatch": "Brak waluty / kwoty wynagrodzenia",
+    "missingPayAdvice": "To nie musi oznaczać oszustwa, ale wcześniejsze ustalenie budżetu oszczędza czas.",
+    "reportTitleTemplate": "Raport skanowania oferty - Wynik: {score}/100 ({band})",
+    "reportStatsTemplate": "Krytyczne: {crit} | Ostrzeżenia/Kultura: {warn} | Pozytywne: {pos}",
+    "samples": {
+      "scam": "PILNE ZATRUDNIENIE DZIŚ!!! Łatwe pieniądze zdalnie!! Zarabiaj 600 EUR dziennie w 1-2 godziny bez doświadczenia!\nBez rozmowy! Napisz na Telegram lub WhatsApp albo na rekrutacja2026@gmail.com. Wymagana opłata rejestracyjna oraz skan dowodu, a wyślemy czek na zakup sprzętu u wskazanego dostawcy!",
+      "culture": "Junior Marketing Coordinator (Początkujący)\nDynamiczny startup szuka rockstar ninja od wszystkiego! U nas jest jak rodzina.\nWymagania: 5+ lat doświadczenia B2B, SEO i grafika. Dostępność 24/7 i bezpłatne nadgodziny.",
+      "clean": "Data Analyst (Hybryda - Warszawa)\nWynagrodzenie: PLN 14 000 - 18 000 brutto plus premia roczna, płatny urlop i prywatna opieka medyczna.\nProces: krótka rozmowa z HR, rozmowa techniczna SQL (45 min) i spotkanie z menedżerem. Aplikuj przez oficjalny portal kariery."
+    },
+    "rules": [
+      {
+        "id": "upfront_fee",
+        "title": "Prośba o opłatę wstępną",
+        "severity": "critical",
+        "weight": 36,
+        "matchTerms": "opłata rejestracyjna|opłata wstępna|opłata za szkolenie|kaucja|wpłać przed startem",
+        "advice": "Uczciwi pracodawcy nigdy nie pobierają pieniędzy za rekrutację, szkolenie czy odblokowanie zadań."
+      },
+      {
+        "id": "equipment_check",
+        "title": "Fałszywy czek / zakup sprzętu",
+        "severity": "critical",
+        "weight": 36,
+        "matchTerms": "wskazany dostawca|wyślemy czek|zakup sprzętu|kup laptopa|zwrot kosztów później",
+        "advice": "Firmy kupują i wysyłają sprzęt samodzielnie."
+      },
+      {
+        "id": "crypto_wire",
+        "title": "Krypto, karty podarunkowe lub przelew",
+        "severity": "critical",
+        "weight": 35,
+        "matchTerms": "bitcoin|krypto|usdt|karta podarunkowa|western union|moneygram|szybki przelew",
+        "advice": "Oszuści wybierają nieodwracalne metody płatności."
+      },
+      {
+        "id": "messaging_app",
+        "title": "Rekrutacja wyłącznie przez komunikator",
+        "severity": "critical",
+        "weight": 30,
+        "matchTerms": "telegram|whatsapp|signal|rozmowa tylko tekstowa",
+        "advice": "Zachowaj ostrożność przy procesach ograniczonych do Telegrama lub WhatsAppa."
+      },
+      {
+        "id": "sensitive_id",
+        "title": "Prośba o skan dowodu lub dane bankowe",
+        "severity": "critical",
+        "weight": 32,
+        "matchTerms": "skan dowodu|kopia paszportu|pesel|karta kredytowa|cvv|numer konta bankowego",
+        "advice": "Nigdy nie wysyłaj dokumentów ani danych bankowych przed podpisaniem umowy."
+      },
+      {
+        "id": "no_interview",
+        "title": "Praca od zaraz bez rozmowy",
+        "severity": "critical",
+        "weight": 28,
+        "matchTerms": "bez rozmowy|zatrudnienie od razu|gwarantowana praca|gwarantowana oferta",
+        "advice": "Legalni pracodawcy przeprowadzają co najmniej jedną rozmowę na żywo."
+      },
+      {
+        "id": "reshipping",
+        "title": "Przesyłanie paczek z domu",
+        "severity": "critical",
+        "weight": 34,
+        "matchTerms": "przesyłanie paczek|odbieranie paczek|tajemniczy klient",
+        "advice": "Ogłoszenia o przekazywaniu paczek często wiążą się z oszustwami."
+      },
+      {
+        "id": "free_email",
+        "title": "Darmowa domena e-mail",
+        "severity": "caution",
+        "weight": 14,
+        "matchTerms": "gmail|yahoo|hotmail|outlook|yandex",
+        "advice": "Duże marki rzadko piszą z darmowych skrzynek pocztowych."
+      },
+      {
+        "id": "unrealistic_pay",
+        "title": "Nierealne zarobki / łatwe pieniądze",
+        "severity": "caution",
+        "weight": 18,
+        "matchTerms": "łatwe pieniądze|nieograniczone zarobki|codzienna wypłata|1-2 godziny dziennie",
+        "advice": "Wysokie stawki za proste czynności bez doświadczenia wymagają czujności."
+      },
+      {
+        "id": "urgency",
+        "title": "Sztuczna presja czasu",
+        "severity": "caution",
+        "weight": 10,
+        "matchTerms": "pilne zatrudnienie|ograniczona liczba miejsc|aplikuj natychmiast|nie udostępniaj",
+        "advice": "Presja ma zniechęcić do sprawdzenia firmy."
+      },
+      {
+        "id": "vague_tasks",
+        "title": "Niejasne zadania / klikanie",
+        "severity": "caution",
+        "weight": 8,
+        "matchTerms": "lajkowanie filmów|klikanie w linki|ocenianie produktów|proste zadania online",
+        "advice": "Często element oszustw zadaniowych z przedpłatą."
+      },
+      {
+        "id": "family_cue",
+        "title": "Zwrot \"jak rodzina\"",
+        "severity": "culture",
+        "weight": 6,
+        "matchTerms": "jak rodzina|wielka rodzina|work hard play hard",
+        "advice": "Zapytaj na rozmowie o realne godziny pracy i poszanowanie urlopu."
+      },
+      {
+        "id": "buzzwords",
+        "title": "Nadmiar haseł / wiele ról naraz",
+        "severity": "culture",
+        "weight": 6,
+        "matchTerms": "rockstar|ninja|guru|od wszystkiego|wiele kapeluszy",
+        "advice": "Doprecyzuj 3 główne priorytety stanowiska."
+      },
+      {
+        "id": "overtime_cue",
+        "title": "Nadgodziny / stała dostępność",
+        "severity": "culture",
+        "weight": 8,
+        "matchTerms": "bezpłatne nadgodziny|24/7|wieczory i weekendy|zawsze pod telefonem",
+        "advice": "Wyjaśnij zapisy umowy dotyczące dyżurów i nadgodzin."
+      },
+      {
+        "id": "junior_senior_mismatch",
+        "title": "Rozdźwięk junior vs. staż seniora",
+        "severity": "culture",
+        "weight": 7,
+        "matchTerms": "junior|początkujący|staż|absolwent",
+        "advice": "Stanowisko junior z wymogiem 5+ lat wskazuje na nieprecyzyjne wymagania."
+      },
+      {
+        "id": "salary_transparent",
+        "title": "Przejrzyste widełki płacowe",
+        "severity": "positive",
+        "weight": 5,
+        "matchTerms": "PLN|EUR|USD|GBP",
+        "advice": "Jawne widełki to silny sygnał przejrzystości."
+      },
+      {
+        "id": "structured_interview",
+        "title": "Uporządkowany proces rekrutacji",
+        "severity": "positive",
+        "weight": 4,
+        "matchTerms": "rozmowa techniczna|płatny urlop|opieka medyczna|oficjalny portal|rozmowa z hr",
+        "advice": "Jasne etapy i standardowe benefity pasują do legalnych firm."
+      }
+    ]
+  },
+  "guide": {
+    "patternsHeading": "5 najczęstszych schematów oszustw rekrutacyjnych",
+    "patterns": [
+      {
+        "lead": "Fałszywy czek / sprzęt:",
+        "body": "Obiecują wysłać pieniądze na laptopa u \"wskazanego dostawcy\", a po wpłacie czek zostaje cofnięty."
+      },
+      {
+        "lead": "Rozmowy tylko przez czat:",
+        "body": "Prawdziwe firmy rzadko zatrudniają wyłącznie na Telegramie lub WhatsAppie bez wideorozmowy."
+      },
+      {
+        "lead": "Opłaty wstępne:",
+        "body": "Uczciwy pracodawca nie każe płacić za rekrutację, szkolenie czy aktywację konta."
+      },
+      {
+        "lead": "Pośrednictwo w paczkach:",
+        "body": "Odbieranie i przekazywanie przesyłek z domu często służy do obrotu kradzionym towarem."
+      },
+      {
+        "lead": "Podszywanie z darmowego maila:",
+        "body": "Wiadomości w imieniu dużych marek z adresu @gmail.com wymagają natychmiastowej weryfikacji."
+      }
+    ],
+    "vsHeading": "Oszustwo a ostrzeżenia o kulturze pracy",
+    "vsBody": "Hasła typu \"jak rodzina\" czy \"junior z 5+ latami doświadczenia\" nie oznaczają oszustwa — podpowiadają jedynie, o jakie granice warto dopytać podczas rozmowy.",
+    "faqHeading": "Najczęściej zadawane pytania",
+    "faqs": [
+      {
+        "q": "Czy narzędzie wpisuje prawdziwe firmy na czarną listę?",
+        "a": "Nie. Sprawdza wyłącznie tekst wklejony lokalnie w przeglądarce bez zapisywania danych."
+      },
+      {
+        "q": "Czy mała firma z adresem Gmail to automatycznie oszustwo?",
+        "a": "Niekoniecznie. Dlatego wyświetla się tylko umiarkowane ostrzeżenie. Sprawdź adres, telefon i porozmawiaj osobiście lub przez wideo."
+      }
+    ]
+  }
+}

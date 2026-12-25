@@ -1,0 +1,256 @@
+{
+  "code": "tr",
+  "slug": "job-scam-scanner",
+  "meta": {
+    "title": "Sahte İş İlanı ve Kırmızı Bayrak Tarayıcı",
+    "description": "İş ilanını yapıştırın; ön ödeme tuzağı, Telegram/WhatsApp görüşmeleri, kimlik/IBAN talebi ve toksik kültür sinyallerini tarayıcınızda kontrol edin.",
+    "heading": "Sahte İş İlanı ve Risk Tarayıcı",
+    "summary": "Telefon numaranızı, CV'nizi veya kimlik bilgilerinizi paylaşmadan önce ilan metnini yapıştırın ve yaygın işe alım dolandırıcılığı kalıplarını yerel olarak tarayın.",
+    "breadcrumbLabel": "Sahte İlan Tarayıcı",
+    "privacyNote": "%100 yerel kalıp kontrolü - ilanlar yüklenmez veya saklanmaz",
+    "nextStepHeading": "Önerilen Sonraki Adım",
+    "schemaName": "Sahte İş İlanı ve Kırmızı Bayrak Tarayıcı",
+    "schemaDescription": "İş ilanlarını ön ücret, Telegram/WhatsApp işe alımı, kimlik talebi ve toksik kültür sinyallerine karşı tarayan ücretsiz yerel araç."
+  },
+  "nextSteps": [
+    {
+      "key": "job-application-tracker",
+      "title": "Kanban Başvuru Takip Panosu",
+      "desc": "Doğrulanmış ilanları takip tarihleriyle özel yerel panonuza kaydedin."
+    },
+    {
+      "key": "ats-keyword-matcher",
+      "title": "ATS Anahtar Kelime Eşleştirici",
+      "desc": "İlanın güvenilir olduğunu doğrulayınca CV'nizi uyarlayın."
+    },
+    {
+      "key": "job-offer-comparator",
+      "title": "İş Teklifi Karşılaştırıcı",
+      "desc": "İmzalamadan önce gerçek saatlik ücreti ve yol giderlerini karşılaştırın."
+    }
+  ],
+  "workspace": {
+    "inputLabel": "İş İlanı veya İK Mesajını Yapıştırın",
+    "inputPlaceholder": "İlan metninin tamamını, e-postayı veya mesajı buraya yapıştırın...",
+    "scanBtn": "İlanı Tara",
+    "sampleScamBtn": "Örnek: Dolandırıcılık",
+    "sampleCultureBtn": "Örnek: Kültür Uyarısı",
+    "sampleCleanBtn": "Örnek: Temiz İlan",
+    "clearBtn": "Temizle",
+    "minLenError": "İlandan veya mesajdan en az kısa bir paragraf yapıştırın.",
+    "scoreHeading": "Güvenilirlik Sinyal Puanı",
+    "critHeading": "Kritik / Dolandırıcılık",
+    "critSub": "Yüksek riskli tuzak sinyalleri",
+    "warnHeading": "Dikkat / Kültür Uyarısı",
+    "posCountTemplate": "{count} olumlu sinyal",
+    "posCountSingleTemplate": "{count} olumlu sinyal",
+    "findingsHeading": "Detaylı Bulgular",
+    "copyBtn": "Raporu Kopyala",
+    "copiedBtn": "Kopyalandı!",
+    "verifyReminderLead": "Bağımsız Doğrulama Hatırlatması:",
+    "verifyReminderBody": "Hiçbir otomatik metin taraması bir şirketin gerçek veya sahte olduğunu garanti edemez. İlanları daima resmi kariyer alan adından kontrol edin, ekipman veya eğitim için asla ön ödeme yapmayın ve sözleşme imzalanmadan IBAN/kimlik göndermeyin.",
+    "bandLow": "Düşük Risk Sinyali",
+    "verdictLow": "Büyük bir dolandırıcılık kalıbı bulunmadı. Yine de şirket alan adını ve çalışan yorumlarını doğrulayın.",
+    "bandHigh": "Yüksek Dolandırıcılık Riski",
+    "verdictHigh": "Birden fazla ciddi dolandırıcılık sinyali tespit edildi. ASLA para, banka bilgisi veya kimlik kopyası göndermeyin.",
+    "bandElevated": "Yükselmiş Dikkat",
+    "verdictElevated": "En az bir ciddi uyarı kalıbı bulundu. Yanıtlamadan önce rolü işverenin resmi sitesinden bağımsız olarak doğrulayın.",
+    "bandMixed": "Karışık Sinyaller",
+    "verdictMixed": "Genel olarak gerçek görünüyor ancak bazı beklentileri mülakatta netleştirmenizde yarar var.",
+    "tagCritical": "YÜKSEK RİSK",
+    "tagCaution": "DİKKAT",
+    "tagCulture": "MÜLAKATTA SORUN",
+    "tagPositive": "OLUMLU",
+    "cuePrefixTemplate": "Tespit: \"{match}\"",
+    "noFindingsText": "Otomatik kırmızı bayrak veya şeffaflık sinyali eşleşmedi. Şirket sitesini her zaman bağımsız doğrulayın.",
+    "exclamTitle": "Aşırı Ünlem Kullanımı",
+    "exclamMatchTemplate": "{count} adet ünlem işareti bulundu",
+    "exclamAdvice": "Abartılı noktalama işaretleri kurumsal iş ilanlarında pek görülmez.",
+    "missingPayTitle": "Net Maaş Aralığı Yok",
+    "missingPayMatch": "Para birimi / maaş rakamı eksik",
+    "missingPayAdvice": "Tek başına sahte olduğunu göstermez ancak bütçeyi baştan sormak zaman kazandırır.",
+    "reportTitleTemplate": "İş İlanı Tarama Raporu - Puan: {score}/100 ({band})",
+    "reportStatsTemplate": "Kritik: {crit} | Dikkat/Kültür: {warn} | Olumlu: {pos}",
+    "samples": {
+      "scam": "ACİL ALIM BUGÜN!!! Evden kolay para veri girişi işi!! Günde 1-2 saat çalışarak 5.000 TL kazanın, deneyim şartı yok!\nMülakat gerekmez! Hemen başlamak için Telegram veya WhatsApp üzerinden yazın ya da ikmerkezi2026@gmail.com adresine ulaşın. Kayıt ücreti yatırdıktan sonra görevler açılır; yerinizi ayırtmak için kimlik fotokopisi gönderin!",
+      "culture": "Junior Pazarlama Uzmanı (Giriş Seviyesi)\nHızlı büyüyen girişimimizde çok şapkalı bir ninja/rockstar arıyoruz! Burada bir aile gibiyiz.\nŞartlar: En az 5+ yıl B2B kampanya, SEO, reklam ve tasarım deneyimi. Akşamları ve hafta sonu esnek/karşılıksız fazla mesai ile 7/24 ulaşılabilir olmalıdır.",
+      "clean": "Veri Analisti (Hibrit - İstanbul)\nMaaş: 75.000 - 95.000 TRY net + yıllık prim, 20 gün ücretli izin ve özel sağlık sigortası.\nRol: Ürün ve finans ekipleriyle SQL ve Power BI panoları geliştirmek.\nSüreç: 20 dakikalık İK görüşmesi, 45 dakikalık teknik mülakat ve departman yöneticisi görüşmesi. Başvurular yalnızca resmi kariyer portalımızdan alınır."
+    },
+    "rules": [
+      {
+        "id": "upfront_fee",
+        "title": "Ön Ödeme veya Kayıt Ücreti Talebi",
+        "severity": "critical",
+        "weight": 36,
+        "matchTerms": "ön ödeme|kayıt ücreti|eğitim ücreti|depozito|kapora|başvuru ücreti|teminat|ücret yatır",
+        "advice": "Gerçek işverenler başvuru, eğitim veya görev açmak için adaydan asla para istemez."
+      },
+      {
+        "id": "equipment_check",
+        "title": "Sahte Çek / Ekipman Alım Tuzağı",
+        "severity": "critical",
+        "weight": 36,
+        "matchTerms": "onaylı satıcı|ekipman satın al|çek göndereceğiz|sonradan iade|laptop al|donanım ücreti",
+        "advice": "Şirketler ekipmanı doğrudan kendileri alıp gönderir; çek/transferle üçüncü kişiden cihaz aldırmaz."
+      },
+      {
+        "id": "crypto_wire",
+        "title": "Kripto, Hediye Kartı veya Havale Talebi",
+        "severity": "critical",
+        "weight": 35,
+        "matchTerms": "kripto|bitcoin|usdt|hediye kartı|western union|moneygram|havale|papara",
+        "advice": "Geri döndürülemeyen ödeme kanalları dolandırıcılık göstergesidir."
+      },
+      {
+        "id": "messaging_app",
+        "title": "Platform Dışı Mesajlaşma Uygulaması",
+        "severity": "critical",
+        "weight": 30,
+        "matchTerms": "telegram|whatsapp|signal|yalnızca mesaj|yazılı mülakat",
+        "advice": "Doğrulanmış e-posta ve görüntülü görüşme yerine yalnızca Telegram/WhatsApp kullanılmasına dikkat edin."
+      },
+      {
+        "id": "sensitive_id",
+        "title": "Peşin Kimlik / Banka Bilgisi Talebi",
+        "severity": "critical",
+        "weight": 32,
+        "matchTerms": "kimlik fotokopisi|tc kimlik|kredi kartı|iban|banka şifresi|cvv|pasaport fotokopisi|banka hesabı",
+        "advice": "Sözleşme öncesinde kimlik, kart veya banka bilgilerinizi asla paylaşmayın."
+      },
+      {
+        "id": "no_interview",
+        "title": "Mülakatsız Anında İşe Alım",
+        "severity": "critical",
+        "weight": 28,
+        "matchTerms": "mülakat yok|mülakat gerekmez|hemen işe başla|garantili iş|anında onay",
+        "advice": "Gerçek işverenler teklif öncesi en az bir canlı görüşme yapar."
+      },
+      {
+        "id": "reshipping",
+        "title": "Kargo Yönlendirme / Paket Aracılığı",
+        "severity": "critical",
+        "weight": 34,
+        "matchTerms": "paket teslim al|kargo yönlendir|evden kargo|gizli müşteri",
+        "advice": "Evden paket teslim alıp başka adrese yollama işleri sıklıkla çalıntı ürün dolandırıcılığıdır."
+      },
+      {
+        "id": "free_email",
+        "title": "Ücretsiz E-posta Alan Adı",
+        "severity": "caution",
+        "weight": 14,
+        "matchTerms": "gmail|yahoo|hotmail|outlook|yandex",
+        "advice": "Kurumsal markalar genellikle ücretsiz e-posta adresleriyle alım yapmaz; alan adını doğrulayın."
+      },
+      {
+        "id": "unrealistic_pay",
+        "title": "Gerçek Dışı Kazanç / Kolay Para Vaadi",
+        "severity": "caution",
+        "weight": 18,
+        "matchTerms": "kolay para|sınırsız kazanç|günlük ödeme|günde 1-2 saat|evden yüksek kazanç",
+        "advice": "Düşük iş yükü ve deneyimsizlik karşılığı yüksek kazanç vaatlerine şüpheyle yaklaşın."
+      },
+      {
+        "id": "urgency",
+        "title": "Yapay Aciliyet / Baskı",
+        "severity": "caution",
+        "weight": 10,
+        "matchTerms": "acil alım|hemen başvur|sınırlı kontenjan|son fırsat|kimseyle paylaşma",
+        "advice": "Acele ettiren ifadeler araştırma yapmanızı engellemek için kullanılır."
+      },
+      {
+        "id": "vague_tasks",
+        "title": "Belirsiz Görevler / Görev Tuzağı",
+        "severity": "caution",
+        "weight": 8,
+        "matchTerms": "video beğen|link tıkla|ürün oyla|sipariş artır|basit online görev",
+        "advice": "Beğeni ve sipariş yükseltme işleri çoğunlukla ön ödemeli görev dolandırıcılığıdır."
+      },
+      {
+        "id": "family_cue",
+        "title": "\"Aile Gibiyiz\" / Sınır Uyarısı",
+        "severity": "culture",
+        "weight": 6,
+        "matchTerms": "aile gibiyiz|büyük bir aile|sıcak aile ortamı",
+        "advice": "Masum olabilir ancak mesai dışı sınırları ve izin kullanımını mülakatta mutlaka sorun."
+      },
+      {
+        "id": "buzzwords",
+        "title": "Kapsam Belirsizliği / Moda Kelimeler",
+        "severity": "culture",
+        "weight": 6,
+        "matchTerms": "rockstar|ninja|guru|çok şapkalı|stres altında yüksek performans|her işi yapabilen",
+        "advice": "İlk 3 önceliği ve rolün tek kişi mi yoksa birkaç kişilik iş mi olduğunu sorun."
+      },
+      {
+        "id": "overtime_cue",
+        "title": "Fazla Mesai / 7/24 Ulaşılabilirlik",
+        "severity": "culture",
+        "weight": 8,
+        "matchTerms": "karşılıksız fazla mesai|7/24|hafta sonu çalışma|mesai kavramı yok|her an ulaşılabilir",
+        "advice": "Kabul etmeden önce sözleşme saatlerini ve fazla mesai ücretini netleştirin."
+      },
+      {
+        "id": "junior_senior_mismatch",
+        "title": "Giriş Seviyesi / Kıdem Çelişkisi",
+        "severity": "culture",
+        "weight": 7,
+        "matchTerms": "giriş seviyesi|junior|yeni mezun|stajyer",
+        "advice": "Giriş seviyesi unvanıyla 5+ yıl deneyim istenmesi kapsamsız ilan işaretidir — gerçek beklentiyi sorun."
+      },
+      {
+        "id": "salary_transparent",
+        "title": "Maaş Şeffaflığı Mevcut",
+        "severity": "positive",
+        "weight": 5,
+        "matchTerms": "TRY|EUR|USD|GBP",
+        "advice": "Somut ücret aralığı paylaşılması güçlü bir şeffaflık göstergesidir."
+      },
+      {
+        "id": "structured_interview",
+        "title": "Yapılandırılmış Mülakat Süreci",
+        "severity": "positive",
+        "weight": 4,
+        "matchTerms": "teknik mülakat|İK görüşmesi|yönetici görüşmesi|yan haklar|özel sağlık sigortası|ücretli izin|yemek kartı",
+        "advice": "Net mülakat aşamaları ve yan haklar kurumsal bir işe alım sürecine işaret eder."
+      }
+    ]
+  },
+  "guide": {
+    "patternsHeading": "En Yaygın 5 İş İlanı Dolandırıcılık Kalıbı",
+    "patterns": [
+      {
+        "lead": "Sahte Çek / Ekipman Tuzağı:",
+        "body": "Onaylı satıcıdan laptop almanız için size para/cek gönderileceğini söylerler; kendi paranızı yolladıktan sonra karşı işlem iptal olur."
+      },
+      {
+        "lead": "Yalnızca Sohbetle Mülakat:",
+        "body": "Gerçek şirketler canlı video görüşme veya kurumsal e-posta olmadan yalnızca Telegram/WhatsApp mesajıyla alım yapmaz."
+      },
+      {
+        "lead": "Ön Ödeme Talepleri:",
+        "body": "Eğitim kiti, depozito, vize garantisi veya görev açmak adına adaydan asla para talep edilmez."
+      },
+      {
+        "lead": "Kargo Aracılığı Rolleri:",
+        "body": "Evden sadece paket teslim alıp başka yere yollayarak kolay kazanç vadeden ilanlar yasa dışı süreçlerle ilişkili olabilir."
+      },
+      {
+        "lead": "Ücretsiz E-posta Taklidi:",
+        "body": "Büyük marka adına @gmail.com veya benzeri yazım hatalı alan adlarından gelen mesajlara temkinli yaklaşın."
+      }
+    ],
+    "vsHeading": "Dolandırıcılık Sinyali vs. Kültür Uyarısı",
+    "vsBody": "\"Aile gibiyiz\", \"çok şapkalı\" veya \"5+ yıl deneyimli junior\" ifadeleri ilanın sahte olduğu anlamına gelmez — yalnızca mülakatta netleştirmeniz gereken çalışma saatleri ve beklenti sınırlarını gösterir.",
+    "faqHeading": "Sıkça Sorulan Sorular",
+    "faqs": [
+      {
+        "q": "Bu araç gerçek şirketleri kara listeye alıyor mu?",
+        "a": "Hayır. Yalnızca tarayıcınızda yapıştırdığınız metin kalıplarını yerel olarak analiz eder; hiçbir veri saklanmaz veya şirket puanlanmaz."
+      },
+      {
+        "q": "Gerçek bir küçük işletme Gmail kullanıyorsa sahte midir?",
+        "a": "Otomatik olarak değil. Küçük işletmeler bazen ücretsiz e-posta kullanabilir; bu nedenle orta düzey uyarı verilir. Fiziki adres, telefon ve yüz yüze/görüntülü görüşmeyle teyit edin."
+      }
+    ]
+  }
+}

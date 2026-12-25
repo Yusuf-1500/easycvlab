@@ -1,0 +1,256 @@
+{
+  "code": "en",
+  "slug": "job-scam-scanner",
+  "meta": {
+    "title": "Job Posting Red-Flag & Scam Scanner - Check Suspicious Ads",
+    "description": "Paste any job ad to scan locally for recruitment scam signals (upfront fees, Telegram/WhatsApp chats, fake checks, SSN requests) plus toxic culture warnings and transparency positives.",
+    "heading": "Job Posting Red-Flag & Scam Scanner",
+    "summary": "Before sharing your phone number, resume, or personal ID with a new employer, paste the job description below to screen for common recruitment scam patterns and burnout warning signs.",
+    "breadcrumbLabel": "Job Scam Scanner",
+    "privacyNote": "100% local pattern check - job ads are never uploaded or stored",
+    "nextStepHeading": "Suggested Next Step",
+    "schemaName": "Job Posting Red-Flag & Scam Scanner",
+    "schemaDescription": "Free browser-based scanner checking pasted job descriptions for upfront-fee scams, Telegram/WhatsApp hiring traps, premature ID requests, unrealistic pay claims, and workplace culture red flags."
+  },
+  "nextSteps": [
+    {
+      "key": "job-application-tracker",
+      "title": "Kanban Application Tracker",
+      "desc": "Save verified job leads to your private local board with follow-up dates."
+    },
+    {
+      "key": "ats-keyword-matcher",
+      "title": "ATS Keyword Matcher",
+      "desc": "Tailor your resume keywords once you confirm the posting looks legitimate."
+    },
+    {
+      "key": "job-offer-comparator",
+      "title": "Job Offer Comparator",
+      "desc": "Compare real hourly pay and commute costs before signing any final offer."
+    }
+  ],
+  "workspace": {
+    "inputLabel": "Paste the Job Posting or Recruiter Message",
+    "inputPlaceholder": "Paste the full job ad, email, or direct message text here...",
+    "scanBtn": "Scan Posting",
+    "sampleScamBtn": "Sample: Scam Pattern",
+    "sampleCultureBtn": "Sample: Culture Flags",
+    "sampleCleanBtn": "Sample: Clean Ad",
+    "clearBtn": "Clear",
+    "minLenError": "Paste at least a short paragraph from the job ad or message.",
+    "scoreHeading": "Legitimacy Signal Score",
+    "critHeading": "Critical / Scam Flags",
+    "critSub": "High-risk fraud cues",
+    "warnHeading": "Caution / Culture Flags",
+    "posCountTemplate": "{count} positive cues",
+    "posCountSingleTemplate": "{count} positive cue",
+    "findingsHeading": "Detailed Findings",
+    "copyBtn": "Copy Report",
+    "copiedBtn": "Copied!",
+    "verifyReminderLead": "Independent Verification Reminder:",
+    "verifyReminderBody": "No automated text check can guarantee an employer is real or fraudulent. Always verify openings directly on the company's official career domain (watch for lookalike domains), never pay upfront for laptops or background checks, and never share banking/government ID numbers before a signed verified contract.",
+    "bandLow": "Low Red-Flag Signal",
+    "verdictLow": "No major scam triggers found. Still verify the company domain and research recent employee reviews.",
+    "bandHigh": "High Scam Risk",
+    "verdictHigh": "Multiple severe fraud indicators detected. Do NOT send money, checks, bank info, or ID copies.",
+    "bandElevated": "Elevated Caution",
+    "verdictElevated": "At least one serious warning cue appeared. Independently verify this role on the employer official site before replying.",
+    "bandMixed": "Mixed Signals",
+    "verdictMixed": "Mostly looks legitimate, though some expectations or details deserve clear interview questions.",
+    "tagCritical": "SCAM RISK",
+    "tagCaution": "CAUTION",
+    "tagCulture": "ASK IN INTERVIEW",
+    "tagPositive": "POSITIVE",
+    "cuePrefixTemplate": "Cue: \"{match}\"",
+    "noFindingsText": "No automated red flags or transparency cues were matched. Always verify the company website independently.",
+    "exclamTitle": "Excessive Exclamation Marks",
+    "exclamMatchTemplate": "{count} exclamation marks found",
+    "exclamAdvice": "Overly hyped punctuation is uncommon in polished corporate postings.",
+    "missingPayTitle": "No Concrete Pay Range Listed",
+    "missingPayMatch": "Missing currency / salary figure",
+    "missingPayAdvice": "Not necessarily a scam, yet clarifying the budgeted range early saves interview time.",
+    "reportTitleTemplate": "Job Posting Scan Report - Score: {score}/100 ({band})",
+    "reportStatsTemplate": "Critical Flags: {crit} | Caution/Culture Flags: {warn} | Positives: {pos}",
+    "samples": {
+      "scam": "URGENT HIRING TODAY!!! Easy money remote data entry job!! Make $600 a day working 1-2 hours a day, no experience needed!\nNo interview required! To start immediately, message our HR manager on Telegram or WhatsApp, or email hiringdesk2026@gmail.com.\nWe will send you a check via mobile deposit to buy a MacBook from our approved vendor before day one. Limited spots left - act now and send a copy of your driver's license to reserve your slot!",
+      "culture": "Junior Marketing Coordinator (Entry-Level)\nWe are a fast-paced startup looking for a rockstar ninja who loves to wear many hats and hit the ground running! We are like a family here and believe in work hard, play hard.\nRequirements: Minimum 5+ years of B2B campaign ownership, SEO, paid ads, design, and copywriting. Must be available evenings and weekends as needed with 24/7 availability for urgent launches. Competitive salary commensurate with experience.",
+      "clean": "Data Analyst (Hybrid - London, UK)\nSalary: GBP 48,000 - 56,000 plus annual bonus, 25 days paid time off, and pension contribution.\nAbout the role: Partner with product and finance teams to build SQL and Power BI dashboards tracking retention and operational margins.\nRequirements: 2+ years with SQL (PostgreSQL or BigQuery), experience with BI visualization tools, and clear written communication.\nInterview process: 20-minute recruiter call, 45-minute technical screen with practical SQL discussion, and final hiring manager interview. Please apply through our official careers portal."
+    },
+    "rules": [
+      {
+        "id": "upfront_fee",
+        "title": "Upfront Fee or Payment Request",
+        "severity": "critical",
+        "weight": 36,
+        "matchTerms": "upfront fee|registration fee|training fee|application fee|security deposit|refundable deposit|pay to apply|pay for training|pay for equipment|background check fee|unlock tasks",
+        "advice": "Legitimate employers never ask candidates to pay money to apply, train, or unlock work tasks."
+      },
+      {
+        "id": "equipment_check",
+        "title": "Equipment Check / Vendor Wire Trap",
+        "severity": "critical",
+        "weight": 36,
+        "matchTerms": "mobile deposit|e-check|echeck|send you a check|send a check|approved vendor|purchase equipment|buy a laptop|buy a macbook|reimburse later",
+        "advice": "Classic fake-check scam cue. Companies purchase and ship hardware directly rather than sending checks to buy from third-party vendors."
+      },
+      {
+        "id": "crypto_wire",
+        "title": "Crypto, Gift Card, or Wire Payment",
+        "severity": "critical",
+        "weight": 35,
+        "matchTerms": "bitcoin|crypto|cryptocurrency|usdt|ethereum|gift card|western union|moneygram|wire transfer|zelle|cash app|telegram wallet",
+        "advice": "Scammers favor irreversible payment rails. Real payroll uses standard bank transfers or payroll processors."
+      },
+      {
+        "id": "messaging_app",
+        "title": "Off-Platform Messaging App Hiring",
+        "severity": "critical",
+        "weight": 30,
+        "matchTerms": "telegram|whatsapp|signal app|text-only interview|text only interview|google hangouts|wickr",
+        "advice": "Be very cautious when recruitment moves exclusively onto encrypted messaging apps instead of verified email and video calls."
+      },
+      {
+        "id": "sensitive_id",
+        "title": "Sensitive Personal ID / Bank Info Upfront",
+        "severity": "critical",
+        "weight": 32,
+        "matchTerms": "social security|ssn|bank account|routing number|credit card|debit card|cvv|online banking|passport copy|driver's license",
+        "advice": "Never send bank numbers, card details, SSNs, or ID scans inside an ad response or pre-offer screening chat."
+      },
+      {
+        "id": "no_interview",
+        "title": "No-Interview Instant Offer",
+        "severity": "critical",
+        "weight": 28,
+        "matchTerms": "no interview required|no interview needed|no interview|immediate hire no experience|hired on the spot|guaranteed job|guaranteed offer|no phone call needed",
+        "advice": "Real employers evaluate candidates through at least one live conversation before issuing an offer."
+      },
+      {
+        "id": "reshipping",
+        "title": "Re-Shipping / Parcel Mule Indicator",
+        "severity": "critical",
+        "weight": 34,
+        "matchTerms": "receive packages|forward packages|reshipping|parcel forwarding|inspect packages at home|mystery shopper",
+        "advice": "Package-forwarding roles advertised online are a well-known fraud pattern."
+      },
+      {
+        "id": "free_email",
+        "title": "Free Consumer Email Domain",
+        "severity": "caution",
+        "weight": 14,
+        "matchTerms": "gmail|yahoo|hotmail|outlook|protonmail|yandex",
+        "advice": "Verify domain ownership carefully. Major brands rarely hire using free consumer email addresses."
+      },
+      {
+        "id": "unrealistic_pay",
+        "title": "Unrealistic Earnings or \"Easy Money\" Claim",
+        "severity": "caution",
+        "weight": 18,
+        "matchTerms": "easy money|unlimited income|get paid daily|1-2 hours a day|1-2 hours per day",
+        "advice": "Outsized pay claims paired with minimal duties or zero experience warrant skepticism."
+      },
+      {
+        "id": "urgency",
+        "title": "Artificial Urgency / Pressure",
+        "severity": "caution",
+        "weight": 10,
+        "matchTerms": "act now|apply immediately today|limited spots left|limited spots only|urgent hiring today|do not share this",
+        "advice": "High-pressure deadlines discourage fact-checking. Take time to verify the company independently."
+      },
+      {
+        "id": "vague_tasks",
+        "title": "Vague Duties & Generic Hype",
+        "severity": "caution",
+        "weight": 8,
+        "matchTerms": "simple online tasks|click links|rate products|like videos|boost orders|no skills",
+        "advice": "Task-boosting and video-liking jobs are widely associated with advance-fee task scams."
+      },
+      {
+        "id": "family_cue",
+        "title": "\"Like a Family\" / Emotional Boundary Cue",
+        "severity": "culture",
+        "weight": 6,
+        "matchTerms": "like a family|one big family|we're a family|work hard, play hard|work hard play hard",
+        "advice": "Often harmless, yet worth asking about working hours, PTO usage, and after-hours boundaries during interviews."
+      },
+      {
+        "id": "buzzwords",
+        "title": "Scope Creep / Buzzword Overload",
+        "severity": "culture",
+        "weight": 6,
+        "matchTerms": "rockstar|ninja|guru|wear many hats|hit the ground running|fast-paced high-pressure|thick skin",
+        "advice": "Ask explicitly what the core top 3 priorities are and whether the role replaces one person or combines several."
+      },
+      {
+        "id": "overtime_cue",
+        "title": "Overtime / Always-On Availability Cue",
+        "severity": "culture",
+        "weight": 8,
+        "matchTerms": "unpaid overtime|24/7 availability|available evenings and weekends|no 9-to-5|sleep is optional|must be reachable at all times",
+        "advice": "Clarify contract hours, on-call compensation, and weekend expectations before accepting."
+      },
+      {
+        "id": "junior_senior_mismatch",
+        "title": "Entry-Level vs. Senior Experience Mismatch",
+        "severity": "culture",
+        "weight": 7,
+        "matchTerms": "entry-level|entry level|junior|new grad|intern|internship",
+        "advice": "Listing junior pay/title alongside 5+ years of experience signals poorly scoped requirements — ask what is truly required."
+      },
+      {
+        "id": "salary_transparent",
+        "title": "Salary Transparency Present",
+        "severity": "positive",
+        "weight": 5,
+        "matchTerms": "USD|EUR|GBP|CAD|AUD|CHF|JPY|TRY",
+        "advice": "Publishing concrete compensation figures is a strong transparency indicator."
+      },
+      {
+        "id": "structured_interview",
+        "title": "Structured Interview Process Mentioned",
+        "severity": "positive",
+        "weight": 4,
+        "matchTerms": "technical screen|technical interview|panel interview|hiring manager interview|hiring manager call|video interview|interview stages|benefits package|paid time off|401(k)|pension",
+        "advice": "Clear interview steps and standard employment benefits align with established hiring processes."
+      }
+    ]
+  },
+  "guide": {
+    "patternsHeading": "The 5 Most Common Job Scam Patterns",
+    "patterns": [
+      {
+        "lead": "Fake Check / Equipment Scams:",
+        "body": "A recruiter claims they will mail or mobile-deposit a check so you can buy a laptop or software from an \"approved vendor\" via wire transfer or gift cards. The check later bounces, leaving you out thousands."
+      },
+      {
+        "lead": "Chat-Only Interviews:",
+        "body": "Legitimate employers rarely hire strictly over Telegram, WhatsApp, or Signal text messages with zero live video call or corporate domain email."
+      },
+      {
+        "lead": "Upfront Fee Requests:",
+        "body": "Real employers never charge applicants for training kits, uniform deposits, security clearances, visa processing guarantees, or paid task unlocks."
+      },
+      {
+        "lead": "Re-Shipping / Parcel Mule Roles:",
+        "body": "Listings offering easy pay simply to receive and forward mailed packages from home are frequently tied to stolen goods."
+      },
+      {
+        "lead": "Free Email Spoofing:",
+        "body": "Recruiter outreach claiming to represent a major brand while writing from @gmail.com or misspelled lookalike domains warrants immediate caution."
+      }
+    ],
+    "vsHeading": "Scam Signals vs. Workplace Culture Warnings",
+    "vsBody": "Phrases like \"we are like a family\", \"wear many hats\", or \"entry-level role requiring 5 years of experience\" do not mean a listing is fraudulent — they simply highlight boundaries worth clarifying during the interview (actual working hours, overtime expectations, and team headcount).",
+    "faqHeading": "Frequently Asked Questions",
+    "faqs": [
+      {
+        "q": "Does this tool name or blacklist real companies?",
+        "a": "No. It inspects only the text patterns you paste locally inside your browser tab without storing data or rating specific company names."
+      },
+      {
+        "q": "A legit local small business uses Gmail — is it automatically a scam?",
+        "a": "Not automatically. Small shops and local trades sometimes use Gmail, which is why free email domains carry a moderate warning rather than a fraud verdict. Check physical address, phone number, reviews, and interview in person or on video."
+      }
+    ]
+  }
+}

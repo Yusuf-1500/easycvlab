@@ -22,6 +22,7 @@ export const LOCALIZED_TOOL_SLUGS: LocalizedToolSlug[] = [
   'cash-runway-planner',
   'remote-timezone-planner',
   'job-application-tracker',
+  'job-scam-scanner',
 ];
 
 const toolPageModules = import.meta.glob<{ default?: unknown }>(

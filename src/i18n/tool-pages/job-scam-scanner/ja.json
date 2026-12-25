@@ -1,0 +1,256 @@
+{
+  "code": "ja",
+  "slug": "job-scam-scanner",
+  "meta": {
+    "title": "怪しい求人・転職詐欺スキャナー（危険サイン診断）",
+    "description": "求人票やスカウト文を貼り付けるだけで、事前振込詐欺・Telegram/WhatsApp誘導・身分証請求・ブラック企業兆候をブラウザ内でローカル診断します。",
+    "heading": "怪しい求人・詐欺パターン診断スキャナー",
+    "summary": "電話番号・履歴書・身分証を送る前に、求人票やメッセージを貼り付けてよくある採用詐欺や過酷な職場環境のサインをローカルでチェックしましょう。",
+    "breadcrumbLabel": "詐欺求人スキャナー",
+    "privacyNote": "100%ローカル照合 — 求人テキストの送信・保存は一切ありません",
+    "nextStepHeading": "次におすすめのステップ",
+    "schemaName": "怪しい求人・詐欺パターン診断スキャナー",
+    "schemaDescription": "事前手数料・チャット面接・身分証請求・過剰な労働要求などの危険サインをローカル判定する無料ツール。"
+  },
+  "nextSteps": [
+    {
+      "key": "job-application-tracker",
+      "title": "Kanban応募管理ボード",
+      "desc": "確認済みの求人をフォロー予定日付きでプライベートに管理します。"
+    },
+    {
+      "key": "ats-keyword-matcher",
+      "title": "ATSキーワード照合ツール",
+      "desc": "正規の求人と確認できたら職務経歴書のキーワードを最適化します。"
+    },
+    {
+      "key": "job-offer-comparator",
+      "title": "オファー条件比較ツール",
+      "desc": "内定承諾前に実質時給や通勤コストを横並びで比較します。"
+    }
+  ],
+  "workspace": {
+    "inputLabel": "求人票または採用メッセージの全文を貼り付け",
+    "inputPlaceholder": "求人内容・メール・DMの全文をここに貼り付けてください...",
+    "scanBtn": "求人をスキャン",
+    "sampleScamBtn": "例：詐欺パターン",
+    "sampleCultureBtn": "例：職場警戒",
+    "sampleCleanBtn": "例：健全な求人",
+    "clearBtn": "クリア",
+    "minLenError": "求人票またはメッセージから短い段落以上を貼り付けてください。",
+    "scoreHeading": "信頼性シグナルスコア",
+    "critHeading": "重大 / 詐欺リスク",
+    "critSub": "高リスクの危険サイン",
+    "warnHeading": "注意 / 職場文化",
+    "posCountTemplate": "ポジティブ要素 {count}件",
+    "posCountSingleTemplate": "ポジティブ要素 {count}件",
+    "findingsHeading": "診断結果の詳細",
+    "copyBtn": "レポートをコピー",
+    "copiedBtn": "コピー完了！",
+    "verifyReminderLead": "独自確認のお願い：",
+    "verifyReminderBody": "自動テキスト診断だけで企業の実在・安全性を100%保証することはできません。必ず企業の公式採用サイトから確認し、機器代や研修費の事前支払い、契約前の銀行口座・身分証送信は絶対に行わないでください。",
+    "bandLow": "警告サイン少なめ",
+    "verdictLow": "重大な詐欺トリガーは見つかりませんでした。それでも公式ドメインや最新の社員口コミを確認しましょう。",
+    "bandHigh": "高詐欺リスク",
+    "verdictHigh": "複数の深刻な詐欺兆候が検出されました。送金・銀行情報・身分証のコピーは絶対に送らないでください。",
+    "bandElevated": "強い注意が必要",
+    "verdictElevated": "重大な警告サインが少なくとも1件見つかりました。返信前に公式サイトで求人実在を確認してください。",
+    "bandMixed": "注意・確認事項あり",
+    "verdictMixed": "全体的には通常求人に近いですが、面接で明確に質問すべき表現があります。",
+    "tagCritical": "詐欺リスク",
+    "tagCaution": "要注意",
+    "tagCulture": "面接で確認",
+    "tagPositive": "良好サイン",
+    "cuePrefixTemplate": "検出箇所：「{match}」",
+    "noFindingsText": "自動検出された警告・透明性サインはありません。必ず企業サイトを独自に確認してください。",
+    "exclamTitle": "感嘆符（！）の過剰使用",
+    "exclamMatchTemplate": "感嘆符を {count} 個検出",
+    "exclamAdvice": "誇張された句読点は一般的な企業求人ではあまり使われません。",
+    "missingPayTitle": "具体的な給与レンジなし",
+    "missingPayMatch": "通貨 / 金額の記載なし",
+    "missingPayAdvice": "直ちに詐欺とは言えませんが、早めに予算感を確認すると時間の節約になります。",
+    "reportTitleTemplate": "求人診断レポート — スコア: {score}/100 ({band})",
+    "reportStatsTemplate": "重大: {crit} | 注意/文化: {warn} | 良好: {pos}",
+    "samples": {
+      "scam": "緊急募集！！！スマホで簡単作業・誰でも1日5万円稼げます！未経験OK・1日1〜2時間！\n面接なし！今すぐTelegramかWhatsApp、またはsaiyo2026@gmail.comまで連絡してください。登録料の支払いと身分証のコピー提出後、指定業者からPC購入用の小切手を送ります！",
+      "culture": "ジュニアマーケター（未経験歓迎）\n急成長スタートアップでロックスター兼何でも屋を募集！アットホームで家族のような職場です！\n必須：B2B・SEO・デザイン実務5年以上。夜間・土日対応、サービス残業あり、24時間365日連絡可能な方。",
+      "clean": "データアナリスト（ハイブリッド・東京）\n年収：600万円〜750万円＋賞与、有給休暇・社会保険完備。\n選考フロー：カジュアル面談20分、SQL技術面接45分、最終面接。公式採用サイトよりご応募ください。"
+    },
+    "rules": [
+      {
+        "id": "upfront_fee",
+        "title": "事前手数料・登録料の請求",
+        "severity": "critical",
+        "weight": 36,
+        "matchTerms": "登録料|研修費|前払い|保証金|デポジット|タスク解除|手数料を支払",
+        "advice": "正規の企業は応募・研修・業務開始にあたって金銭を請求しません。"
+      },
+      {
+        "id": "equipment_check",
+        "title": "偽小切手・機器購入の誘導",
+        "severity": "critical",
+        "weight": 36,
+        "matchTerms": "指定業者|小切手|PC購入|機器を購入|後日返金|立替購入",
+        "advice": "通常は企業がPCを直接手配・発送します。第三者業者への支払いは典型的な詐欺です。"
+      },
+      {
+        "id": "crypto_wire",
+        "title": "暗号資産・ギフトカード・即時送金",
+        "severity": "critical",
+        "weight": 35,
+        "matchTerms": "ビットコイン|仮想通貨|暗号資産|usdt|ギフトカード|itunesカード|amazonギフト",
+        "advice": "取り消し不能な決済手段を求める求人は極めて危険です。"
+      },
+      {
+        "id": "messaging_app",
+        "title": "チャットアプリ限定での採用",
+        "severity": "critical",
+        "weight": 30,
+        "matchTerms": "telegram|whatsapp|signal|チャット面接のみ|テキストのみ",
+        "advice": "公式メールやビデオ面接なしに外部アプリだけで採用を進める場合は強く警戒してください。"
+      },
+      {
+        "id": "sensitive_id",
+        "title": "事前での身分証・口座情報請求",
+        "severity": "critical",
+        "weight": 32,
+        "matchTerms": "身分証のコピー|マイナンバー|パスポートのコピー|銀行口座|クレジットカード|cvv",
+        "advice": "正式契約の前に身分証・カード・口座情報を送らないでください。"
+      },
+      {
+        "id": "no_interview",
+        "title": "面接なしの即日採用",
+        "severity": "critical",
+        "weight": 28,
+        "matchTerms": "面接なし|即日採用|必ず採用|選考なし|誰でも合格",
+        "advice": "正規雇用では通常、少なくとも1回は担当者との対話が行われます。"
+      },
+      {
+        "id": "reshipping",
+        "title": "荷物の転送代行（荷物運び）",
+        "severity": "critical",
+        "weight": 34,
+        "matchTerms": "荷物転送|荷物を転送|受取と転送|代理受取",
+        "advice": "自宅で荷物を受け取り別住所へ送る仕事は盗品関与などの詐欺が頻発しています。"
+      },
+      {
+        "id": "free_email",
+        "title": "フリーメールアドレスの使用",
+        "severity": "caution",
+        "weight": 14,
+        "matchTerms": "gmail|yahoo|hotmail|outlook|yandex",
+        "advice": "大手企業は通常、フリーメールで採用連絡を行いません。"
+      },
+      {
+        "id": "unrealistic_pay",
+        "title": "非現実的な高収入・楽に稼げる表現",
+        "severity": "caution",
+        "weight": 18,
+        "matchTerms": "簡単作業|誰でも稼げる|楽に稼げる|日払い高収入|1日1〜2時間|不労所得",
+        "advice": "作業内容に対して報酬が異常に高い場合は警戒が必要です。"
+      },
+      {
+        "id": "urgency",
+        "title": "過度な緊急性・急かし表現",
+        "severity": "caution",
+        "weight": 10,
+        "matchTerms": "緊急募集|残りわずか|今すぐ応募|他言無用|今日中",
+        "advice": "冷静な事実確認を防ぐための圧力である可能性があります。"
+      },
+      {
+        "id": "vague_tasks",
+        "title": "曖昧なタスク・いいね稼ぎ系",
+        "severity": "caution",
+        "weight": 8,
+        "matchTerms": "動画にいいね|リンクをクリック|レビュー投稿で|簡単なオンライン作業|スクショを送る",
+        "advice": "前払い型タスク詐欺で頻出する表現です。"
+      },
+      {
+        "id": "family_cue",
+        "title": "「家族のような」・境界線の曖昧さ",
+        "severity": "culture",
+        "weight": 6,
+        "matchTerms": "アットホーム|家族のような|ファミリーのような",
+        "advice": "実労働時間や退勤後の連絡ルール、有給取得率を面接で確認しましょう。"
+      },
+      {
+        "id": "buzzwords",
+        "title": "何でも屋・バズワード過多",
+        "severity": "culture",
+        "weight": 6,
+        "matchTerms": "ロックスター|ニンジャ|何でも屋|やりがい",
+        "advice": "最優先となる主要業務トップ3を具体的に質問しましょう。"
+      },
+      {
+        "id": "overtime_cue",
+        "title": "サービス残業・常時対応の示唆",
+        "severity": "culture",
+        "weight": 8,
+        "matchTerms": "サービス残業|24時間365日|土日対応|いつでも連絡可能|残業代なし",
+        "advice": "契約上の労働時間やオンコール手当を事前に書面で確認してください。"
+      },
+      {
+        "id": "junior_senior_mismatch",
+        "title": "未経験・ジュニアと長期経験の矛盾",
+        "severity": "culture",
+        "weight": 7,
+        "matchTerms": "ジュニア|未経験|新卒|インターン",
+        "advice": "若手向けタイトルに対して高い経験年数を求める場合は必須条件を確認しましょう。"
+      },
+      {
+        "id": "salary_transparent",
+        "title": "給与レンジの明記あり",
+        "severity": "positive",
+        "weight": 5,
+        "matchTerms": "万円|円|USD|EUR|JPY",
+        "advice": "具体的な報酬レンジの公開は透明性の良い指標です。"
+      },
+      {
+        "id": "structured_interview",
+        "title": "明確な選考フロー・福利厚生",
+        "severity": "positive",
+        "weight": 4,
+        "matchTerms": "技術面接|カジュアル面談|有給休暇|社会保険|公式採用サイト|最終面接",
+        "advice": "具体的な選考段階と法定福利厚生は正規企業の標準的な記載です。"
+      }
+    ]
+  },
+  "guide": {
+    "patternsHeading": "よくある採用詐欺の5パターン",
+    "patterns": [
+      {
+        "lead": "偽小切手・PC購入詐欺：",
+        "body": "指定業者からPCを買うための小切手を送ると言われ、送金後に小切手が不渡りになる手口です。"
+      },
+      {
+        "lead": "チャットのみの面接：",
+        "body": "ビデオ通話や企業ドメインメールなしでTelegramやWhatsAppだけで採用するケースは要注意です。"
+      },
+      {
+        "lead": "事前手数料の請求：",
+        "body": "応募・研修・タスク解放のために金銭を求める正規企業は存在しません。"
+      },
+      {
+        "lead": "荷物の転送代行：",
+        "body": "自宅に届く荷物を転送するだけで高収入という求人は犯罪に関与する恐れがあります。"
+      },
+      {
+        "lead": "フリーメールなりすまし：",
+        "body": "有名企業を名乗りつつ@gmail.comなどから連絡してくる場合は必ず公式窓口で確認してください。"
+      }
+    ],
+    "vsHeading": "詐欺サインと職場文化の警戒点の違い",
+    "vsBody": "「アットホーム」「何でも屋」といった表現は詐欺を意味するものではありません — 面接で残業や業務範囲の境界を確認するヒントとして活用してください。",
+    "faqHeading": "よくある質問",
+    "faqs": [
+      {
+        "q": "このツールは実在企業をブラックリスト登録しますか？",
+        "a": "いいえ。貼り付けたテキストのみをブラウザ内でローカル解析し、データの保存や企業評価は一切行いません。"
+      },
+      {
+        "q": "小さな地元企業がGmailを使っていたら詐欺ですか？",
+        "a": "一概には言えません。そのためフリーメールは重大判定ではなく中程度の注意表示になっています。所在地・電話番号・対面の面接で確認してください。"
+      }
+    ]
+  }
+}

@@ -1,0 +1,256 @@
+{
+  "code": "fr",
+  "slug": "job-scam-scanner",
+  "meta": {
+    "title": "Détecteur d'Offres d'Emploi Frauduleuses (Red Flags)",
+    "description": "Collez une annonce pour repérer localement les arnaques (frais avancés, Telegram/WhatsApp, faux chèques, vol d'identité) et les signaux de culture toxique.",
+    "heading": "Scanner d'Offres Frauduleuses et Signaux d'Alerte",
+    "summary": "Avant de transmettre votre numéro, CV ou pièce d'identité, collez l'annonce ci-dessous pour vérifier les schémas d'arnaque courants et de surcharge.",
+    "breadcrumbLabel": "Scanner d'Arnaques",
+    "privacyNote": "Analyse locale 100% privée - aucune annonce n'est envoyée ni stockée",
+    "nextStepHeading": "Étape suivante recommandée",
+    "schemaName": "Scanner d'Offres Frauduleuses",
+    "schemaDescription": "Outil local gratuit pour détecter frais d'inscription, recrutements Telegram/WhatsApp, faux chèques et alertes culturelles."
+  },
+  "nextSteps": [
+    {
+      "key": "job-application-tracker",
+      "title": "Suivi Kanban de Candidatures",
+      "desc": "Enregistrez vos offres vérifiées dans votre tableau local privé."
+    },
+    {
+      "key": "ats-keyword-matcher",
+      "title": "Comparateur de Mots-clés ATS",
+      "desc": "Adaptez votre CV dès que l'offre vous paraît légitime."
+    },
+    {
+      "key": "job-offer-comparator",
+      "title": "Comparateur d'Offres d'Emploi",
+      "desc": "Comparez salaire réel et trajet avant de signer."
+    }
+  ],
+  "workspace": {
+    "inputLabel": "Collez l'offre d'emploi ou le message du recruteur",
+    "inputPlaceholder": "Collez ici le texte complet de l'annonce, e-mail ou message...",
+    "scanBtn": "Analyser l'annonce",
+    "sampleScamBtn": "Exemple : Arnaque",
+    "sampleCultureBtn": "Exemple : Culture",
+    "sampleCleanBtn": "Exemple : Fiable",
+    "clearBtn": "Effacer",
+    "minLenError": "Collez au moins un court paragraphe de l'annonce ou du message.",
+    "scoreHeading": "Score de légitimité",
+    "critHeading": "Alertes critiques / arnaque",
+    "critSub": "Signaux à haut risque",
+    "warnHeading": "Prudence / culture",
+    "posCountTemplate": "{count} signaux positifs",
+    "posCountSingleTemplate": "{count} signal positif",
+    "findingsHeading": "Résultats détaillés",
+    "copyBtn": "Copier le rapport",
+    "copiedBtn": "Copié !",
+    "verifyReminderLead": "Rappel de vérification indépendante :",
+    "verifyReminderBody": "Aucune analyse automatique ne garantit la fiabilité d'un employeur. Vérifiez l'offre sur le site officiel, ne payez jamais de frais initiaux et n'envoyez ni RIB ni pièce d'identité avant un contrat signé.",
+    "bandLow": "Risque faible",
+    "verdictLow": "Aucun signal grave détecté. Vérifiez tout de même le domaine officiel et les avis récents.",
+    "bandHigh": "Risque d'arnaque élevé",
+    "verdictHigh": "Plusieurs signaux graves repérés. N'envoyez NI argent, NI chèque, NI pièce d'identité.",
+    "bandElevated": "Prudence renforcée",
+    "verdictElevated": "Au moins une alerte sérieuse est apparue. Vérifiez le poste indépendamment avant de répondre.",
+    "bandMixed": "Signaux mitigés",
+    "verdictMixed": "Plutôt légitime, mais certaines attentes méritent des questions précises en entretien.",
+    "tagCritical": "RISQUE ARNAQUE",
+    "tagCaution": "PRUDENCE",
+    "tagCulture": "À POSER EN ENTRETIEN",
+    "tagPositive": "POSITIF",
+    "cuePrefixTemplate": "Indice : \"{match}\"",
+    "noFindingsText": "Aucun signal automatique trouvé. Vérifiez toujours le site officiel par vous-même.",
+    "exclamTitle": "Excès de points d'exclamation",
+    "exclamMatchTemplate": "{count} points d'exclamation trouvés",
+    "exclamAdvice": "Une ponctuation excessive est rare dans les offres professionnelles.",
+    "missingPayTitle": "Fourchette salariale absente",
+    "missingPayMatch": "Devise / montant manquant",
+    "missingPayAdvice": "Pas nécessairement frauduleux, mais clarifier le budget tôt fait gagner du temps.",
+    "reportTitleTemplate": "Rapport d'analyse - Score : {score}/100 ({band})",
+    "reportStatsTemplate": "Critiques : {crit} | Prudence/Culture : {warn} | Positifs : {pos}",
+    "samples": {
+      "scam": "EMBAUCHE URGENTE AUJOURD'HUI!!! Argent facile depuis chez soi!! Gagnez 600 EUR par jour en 1-2 heures sans expérience!\nSans entretien! Écrivez sur Telegram ou WhatsApp ou à rh2026@gmail.com. Nous enverrons un chèque pour acheter un MacBook chez notre fournisseur agréé. Envoyez votre copie de passeport!",
+      "culture": "Coordinateur Marketing Junior (Débutant)\nStartup dynamique cherche un rockstar ninja multitâche. Ici nous sommes comme une famille!\nRequis : 5+ ans d'expérience B2B, SEO et design. Disponibilité 24/7 et heures supplémentaires non payées.",
+      "clean": "Data Analyst (Hybride - Paris)\nSalaire : EUR 48 000 - 56 000 plus bonus annuel, congés payés et mutuelle.\nProcessus : appel RH de 20 min, entretien technique SQL de 45 min et entretien manager. Postulez sur notre portail carrières officiel."
+    },
+    "rules": [
+      {
+        "id": "upfront_fee",
+        "title": "Demande de frais initiaux",
+        "severity": "critical",
+        "weight": 36,
+        "matchTerms": "frais d'inscription|frais de formation|dépôt de garantie|payer pour commencer|avance de frais",
+        "advice": "Un employeur sérieux ne demande jamais de payer pour postuler ou se former."
+      },
+      {
+        "id": "equipment_check",
+        "title": "Faux chèque / achat de matériel",
+        "severity": "critical",
+        "weight": 36,
+        "matchTerms": "fournisseur agréé|acheter un ordinateur|envoyer un chèque|chèque certifié|remboursement ultérieur",
+        "advice": "Les vraies entreprises livrent le matériel directement."
+      },
+      {
+        "id": "crypto_wire",
+        "title": "Crypto, cartes cadeaux ou virement",
+        "severity": "critical",
+        "weight": 35,
+        "matchTerms": "bitcoin|crypto|usdt|carte cadeau|western union|moneygram|virement irrévocable",
+        "advice": "Les fraudeurs privilégient les paiements irréversibles."
+      },
+      {
+        "id": "messaging_app",
+        "title": "Recrutement via messagerie chiffrée",
+        "severity": "critical",
+        "weight": 30,
+        "matchTerms": "telegram|whatsapp|signal|entretien par message",
+        "advice": "Méfiez-vous des recrutements limités à Telegram ou WhatsApp."
+      },
+      {
+        "id": "sensitive_id",
+        "title": "RIB ou pièce d'identité demandés tôt",
+        "severity": "critical",
+        "weight": 32,
+        "matchTerms": "copie de passeport|carte d'identité|rib|iban|carte bancaire|cvv|numéro de sécurité sociale",
+        "advice": "Ne transmettez jamais ces données avant la signature du contrat."
+      },
+      {
+        "id": "no_interview",
+        "title": "Embauche immédiate sans entretien",
+        "severity": "critical",
+        "weight": 28,
+        "matchTerms": "sans entretien|embauche immédiate|emploi garanti|offre garantie",
+        "advice": "Les recruteurs sérieux organisent au moins un échange en direct."
+      },
+      {
+        "id": "reshipping",
+        "title": "Réexpédition de colis",
+        "severity": "critical",
+        "weight": 34,
+        "matchTerms": "réexpédition de colis|recevoir des colis|client mystère",
+        "advice": "Le transfert de colis à domicile est une fraude fréquente."
+      },
+      {
+        "id": "free_email",
+        "title": "Adresse e-mail gratuite",
+        "severity": "caution",
+        "weight": 14,
+        "matchTerms": "gmail|yahoo|hotmail|outlook|yandex",
+        "advice": "Les grandes marques recrutent rarement depuis une adresse gratuite."
+      },
+      {
+        "id": "unrealistic_pay",
+        "title": "Promesse de gains irréalistes",
+        "severity": "caution",
+        "weight": 18,
+        "matchTerms": "argent facile|revenus illimités|payé chaque jour|1-2 heures par jour",
+        "advice": "Des gains élevés sans expérience doivent alerter."
+      },
+      {
+        "id": "urgency",
+        "title": "Urgence artificielle",
+        "severity": "caution",
+        "weight": 10,
+        "matchTerms": "embauche urgente|places limitées|postulez immédiatement|ne partagez pas",
+        "advice": "La pression empêche de vérifier l'entreprise sereinement."
+      },
+      {
+        "id": "vague_tasks",
+        "title": "Tâches floues / likes payés",
+        "severity": "caution",
+        "weight": 8,
+        "matchTerms": "aimer des vidéos|cliquer sur des liens|noter des produits|tâches simples en ligne",
+        "advice": "Associé fréquemment aux arnaques aux tâches."
+      },
+      {
+        "id": "family_cue",
+        "title": "Expression \"comme une famille\"",
+        "severity": "culture",
+        "weight": 6,
+        "matchTerms": "comme une famille|grande famille|esprit familial",
+        "advice": "Interrogez sur les horaires réels et la déconnexion."
+      },
+      {
+        "id": "buzzwords",
+        "title": "Surcharge de buzzwords",
+        "severity": "culture",
+        "weight": 6,
+        "matchTerms": "rockstar|ninja|guru|multitâche|couteau suisse",
+        "advice": "Demandez les 3 priorités réelles du poste."
+      },
+      {
+        "id": "overtime_cue",
+        "title": "Heures supplémentaires / 24/7",
+        "severity": "culture",
+        "weight": 8,
+        "matchTerms": "heures supplémentaires non payées|24/7|soir et week-end|joignable en permanence",
+        "advice": "Vérifiez les horaires contractuels avant d'accepter."
+      },
+      {
+        "id": "junior_senior_mismatch",
+        "title": "Décalage junior vs. sénior",
+        "severity": "culture",
+        "weight": 7,
+        "matchTerms": "junior|débutant|stage|jeune diplômé",
+        "advice": "Un titre junior avec 5+ ans d'expérience révèle un besoin mal cadré."
+      },
+      {
+        "id": "salary_transparent",
+        "title": "Transparence salariale présente",
+        "severity": "positive",
+        "weight": 5,
+        "matchTerms": "EUR|USD|GBP|CHF",
+        "advice": "Afficher la rémunération est un signe de transparence."
+      },
+      {
+        "id": "structured_interview",
+        "title": "Processus d'entretien structuré",
+        "severity": "positive",
+        "weight": 4,
+        "matchTerms": "entretien technique|entretien manager|congés payés|mutuelle|portail carrières",
+        "advice": "Des étapes claires confirment un recrutement formel."
+      }
+    ]
+  },
+  "guide": {
+    "patternsHeading": "Les 5 arnaques à l'emploi les plus fréquentes",
+    "patterns": [
+      {
+        "lead": "Faux chèques / équipement :",
+        "body": "On vous envoie un chèque pour payer un fournisseur agréé avant qu'il ne soit rejeté."
+      },
+      {
+        "lead": "Entretien uniquement par chat :",
+        "body": "Rares sont les vrais employeurs qui recrutent uniquement sur Telegram ou WhatsApp."
+      },
+      {
+        "lead": "Frais avancés :",
+        "body": "Aucune entreprise légitime ne facture la candidature, la formation ou le déblocage de tâches."
+      },
+      {
+        "lead": "Réexpédition de colis :",
+        "body": "Recevoir et renvoyer des paquets depuis chez soi est souvent lié à du recel."
+      },
+      {
+        "lead": "E-mails gratuits usurpés :",
+        "body": "Un grand groupe qui écrit depuis @gmail.com appelle une prudence immédiate."
+      }
+    ],
+    "vsHeading": "Signaux d'arnaque vs. alertes de culture",
+    "vsBody": "Des formules comme \"comme une famille\" ou \"junior avec 5 ans d'expérience\" ne signalent pas une escroquerie — elles invitent à clarifier les limites en entretien.",
+    "faqHeading": "Questions fréquentes",
+    "faqs": [
+      {
+        "q": "L'outil place-t-il de vraies entreprises sur liste noire ?",
+        "a": "Non. Il analyse uniquement le texte collé localement dans votre navigateur sans sauvegarde."
+      },
+      {
+        "q": "Une petite entreprise sur Gmail est-elle forcément suspecte ?",
+        "a": "Non. C'est pourquoi cela déclenche un avertissement modéré. Vérifiez l'adresse physique et demandez un appel vidéo."
+      }
+    ]
+  }
+}

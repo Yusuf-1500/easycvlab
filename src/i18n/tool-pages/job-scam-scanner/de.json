@@ -1,0 +1,256 @@
+{
+  "code": "de",
+  "slug": "job-scam-scanner",
+  "meta": {
+    "title": "Job-Scam-Scanner - Fake-Stellenanzeigen lokal prüfen",
+    "description": "Füge eine Stellenanzeige ein und prüfe lokal auf Betrugsmuster (Vorabgebühren, Telegram/WhatsApp, Fake-Schecks, Ausweiskopien) sowie Kultur-Warnsignale.",
+    "heading": "Job-Scam- & Red-Flag-Scanner",
+    "summary": "Prüfe Stellenanzeigen vor dem Versand von Telefonnummer, Lebenslauf oder Ausweisdaten direkt im Browser auf gängige Betrugsmuster und Überlastungssignale.",
+    "breadcrumbLabel": "Job-Scam-Scanner",
+    "privacyNote": "100% lokaler Muster-Check - Anzeigen werden nie hochgeladen",
+    "nextStepHeading": "Empfohlener nächster Schritt",
+    "schemaName": "Job-Scam- & Red-Flag-Scanner",
+    "schemaDescription": "Kostenloser Browser-Scanner für Stellenanzeigen zur Erkennung von Vorabgebühren, Telegram/WhatsApp-Fallen, Datenabfragen und Kultur-Red-Flags."
+  },
+  "nextSteps": [
+    {
+      "key": "job-application-tracker",
+      "title": "Kanban-Bewerbungstracker",
+      "desc": "Speichere geprüfte Stellen mit Follow-up-Daten privat im lokalen Board."
+    },
+    {
+      "key": "ats-keyword-matcher",
+      "title": "ATS-Keyword-Abgleich",
+      "desc": "Optimiere deinen Lebenslauf, sobald die Anzeige seriös erscheint."
+    },
+    {
+      "key": "job-offer-comparator",
+      "title": "Jobangebots-Vergleich",
+      "desc": "Vergleiche echten Stundenlohn und Pendelzeit vor der Unterschrift."
+    }
+  ],
+  "workspace": {
+    "inputLabel": "Stellenanzeige oder Recruiter-Nachricht einfügen",
+    "inputPlaceholder": "Vollständigen Anzeigentext, E-Mail oder Direktnachricht hier einfügen...",
+    "scanBtn": "Anzeige prüfen",
+    "sampleScamBtn": "Beispiel: Betrug",
+    "sampleCultureBtn": "Beispiel: Kultur",
+    "sampleCleanBtn": "Beispiel: Seriös",
+    "clearBtn": "Leeren",
+    "minLenError": "Bitte mindestens einen kurzen Absatz der Anzeige einfügen.",
+    "scoreHeading": "Seriositäts-Signalwert",
+    "critHeading": "Kritische / Scam-Signale",
+    "critSub": "Hohes Betrugsrisiko",
+    "warnHeading": "Vorsicht / Kultur-Signale",
+    "posCountTemplate": "{count} positive Signale",
+    "posCountSingleTemplate": "{count} positives Signal",
+    "findingsHeading": "Detaillierte Treffer",
+    "copyBtn": "Bericht kopieren",
+    "copiedBtn": "Kopiert!",
+    "verifyReminderLead": "Hinweis zur eigenständigen Prüfung:",
+    "verifyReminderBody": "Kein automatischer Text-Check garantiert die Echtheit eines Arbeitgebers. Prüfe offene Stellen stets auf der offiziellen Karriereseite, zahle nie vorab für Geräte oder Schulungen und sende vor Vertragsabschluss keine Bank- oder Ausweisdaten.",
+    "bandLow": "Geringes Risiko-Signal",
+    "verdictLow": "Keine groben Betrugsmuster gefunden. Prüfe dennoch Domain und Bewertungen eigenständig.",
+    "bandHigh": "Hohes Scam-Risiko",
+    "verdictHigh": "Mehrere schwere Warnzeichen erkannt. Sende KEIN Geld, keine Bankdaten und keine Ausweiskopien.",
+    "bandElevated": "Erhöhte Vorsicht",
+    "verdictElevated": "Mindestens ein ernstes Warnzeichen wurde gefunden. Prüfe die Stelle unabhängig vor einer Antwort.",
+    "bandMixed": "Gemischte Signale",
+    "verdictMixed": "Überwiegend seriös, einige Erwartungen solltest du aber im Gespräch klar abfragen.",
+    "tagCritical": "SCAM-RISIKO",
+    "tagCaution": "VORSICHT",
+    "tagCulture": "IM INTERVIEW FRAGEN",
+    "tagPositive": "POSITIV",
+    "cuePrefixTemplate": "Treffer: \"{match}\"",
+    "noFindingsText": "Keine automatischen Warnzeichen oder Transparenz-Signale gefunden. Prüfe das Unternehmen eigenständig.",
+    "exclamTitle": "Übermäßige Ausrufezeichen",
+    "exclamMatchTemplate": "{count} Ausrufezeichen gefunden",
+    "exclamAdvice": "Reißerische Zeichensetzung ist in professionellen Stellenanzeigen unüblich.",
+    "missingPayTitle": "Keine konkrete Gehaltsangabe",
+    "missingPayMatch": "Währung / Gehaltsspanne fehlt",
+    "missingPayAdvice": "Kein Beweis für Betrug, aber frühes Nachfragen zum Budget spart Zeit.",
+    "reportTitleTemplate": "Scan-Bericht Stellenanzeige - Wert: {score}/100 ({band})",
+    "reportStatsTemplate": "Kritisch: {crit} | Vorsicht/Kultur: {warn} | Positiv: {pos}",
+    "samples": {
+      "scam": "DRINGENDE EINSTELLUNG HEUTE!!! Leichtes Geld im Homeoffice!! 600 EUR pro Tag in 1-2 Stunden ohne Erfahrung!\nKein Vorstellungsgespräch nötig! Schreib direkt per Telegram oder WhatsApp oder an personal2026@gmail.com. Wir schicken einen Scheck für ein MacBook vom zugelassenen Händler. Bitte Ausweiskopie senden!",
+      "culture": "Junior Marketing Koordinator (Einsteiger)\nDynamisches Startup sucht Rockstar Ninja mit vielen Hüten! Wir sind wie eine Familie.\nAnforderungen: 5+ Jahre B2B-Erfahrung, SEO, Ads und Design. 24/7 Erreichbarkeit und unbezahlte Überstunden inklusive.",
+      "clean": "Data Analyst (Hybrid - Berlin)\nGehalt: EUR 56.000 - 65.000 plus Jahresbonus, 30 Urlaubstage und betriebliche Altersvorsorge.\nProzess: 20-Minuten-Kennenlernen, technisches Interview (SQL) und Abschlussgespräch mit Fachleitung. Bewerbung über das offizielle Karriereportal."
+    },
+    "rules": [
+      {
+        "id": "upfront_fee",
+        "title": "Vorabgebühr oder Zahlungsaufforderung",
+        "severity": "critical",
+        "weight": 36,
+        "matchTerms": "vorabgebühr|anmeldegebühr|schulungsgebühr|kaution|bearbeitungsgebühr|erst zahlen",
+        "advice": "Seriöse Arbeitgeber verlangen niemals Geld für Bewerbung, Einarbeitung oder Aufgaben."
+      },
+      {
+        "id": "equipment_check",
+        "title": "Fake-Scheck / Händler-Falle",
+        "severity": "critical",
+        "weight": 36,
+        "matchTerms": "scheck schicken|zugelassener händler|ausrüstung kaufen|später erstatten|laptop kaufen",
+        "advice": "Unternehmen stellen Hardware direkt bereit, statt Schecks für Dritthändler zu senden."
+      },
+      {
+        "id": "crypto_wire",
+        "title": "Krypto, Gutscheinkarten oder Vorkasse",
+        "severity": "critical",
+        "weight": 35,
+        "matchTerms": "bitcoin|krypto|usdt|gutscheinkarte|western union|moneygram|sofortüberweisung",
+        "advice": "Nicht umkehrbare Zahlungswege sind typisch für Betrüger."
+      },
+      {
+        "id": "messaging_app",
+        "title": "Bewerbung nur über Messenger",
+        "severity": "critical",
+        "weight": 30,
+        "matchTerms": "telegram|whatsapp|signal|nur per chat",
+        "advice": "Sei vorsichtig, wenn ausschließlich über Telegram oder WhatsApp eingestellt wird."
+      },
+      {
+        "id": "sensitive_id",
+        "title": "Ausweis- oder Bankdaten vorab",
+        "severity": "critical",
+        "weight": 32,
+        "matchTerms": "ausweiskopie|reisepasskopie|iban|kreditkarte|cvv|sozialversicherungsnummer|kontodaten",
+        "advice": "Sende niemals Bank-, Karten- oder Ausweisdaten vor einem unterschriebenen Vertrag."
+      },
+      {
+        "id": "no_interview",
+        "title": "Sofortzusage ohne Gespräch",
+        "severity": "critical",
+        "weight": 28,
+        "matchTerms": "kein vorstellungsgespräch|sofort eingestellt|garantierter job|ohne gespräch",
+        "advice": "Echte Arbeitgeber führen mindestens ein Live-Gespräch vor dem Angebot."
+      },
+      {
+        "id": "reshipping",
+        "title": "Warenagent / Paketweiterleitung",
+        "severity": "critical",
+        "weight": 34,
+        "matchTerms": "pakete weiterleiten|pakete empfangen|warenagent|paketkontrolle zuhause",
+        "advice": "Paket-Weiterleitungsjobs im Internet sind eine bekannte Betrugsmasche."
+      },
+      {
+        "id": "free_email",
+        "title": "Kostenlose Freemail-Adresse",
+        "severity": "caution",
+        "weight": 14,
+        "matchTerms": "gmail|yahoo|hotmail|outlook|yandex",
+        "advice": "Größere Marken nutzen fast nie kostenlose Freemail-Domains."
+      },
+      {
+        "id": "unrealistic_pay",
+        "title": "Unrealistische Verdienstversprechen",
+        "severity": "caution",
+        "weight": 18,
+        "matchTerms": "leichtes geld|unbegrenztes einkommen|tägliche auszahlung|1-2 stunden pro tag",
+        "advice": "Hoher Lohn bei minimalen Aufgaben erfordert gesunde Skepsis."
+      },
+      {
+        "id": "urgency",
+        "title": "Künstlicher Zeitdruck",
+        "severity": "caution",
+        "weight": 10,
+        "matchTerms": "dringende einstellung|begrenzte plätze|sofort bewerben|nicht teilen",
+        "advice": "Zeitdruck soll davon abhalten, das Unternehmen zu prüfen."
+      },
+      {
+        "id": "vague_tasks",
+        "title": "Vage Aufgaben / Klick-Jobs",
+        "severity": "caution",
+        "weight": 8,
+        "matchTerms": "videos liken|links klicken|produkte bewerten|einfache online-aufgaben",
+        "advice": "Häufig mit sogenannten Task-Scams verbunden."
+      },
+      {
+        "id": "family_cue",
+        "title": "\"Wie eine Familie\" / Grenz-Hinweis",
+        "severity": "culture",
+        "weight": 6,
+        "matchTerms": "wie eine familie|große familie|work hard play hard",
+        "advice": "Frage im Interview nach Arbeitszeiten, Urlaub und Feierabend-Grenzen."
+      },
+      {
+        "id": "buzzwords",
+        "title": "Buzzword-Dichte / Rollenvermischung",
+        "severity": "culture",
+        "weight": 6,
+        "matchTerms": "rockstar|ninja|guru|viele hüte|dickes fell",
+        "advice": "Kläre die 3 wichtigsten Aufgabenbereiche des Jobs."
+      },
+      {
+        "id": "overtime_cue",
+        "title": "Überstunden / Dauererreichbarkeit",
+        "severity": "culture",
+        "weight": 8,
+        "matchTerms": "unbezahlte überstunden|24/7|erreichbarkeit am wochenende|rund um die uhr",
+        "advice": "Vertragliche Stunden und Rufbereitschaft vorab schriftlich klären."
+      },
+      {
+        "id": "junior_senior_mismatch",
+        "title": "Einsteiger vs. Senior-Anforderung",
+        "severity": "culture",
+        "weight": 7,
+        "matchTerms": "einsteiger|junior|berufseinsteiger|praktikum",
+        "advice": "Junior-Titel kombiniert mit 5+ Jahren Erfahrung deutet auf unklare Anforderungen hin."
+      },
+      {
+        "id": "salary_transparent",
+        "title": "Gehaltsspanne angegeben",
+        "severity": "positive",
+        "weight": 5,
+        "matchTerms": "EUR|USD|GBP|CHF",
+        "advice": "Konkrete Gehaltsangaben sind ein starkes Transparenzzeichen."
+      },
+      {
+        "id": "structured_interview",
+        "title": "Strukturierter Bewerbungsprozess",
+        "severity": "positive",
+        "weight": 4,
+        "matchTerms": "technisches interview|kennenlerngespräch|urlaubstage|altersvorsorge|benefits|karriereportal",
+        "advice": "Klare Schritte und Standard-Benefits sprechen für professionelle Prozesse."
+      }
+    ]
+  },
+  "guide": {
+    "patternsHeading": "Die 5 häufigsten Job-Betrugsmaschen",
+    "patterns": [
+      {
+        "lead": "Fake-Schecks / Ausrüstungsbetrug:",
+        "body": "Angeblich erhältst du einen Scheck, um einen Laptop beim \"zugelassenen Händler\" zu zahlen — der Scheck platzt später."
+      },
+      {
+        "lead": "Chat-Only-Interviews:",
+        "body": "Seriöse Arbeitgeber stellen selten nur per Telegram oder WhatsApp ohne Videocall ein."
+      },
+      {
+        "lead": "Vorabgebühren:",
+        "body": "Echte Firmen verlangen nie Geld für Kurse, Uniformen oder Aufgaben."
+      },
+      {
+        "lead": "Warenagenten / Re-Shipping:",
+        "body": "Pakete zuhause empfangen und weiterleiten hängt häufig mit Betrugsware zusammen."
+      },
+      {
+        "lead": "Freemail-Täuschung:",
+        "body": "Nachrichten im Namen bekannter Konzerne von @gmail.com sind ein klares Warnsignal."
+      }
+    ],
+    "vsHeading": "Betrugssignale vs. Unternehmenskultur",
+    "vsBody": "Floskeln wie \"wie eine Familie\" oder \"5+ Jahre Erfahrung für Juniors\" bedeuten keinen Betrug — sie zeigen nur Punkte, die du im Gespräch sauber klären solltest.",
+    "faqHeading": "Häufige Fragen",
+    "faqs": [
+      {
+        "q": "Setzt dieses Tool echte Unternehmen auf eine Sperrliste?",
+        "a": "Nein. Es prüft ausschließlich den eingefügten Text lokal im Browser ohne Speicherung."
+      },
+      {
+        "q": "Ist ein kleiner Betrieb mit Gmail automatisch Betrug?",
+        "a": "Nicht automatisch. Deswegen gibt es nur eine moderate Warnung. Prüfe Impressum, Adresse und führe ein persönliches Gespräch."
+      }
+    ]
+  }
+}

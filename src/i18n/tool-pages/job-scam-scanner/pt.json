@@ -1,0 +1,256 @@
+{
+  "code": "pt",
+  "slug": "job-scam-scanner",
+  "meta": {
+    "title": "Detector de Vagas Falsas e Golpes de Emprego",
+    "description": "Cole qualquer anúncio de vaga para checar localmente sinais de golpe (taxas antecipadas, Telegram/WhatsApp, cheques falsos, pedido de documentos) e alertas culturais.",
+    "heading": "Scanner de Golpes e Sinais de Alerta em Vagas",
+    "summary": "Antes de enviar telefone, currículo ou documentos pessoais, cole a descrição da vaga abaixo para verificar padrões comuns de fraude.",
+    "breadcrumbLabel": "Detector de Golpes",
+    "privacyNote": "Checagem 100% local - anúncios nunca são enviados ou salvos",
+    "nextStepHeading": "Próximo passo sugerido",
+    "schemaName": "Scanner de Golpes em Vagas de Emprego",
+    "schemaDescription": "Ferramenta local gratuita que verifica vagas contra taxas iniciais, abordagens por Telegram/WhatsApp, pedido de documentos e alertas de cultura."
+  },
+  "nextSteps": [
+    {
+      "key": "job-application-tracker",
+      "title": "Quadro Kanban de Candidaturas",
+      "desc": "Salve vagas verificadas no seu painel local privado com datas de retorno."
+    },
+    {
+      "key": "ats-keyword-matcher",
+      "title": "Comparador ATS de Palavras-chave",
+      "desc": "Adapte seu currículo após confirmar que a vaga é legítima."
+    },
+    {
+      "key": "job-offer-comparator",
+      "title": "Comparador de Propostas",
+      "desc": "Compare o valor real por hora e custos de deslocamento antes de assinar."
+    }
+  ],
+  "workspace": {
+    "inputLabel": "Cole a descrição da vaga ou mensagem do recrutador",
+    "inputPlaceholder": "Cole aqui o texto completo do anúncio, e-mail ou mensagem...",
+    "scanBtn": "Escanear vaga",
+    "sampleScamBtn": "Exemplo: Golpe",
+    "sampleCultureBtn": "Exemplo: Cultura",
+    "sampleCleanBtn": "Exemplo: Confiável",
+    "clearBtn": "Limpar",
+    "minLenError": "Cole pelo menos um pequeno parágrafo do anúncio ou mensagem.",
+    "scoreHeading": "Índice de legitimidade",
+    "critHeading": "Alertas críticos / golpe",
+    "critSub": "Sinais de alto risco",
+    "warnHeading": "Atenção / cultura",
+    "posCountTemplate": "{count} sinais positivos",
+    "posCountSingleTemplate": "{count} sinal positivo",
+    "findingsHeading": "Achados detalhados",
+    "copyBtn": "Copiar relatório",
+    "copiedBtn": "Copiado!",
+    "verifyReminderLead": "Lembrete de verificação independente:",
+    "verifyReminderBody": "Nenhuma checagem automática garante que uma empresa seja real ou fraudulenta. Confirme a vaga no domínio oficial, nunca pague taxas antecipadas e não envie dados bancários ou documentos antes de contrato assinado.",
+    "bandLow": "Baixo risco de alerta",
+    "verdictLow": "Nenhum gatilho grave encontrado. Mesmo assim, valide o domínio oficial e avaliações recentes.",
+    "bandHigh": "Alto risco de golpe",
+    "verdictHigh": "Vários indícios graves detectados. NÃO envie dinheiro, cheques, dados bancários ou cópias de RG/CPF.",
+    "bandElevated": "Cautela elevada",
+    "verdictElevated": "Ao menos um alerta sério apareceu. Confirme a vaga no site oficial antes de responder.",
+    "bandMixed": "Sinais mistos",
+    "verdictMixed": "Parece legítima, mas vale esclarecer expectativas específicas na entrevista.",
+    "tagCritical": "RISCO DE GOLPE",
+    "tagCaution": "ATENÇÃO",
+    "tagCulture": "PERGUNTAR NA ENTREVISTA",
+    "tagPositive": "POSITIVO",
+    "cuePrefixTemplate": "Trecho: \"{match}\"",
+    "noFindingsText": "Nenhum sinal automático detectado. Sempre valide o site da empresa por conta própria.",
+    "exclamTitle": "Excesso de pontos de exclamação",
+    "exclamMatchTemplate": "{count} exclamações encontradas",
+    "exclamAdvice": "Pontuação exagerada raramente aparece em vagas corporativas sérias.",
+    "missingPayTitle": "Sem faixa salarial concreta",
+    "missingPayMatch": "Moeda / valor salarial ausente",
+    "missingPayAdvice": "Não indica fraude por si só, mas alinhar o orçamento cedo economiza tempo.",
+    "reportTitleTemplate": "Relatório de verificação - Nota: {score}/100 ({band})",
+    "reportStatsTemplate": "Críticos: {crit} | Atenção/Cultura: {warn} | Positivos: {pos}",
+    "samples": {
+      "scam": "CONTRATAÇÃO URGENTE HOJE!!! Dinheiro fácil em casa!! Ganhe R$ 600 por dia em 1-2 horas sem experiência!\nSem entrevista! Fale pelo Telegram ou WhatsApp ou mande e-mail para rh2026@gmail.com. Enviaremos pagamento para comprar notebook no fornecedor aprovado; envie cópia do RG para reservar sua vaga!",
+      "culture": "Coordenador Marketing Júnior (Iniciante)\nStartup acelerada busca rockstar ninja que vista vários chapéus! Somos como uma família.\nRequisitos: 5+ anos em B2B, SEO e design. Disponibilidade 24/7 e horas extras não pagas.",
+      "clean": "Analista de Dados (Híbrido - São Paulo)\nSalário: EUR 48.000 - 56.000 mais bônus anual, férias remuneradas e plano de saúde.\nProcesso: conversa inicial de 20 min, entrevista técnica de SQL e etapa final com gestor. Candidate-se pelo portal oficial de carreiras."
+    },
+    "rules": [
+      {
+        "id": "upfront_fee",
+        "title": "Pedido de taxa ou pagamento antecipado",
+        "severity": "critical",
+        "weight": 36,
+        "matchTerms": "taxa de inscrição|taxa de treinamento|pagamento antecipado|depósito de segurança|pagar para começar",
+        "advice": "Empresas sérias nunca cobram para candidatar-se, treinar ou liberar tarefas."
+      },
+      {
+        "id": "equipment_check",
+        "title": "Golpe de cheque ou equipamento",
+        "severity": "critical",
+        "weight": 36,
+        "matchTerms": "fornecedor aprovado|comprar equipamento|comprar notebook|enviar um cheque|reembolso depois",
+        "advice": "Empresas reais compram e enviam o equipamento diretamente."
+      },
+      {
+        "id": "crypto_wire",
+        "title": "Cripto, cartão-presente ou transferência",
+        "severity": "critical",
+        "weight": 35,
+        "matchTerms": "bitcoin|cripto|usdt|cartão-presente|western union|moneygram|pix antecipado",
+        "advice": "Golpistas preferem meios de pagamento irreversíveis."
+      },
+      {
+        "id": "messaging_app",
+        "title": "Recrutamento apenas por app de chat",
+        "severity": "critical",
+        "weight": 30,
+        "matchTerms": "telegram|whatsapp|signal|entrevista por texto",
+        "advice": "Desconfie de processos restritos a Telegram ou WhatsApp."
+      },
+      {
+        "id": "sensitive_id",
+        "title": "Pedido antecipado de RG, CPF ou banco",
+        "severity": "critical",
+        "weight": 32,
+        "matchTerms": "cópia do rg|cpf|conta bancária|cartão de crédito|cvv|cópia do passaporte",
+        "advice": "Nunca envie documentos pessoais ou dados bancários antes da contratação."
+      },
+      {
+        "id": "no_interview",
+        "title": "Contratação imediata sem entrevista",
+        "severity": "critical",
+        "weight": 28,
+        "matchTerms": "sem entrevista|contratação imediata sem experiência|vaga garantida|oferta garantida",
+        "advice": "Empregadores legítimos conduzem ao menos uma conversa ao vivo."
+      },
+      {
+        "id": "reshipping",
+        "title": "Redirecionamento de pacotes",
+        "severity": "critical",
+        "weight": 34,
+        "matchTerms": "receber pacotes|reenviar pacotes|cliente oculto",
+        "advice": "Vagas para reenviar encomendas costumam envolver fraude."
+      },
+      {
+        "id": "free_email",
+        "title": "Domínio de e-mail gratuito",
+        "severity": "caution",
+        "weight": 14,
+        "matchTerms": "gmail|yahoo|hotmail|outlook|yandex",
+        "advice": "Grandes marcas raramente recrutam com endereços gratuitos."
+      },
+      {
+        "id": "unrealistic_pay",
+        "title": "Promessa de ganhos irreais",
+        "severity": "caution",
+        "weight": 18,
+        "matchTerms": "dinheiro fácil|renda ilimitada|pagamento diário|1-2 horas por dia",
+        "advice": "Ganhos altos com tarefas mínimas exigem cautela redobrada."
+      },
+      {
+        "id": "urgency",
+        "title": "Urgência artificial ou pressão",
+        "severity": "caution",
+        "weight": 10,
+        "matchTerms": "contratação urgente|vagas limitadas|aplique agora|não compartilhe",
+        "advice": "A pressão tenta impedir que você pesquise a empresa."
+      },
+      {
+        "id": "vague_tasks",
+        "title": "Tarefas vagas / curtidas pagas",
+        "severity": "caution",
+        "weight": 8,
+        "matchTerms": "curtir vídeos|clicar em links|avaliar produtos|tarefas simples online",
+        "advice": "Muito comum em golpes de tarefas pré-pagas."
+      },
+      {
+        "id": "family_cue",
+        "title": "Expressão \"como uma família\"",
+        "severity": "culture",
+        "weight": 6,
+        "matchTerms": "como uma família|grande família",
+        "advice": "Pergunte sobre horários reais e respeito ao descanso."
+      },
+      {
+        "id": "buzzwords",
+        "title": "Excesso de jargões / múltiplos papéis",
+        "severity": "culture",
+        "weight": 6,
+        "matchTerms": "rockstar|ninja|guru|vários chapéus",
+        "advice": "Peça as 3 prioridades principais do cargo."
+      },
+      {
+        "id": "overtime_cue",
+        "title": "Horas extras / plantão constante",
+        "severity": "culture",
+        "weight": 8,
+        "matchTerms": "horas extras não pagas|24/7|fins de semana|sempre disponível",
+        "advice": "Confirme jornada contratual e pagamento de plantões."
+      },
+      {
+        "id": "junior_senior_mismatch",
+        "title": "Desalinhamento júnior vs. sênior",
+        "severity": "culture",
+        "weight": 7,
+        "matchTerms": "júnior|iniciante|estágio|recém-formado",
+        "advice": "Título júnior pedindo 5+ anos indica escopo mal definido."
+      },
+      {
+        "id": "salary_transparent",
+        "title": "Transparência salarial presente",
+        "severity": "positive",
+        "weight": 5,
+        "matchTerms": "BRL|EUR|USD|GBP",
+        "advice": "Divulgar faixa salarial mostra transparência."
+      },
+      {
+        "id": "structured_interview",
+        "title": "Processo seletivo estruturado",
+        "severity": "positive",
+        "weight": 4,
+        "matchTerms": "entrevista técnica|conversa inicial|plano de saúde|férias remuneradas|portal oficial",
+        "advice": "Etapas claras e benefícios padrão combinam com empresas estabelecidas."
+      }
+    ]
+  },
+  "guide": {
+    "patternsHeading": "Os 5 padrões mais comuns de golpe de emprego",
+    "patterns": [
+      {
+        "lead": "Cheque falso / equipamentos:",
+        "body": "Alegam enviar dinheiro para comprar um notebook em \"fornecedor aprovado\"; depois o cheque volta sem fundo."
+      },
+      {
+        "lead": "Entrevistas apenas por chat:",
+        "body": "Empresas reais raramente contratam só por Telegram ou WhatsApp sem chamada em vídeo."
+      },
+      {
+        "lead": "Taxas antecipadas:",
+        "body": "Nunca pague por inscrição, curso, uniforme ou desbloqueio de tarefas."
+      },
+      {
+        "lead": "Reenvio de encomendas:",
+        "body": "Receber e despachar pacotes de casa costuma ligar-se a fraudes."
+      },
+      {
+        "lead": "E-mail gratuito falsificado:",
+        "body": "Mensagens em nome de marcas conhecidas vindas de @gmail.com exigem alerta imediato."
+      }
+    ],
+    "vsHeading": "Sinais de golpe vs. cultura do ambiente",
+    "vsBody": "Frases como \"somos uma família\" ou \"vaga júnior com 5+ anos\" não significam fraude — só destacam limites para confirmar durante a entrevista.",
+    "faqHeading": "Perguntas frequentes",
+    "faqs": [
+      {
+        "q": "Esta ferramenta coloca empresas reais em lista negra?",
+        "a": "Não. Analisa apenas o texto colado localmente no navegador sem armazenar dados."
+      },
+      {
+        "q": "Uma pequena empresa com Gmail é automaticamente golpe?",
+        "a": "Não necessariamente. Por isso recebe apenas cautela moderada. Valide endereço, telefone e faça chamada em vídeo."
+      }
+    ]
+  }
+}

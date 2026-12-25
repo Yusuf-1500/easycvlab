@@ -30,6 +30,7 @@ const LOCALIZED_TOOL_SLUGS = [
   'cash-runway-planner',
   'remote-timezone-planner',
   'job-application-tracker',
+  'job-scam-scanner',
 ];
 const ORIGIN = 'https://www.easycvlab.com';
 
@@ -574,6 +575,21 @@ for (const slug of LOCALIZED_TOOL_SLUGS) {
       }
       if (!Array.isArray(w.demo) || w.demo.length !== 4) {
         errors.push(`[DEMO] tool-pages/${slug}/${f} demo 4 kart icermeli`);
+      }
+    }
+    if (slug === 'job-scam-scanner') {
+      const w = parsed.workspace ?? {};
+      if (!w.reportTitleTemplate?.includes('{score}') || !w.reportTitleTemplate?.includes('{band}')) {
+        errors.push(`[PLACEHOLDER] tool-pages/${slug}/${f} reportTitleTemplate icinde {score}/{band} olmali`);
+      }
+      if (!w.reportStatsTemplate?.includes('{crit}') || !w.reportStatsTemplate?.includes('{warn}') || !w.reportStatsTemplate?.includes('{pos}')) {
+        errors.push(`[PLACEHOLDER] tool-pages/${slug}/${f} reportStatsTemplate icinde {crit}/{warn}/{pos} olmali`);
+      }
+      if (!w.cuePrefixTemplate?.includes('{match}')) {
+        errors.push(`[PLACEHOLDER] tool-pages/${slug}/${f} cuePrefixTemplate icinde {match} olmali`);
+      }
+      if (!Array.isArray(w.rules) || w.rules.length !== 17) {
+        errors.push(`[RULES] tool-pages/${slug}/${f} rules icinde 17 kural olmali`);
       }
     }
   });

@@ -1,0 +1,532 @@
+---
+import ToolLayout from '../layouts/ToolLayout.astro';
+import { SITE } from '../data/site';
+import { getToolPageHref, getToolPageMessages } from '../i18n/toolPages';
+import type { Locale } from '../i18n/config';
+import type { JobScamScannerMessages } from '../i18n/toolPagesTypes';
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const m = getToolPageMessages<JobScamScannerMessages>('job-scam-scanner', locale);
+const isDefault = locale === 'en';
+const pageUrl = isDefault
+  ? `${SITE.url}/tools/job-scam-scanner/`
+  : `${SITE.url}/${locale}/tools/job-scam-scanner/`;
+
+const schema = {
+  '@context': 'https://schema.org',
+  '@type': 'SoftwareApplication',
+  name: m.meta.schemaName,
+  applicationCategory: 'BusinessApplication',
+  operatingSystem: 'Any (Web Browser)',
+  inLanguage: locale,
+  offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
+  url: pageUrl,
+  description: m.meta.schemaDescription,
+};
+
+const nextSteps = m.nextSteps.map((s) => ({
+  title: s.title,
+  desc: s.desc,
+  href: getToolPageHref(s.key, locale),
+}));
+
+const clientI18n = {
+  locale,
+  minLenError: m.workspace.minLenError,
+  posCountTemplate: m.workspace.posCountTemplate,
+  posCountSingleTemplate: m.workspace.posCountSingleTemplate,
+  copyBtn: m.workspace.copyBtn,
+  copiedBtn: m.workspace.copiedBtn,
+  bandLow: m.workspace.bandLow,
+  verdictLow: m.workspace.verdictLow,
+  bandHigh: m.workspace.bandHigh,
+  verdictHigh: m.workspace.verdictHigh,
+  bandElevated: m.workspace.bandElevated,
+  verdictElevated: m.workspace.verdictElevated,
+  bandMixed: m.workspace.bandMixed,
+  verdictMixed: m.workspace.verdictMixed,
+  tagCritical: m.workspace.tagCritical,
+  tagCaution: m.workspace.tagCaution,
+  tagCulture: m.workspace.tagCulture,
+  tagPositive: m.workspace.tagPositive,
+  cuePrefixTemplate: m.workspace.cuePrefixTemplate,
+  noFindingsText: m.workspace.noFindingsText,
+  exclamTitle: m.workspace.exclamTitle,
+  exclamMatchTemplate: m.workspace.exclamMatchTemplate,
+  exclamAdvice: m.workspace.exclamAdvice,
+  missingPayTitle: m.workspace.missingPayTitle,
+  missingPayMatch: m.workspace.missingPayMatch,
+  missingPayAdvice: m.workspace.missingPayAdvice,
+  reportTitleTemplate: m.workspace.reportTitleTemplate,
+  reportStatsTemplate: m.workspace.reportStatsTemplate,
+  samples: m.workspace.samples,
+  rules: m.workspace.rules,
+};
+---
+
+<ToolLayout
+  lang={locale}
+  title={m.meta.title}
+  description={m.meta.description}
+  heading={m.meta.heading}
+  summary={m.meta.summary}
+  breadcrumbLabel={m.meta.breadcrumbLabel}
+  privacyNote={m.meta.privacyNote}
+  nextStepHeading={m.meta.nextStepHeading}
+  nextSteps={nextSteps}
+  schema={schema}
+>
+  <div slot="workspace" class="space-y-6">
+    <div>
+      <label for="sc-input" class="mb-2 block text-sm font-bold text-slate-800">{m.workspace.inputLabel}</label>
+      <textarea
+        id="sc-input"
+        dir="auto"
+        rows="9"
+        placeholder={m.workspace.inputPlaceholder}
+        class="w-full rounded-xl border border-slate-300 bg-white p-4 text-start text-sm leading-relaxed text-slate-800 shadow-xs focus:border-blue-500 focus:outline-none focus:ring-2 focus:ring-blue-100"
+      ></textarea>
+    </div>
+
+    <div class="flex flex-wrap items-center gap-2.5">
+      <button id="sc-scan-btn" type="button" class="cursor-pointer rounded-lg bg-blue-600 px-5 py-2.5 text-sm font-semibold text-white shadow-xs hover:bg-blue-700 transition">
+        {m.workspace.scanBtn}
+      </button>
+      <button id="sc-sample-scam" type="button" class="cursor-pointer rounded-lg border border-rose-200 bg-rose-50 px-3.5 py-2.5 text-xs font-semibold text-rose-700 hover:bg-rose-100 transition">
+        {m.workspace.sampleScamBtn}
+      </button>
+      <button id="sc-sample-culture" type="button" class="cursor-pointer rounded-lg border border-amber-200 bg-amber-50 px-3.5 py-2.5 text-xs font-semibold text-amber-800 hover:bg-amber-100 transition">
+        {m.workspace.sampleCultureBtn}
+      </button>
+      <button id="sc-sample-clean" type="button" class="cursor-pointer rounded-lg border border-emerald-200 bg-emerald-50 px-3.5 py-2.5 text-xs font-semibold text-emerald-800 hover:bg-emerald-100 transition">
+        {m.workspace.sampleCleanBtn}
+      </button>
+      <button id="sc-clear-btn" type="button" class="cursor-pointer rounded-lg border border-slate-200 bg-white px-3.5 py-2.5 text-xs font-medium text-slate-500 hover:text-slate-800 transition">
+        {m.workspace.clearBtn}
+      </button>
+      <span id="sc-error" class="hidden text-xs font-semibold text-rose-600"></span>
+    </div>
+
+    <div id="sc-results" class="hidden space-y-6">
+      <div class="grid gap-4 md:grid-cols-4">
+        <div id="sc-score-card" class="rounded-2xl border p-5 shadow-xs md:col-span-2">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <p class="text-xs font-bold uppercase tracking-wider text-slate-600">{m.workspace.scoreHeading}</p>
+            <span id="sc-band-badge" class="rounded-full px-3 py-0.5 text-xs font-bold ring-1">-</span>
+          </div>
+          <p id="sc-score-val" dir="ltr" class="mt-2 inline-block text-4xl font-extrabold text-slate-900">100/100</p>
+          <div dir="ltr" class="mt-3 h-2.5 w-full overflow-hidden rounded-full bg-white/80 ring-1 ring-slate-200">
+            <div id="sc-score-bar" class="h-full rounded-full transition-all duration-300" style="width: 100%"></div>
+          </div>
+          <p id="sc-verdict" class="mt-2.5 text-xs leading-relaxed text-slate-700"></p>
+        </div>
+
+        <div class="rounded-2xl border border-slate-200 bg-white p-5 shadow-xs">
+          <p class="text-[11px] font-bold uppercase tracking-wider text-rose-600">{m.workspace.critHeading}</p>
+          <p id="sc-crit-count" dir="ltr" class="mt-2 inline-block text-3xl font-extrabold text-rose-700">0</p>
+          <p class="mt-1 text-xs text-slate-500">{m.workspace.critSub}</p>
+        </div>
+
+        <div class="rounded-2xl border border-slate-200 bg-white p-5 shadow-xs">
+          <p class="text-[11px] font-bold uppercase tracking-wider text-amber-600">{m.workspace.warnHeading}</p>
+          <p id="sc-warn-count" dir="ltr" class="mt-2 inline-block text-3xl font-extrabold text-amber-600">0</p>
+          <p id="sc-pos-count" class="mt-1 text-xs font-semibold text-emerald-700">-</p>
+        </div>
+      </div>
+
+      <div class="flex flex-wrap items-center justify-between gap-2">
+        <h2 class="text-base font-bold text-slate-900">{m.workspace.findingsHeading}</h2>
+        <button id="sc-copy-btn" type="button" class="cursor-pointer rounded-lg border border-slate-300 bg-white px-3.5 py-1.5 text-xs font-semibold text-slate-700 hover:bg-slate-50 transition">
+          {m.workspace.copyBtn}
+        </button>
+      </div>
+
+      <div id="sc-findings" class="grid gap-4 md:grid-cols-2"></div>
+
+      <div class="rounded-xl border border-slate-200 bg-slate-50 p-5 text-xs leading-relaxed text-slate-600">
+        <strong>{m.workspace.verifyReminderLead}</strong> {m.workspace.verifyReminderBody}
+      </div>
+    </div>
+  </div>
+
+  <div slot="guide" class="space-y-8">
+    <section>
+      <h2 class="text-2xl font-bold text-slate-900">{m.guide.patternsHeading}</h2>
+      <ul class="mt-3 list-disc space-y-2 ps-5">
+        {m.guide.patterns.map((p) => (
+          <li><strong>{p.lead}</strong> {p.body}</li>
+        ))}
+      </ul>
+    </section>
+
+    <section>
+      <h2 class="text-2xl font-bold text-slate-900">{m.guide.vsHeading}</h2>
+      <p class="mt-2">{m.guide.vsBody}</p>
+    </section>
+
+    <section>
+      <h2 class="text-2xl font-bold text-slate-900">{m.guide.faqHeading}</h2>
+      <div class="mt-4 space-y-3">
+        {m.guide.faqs.map((faq) => (
+          <details class="rounded-xl border border-slate-200 bg-white p-4">
+            <summary class="cursor-pointer font-bold text-slate-900">{faq.q}</summary>
+            <p class="mt-2 text-sm text-slate-600">{faq.a}</p>
+          </details>
+        ))}
+      </div>
+    </section>
+  </div>
+
+  <script type="application/json" id="sc-i18n" set:html={JSON.stringify(clientI18n).replaceAll('<', '\\u003c')} />
+
+  <script>
+    type Severity = 'critical' | 'caution' | 'culture' | 'positive';
+
+    interface RuleDef {
+      id: string;
+      title: string;
+      severity: Severity;
+      weight: number;
+      matchTerms: string;
+      advice: string;
+    }
+
+    interface ScamI18n {
+      locale: string;
+      minLenError: string;
+      posCountTemplate: string;
+      posCountSingleTemplate: string;
+      copyBtn: string;
+      copiedBtn: string;
+      bandLow: string;
+      verdictLow: string;
+      bandHigh: string;
+      verdictHigh: string;
+      bandElevated: string;
+      verdictElevated: string;
+      bandMixed: string;
+      verdictMixed: string;
+      tagCritical: string;
+      tagCaution: string;
+      tagCulture: string;
+      tagPositive: string;
+      cuePrefixTemplate: string;
+      noFindingsText: string;
+      exclamTitle: string;
+      exclamMatchTemplate: string;
+      exclamAdvice: string;
+      missingPayTitle: string;
+      missingPayMatch: string;
+      missingPayAdvice: string;
+      reportTitleTemplate: string;
+      reportStatsTemplate: string;
+      samples: { scam: string; culture: string; clean: string };
+      rules: RuleDef[];
+    }
+
+    interface Hit {
+      title: string;
+      severity: Severity;
+      weight: number;
+      match: string;
+      advice: string;
+    }
+
+    const EN_FALLBACK: Record<string, string[]> = {
+      upfront_fee: ['upfront fee', 'registration fee', 'training fee', 'application fee', 'security deposit', 'refundable deposit', 'unlock tasks', 'pay to apply', 'pay for training', 'pay for equipment', 'background check fee'],
+      equipment_check: ['mobile deposit', 'e-check', 'echeck', 'send you a check', 'send a check', 'approved vendor', 'purchase equipment', 'buy a laptop', 'buy a macbook', 'reimburse later'],
+      crypto_wire: ['bitcoin', 'crypto', 'cryptocurrency', 'usdt', 'ethereum', 'gift card', 'western union', 'moneygram', 'wire transfer', 'zelle', 'cash app', 'telegram wallet'],
+      messaging_app: ['telegram', 'whatsapp', 'signal app', 'text-only interview', 'text only interview', 'google hangouts', 'wickr'],
+      sensitive_id: ['social security', 'ssn', 'bank account', 'routing number', 'credit card', 'debit card', 'cvv', 'online banking', 'passport copy', "driver's license"],
+      no_interview: ['no interview required', 'no interview needed', 'no interview', 'immediate hire no experience', 'hired on the spot', 'guaranteed job', 'guaranteed offer', 'no phone call needed'],
+      reshipping: ['receive packages', 'forward packages', 'reshipping', 'parcel forwarding', 'inspect packages', 'mystery shopper'],
+      unrealistic_pay: ['easy money', 'unlimited income', 'get paid daily', '1-2 hours a day', '1-2 hours per day'],
+      urgency: ['act now', 'apply immediately today', 'limited spots left', 'limited spots only', 'do not share this', 'urgent hiring today'],
+      vague_tasks: ['simple online tasks', 'click links', 'rate products', 'like videos', 'boost orders', 'no skills needed'],
+      family_cue: ['like a family', 'one big family', "we're a family", 'work hard, play hard', 'work hard play hard'],
+      buzzwords: ['rockstar', 'ninja', 'guru', 'wear many hats', 'hit the ground running', 'thick skin'],
+      overtime_cue: ['unpaid overtime', '24/7 availability', 'available evenings and weekends', 'no 9-to-5', 'sleep is optional', 'reachable at all times'],
+      junior_senior_mismatch: ['entry-level', 'entry level', 'junior', 'new grad', 'intern', 'internship'],
+      structured_interview: ['technical screen', 'technical interview', 'panel interview', 'hiring manager interview', 'hiring manager call', 'video interview', 'interview stages', 'benefits package', 'paid time off', '401(k)', 'pension'],
+    };
+
+    const i18n = JSON.parse(document.getElementById('sc-i18n')?.textContent || '{}') as ScamI18n;
+    const rawLocale = i18n.locale || 'en';
+    const CJK_RX = /[\u3040-\u30FF\u4E00-\u9FFF]/;
+
+    const escapeRx = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+    const fold = (s: string) => s.toLocaleLowerCase(rawLocale === 'tr' ? 'tr-TR' : rawLocale);
+
+    const EMAIL_RX = /[a-z0-9._%+-]+@(gmail|yahoo|hotmail|outlook|live|aol|proton\.me|protonmail|yandex|mail|bk|inbox|list)\.[a-z]{2,}(?:\.[a-z]{2,})?/i;
+    const SALARY_RX = /(?:[$€£₺₽¥]|zł|R\$|ر\.س|د\.إ|\b(?:USD|EUR|GBP|CAD|AUD|CHF|JPY|TRY|RUB|PLN|BRL|SAR|AED|MXN)\b)\s?\d[\d.,\s]*(?:[-–to至~до]+(?:\s?(?:[$€£₺₽¥]|zł|R\$|ر\.س|د\.إ))?\s?\d[\d.,]*)?|\d[\d.,]*\s?(?:[$€£₺₽¥]|zł|万円|円|USD|EUR|GBP|PLN|TRY|RUB|SAR|AED)/i;
+    const HIGH_PAY_RX = /(?:[$€£₺₽¥]\s?\d{3,4}|\d{3,4}\s?(?:USD|EUR|GBP|€|\$))\s*(?:\/|\s+(?:a|per)\s+)\s*(?:day|week|hr|hour|gün|día|tag|jour|dia|giorno|dzień|день|يوم|日)/i;
+    const SENIOR_YEARS_RX = /(?<![\p{L}\p{N}])([5-9]|1\d)\+?\s*(?:years?|yrs?|yıl|años?|jahre?n?|ans?|anos?|anni|lat|lata|лет|год(?:а|ов)?|سنوات|عام(?:اً|ا)?|年)(?![\p{L}\p{N}])/iu;
+
+    const findTermMatch = (original: string, terms: string[]): string | null => {
+      const lowered = fold(original);
+      for (const rawTerm of terms) {
+        const t = rawTerm.trim();
+        if (!t) continue;
+        const tl = fold(t);
+        if (CJK_RX.test(tl)) {
+          const idx = lowered.indexOf(tl);
+          if (idx !== -1) return original.slice(idx, idx + t.length) || t;
+          continue;
+        }
+        const pattern = tl.split(/\s+/).map(escapeRx).join('\\s+');
+        const rx = new RegExp(`(?<![\\p{L}\\p{N}])${pattern}(?![\\p{L}\\p{N}])`, 'iu');
+        const m = lowered.match(rx);
+        if (m && m.index !== undefined) {
+          return original.slice(m.index, m.index + m[0].length) || m[0];
+        }
+      }
+      return null;
+    };
+
+    const evalRule = (text: string, rule: RuleDef): string | null => {
+      if (rule.id === 'free_email') {
+        const m = text.match(EMAIL_RX);
+        return m ? m[0] : null;
+      }
+      if (rule.id === 'salary_transparent') {
+        const m = text.match(SALARY_RX);
+        return m ? m[0].trim() : null;
+      }
+      const ownTerms = (rule.matchTerms || '').split('|').map((x) => x.trim()).filter(Boolean);
+      const merged = rawLocale === 'en' ? ownTerms : [...ownTerms, ...(EN_FALLBACK[rule.id] ?? [])];
+
+      if (rule.id === 'junior_senior_mismatch') {
+        const jrHit = findTermMatch(text, merged);
+        if (!jrHit) return null;
+        const yrMatch = text.match(SENIOR_YEARS_RX);
+        if (!yrMatch) return null;
+        return `${jrHit} / ${yrMatch[0]}`;
+      }
+
+      const termHit = findTermMatch(text, merged);
+      if (termHit) return termHit;
+
+      if (rule.id === 'unrealistic_pay') {
+        const hp = text.match(HIGH_PAY_RX);
+        if (hp) return hp[0];
+      }
+      return null;
+    };
+
+    const inputEl = document.getElementById('sc-input') as HTMLTextAreaElement;
+    const scanBtn = document.getElementById('sc-scan-btn') as HTMLButtonElement;
+    const scamSampleBtn = document.getElementById('sc-sample-scam') as HTMLButtonElement;
+    const cultureSampleBtn = document.getElementById('sc-sample-culture') as HTMLButtonElement;
+    const cleanSampleBtn = document.getElementById('sc-sample-clean') as HTMLButtonElement;
+    const clearBtn = document.getElementById('sc-clear-btn') as HTMLButtonElement;
+    const errEl = document.getElementById('sc-error') as HTMLSpanElement;
+
+    const resultsEl = document.getElementById('sc-results') as HTMLDivElement;
+    const scoreCardEl = document.getElementById('sc-score-card') as HTMLDivElement;
+    const bandBadgeEl = document.getElementById('sc-band-badge') as HTMLSpanElement;
+    const scoreValEl = document.getElementById('sc-score-val') as HTMLParagraphElement;
+    const scoreBarEl = document.getElementById('sc-score-bar') as HTMLDivElement;
+    const verdictEl = document.getElementById('sc-verdict') as HTMLParagraphElement;
+    const critCountEl = document.getElementById('sc-crit-count') as HTMLParagraphElement;
+    const warnCountEl = document.getElementById('sc-warn-count') as HTMLParagraphElement;
+    const posCountEl = document.getElementById('sc-pos-count') as HTMLParagraphElement;
+    const findingsEl = document.getElementById('sc-findings') as HTMLDivElement;
+    const copyBtn = document.getElementById('sc-copy-btn') as HTMLButtonElement;
+
+    let lastReport = '';
+
+    const runScan = () => {
+      const text = inputEl.value.trim();
+      const minLen = CJK_RX.test(text) ? 15 : 25;
+      if (text.length < minLen) {
+        errEl.textContent = i18n.minLenError;
+        errEl.classList.remove('hidden');
+        return;
+      }
+      errEl.classList.add('hidden');
+
+      const hits: Hit[] = [];
+      let score = 96;
+      let critCount = 0;
+      let warnCount = 0;
+      let posCount = 0;
+
+      for (const rule of i18n.rules) {
+        const matched = evalRule(text, rule);
+        if (!matched) continue;
+        hits.push({
+          title: rule.title,
+          severity: rule.severity,
+          weight: rule.weight,
+          match: matched.slice(0, 72),
+          advice: rule.advice,
+        });
+        if (rule.severity === 'positive') {
+          score += rule.weight;
+          posCount++;
+        } else {
+          score -= rule.weight;
+          if (rule.severity === 'critical') critCount++;
+          else warnCount++;
+        }
+      }
+
+      const exclamations = (text.match(/[!！]/g) ?? []).length;
+      if (exclamations >= 4) {
+        score -= 6;
+        warnCount++;
+        hits.push({
+          title: i18n.exclamTitle,
+          severity: 'caution',
+          weight: 6,
+          match: i18n.exclamMatchTemplate.replaceAll('{count}', String(exclamations)),
+          advice: i18n.exclamAdvice,
+        });
+      }
+
+      const payThreshold = CJK_RX.test(text) ? 75 : 150;
+      if (posCount === 0 && text.length > payThreshold) {
+        score -= 5;
+        hits.push({
+          title: i18n.missingPayTitle,
+          severity: 'culture',
+          weight: 5,
+          match: i18n.missingPayMatch,
+          advice: i18n.missingPayAdvice,
+        });
+      }
+
+      score = Math.max(0, Math.min(100, Math.round(score)));
+
+      let bandLabel = i18n.bandLow;
+      let verdict = i18n.verdictLow;
+      let cardCls = 'rounded-2xl border border-emerald-200 bg-emerald-50/60 p-5 shadow-xs md:col-span-2';
+      let badgeCls = 'rounded-full bg-emerald-100 px-3 py-0.5 text-xs font-bold text-emerald-800 ring-1 ring-emerald-300';
+      let barCls = 'h-full rounded-full bg-emerald-500 transition-all duration-300';
+
+      if (score < 35 || critCount >= 2) {
+        bandLabel = i18n.bandHigh;
+        verdict = i18n.verdictHigh;
+        cardCls = 'rounded-2xl border border-rose-300 bg-rose-50/70 p-5 shadow-xs md:col-span-2';
+        badgeCls = 'rounded-full bg-rose-100 px-3 py-0.5 text-xs font-bold text-rose-800 ring-1 ring-rose-300';
+        barCls = 'h-full rounded-full bg-rose-500 transition-all duration-300';
+      } else if (score < 60 || critCount === 1) {
+        bandLabel = i18n.bandElevated;
+        verdict = i18n.verdictElevated;
+        cardCls = 'rounded-2xl border border-amber-300 bg-amber-50/70 p-5 shadow-xs md:col-span-2';
+        badgeCls = 'rounded-full bg-amber-100 px-3 py-0.5 text-xs font-bold text-amber-800 ring-1 ring-amber-300';
+        barCls = 'h-full rounded-full bg-amber-500 transition-all duration-300';
+      } else if (score < 82) {
+        bandLabel = i18n.bandMixed;
+        verdict = i18n.verdictMixed;
+        cardCls = 'rounded-2xl border border-blue-200 bg-blue-50/60 p-5 shadow-xs md:col-span-2';
+        badgeCls = 'rounded-full bg-blue-100 px-3 py-0.5 text-xs font-bold text-blue-800 ring-1 ring-blue-300';
+        barCls = 'h-full rounded-full bg-blue-600 transition-all duration-300';
+      }
+
+      scoreCardEl.className = cardCls;
+      bandBadgeEl.className = badgeCls;
+      bandBadgeEl.textContent = bandLabel;
+      scoreValEl.textContent = `${score}/100`;
+      scoreBarEl.className = barCls;
+      scoreBarEl.style.width = `${score}%`;
+      verdictEl.textContent = verdict;
+
+      critCountEl.textContent = String(critCount);
+      warnCountEl.textContent = String(warnCount);
+      const posTpl = posCount === 1 ? i18n.posCountSingleTemplate : i18n.posCountTemplate;
+      posCountEl.textContent = posTpl.replaceAll('{count}', String(posCount));
+
+      const order: Record<Severity, number> = { critical: 0, caution: 1, culture: 2, positive: 3 };
+      hits.sort((a, b) => order[a.severity] - order[b.severity]);
+
+      const tagLabels: Record<Severity, { wrap: string; tag: string; label: string }> = {
+        critical: { wrap: 'border-rose-200 bg-rose-50/40', tag: 'bg-rose-100 text-rose-800', label: i18n.tagCritical },
+        caution: { wrap: 'border-amber-200 bg-amber-50/40', tag: 'bg-amber-100 text-amber-800', label: i18n.tagCaution },
+        culture: { wrap: 'border-slate-200 bg-white', tag: 'bg-slate-100 text-slate-700', label: i18n.tagCulture },
+        positive: { wrap: 'border-emerald-200 bg-emerald-50/40', tag: 'bg-emerald-100 text-emerald-800', label: i18n.tagPositive },
+      };
+
+      findingsEl.replaceChildren();
+      if (hits.length === 0) {
+        const empty = document.createElement('p');
+        empty.className = 'col-span-full rounded-xl border border-slate-200 bg-white p-6 text-sm text-slate-600';
+        empty.textContent = i18n.noFindingsText;
+        findingsEl.appendChild(empty);
+      } else {
+        hits.forEach((h) => {
+          const card = document.createElement('div');
+          const styleMap = tagLabels[h.severity];
+          card.className = `rounded-xl border p-4 shadow-xs ${styleMap.wrap}`;
+
+          const top = document.createElement('div');
+          top.className = 'flex flex-wrap items-center justify-between gap-2';
+          const title = document.createElement('h3');
+          title.className = 'text-sm font-bold text-slate-900';
+          title.textContent = h.title;
+          const badge = document.createElement('span');
+          badge.className = `rounded px-2 py-0.5 text-[10px] font-bold tracking-wider ${styleMap.tag}`;
+          badge.textContent = styleMap.label;
+          top.appendChild(title);
+          top.appendChild(badge);
+
+          const matched = document.createElement('p');
+          matched.dir = 'auto';
+          matched.className = 'mt-2 rounded bg-white/80 px-2.5 py-1 text-start font-mono text-[11px] text-slate-700 ring-1 ring-slate-200';
+          matched.textContent = i18n.cuePrefixTemplate.replaceAll('{match}', h.match);
+
+          const adv = document.createElement('p');
+          adv.className = 'mt-2 text-xs leading-relaxed text-slate-600';
+          adv.textContent = h.advice;
+
+          card.appendChild(top);
+          card.appendChild(matched);
+          card.appendChild(adv);
+          findingsEl.appendChild(card);
+        });
+      }
+
+      lastReport = [
+        i18n.reportTitleTemplate.replaceAll('{score}', String(score)).replaceAll('{band}', bandLabel),
+        i18n.reportStatsTemplate
+          .replaceAll('{crit}', String(critCount))
+          .replaceAll('{warn}', String(warnCount))
+          .replaceAll('{pos}', String(posCount)),
+        '',
+        ...hits.map((h) => `[${tagLabels[h.severity].label}] ${h.title} -> "${h.match}"`),
+      ].join('\n');
+
+      resultsEl.classList.remove('hidden');
+      resultsEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    };
+
+    scanBtn.addEventListener('click', runScan);
+    scamSampleBtn.addEventListener('click', () => {
+      inputEl.value = i18n.samples.scam;
+      runScan();
+    });
+    cultureSampleBtn.addEventListener('click', () => {
+      inputEl.value = i18n.samples.culture;
+      runScan();
+    });
+    cleanSampleBtn.addEventListener('click', () => {
+      inputEl.value = i18n.samples.clean;
+      runScan();
+    });
+    clearBtn.addEventListener('click', () => {
+      inputEl.value = '';
+      errEl.classList.add('hidden');
+      resultsEl.classList.add('hidden');
+    });
+    copyBtn.addEventListener('click', () => {
+      if (!lastReport) return;
+      navigator.clipboard?.writeText(lastReport);
+      copyBtn.textContent = i18n.copiedBtn;
+      setTimeout(() => { copyBtn.textContent = i18n.copyBtn; }, 1200);
+    });
+  </script>
+</ToolLayout>

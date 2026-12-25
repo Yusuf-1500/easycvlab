@@ -15,7 +15,8 @@ export type LocalizedToolSlug =
   | 'cover-letter-generator'
   | 'resume-summary-generator'
   | 'interview-cheat-sheet'
-  | 'star-interview-builder';
+  | 'star-interview-builder'
+  | 'job-scam-scanner';
 
 export interface PhotoCropperPresetText {
   optionLabel: string;
@@ -1557,6 +1558,116 @@ export interface JobApplicationTrackerMessages {
     cadence: {
       lead: string;
       body: string;
+    }[];
+  };
+}
+
+export interface JobScamScannerRule {
+  id:
+    | 'upfront_fee'
+    | 'equipment_check'
+    | 'crypto_wire'
+    | 'messaging_app'
+    | 'sensitive_id'
+    | 'no_interview'
+    | 'reshipping'
+    | 'free_email'
+    | 'unrealistic_pay'
+    | 'urgency'
+    | 'vague_tasks'
+    | 'family_cue'
+    | 'buzzwords'
+    | 'overtime_cue'
+    | 'junior_senior_mismatch'
+    | 'salary_transparent'
+    | 'structured_interview';
+  title: string;
+  severity: 'critical' | 'caution' | 'culture' | 'positive';
+  weight: number;
+  matchTerms: string;
+  advice: string;
+}
+
+export interface JobScamScannerMessages {
+  code: string;
+  slug: 'job-scam-scanner';
+  meta: {
+    title: string;
+    description: string;
+    heading: string;
+    summary: string;
+    breadcrumbLabel: string;
+    privacyNote: string;
+    nextStepHeading: string;
+    schemaName: string;
+    schemaDescription: string;
+  };
+  nextSteps: {
+    key: 'job-application-tracker' | 'ats-keyword-matcher' | 'job-offer-comparator';
+    title: string;
+    desc: string;
+  }[];
+  workspace: {
+    inputLabel: string;
+    inputPlaceholder: string;
+    scanBtn: string;
+    sampleScamBtn: string;
+    sampleCultureBtn: string;
+    sampleCleanBtn: string;
+    clearBtn: string;
+    minLenError: string;
+    scoreHeading: string;
+    critHeading: string;
+    critSub: string;
+    warnHeading: string;
+    posCountTemplate: string;
+    posCountSingleTemplate: string;
+    findingsHeading: string;
+    copyBtn: string;
+    copiedBtn: string;
+    verifyReminderLead: string;
+    verifyReminderBody: string;
+    bandLow: string;
+    verdictLow: string;
+    bandHigh: string;
+    verdictHigh: string;
+    bandElevated: string;
+    verdictElevated: string;
+    bandMixed: string;
+    verdictMixed: string;
+    tagCritical: string;
+    tagCaution: string;
+    tagCulture: string;
+    tagPositive: string;
+    cuePrefixTemplate: string;
+    noFindingsText: string;
+    exclamTitle: string;
+    exclamMatchTemplate: string;
+    exclamAdvice: string;
+    missingPayTitle: string;
+    missingPayMatch: string;
+    missingPayAdvice: string;
+    reportTitleTemplate: string;
+    reportStatsTemplate: string;
+    samples: {
+      scam: string;
+      culture: string;
+      clean: string;
+    };
+    rules: JobScamScannerRule[];
+  };
+  guide: {
+    patternsHeading: string;
+    patterns: {
+      lead: string;
+      body: string;
+    }[];
+    vsHeading: string;
+    vsBody: string;
+    faqHeading: string;
+    faqs: {
+      q: string;
+      a: string;
     }[];
   };
 }
