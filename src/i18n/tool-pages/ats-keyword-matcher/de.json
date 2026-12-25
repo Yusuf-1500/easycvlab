@@ -1,0 +1,179 @@
+{
+  "code": "de",
+  "slug": "ats-keyword-matcher",
+  "meta": {
+    "title": "Kostenloser ATS-Keyword-Abgleich — Lebenslauf-Score prüfen",
+    "description": "Stellenanzeige und Lebenslauf einfügen, ATS-Keyword-Trefferquote berechnen, fehlende Skills erkennen und wichtige Abschnitte prüfen. 100% lokal im Browser.",
+    "heading": "ATS-Keyword-Abgleich",
+    "summary": "Füge eine Stellenanzeige und deinen Lebenslauftext ein, um sofort zu sehen, welche Fachbegriffe passen, welche fehlen und ob dein CV grundlegende ATS-Prüfungen besteht.",
+    "breadcrumbLabel": "ATS-Keyword-Abgleich",
+    "privacyNote": "100% lokale Prüfung - dein Lebenslauf verlässt niemals dein Gerät",
+    "nextStepHeading": "Empfohlener nächster Schritt",
+    "schemaName": "ATS-Keyword-Abgleich",
+    "schemaDescription": "Kostenloses Browser-Tool zum Abgleich von Lebenslauf und Stellenanzeige auf übereinstimmende Keywords, fehlende Begriffe und Struktur-Checks."
+  },
+  "nextSteps": [
+    {
+      "key": "pdf-ats-simulator",
+      "title": "PDF-ATS-Simulator",
+      "desc": "Lade dein fertiges PDF hoch und prüfe Textextraktion sowie Spaltenlesbarkeit."
+    },
+    {
+      "key": "action-verb-finder",
+      "title": "Aktionsverben-Finder",
+      "desc": "Ersetze schwache passive Formulierungen durch messbare Erfolgsverben."
+    },
+    {
+      "key": "cv-readability-checker",
+      "title": "CV-Lesbarkeits-Check",
+      "desc": "Prüfe Wortzahl, Stichpunktlänge, Pronomen und Passivstil in Sekunden."
+    }
+  ],
+  "workspace": {
+    "jdLabel": "1. Stellenanzeige",
+    "jdPlaceholder": "Gesamte Stellenanzeige einfügen (Anforderungen, Skills, Aufgaben)...",
+    "cvLabel": "2. Dein Lebenslauf-Text",
+    "cvPlaceholder": "Reinen Text deines Lebenslaufs hier einfügen...",
+    "analyzeBtn": "Abgleich starten",
+    "sampleBtn": "Beispieldaten laden",
+    "clearBtn": "Alles leeren",
+    "errShort": "Bitte füge sowohl eine Stellenanzeige als auch deinen Lebenslauftext ein.",
+    "scoreHeading": "Keyword-Trefferquote",
+    "scoreStrong": "Starke Übereinstimmung mit den wichtigsten Anforderungen.",
+    "scoreModerate": "Mittlere Trefferquote. Prüfe fehlende Fachkenntnisse, die du tatsächlich hast.",
+    "scoreLow": "Niedrige Trefferquote. Passe Skills und Erfolge gezielt an die Anzeige an.",
+    "checksHeading": "Wichtige Lebenslauf-Checks",
+    "passTag": "[OK]",
+    "checkTag": "[PRÜFEN]",
+    "missingHeading": "Fehlende Keywords",
+    "copyAllBtn": "Alle kopieren",
+    "copiedAllBtn": "Kopiert!",
+    "copiedChip": "Kopiert",
+    "chipTitle": "Zum Kopieren klicken",
+    "missingHint": "Klicke auf einen Begriff zum Kopieren. Ergänze nur Skills, die du wirklich beherrschst.",
+    "missingEmpty": "Alle erkannten Prioritätsbegriffe sind vorhanden.",
+    "matchedHeading": "Gefundene Keywords",
+    "matchedHint": "Diese wichtigen Begriffe aus der Anzeige stehen bereits in deinem Lebenslauf.",
+    "matchedEmpty": "Noch keine Prioritätsbegriffe gefunden.",
+    "checkWordCount": "Wortanzahl",
+    "wordCountDetail": "{words} Wörter erkannt (ideal für 1-2 Seiten: 350 bis 900 Wörter).",
+    "checkEmail": "Kontakt-E-Mail",
+    "emailPass": "Gültige E-Mail-Adresse gefunden.",
+    "emailFail": "Ergänze eine seriöse E-Mail-Adresse im Kopfbereich.",
+    "checkMetrics": "Messbare Zahlen / KPIs",
+    "metricsDetail": "{count} messbare Angabe(n) gefunden (Ziel: mindestens 3 bis 5).",
+    "checkSections": "Wichtige Abschnitte",
+    "sectionsDetail": "{found}/3 Kernbereiche erkannt (Erfahrung, Ausbildung, Kenntnisse).",
+    "stopWords": [
+      "und",
+      "oder",
+      "der",
+      "die",
+      "das",
+      "ein",
+      "eine",
+      "einen",
+      "einer",
+      "für",
+      "mit",
+      "von",
+      "auf",
+      "im",
+      "in",
+      "an",
+      "zu",
+      "als",
+      "bei",
+      "aus",
+      "wir",
+      "suchen",
+      "dich",
+      "du",
+      "deine",
+      "unser",
+      "ist",
+      "sind",
+      "werden",
+      "oder",
+      "sowie",
+      "auch",
+      "wie",
+      "erfahrung",
+      "jahre",
+      "kenntnisse",
+      "aufgaben",
+      "profil",
+      "plus",
+      "stark",
+      "gute",
+      "sehr"
+    ],
+    "metricUnits": [
+      "jahre",
+      "jahren",
+      "monate",
+      "monaten",
+      "nutzer",
+      "kunden",
+      "projekte",
+      "umsatz",
+      "stunden",
+      "abonnenten"
+    ],
+    "sectionKeywords": {
+      "experience": [
+        "berufserfahrung",
+        "erfahrung",
+        "praxis"
+      ],
+      "education": [
+        "ausbildung",
+        "studium",
+        "bildung"
+      ],
+      "skills": [
+        "kenntnisse",
+        "fähigkeiten",
+        "kompetenzen",
+        "skills"
+      ]
+    },
+    "sampleJd": "Wir suchen einen Digital Marketing Specialist für SEO, Google Analytics (GA4), bezahlte Suchkampagnen und Content-Strategie. Anforderungen: 2+ Jahre Erfahrung im digitalen Marketing, SQL, Excel, HubSpot CRM, Keyword-Recherche, A/B-Testing, Conversion-Optimierung und E-Mail-Marketing-Automatisierung. Looker Studio Dashboards und B2B SaaS Lead-Generierung sind ein großes Plus.",
+    "sampleCv": "Alex Morgan | alex.morgan@example.com\nProfil: Digital Marketer mit 3 Jahren Erfahrung im B2B SaaS Wachstum durch SEO, Content-Strategie und E-Mail-Marketing.\n\nBerufserfahrung:\nDigital Marketing Coordinator, Northstar Cloud\n- Organische Suchsitzungen in 12 Monaten durch technisches SEO und Keyword-Recherche um 48% gesteigert.\n- Google Analytics (GA4) Reporting und wöchentliche Excel-Dashboards verantwortet.\n- A/B-Testing auf Landingpages durchgeführt und Demo-Conversion um 22% erhöht.\n- HubSpot E-Mail-Marketing-Workflows für 18.000+ Abonnenten aufgebaut.\n\nAusbildung:\nB.A. Kommunikation\n\nKenntnisse:\nSEO, Google Analytics, GA4, HubSpot, Excel, Content-Strategie, Keyword-Recherche, A/B-Testing, E-Mail-Marketing, B2B SaaS"
+  },
+  "guide": {
+    "howHeading": "So funktioniert der ATS-Keyword-Abgleich",
+    "howBody": "Bewerbermanagementsysteme (ATS) zerlegen deinen Lebenslauf in strukturierte Felder, damit Recruiter nach Tools, Zertifikaten und Kernbegriffen filtern können. Exakte Begriffe aus der Stellenanzeige — etwa Suchmaschinenoptimierung (SEO) oder Projektmanagement — helfen Software und Lesern gleichermaßen.",
+    "tipsHeading": "Best Practices (ohne Keyword-Stuffing)",
+    "tips": [
+      {
+        "lead": "65% bis 85% Trefferquote anstreben:",
+        "body": "100% sind selten nötig. Konzentriere dich auf wirklich geforderte Hard Skills, Software und Zertifikate."
+      },
+      {
+        "lead": "Begriffe in Erfolge einweben:",
+        "body": "Statt Listen versteckt anzuhängen, platziere Keywords natürlich in messbaren Erfolgs-Stichpunkten."
+      },
+      {
+        "lead": "Abkürzung und Vollform nennen:",
+        "body": "Schreibe Begriffe wie Customer Relationship Management (CRM) oder Key Performance Indicators (KPIs) einmal komplett aus."
+      },
+      {
+        "lead": "Mit starken Verben kombinieren:",
+        "body": "Steigere schwache Sätze nach dem Abgleich direkt mit unserem {tool}."
+      }
+    ],
+    "verbToolText": "Aktionsverben-Finder",
+    "faqHeading": "Häufige Fragen",
+    "faqs": [
+      {
+        "q": "Wird mein Lebenslauf hochgeladen oder gespeichert?",
+        "a": "Nein. Die gesamte Auswertung läuft lokal per JavaScript im Browser. Beim Schließen des Tabs wird alles gelöscht."
+      },
+      {
+        "q": "Garantiert ein höherer Score ein Gespräch?",
+        "a": "Nein. Gute Keywords sichern Sichtbarkeit im Vorfilter; messbare Ergebnisse, passende Erfahrung und klare Gestaltung überzeugen im nächsten Schritt."
+      }
+    ]
+  }
+}

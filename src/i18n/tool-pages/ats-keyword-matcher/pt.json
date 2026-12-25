@@ -1,0 +1,169 @@
+{
+  "code": "pt",
+  "slug": "ats-keyword-matcher",
+  "meta": {
+    "title": "Comparador ATS de Palavras-chave Grátis — Score do Currículo",
+    "description": "Cole a vaga e seu currículo para calcular a compatibilidade ATS, encontrar habilidades faltantes e validar seções essenciais. 100% privado no navegador.",
+    "heading": "Comparador ATS de Palavras-chave",
+    "summary": "Cole a descrição da vaga e o texto do seu currículo para ver quais competências combinam, quais termos estão ausentes e checar os itens básicos de leitura ATS.",
+    "breadcrumbLabel": "Comparador ATS",
+    "privacyNote": "Análise 100% local - seu currículo nunca sai do dispositivo",
+    "nextStepHeading": "Próximo passo sugerido",
+    "schemaName": "Comparador ATS de Palavras-chave",
+    "schemaDescription": "Ferramenta gratuita no navegador que compara currículo e vaga para identificar palavras correspondentes, ausentes e verificações básicas."
+  },
+  "nextSteps": [
+    {
+      "key": "pdf-ats-simulator",
+      "title": "Simulador ATS PDF",
+      "desc": "Envie seu PDF pronto para testar extração de texto e leitura de colunas."
+    },
+    {
+      "key": "action-verb-finder",
+      "title": "Buscador de verbos de ação",
+      "desc": "Troque frases passivas do currículo por verbos de impacto mensuráveis."
+    },
+    {
+      "key": "cv-readability-checker",
+      "title": "Verificador de legibilidade CV",
+      "desc": "Revise contagem de palavras, tópicos, pronomes e voz passiva."
+    }
+  ],
+  "workspace": {
+    "jdLabel": "1. Descrição da vaga",
+    "jdPlaceholder": "Cole o anúncio completo (requisitos, habilidades, responsabilidades)...",
+    "cvLabel": "2. Texto do seu currículo / CV",
+    "cvPlaceholder": "Cole aqui o texto simples do seu currículo...",
+    "analyzeBtn": "Analisar compatibilidade",
+    "sampleBtn": "Carregar exemplo",
+    "clearBtn": "Limpar tudo",
+    "errShort": "Cole tanto a descrição da vaga quanto o texto do seu currículo.",
+    "scoreHeading": "Pontuação de compatibilidade",
+    "scoreStrong": "Forte alinhamento com as palavras-chave prioritárias.",
+    "scoreModerate": "Compatibilidade moderada. Revise habilidades técnicas faltantes que você realmente domina.",
+    "scoreLow": "Baixa compatibilidade. Adapte suas competências e entregas à vaga.",
+    "checksHeading": "Verificações essenciais do CV",
+    "passTag": "[OK]",
+    "checkTag": "[REVISAR]",
+    "missingHeading": "Palavras-chave ausentes",
+    "copyAllBtn": "Copiar todas",
+    "copiedAllBtn": "Copiado!",
+    "copiedChip": "Copiado",
+    "chipTitle": "Clique para copiar",
+    "missingHint": "Clique em qualquer etiqueta para copiar. Adicione apenas habilidades reais.",
+    "missingEmpty": "Todas as palavras-chave prioritárias detectadas já estão presentes.",
+    "matchedHeading": "Palavras-chave encontradas",
+    "matchedHint": "Esses termos prioritários da vaga já aparecem no seu currículo.",
+    "matchedEmpty": "Nenhuma palavra-chave prioritária encontrada ainda.",
+    "checkWordCount": "Contagem de palavras",
+    "wordCountDetail": "{words} palavras detectadas (meta ideal 1-2 páginas: 350 a 900 palavras).",
+    "checkEmail": "E-mail de contato",
+    "emailPass": "Formato de e-mail válido encontrado.",
+    "emailFail": "Inclua um e-mail profissional no cabeçalho.",
+    "checkMetrics": "Métricas e resultados",
+    "metricsDetail": "{count} dado(s) mensurável(is) encontrado(s) (mire em pelo menos 3 a 5).",
+    "checkSections": "Seções principais",
+    "sectionsDetail": "Detectadas {found}/3 seções principais (Experiência, Formação, Habilidades).",
+    "stopWords": [
+      "de",
+      "do",
+      "da",
+      "dos",
+      "das",
+      "o",
+      "a",
+      "os",
+      "as",
+      "e",
+      "ou",
+      "em",
+      "para",
+      "com",
+      "por",
+      "uma",
+      "um",
+      "como",
+      "mais",
+      "sobre",
+      "entre",
+      "esta",
+      "este",
+      "vaga",
+      "buscamos",
+      "requisitos",
+      "experiência",
+      "anos",
+      "time",
+      "equipe",
+      "empresa",
+      "habilidades",
+      "conhecimento",
+      "diferencial"
+    ],
+    "metricUnits": [
+      "anos",
+      "meses",
+      "usuários",
+      "clientes",
+      "projetos",
+      "vendas",
+      "receita",
+      "horas",
+      "assinantes"
+    ],
+    "sectionKeywords": {
+      "experience": [
+        "experiência",
+        "histórico profissional"
+      ],
+      "education": [
+        "formação",
+        "educação",
+        "graduação"
+      ],
+      "skills": [
+        "habilidades",
+        "competências",
+        "conhecimentos",
+        "ferramentas"
+      ]
+    },
+    "sampleJd": "Buscamos Especialista em Marketing Digital para gerenciar SEO, Google Analytics (GA4), campanhas pagas e estratégia de conteúdo. Requisitos: 2+ anos de experiência, SQL, Excel, HubSpot CRM, pesquisa de palavras-chave, testes A/B, otimização de conversão e automação de email marketing. Looker Studio e geração de leads B2B SaaS são um diferencial.",
+    "sampleCv": "Alex Morgan | alex.morgan@example.com\nResumo: Profissional de marketing digital com 3 anos de experiência em B2B SaaS com foco em SEO, estratégia de conteúdo e email marketing.\n\nExperiência:\nCoordenador de Marketing Digital, Northstar Cloud\n- Aumentou sessões orgânicas em 48% em 12 meses usando SEO técnico e pesquisa de palavras-chave.\n- Gerenciou relatórios no Google Analytics (GA4) e painéis semanais em Excel.\n- Conduziu testes A/B em landing pages elevando conversões de demo em 22%.\n- Criou fluxos de email marketing no HubSpot alcançando 18.000+ assinantes.\n\nFormação:\nBacharelado em Comunicação\n\nHabilidades:\nSEO, Google Analytics, GA4, HubSpot, Excel, Estratégia de Conteúdo, Pesquisa de Palavras-chave, Testes A/B, Email Marketing, B2B SaaS"
+  },
+  "guide": {
+    "howHeading": "Como funciona a comparação de palavras-chave ATS",
+    "howBody": "Os sistemas ATS organizam seu currículo em campos estruturados para filtrar candidatos por ferramentas, certificações e termos centrais. Usar a mesma redação da vaga — por exemplo otimização para buscadores (SEO) ou gestão de projetos — ajuda tanto filtros automáticos quanto recrutadores.",
+    "tipsHeading": "Boas práticas (sem exagerar nas palavras-chave)",
+    "tips": [
+      {
+        "lead": "Busque 65% a 85% de aderência:",
+        "body": "Raramente é preciso chegar a 100%. Foque nas competências técnicas, softwares e certificações realmente exigidos."
+      },
+      {
+        "lead": "Conecte termos a resultados:",
+        "body": "Em vez de esconder listas no rodapé, integre palavras-chave dentro de entregas com métricas."
+      },
+      {
+        "lead": "Mantenha siglas e nomes completos:",
+        "body": "Cite ao menos uma vez por extenso termos como Gestão de Relacionamento com Clientes (CRM) ou KPI."
+      },
+      {
+        "lead": "Combine com verbos fortes:",
+        "body": "Depois de alinhar os termos, melhore frases fracas com nosso {tool}."
+      }
+    ],
+    "verbToolText": "Buscador de verbos de ação",
+    "faqHeading": "Perguntas frequentes",
+    "faqs": [
+      {
+        "q": "Meu currículo é enviado ou armazenado?",
+        "a": "Não. Toda a leitura ocorre localmente no navegador com JavaScript. Fechar ou atualizar a aba limpa tudo."
+      },
+      {
+        "q": "Uma nota alta garante entrevista?",
+        "a": "Não. A aderência ajuda a passar na triagem inicial; resultados concretos, senioridade e clareza garantem a ligação do recrutador."
+      }
+    ]
+  }
+}

@@ -1,0 +1,176 @@
+{
+  "code": "tr",
+  "slug": "ats-keyword-matcher",
+  "meta": {
+    "title": "Ücretsiz ATS Anahtar Kelime Eşleştirici — CV Uyum Skorunu Kontrol Et",
+    "description": "İş ilanını ve CV metninizi yapıştırarak ATS anahtar kelime uyum yüzdesini, eksik yetkinlikleri ve temel CV bölümlerini tarayıcıda %100 gizli kontrol edin.",
+    "heading": "ATS Anahtar Kelime Eşleştirici",
+    "summary": "İş ilanı ve özgeçmiş metninizi yapıştırarak hangi kritik yetkinliklerin eşleştiğini, hangilerinin eksik kaldığını ve temel ATS kontrollerini anında görün. Verileriniz tarayıcınızdan hiç çıkmaz.",
+    "breadcrumbLabel": "ATS Anahtar Kelime Eşleştirici",
+    "privacyNote": "%100 yerel analiz - CV metniniz cihazınızdan hiç çıkmaz",
+    "nextStepHeading": "Önerilen Sonraki Adım",
+    "schemaName": "ATS Anahtar Kelime Eşleştirici",
+    "schemaDescription": "Özgeçmişinizi iş ilanıyla karşılaştırarak eşleşen anahtar kelimeleri, eksik terimleri ve temel format kontrollerini gösteren ücretsiz araç."
+  },
+  "nextSteps": [
+    {
+      "key": "pdf-ats-simulator",
+      "title": "PDF ATS Simülatörü",
+      "desc": "Hazır PDF dosyanızı yükleyip ATS sisteminin sütun ve metinleri nasıl okuduğunu test edin."
+    },
+    {
+      "key": "action-verb-finder",
+      "title": "Güçlü Fiil Bulucu",
+      "desc": "Zayıf ve edilgen CV ifadelerini ölçülebilir etki fiilleriyle değiştirin."
+    },
+    {
+      "key": "cv-readability-checker",
+      "title": "CV Okunabilirlik Denetleyicisi",
+      "desc": "Kelime sayısı, madde uzunluğu, zamir kullanımı ve dili hızlıca analiz edin."
+    }
+  ],
+  "workspace": {
+    "jdLabel": "1. İş İlanı Metni",
+    "jdPlaceholder": "İş ilanının tamamını yapıştırın (nitelikler, yetkinlikler, sorumluluklar)...",
+    "cvLabel": "2. Özgeçmiş / CV Metniniz",
+    "cvPlaceholder": "Düz metin CV veya özgeçmiş içeriğinizi buraya yapıştırın...",
+    "analyzeBtn": "Uyumu Analiz Et",
+    "sampleBtn": "Örnek Veri Yükle",
+    "clearBtn": "Tümünü Temizle",
+    "errShort": "Lütfen hem iş ilanı hem de özgeçmiş metninizi yapıştırın.",
+    "scoreHeading": "Anahtar Kelime Uyum Skoru",
+    "scoreStrong": "Öncelikli ilan anahtar kelimeleriyle güçlü uyum.",
+    "scoreModerate": "Orta düzey uyum. Gerçekten sahip olduğunuz eksik teknik becerileri eklemeyi değerlendirin.",
+    "scoreLow": "Düşük uyum. Yetkinlik ve deneyim maddelerinizi ilana göre uyarlayın.",
+    "checksHeading": "Temel CV Kontrolleri",
+    "passTag": "[GEÇTİ]",
+    "checkTag": "[KONTROL]",
+    "missingHeading": "Eksik Anahtar Kelimeler",
+    "copyAllBtn": "Tümünü Kopyala",
+    "copiedAllBtn": "Kopyalandı!",
+    "copiedChip": "Kopyalandı",
+    "chipTitle": "Kopyalamak için tıklayın",
+    "missingHint": "Kopyalamak için herhangi bir etikete tıklayın. Yalnızca gerçekten bildiğiniz becerileri ekleyin.",
+    "missingEmpty": "Tespit edilen tüm öncelikli anahtar kelimeler CV'nizde mevcut.",
+    "matchedHeading": "Eşleşen Anahtar Kelimeler",
+    "matchedHint": "İlandaki bu öncelikli terimler özgeçmişinizde zaten yer alıyor.",
+    "matchedEmpty": "Henüz eşleşen öncelikli anahtar kelime bulunamadı.",
+    "checkWordCount": "Kelime Sayısı",
+    "wordCountDetail": "{words} kelime tespit edildi (ideal 1-2 sayfa hedefi: 350 - 900 kelime).",
+    "checkEmail": "İletişim E-postası",
+    "emailPass": "Geçerli bir e-posta formatı bulundu.",
+    "emailFail": "Üst bilgiye profesyonel bir e-posta adresi ekleyin.",
+    "checkMetrics": "Sayısal Veriler / Metrikler",
+    "metricsDetail": "{count} ölçülebilir sayısal ifade bulundu (en az 3-5 hedefleyin).",
+    "checkSections": "Temel Bölüm Başlıkları",
+    "sectionsDetail": "{found}/3 temel bölüm algılandı (Deneyim, Eğitim, Yetkinlikler).",
+    "stopWords": [
+      "ve",
+      "veya",
+      "ile",
+      "için",
+      "olan",
+      "bir",
+      "bu",
+      "gibi",
+      "daha",
+      "en",
+      "çok",
+      "olarak",
+      "de",
+      "da",
+      "ise",
+      "göre",
+      "olan",
+      "tercihen",
+      "aranıyor",
+      "yıl",
+      "uzman",
+      "deneyim",
+      "deneyimli",
+      "bilgisi",
+      "sahip",
+      "iyi",
+      "derecede",
+      "ekip",
+      "takım",
+      "rol",
+      "pozisyon",
+      "iş",
+      "sorumluluklar",
+      "nitelikler",
+      "genel",
+      "tercih",
+      "sebebidir",
+      "artı"
+    ],
+    "metricUnits": [
+      "yıl",
+      "ay",
+      "kullanıcı",
+      "müşteri",
+      "proje",
+      "satış",
+      "gelir",
+      "saat",
+      "abone",
+      "kişi"
+    ],
+    "sectionKeywords": {
+      "experience": [
+        "deneyim",
+        "iş deneyimi",
+        "tecrübe",
+        "kariyer"
+      ],
+      "education": [
+        "eğitim",
+        "öğrenim",
+        "üniversite"
+      ],
+      "skills": [
+        "yetkinlikler",
+        "beceriler",
+        "yetenekler",
+        "teknolojiler"
+      ]
+    },
+    "sampleJd": "SEO, Google Analytics (GA4), ücretli arama kampanyaları ve içerik stratejisi yönetecek Dijital Pazarlama Uzmanı arıyoruz. Gereksinimler: dijital pazarlama alanında en az 2+ yıl deneyim, SQL, Excel, HubSpot CRM, anahtar kelime araştırması, A/B testi, dönüşüm oranı optimizasyonu ve e-posta pazarlama otomasyonu tecrübesi. Looker Studio raporları ve B2B SaaS müşteri kazanımı bilgisi tercih sebebidir.",
+    "sampleCv": "Deniz Yılmaz | deniz.yilmaz@example.com\nÖzet: SEO, içerik stratejisi ve e-posta pazarlama ile B2B SaaS trafiğini büyüten 3 yıl deneyimli dijital pazarlama uzmanı.\n\nDeneyim:\nDijital Pazarlama Uzmanı, Northstar Cloud\n- Teknik SEO ve anahtar kelime araştırması ile 12 ay içinde organik oturumları %48 artırdı.\n- Yönetim için Google Analytics (GA4) raporlaması ve haftalık Excel panolarını yönetti.\n- Açılış sayfalarında A/B testi yürüterek demo dönüşümünü %22 yükseltti.\n- HubSpot e-posta pazarlama akışlarıyla 18.000+ aboneye ulaştı.\n\nEğitim:\nİletişim Fakültesi, Lisans\n\nYetkinlikler:\nSEO, Google Analytics, GA4, HubSpot, Excel, İçerik Stratejisi, Anahtar Kelime Araştırması, A/B Testi, E-posta Pazarlama, B2B SaaS"
+  },
+  "guide": {
+    "howHeading": "ATS Anahtar Kelime Eşleştirme Nasıl Çalışır?",
+    "howBody": "Aday Takip Sistemleri (ATS), özgeçmişinizi yapılandırılmış alanlara ayırır ve işe alım uzmanlarının adayları gerekli araçlar, sertifikalar ve temel iş ifadeleriyle filtrelemesini sağlar. İlandaki tam terimleri — örneğin arama motoru optimizasyonu (SEO) veya proje yönetimi — doğru bağlamda kullanmak hem algoritmaların hem de insan gözünün uyumunuzu hızlıca görmesini sağlar.",
+    "tipsHeading": "En İyi Uygulamalar (Kelime Doldurma Yapmadan)",
+    "tips": [
+      {
+        "lead": "%65 - %85 eşleşmeyi hedefleyin:",
+        "body": "%100 skor nadiren gerekir. Rol için gerçekten istenen teknik beceri, yazılım ve sertifikalara odaklanın."
+      },
+      {
+        "lead": "Kelimeleri sonuçlarla birleştirin:",
+        "body": "Terimleri alt bilgiye gizli liste olarak koymak yerine sayısal metrikli başarı maddelerinin içine yerleştirin."
+      },
+      {
+        "lead": "Hem kısaltmayı hem açık adı yazın:",
+        "body": "Müşteri İlişkileri Yönetimi (CRM) veya Temel Performans Göstergeleri (KPI) gibi terimleri en az bir kez tam halleriyle geçirin."
+      },
+      {
+        "lead": "Güçlü eylem fiilleriyle destekleyin:",
+        "body": "Anahtar kelimeleriniz oturduktan sonra zayıf cümleleri {tool} ile güçlendirin."
+      }
+    ],
+    "verbToolText": "Güçlü Fiil Bulucu",
+    "faqHeading": "Sıkça Sorulan Sorular",
+    "faqs": [
+      {
+        "q": "Özgeçmişim bir yere yükleniyor veya kaydediliyor mu?",
+        "a": "Hayır. Tüm ayrıştırma işlemleri JavaScript ile yerel olarak tarayıcınızda çalışır. Sekmeyi kapattığınızda veya yenilediğinizde tüm metin silinir."
+      },
+      {
+        "q": "Yüksek uyum skoru mülakat garantisi verir mi?",
+        "a": "Hayır. Anahtar kelime uyumu ilk taramadan geçmenize yardımcı olur; görüşmeye çağrılmanızı ise somut başarılar, deneyim düzeyi ve net düzen belirler."
+      }
+    ]
+  }
+}

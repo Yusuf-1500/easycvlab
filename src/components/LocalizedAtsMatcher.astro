@@ -1,0 +1,544 @@
+---
+import ToolLayout from '../layouts/ToolLayout.astro';
+import { SITE } from '../data/site';
+import { getToolPageHref, getToolPageMessages } from '../i18n/toolPages';
+import type { Locale } from '../i18n/config';
+import type { AtsMatcherMessages } from '../i18n/toolPagesTypes';
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const m = getToolPageMessages<AtsMatcherMessages>('ats-keyword-matcher', locale);
+const isDefault = locale === 'en';
+const pageUrl = isDefault
+  ? `${SITE.url}/tools/ats-keyword-matcher/`
+  : `${SITE.url}/${locale}/tools/ats-keyword-matcher/`;
+
+const schema = {
+  '@context': 'https://schema.org',
+  '@type': 'SoftwareApplication',
+  name: m.meta.schemaName,
+  applicationCategory: 'BusinessApplication',
+  operatingSystem: 'Any (Web Browser)',
+  inLanguage: locale,
+  offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
+  url: pageUrl,
+  description: m.meta.schemaDescription,
+};
+
+const nextSteps = m.nextSteps.map((s) => ({
+  title: s.title,
+  desc: s.desc,
+  href: getToolPageHref(s.key, locale),
+}));
+
+const verbHref = getToolPageHref('action-verb-finder', locale);
+
+const splitOne = (text: string, token: string): [string, string] | null => {
+  const idx = text.indexOf(token);
+  if (idx === -1) return null;
+  return [text.slice(0, idx), text.slice(idx + token.length)];
+};
+
+const clientI18n = {
+  locale,
+  errShort: m.workspace.errShort,
+  scoreStrong: m.workspace.scoreStrong,
+  scoreModerate: m.workspace.scoreModerate,
+  scoreLow: m.workspace.scoreLow,
+  passTag: m.workspace.passTag,
+  checkTag: m.workspace.checkTag,
+  copyAllBtn: m.workspace.copyAllBtn,
+  copiedAllBtn: m.workspace.copiedAllBtn,
+  copiedChip: m.workspace.copiedChip,
+  chipTitle: m.workspace.chipTitle,
+  missingEmpty: m.workspace.missingEmpty,
+  matchedEmpty: m.workspace.matchedEmpty,
+  checkWordCount: m.workspace.checkWordCount,
+  wordCountDetail: m.workspace.wordCountDetail,
+  checkEmail: m.workspace.checkEmail,
+  emailPass: m.workspace.emailPass,
+  emailFail: m.workspace.emailFail,
+  checkMetrics: m.workspace.checkMetrics,
+  metricsDetail: m.workspace.metricsDetail,
+  checkSections: m.workspace.checkSections,
+  sectionsDetail: m.workspace.sectionsDetail,
+  stopWords: m.workspace.stopWords,
+  metricUnits: m.workspace.metricUnits,
+  sectionKeywords: m.workspace.sectionKeywords,
+  sampleJd: m.workspace.sampleJd,
+  sampleCv: m.workspace.sampleCv,
+};
+---
+
+<ToolLayout
+  lang={locale}
+  title={m.meta.title}
+  description={m.meta.description}
+  heading={m.meta.heading}
+  summary={m.meta.summary}
+  breadcrumbLabel={m.meta.breadcrumbLabel}
+  privacyNote={m.meta.privacyNote}
+  nextStepHeading={m.meta.nextStepHeading}
+  nextSteps={nextSteps}
+  schema={schema}
+>
+  <div slot="workspace">
+    <div class="grid gap-6 lg:grid-cols-2">
+      <div class="flex flex-col">
+        <label for="jd-input" class="mb-2 text-sm font-bold text-slate-800">{m.workspace.jdLabel}</label>
+        <textarea
+          id="jd-input"
+          rows="11"
+          placeholder={m.workspace.jdPlaceholder}
+          class="w-full rounded-xl border border-slate-300 bg-white p-4 text-sm leading-relaxed text-slate-800 shadow-xs focus:border-blue-500 focus:outline-none focus:ring-2 focus:ring-blue-100"
+        ></textarea>
+      </div>
+      <div class="flex flex-col">
+        <label for="cv-input" class="mb-2 text-sm font-bold text-slate-800">{m.workspace.cvLabel}</label>
+        <textarea
+          id="cv-input"
+          rows="11"
+          placeholder={m.workspace.cvPlaceholder}
+          class="w-full rounded-xl border border-slate-300 bg-white p-4 text-sm leading-relaxed text-slate-800 shadow-xs focus:border-blue-500 focus:outline-none focus:ring-2 focus:ring-blue-100"
+        ></textarea>
+      </div>
+    </div>
+
+    <div class="mt-5 flex flex-wrap items-center gap-3">
+      <button id="analyze-btn" type="button" class="cursor-pointer rounded-lg bg-blue-600 px-6 py-2.5 text-sm font-semibold text-white shadow-sm hover:bg-blue-700 transition">
+        {m.workspace.analyzeBtn}
+      </button>
+      <button id="sample-btn" type="button" class="cursor-pointer rounded-lg border border-slate-300 bg-white px-4 py-2.5 text-sm font-semibold text-slate-700 hover:bg-slate-50 transition">
+        {m.workspace.sampleBtn}
+      </button>
+      <button id="clear-btn" type="button" class="cursor-pointer rounded-lg border border-slate-200 bg-white px-4 py-2.5 text-sm font-medium text-slate-500 hover:text-slate-800 transition">
+        {m.workspace.clearBtn}
+      </button>
+      <span id="error-msg" class="text-sm font-medium text-rose-600 hidden"></span>
+    </div>
+
+    <div id="results-panel" class="mt-8 hidden space-y-6">
+      <div class="grid gap-6 md:grid-cols-3">
+        <div class="rounded-xl border border-slate-200 bg-white p-6 shadow-xs">
+          <p class="text-xs font-semibold uppercase tracking-wider text-slate-500">{m.workspace.scoreHeading}</p>
+          <p id="score-value" dir="ltr" class="mt-2 inline-block text-4xl font-extrabold text-slate-900">0%</p>
+          <div class="mt-3 h-2.5 w-full overflow-hidden rounded-full bg-slate-100">
+            <div id="score-bar" class="h-full rounded-full bg-blue-600 transition-all duration-300" style="width: 0%"></div>
+          </div>
+          <p id="score-label" class="mt-3 text-xs font-medium text-slate-600"></p>
+        </div>
+
+        <div class="rounded-xl border border-slate-200 bg-white p-6 shadow-xs md:col-span-2">
+          <p class="text-xs font-semibold uppercase tracking-wider text-slate-500">{m.workspace.checksHeading}</p>
+          <div id="checks-grid" class="mt-4 grid gap-3 sm:grid-cols-2"></div>
+        </div>
+      </div>
+
+      <div class="grid gap-6 lg:grid-cols-2">
+        <div class="rounded-xl border border-rose-200 bg-white p-6 shadow-xs">
+          <div class="flex items-center justify-between gap-2">
+            <h2 class="text-base font-bold text-slate-900">{m.workspace.missingHeading} (<span id="missing-count" dir="ltr">0</span>)</h2>
+            <button id="copy-missing-btn" type="button" class="cursor-pointer rounded-md border border-slate-200 px-2.5 py-1 text-xs font-semibold text-slate-700 hover:bg-slate-50">
+              {m.workspace.copyAllBtn}
+            </button>
+          </div>
+          <p class="mt-1 text-xs text-slate-500">{m.workspace.missingHint}</p>
+          <div id="missing-list" class="mt-4 flex flex-wrap gap-2"></div>
+        </div>
+
+        <div class="rounded-xl border border-emerald-200 bg-white p-6 shadow-xs">
+          <h2 class="text-base font-bold text-slate-900">{m.workspace.matchedHeading} (<span id="matched-count" dir="ltr">0</span>)</h2>
+          <p class="mt-1 text-xs text-slate-500">{m.workspace.matchedHint}</p>
+          <div id="matched-list" class="mt-4 flex flex-wrap gap-2"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div slot="guide" class="space-y-8">
+    <section>
+      <h2 class="text-2xl font-bold text-slate-900">{m.guide.howHeading}</h2>
+      <p class="mt-2">{m.guide.howBody}</p>
+    </section>
+
+    <section>
+      <h2 class="text-2xl font-bold text-slate-900">{m.guide.tipsHeading}</h2>
+      <ul class="mt-3 list-disc space-y-2 ps-5">
+        {m.guide.tips.map((tip) => {
+          const parts = splitOne(tip.body, '{tool}');
+          return (
+            <li>
+              <strong>{tip.lead}</strong>{' '}
+              {parts ? (
+                <>
+                  {parts[0]}
+                  <a href={verbHref} class="font-semibold text-blue-600 underline">{m.guide.verbToolText}</a>
+                  {parts[1]}
+                </>
+              ) : (
+                tip.body
+              )}
+            </li>
+          );
+        })}
+      </ul>
+    </section>
+
+    <section>
+      <h2 class="text-2xl font-bold text-slate-900">{m.guide.faqHeading}</h2>
+      <div class="mt-4 space-y-4">
+        {m.guide.faqs.map((faq) => (
+          <div class="rounded-lg border border-slate-200 bg-white p-4">
+            <h3 class="font-bold text-slate-900">{faq.q}</h3>
+            <p class="mt-1 text-sm text-slate-600">{faq.a}</p>
+          </div>
+        ))}
+      </div>
+    </section>
+  </div>
+
+  <script type="application/json" id="ats-i18n" set:html={JSON.stringify(clientI18n).replaceAll('<', '\\u003c')} />
+
+  <script>
+    interface AtsI18n {
+      locale: string;
+      errShort: string;
+      scoreStrong: string;
+      scoreModerate: string;
+      scoreLow: string;
+      passTag: string;
+      checkTag: string;
+      copyAllBtn: string;
+      copiedAllBtn: string;
+      copiedChip: string;
+      chipTitle: string;
+      missingEmpty: string;
+      matchedEmpty: string;
+      checkWordCount: string;
+      wordCountDetail: string;
+      checkEmail: string;
+      emailPass: string;
+      emailFail: string;
+      checkMetrics: string;
+      metricsDetail: string;
+      checkSections: string;
+      sectionsDetail: string;
+      stopWords: string[];
+      metricUnits: string[];
+      sectionKeywords: {
+        experience: string[];
+        education: string[];
+        skills: string[];
+      };
+      sampleJd: string;
+      sampleCv: string;
+    }
+
+    const i18nEl = document.getElementById('ats-i18n');
+    const i18n = JSON.parse(i18nEl?.textContent || '{}') as AtsI18n;
+
+    const BASE_EN_STOP = [
+      'a','an','the','and','or','but','if','then','else','when','at','by','for','with','about','against','between',
+      'into','through','during','before','after','above','below','to','from','up','down','in','out','on','off','over',
+      'under','again','further','once','here','there','where','why','how','all','any','both','each','few','more','most',
+      'other','some','such','no','nor','not','only','own','same','so','than','too','very','can','will','just','should',
+      'now','is','are','was','were','be','been','being','have','has','had','do','does','did','would','could','may','might',
+      'must','shall','we','you','your','our','their','they','them','he','she','it','its','this','that','these','those',
+      'who','whom','which','what','as','of','also','like','across','within','using','used','use','including','include',
+      'strong','excellent','good','great','ability','skills','skill','experience','experienced','years','year','work',
+      'working','worked','team','teams','role','position','company','looking','seeking','ideal','candidate','required',
+      'requirements','preferred','plus','responsibilities','responsibility','job','description','qualifications','minimum',
+      'bachelor','master','degree','related','field','proven','track','record','fast','paced','environment','new','well',
+      'help','support','ensure','build','create','develop','manage','maintain','drive','deliver','make','take','key',
+      'day','time','high','level','status','equal','opportunity','employer','benefits','salary','full','part','remote',
+      'hybrid','office','located','apply','please','click','send','join','passionate','self','starter','detail','oriented',
+      'written','verbal','communication','interpersonal','problem','solving','multi','tasking','knowledge','understanding',
+      'familiarity','proficiency','proficient','etc','per','via','need','needs','able'
+    ];
+
+    const STOP_WORDS = new Set([
+      ...BASE_EN_STOP,
+      ...(i18n.stopWords ?? []).map((w) => w.toLowerCase()),
+    ]);
+
+    const CJK_RX = /[\u3040-\u30FF\u4E00-\u9FFF]/;
+    const WORD_RX = /[\p{L}\p{N}][\p{L}\p{N}\p{M}+#./-]*/gu;
+    const hasJaSegmenter =
+      i18n.locale === 'ja' && typeof Intl !== 'undefined' && 'Segmenter' in Intl;
+    const jaSegmenter = hasJaSegmenter
+      ? new (Intl as unknown as { Segmenter: new (loc: string, opts: { granularity: string }) => { segment: (s: string) => Iterable<{ segment: string; isWordLike?: boolean }> } }).Segmenter('ja', { granularity: 'word' })
+      : null;
+
+    const tokenize = (text: string): string[] => {
+      const lower = text.toLowerCase();
+      const rawMatches = lower.match(WORD_RX) ?? [];
+      const out: string[] = [];
+
+      for (const raw of rawMatches) {
+        const cleaned = raw.replace(/[.,;:!?/]+$/, '').replace(/^[./-]+/, '');
+        if (!cleaned || /^\d+$/.test(cleaned)) continue;
+
+        if (jaSegmenter && CJK_RX.test(cleaned)) {
+          for (const seg of jaSegmenter.segment(cleaned)) {
+            if (!seg.isWordLike) continue;
+            const tok = seg.segment.trim();
+            if (tok.length >= 2 && !/^\d+$/.test(tok)) out.push(tok);
+          }
+        } else if (cleaned.length >= 2) {
+          out.push(cleaned);
+        }
+      }
+      return out;
+    };
+
+    const extractPriorityTerms = (jdText: string): string[] => {
+      const rawTokens = tokenize(jdText);
+      const counts = new Map<string, number>();
+
+      for (const tok of rawTokens) {
+        if (STOP_WORDS.has(tok) || tok.length < 2) continue;
+        counts.set(tok, (counts.get(tok) ?? 0) + 1);
+      }
+
+      const bigrams = new Map<string, number>();
+      for (let i = 0; i < rawTokens.length - 1; i++) {
+        const w1 = rawTokens[i];
+        const w2 = rawTokens[i + 1];
+        if (STOP_WORDS.has(w1) || STOP_WORDS.has(w2)) continue;
+        if (w1.length < 3 && w2.length < 3) continue;
+        const phrase = `${w1} ${w2}`;
+        bigrams.set(phrase, (bigrams.get(phrase) ?? 0) + 1);
+      }
+
+      const combined: Array<[string, number]> = [];
+      for (const [phrase, count] of bigrams.entries()) {
+        if (count >= 2) combined.push([phrase, count * 2.2]);
+      }
+      for (const [word, count] of counts.entries()) {
+        combined.push([word, count]);
+      }
+
+      combined.sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
+
+      const selected: string[] = [];
+      const seen = new Set<string>();
+      for (const [term] of combined) {
+        if (seen.has(term)) continue;
+        selected.push(term);
+        seen.add(term);
+        if (selected.length >= 30) break;
+      }
+      return selected;
+    };
+
+    const escapeRx = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+    const enUnits = ['years?', 'months?', 'users?', 'clients?', 'projects?', 'sales', 'revenue', 'hours?'];
+    const customUnits = (i18n.metricUnits ?? [])
+      .map((u) => u.trim())
+      .filter(Boolean)
+      .map(escapeRx);
+    const allUnits = [...enUnits, ...customUnits].join('|');
+    const metricRx = new RegExp(
+      `(\\d+\\s*%|%\\s*\\d+|[\\u0024\\u20ac\\u00a3\\u00a5\\u20ba\\u20bd]\\s?\\d+|\\d+\\s*[\\u0024\\u20ac\\u00a3\\u00a5\\u20ba\\u20bd]|\\d+\\+?\\s*(?:${allUnits})(?![\\p{L}\\p{N}]))`,
+      'giu'
+    );
+
+    const jdEl = document.getElementById('jd-input') as HTMLTextAreaElement;
+    const cvEl = document.getElementById('cv-input') as HTMLTextAreaElement;
+    const analyzeBtn = document.getElementById('analyze-btn') as HTMLButtonElement;
+    const sampleBtn = document.getElementById('sample-btn') as HTMLButtonElement;
+    const clearBtn = document.getElementById('clear-btn') as HTMLButtonElement;
+    const errorEl = document.getElementById('error-msg') as HTMLSpanElement;
+    const resultsPanel = document.getElementById('results-panel') as HTMLDivElement;
+    const scoreValueEl = document.getElementById('score-value') as HTMLParagraphElement;
+    const scoreBarEl = document.getElementById('score-bar') as HTMLDivElement;
+    const scoreLabelEl = document.getElementById('score-label') as HTMLParagraphElement;
+    const checksGridEl = document.getElementById('checks-grid') as HTMLDivElement;
+    const missingListEl = document.getElementById('missing-list') as HTMLDivElement;
+    const matchedListEl = document.getElementById('matched-list') as HTMLDivElement;
+    const missingCountEl = document.getElementById('missing-count') as HTMLSpanElement;
+    const matchedCountEl = document.getElementById('matched-count') as HTMLSpanElement;
+    const copyMissingBtn = document.getElementById('copy-missing-btn') as HTMLButtonElement;
+
+    let lastMissing: string[] = [];
+
+    const makeChip = (text: string, isMissing: boolean) => {
+      const btn = document.createElement(isMissing ? 'button' : 'span');
+      btn.textContent = text;
+      if (isMissing) {
+        (btn as HTMLButtonElement).type = 'button';
+        btn.className = 'cursor-pointer rounded-md bg-rose-50 px-2.5 py-1 text-xs font-semibold text-rose-700 ring-1 ring-rose-200 hover:bg-rose-100 transition';
+        btn.title = i18n.chipTitle;
+        btn.addEventListener('click', () => {
+          navigator.clipboard?.writeText(text);
+          const orig = btn.textContent;
+          btn.textContent = i18n.copiedChip;
+          setTimeout(() => { btn.textContent = orig; }, 900);
+        });
+      } else {
+        btn.className = 'rounded-md bg-emerald-50 px-2.5 py-1 text-xs font-semibold text-emerald-700 ring-1 ring-emerald-200';
+      }
+      return btn;
+    };
+
+    const addCheck = (label: string, pass: boolean, detail: string) => {
+      const row = document.createElement('div');
+      row.className = `rounded-lg border p-3 ${pass ? 'border-emerald-200 bg-emerald-50/50' : 'border-amber-200 bg-amber-50/50'}`;
+      const title = document.createElement('p');
+      title.className = `text-xs font-bold ${pass ? 'text-emerald-800' : 'text-amber-800'}`;
+      title.textContent = `${pass ? i18n.passTag : i18n.checkTag} ${label}`;
+      const desc = document.createElement('p');
+      desc.className = 'mt-0.5 text-xs text-slate-600';
+      desc.textContent = detail;
+      row.appendChild(title);
+      row.appendChild(desc);
+      checksGridEl.appendChild(row);
+    };
+
+    const countWords = (text: string): number => {
+      if (jaSegmenter && CJK_RX.test(text)) {
+        let count = 0;
+        for (const seg of jaSegmenter.segment(text)) {
+          if (seg.isWordLike) count++;
+        }
+        return count;
+      }
+      return text.split(/\s+/).filter(Boolean).length;
+    };
+
+    const runAnalysis = () => {
+      const jdText = jdEl.value.trim();
+      const cvText = cvEl.value.trim();
+
+      if (jdText.length < 20 || cvText.length < 20) {
+        errorEl.textContent = i18n.errShort;
+        errorEl.classList.remove('hidden');
+        return;
+      }
+      errorEl.classList.add('hidden');
+
+      const priorityTerms = extractPriorityTerms(jdText);
+      const cvList = tokenize(cvText);
+      const cvTokens = new Set(cvList);
+      const cvNormalized = ` ${cvList.join(' ')} `;
+
+      const matched: string[] = [];
+      const missing: string[] = [];
+
+      for (const term of priorityTerms) {
+        const hit = term.includes(' ')
+          ? cvNormalized.includes(` ${term} `)
+          : cvTokens.has(term);
+        if (hit) matched.push(term);
+        else missing.push(term);
+      }
+
+      lastMissing = missing;
+      const score = priorityTerms.length > 0 ? Math.round((matched.length / priorityTerms.length) * 100) : 0;
+
+      scoreValueEl.textContent = `${score}%`;
+      scoreBarEl.style.width = `${score}%`;
+      if (score >= 70) {
+        scoreBarEl.className = 'h-full rounded-full bg-emerald-500 transition-all duration-300';
+        scoreLabelEl.textContent = i18n.scoreStrong;
+      } else if (score >= 45) {
+        scoreBarEl.className = 'h-full rounded-full bg-amber-500 transition-all duration-300';
+        scoreLabelEl.textContent = i18n.scoreModerate;
+      } else {
+        scoreBarEl.className = 'h-full rounded-full bg-rose-500 transition-all duration-300';
+        scoreLabelEl.textContent = i18n.scoreLow;
+      }
+
+      missingCountEl.textContent = String(missing.length);
+      matchedCountEl.textContent = String(matched.length);
+
+      missingListEl.replaceChildren();
+      matchedListEl.replaceChildren();
+
+      if (missing.length === 0) {
+        const p = document.createElement('p');
+        p.className = 'text-xs text-slate-500';
+        p.textContent = i18n.missingEmpty;
+        missingListEl.appendChild(p);
+      } else {
+        missing.forEach((t) => missingListEl.appendChild(makeChip(t, true)));
+      }
+
+      if (matched.length === 0) {
+        const p = document.createElement('p');
+        p.className = 'text-xs text-slate-500';
+        p.textContent = i18n.matchedEmpty;
+        matchedListEl.appendChild(p);
+      } else {
+        matched.forEach((t) => matchedListEl.appendChild(makeChip(t, false)));
+      }
+
+      checksGridEl.replaceChildren();
+      const words = countWords(cvText);
+      const wcPass = i18n.locale === 'ja' ? words >= 150 && words <= 1500 : words >= 250 && words <= 1000;
+      addCheck(
+        i18n.checkWordCount,
+        wcPass,
+        i18n.wordCountDetail.replaceAll('{words}', String(words))
+      );
+
+      const hasEmail = /[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}/i.test(cvText);
+      addCheck(
+        i18n.checkEmail,
+        hasEmail,
+        hasEmail ? i18n.emailPass : i18n.emailFail
+      );
+
+      const metricMatches = cvText.match(metricRx) ?? [];
+      addCheck(
+        i18n.checkMetrics,
+        metricMatches.length >= 2,
+        i18n.metricsDetail.replaceAll('{count}', String(metricMatches.length))
+      );
+
+      const cvLower = cvText.toLowerCase();
+      const sk = i18n.sectionKeywords;
+      const groups = [
+        [...sk.experience, 'experience'],
+        [...sk.education, 'education'],
+        [...sk.skills, 'skills'],
+      ];
+      const foundSections = groups.filter((alts) =>
+        alts.some((kw) => kw && cvLower.includes(kw.toLowerCase()))
+      ).length;
+      addCheck(
+        i18n.checkSections,
+        foundSections >= 3,
+        i18n.sectionsDetail.replaceAll('{found}', String(foundSections))
+      );
+
+      resultsPanel.classList.remove('hidden');
+      resultsPanel.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    };
+
+    analyzeBtn.addEventListener('click', runAnalysis);
+
+    copyMissingBtn.addEventListener('click', () => {
+      if (!lastMissing.length) return;
+      navigator.clipboard?.writeText(lastMissing.join(', '));
+      copyMissingBtn.textContent = i18n.copiedAllBtn;
+      setTimeout(() => { copyMissingBtn.textContent = i18n.copyAllBtn; }, 1200);
+    });
+
+    sampleBtn.addEventListener('click', () => {
+      jdEl.value = i18n.sampleJd;
+      cvEl.value = i18n.sampleCv;
+      runAnalysis();
+    });
+
+    clearBtn.addEventListener('click', () => {
+      jdEl.value = '';
+      cvEl.value = '';
+      errorEl.classList.add('hidden');
+      resultsPanel.classList.add('hidden');
+    });
+  </script>
+</ToolLayout>

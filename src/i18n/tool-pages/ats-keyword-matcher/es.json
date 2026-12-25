@@ -1,0 +1,173 @@
+{
+  "code": "es",
+  "slug": "ats-keyword-matcher",
+  "meta": {
+    "title": "Comparador ATS de Palabras Clave Gratis — Comprueba tu CV",
+    "description": "Pega la oferta de empleo y tu currículum para calcular tu porcentaje de coincidencia ATS, detectar habilidades faltantes y revisar secciones clave. 100% privado en tu navegador.",
+    "heading": "Comparador ATS de Palabras Clave",
+    "summary": "Pega una oferta de trabajo y el texto de tu CV para comprobar qué competencias coinciden, qué términos faltan y si tu currículum supera los controles básicos ATS. Nada sale de tu navegador.",
+    "breadcrumbLabel": "Comparador ATS",
+    "privacyNote": "Análisis 100% local - tu currículum nunca sale de tu dispositivo",
+    "nextStepHeading": "Siguiente paso sugerido",
+    "schemaName": "Comparador ATS de Palabras Clave",
+    "schemaDescription": "Herramienta gratuita en el navegador que compara tu currículum con una oferta para identificar coincidencias, palabras faltantes y controles básicos."
+  },
+  "nextSteps": [
+    {
+      "key": "pdf-ats-simulator",
+      "title": "Simulador ATS PDF",
+      "desc": "Sube tu PDF final para comprobar cómo se leen el texto y las columnas."
+    },
+    {
+      "key": "action-verb-finder",
+      "title": "Buscador de verbos de acción",
+      "desc": "Sustituye frases pasivas del CV por verbos de impacto medibles."
+    },
+    {
+      "key": "cv-readability-checker",
+      "title": "Analizador de legibilidad CV",
+      "desc": "Revisa extensión, longitud de viñetas, pronombres y voz pasiva."
+    }
+  ],
+  "workspace": {
+    "jdLabel": "1. Descripción de la oferta",
+    "jdPlaceholder": "Pega la oferta completa (requisitos, habilidades, responsabilidades)...",
+    "cvLabel": "2. Texto de tu currículum / CV",
+    "cvPlaceholder": "Pega aquí el texto plano de tu CV...",
+    "analyzeBtn": "Analizar coincidencia",
+    "sampleBtn": "Cargar ejemplo",
+    "clearBtn": "Limpiar todo",
+    "errShort": "Por favor, pega tanto la oferta de empleo como el texto de tu CV.",
+    "scoreHeading": "Puntuación de coincidencia",
+    "scoreStrong": "Fuerte alineación con las palabras clave prioritarias de la oferta.",
+    "scoreModerate": "Coincidencia moderada. Revisa las habilidades técnicas faltantes que sí dominas.",
+    "scoreLow": "Coincidencia baja. Adapta tus habilidades y logros a los requisitos del puesto.",
+    "checksHeading": "Controles esenciales del CV",
+    "passTag": "[OK]",
+    "checkTag": "[REVISAR]",
+    "missingHeading": "Palabras clave faltantes",
+    "copyAllBtn": "Copiar todo",
+    "copiedAllBtn": "¡Copiado!",
+    "copiedChip": "Copiado",
+    "chipTitle": "Clic para copiar",
+    "missingHint": "Haz clic en cualquier etiqueta para copiarla. Añade solo competencias reales.",
+    "missingEmpty": "Todas las palabras clave prioritarias detectadas ya están presentes.",
+    "matchedHeading": "Palabras clave coincidentes",
+    "matchedHint": "Estos términos prioritarios de la oferta ya aparecen en tu CV.",
+    "matchedEmpty": "Todavía no coinciden palabras clave prioritarias.",
+    "checkWordCount": "Recuento de palabras",
+    "wordCountDetail": "{words} palabras detectadas (objetivo ideal de 1-2 páginas: 350 a 900).",
+    "checkEmail": "Correo de contacto",
+    "emailPass": "Se encontró un formato de correo válido.",
+    "emailFail": "Incluye un correo profesional en el encabezado.",
+    "checkMetrics": "Métricas cuantificadas",
+    "metricsDetail": "{count} dato(s) medible(s) encontrado(s) (apunta al menos a 3-5).",
+    "checkSections": "Secciones principales",
+    "sectionsDetail": "Detectadas {found}/3 secciones clave (Experiencia, Educación, Habilidades).",
+    "stopWords": [
+      "de",
+      "la",
+      "el",
+      "en",
+      "y",
+      "a",
+      "los",
+      "las",
+      "del",
+      "para",
+      "con",
+      "por",
+      "una",
+      "un",
+      "como",
+      "es",
+      "al",
+      "se",
+      "su",
+      "sus",
+      "o",
+      "más",
+      "sobre",
+      "entre",
+      "esta",
+      "este",
+      "buscamos",
+      "requisitos",
+      "experiencia",
+      "años",
+      "puesto",
+      "equipo",
+      "empresa",
+      "fuerte",
+      "valorará",
+      "manejo",
+      "conocimientos",
+      "habilidades"
+    ],
+    "metricUnits": [
+      "años",
+      "meses",
+      "usuarios",
+      "clientes",
+      "proyectos",
+      "ventas",
+      "ingresos",
+      "horas",
+      "suscriptores"
+    ],
+    "sectionKeywords": {
+      "experience": [
+        "experiencia",
+        "trayectoria"
+      ],
+      "education": [
+        "educación",
+        "formación",
+        "estudios"
+      ],
+      "skills": [
+        "habilidades",
+        "competencias",
+        "aptitudes",
+        "herramientas"
+      ]
+    },
+    "sampleJd": "Buscamos Especialista en Marketing Digital para gestionar SEO, Google Analytics (GA4), campañas de pago y estrategia de contenidos. Requisitos: 2+ años de experiencia en marketing digital, SQL, Excel, HubSpot CRM, investigación de palabras clave, pruebas A/B, optimización de conversión y automatización de email marketing. Se valorará Looker Studio y generación de leads B2B SaaS.",
+    "sampleCv": "Alex Morgan | alex.morgan@example.com\nResumen: Especialista en marketing digital con 3 años de experiencia impulsando tráfico B2B SaaS mediante SEO, estrategia de contenidos y email marketing.\n\nExperiencia:\nCoordinador de Marketing Digital, Northstar Cloud\n- Aumenté las sesiones orgánicas un 48% en 12 meses con SEO técnico e investigación de palabras clave.\n- Gestioné informes en Google Analytics (GA4) y paneles semanales de Excel.\n- Ejecuté pruebas A/B en landing pages, elevando la conversión de demos un 22%.\n- Creé flujos de email marketing en HubSpot llegando a 18.000+ suscriptores.\n\nEducación:\nGrado en Comunicación\n\nHabilidades:\nSEO, Google Analytics, GA4, HubSpot, Excel, Estrategia de Contenidos, Investigación de Palabras Clave, Pruebas A/B, Email Marketing, B2B SaaS"
+  },
+  "guide": {
+    "howHeading": "Cómo funciona la coincidencia de palabras clave ATS",
+    "howBody": "Los sistemas ATS estructuran tu currículum y permiten a los reclutadores filtrar por herramientas, certificaciones y competencias clave. Usar la misma terminología que aparece en la oferta — por ejemplo optimización para buscadores (SEO) o gestión de proyectos — ayuda tanto al filtro automático como a la lectura humana.",
+    "tipsHeading": "Buenas prácticas (sin abuso de palabras clave)",
+    "tips": [
+      {
+        "lead": "Apunta a un 65%-85% de coincidencia:",
+        "body": "Casi nunca hace falta llegar al 100%. Céntrate en habilidades técnicas, software y certificaciones realmente exigidas."
+      },
+      {
+        "lead": "Integra palabras en resultados:",
+        "body": "En lugar de ocultar listas al final, inclúyelas en viñetas de logros con cifras concretas."
+      },
+      {
+        "lead": "Usa siglas y término completo:",
+        "body": "Escribe al menos una vez conceptos como Gestión de Relaciones con Clientes (CRM) o KPI completos."
+      },
+      {
+        "lead": "Acompaña con verbos fuertes:",
+        "body": "Una vez alineadas tus palabras clave, mejora la redacción con nuestro {tool}."
+      }
+    ],
+    "verbToolText": "Buscador de verbos de acción",
+    "faqHeading": "Preguntas frecuentes",
+    "faqs": [
+      {
+        "q": "¿Se sube o guarda mi currículum?",
+        "a": "No. Todo el análisis se ejecuta localmente en tu navegador con JavaScript. Al cerrar o recargar la pestaña se borra todo."
+      },
+      {
+        "q": "¿Una puntuación más alta garantiza una entrevista?",
+        "a": "No. Alinear palabras clave ayuda a pasar el filtro inicial, pero los resultados medibles, el nivel adecuado y la claridad convencen al reclutador."
+      }
+    ]
+  }
+}

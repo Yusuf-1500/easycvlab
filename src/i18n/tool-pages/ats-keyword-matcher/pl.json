@@ -1,0 +1,173 @@
+{
+  "code": "pl",
+  "slug": "ats-keyword-matcher",
+  "meta": {
+    "title": "Darmowe Dopasowanie Słów Kluczowych ATS — Wynik CV",
+    "description": "Wklej ogłoszenie o pracę i treść CV, aby obliczyć dopasowanie ATS, wykryć brakujące umiejętności i sprawdzić kluczowe sekcje. 100% lokalnie w przeglądarce.",
+    "heading": "Dopasowanie Słów Kluczowych ATS",
+    "summary": "Wklej opis stanowiska i tekst swojego CV poniżej, aby sprawdzić, które kompetencje się pokrywają, jakich terminów brakuje i czy dokument spełnia podstawowe wymogi ATS. Nic nie opuszcza przeglądarki.",
+    "breadcrumbLabel": "Dopasowanie ATS",
+    "privacyNote": "Analiza w 100% lokalna - treść CV nie opuszcza urządzenia",
+    "nextStepHeading": "Sugerowany kolejny krok",
+    "schemaName": "Dopasowanie Słów Kluczowych ATS",
+    "schemaDescription": "Bezpłatne narzędzie przeglądarkowe porównujące CV z ofertą pracy w celu wykrycia zgodnych i brakujących słów kluczowych oraz podstawowych sekcji."
+  },
+  "nextSteps": [
+    {
+      "key": "pdf-ats-simulator",
+      "title": "Symulator ATS PDF",
+      "desc": "Prześlij gotowy plik PDF, aby sprawdzić odczyt tekstu i układu kolumn."
+    },
+    {
+      "key": "action-verb-finder",
+      "title": "Wyszukiwarka czasowników akcji",
+      "desc": "Zastąp słabe, bierne sformułowania konkretnymi czasownikami efektów."
+    },
+    {
+      "key": "cv-readability-checker",
+      "title": "Sprawdzanie czytelności CV",
+      "desc": "Zweryfikuj liczbę słów, długość punktów, zaimki oraz stronę bierną."
+    }
+  ],
+  "workspace": {
+    "jdLabel": "1. Opis oferty pracy",
+    "jdPlaceholder": "Wklej pełną treść ogłoszenia (wymagania, umiejętności, obowiązki)...",
+    "cvLabel": "2. Treść Twojego CV",
+    "cvPlaceholder": "Wklej tutaj zwykły tekst swojego CV...",
+    "analyzeBtn": "Analizuj dopasowanie",
+    "sampleBtn": "Załaduj przykład",
+    "clearBtn": "Wyczyść wszystko",
+    "errShort": "Wklej zarówno treść ogłoszenia o pracę, jak i tekst swojego CV.",
+    "scoreHeading": "Wynik dopasowania",
+    "scoreStrong": "Silne dopasowanie do priorytetowych słów kluczowych oferty.",
+    "scoreModerate": "Umiarkowane dopasowanie. Sprawdź brakujące umiejętności, które faktycznie posiadasz.",
+    "scoreLow": "Niskie dopasowanie. Dopasuj umiejętności i opisy osiągnięć do wymagań oferty.",
+    "checksHeading": "Podstawowe kontrole CV",
+    "passTag": "[OK]",
+    "checkTag": "[SPRAWDŹ]",
+    "missingHeading": "Brakujące słowa kluczowe",
+    "copyAllBtn": "Kopiuj wszystkie",
+    "copiedAllBtn": "Skopiowano!",
+    "copiedChip": "Skopiowano",
+    "chipTitle": "Kliknij, aby skopiować",
+    "missingHint": "Kliknij wybraną etykietę, aby ją skopiować. Dodawaj wyłącznie realne kompetencje.",
+    "missingEmpty": "Wszystkie wykryte słowa kluczowe znajdują się w CV.",
+    "matchedHeading": "Dopasowane słowa kluczowe",
+    "matchedHint": "Te ważne terminy z ogłoszenia już występują w Twoim CV.",
+    "matchedEmpty": "Nie dopasowano jeszcze żadnych priorytetowych słów kluczowych.",
+    "checkWordCount": "Liczba słów",
+    "wordCountDetail": "Wykryto {words} słów (optymalnie na 1-2 strony: 350 do 900 słów).",
+    "checkEmail": "Adres e-mail",
+    "emailPass": "Znaleziono poprawny adres e-mail.",
+    "emailFail": "Dodaj profesjonalny adres e-mail w nagłówku CV.",
+    "checkMetrics": "Liczby i rezultaty",
+    "metricsDetail": "Znaleziono {count} mierzalnych danych (warto dążyć do min. 3-5).",
+    "checkSections": "Główne sekcje CV",
+    "sectionsDetail": "Wykryto {found}/3 kluczowe sekcje (Doświadczenie, Wykształcenie, Umiejętności).",
+    "stopWords": [
+      "i",
+      "oraz",
+      "lub",
+      "w",
+      "we",
+      "z",
+      "ze",
+      "na",
+      "do",
+      "od",
+      "po",
+      "dla",
+      "o",
+      "a",
+      "się",
+      "nie",
+      "to",
+      "jest",
+      "są",
+      "jak",
+      "przy",
+      "szukamy",
+      "wymagania",
+      "doświadczenie",
+      "lat",
+      "lata",
+      "stanowisko",
+      "praca",
+      "zespół",
+      "firma",
+      "mile",
+      "widziane",
+      "znajomość",
+      "umiejętności",
+      "bardzo",
+      "dobra"
+    ],
+    "metricUnits": [
+      "lat",
+      "lata",
+      "miesięcy",
+      "miesiące",
+      "użytkowników",
+      "klientów",
+      "projektów",
+      "sprzedaż",
+      "przychód",
+      "godzin",
+      "subskrybentów"
+    ],
+    "sectionKeywords": {
+      "experience": [
+        "doświadczenie",
+        "historia zatrudnienia",
+        "przebieg kariery"
+      ],
+      "education": [
+        "wykształcenie",
+        "edukacja",
+        "studia"
+      ],
+      "skills": [
+        "umiejętności",
+        "kompetencje",
+        "narzędzia"
+      ]
+    },
+    "sampleJd": "Szukamy Specjalisty ds. Marketingu Cyfrowego do prowadzenia SEO, Google Analytics (GA4), kampanii płatnych i strategii treści. Wymagania: 2+ lata doświadczenia, SQL, Excel, HubSpot CRM, analiza słów kluczowych, testy A/B, optymalizacja konwersji i automatyzacja email marketingu. Mile widziane Looker Studio oraz generowanie leadów B2B SaaS.",
+    "sampleCv": "Alex Morgan | alex.morgan@example.com\nPodsumowanie: Specjalista marketingu cyfrowego z 3 letnim doświadczeniem B2B SaaS w SEO, strategii treści i email marketingu.\n\nDoświadczenie:\nKoordynator Marketingu Cyfrowego, Northstar Cloud\n- Zwiększyłem ruch organiczny o 48% w 12 miesięcy dzięki technicznemu SEO i analizie słów kluczowych.\n- Prowadziłem raportowanie Google Analytics (GA4) i cotygodniowe dashboardy w Excel.\n- Wykonałem testy A/B stron docelowych, podnosząc konwersję demo o 22%.\n- Wdrożyłem automatyzację email marketingu w HubSpot dla 18 000+ subskrybentów.\n\nWykształcenie:\nLicencjat z Komunikacji\n\nUmiejętności:\nSEO, Google Analytics, GA4, HubSpot, Excel, Strategia Treści, Analiza Słów Kluczowych, Testy A/B, Email Marketing, B2B SaaS"
+  },
+  "guide": {
+    "howHeading": "Jak działa dopasowanie słów kluczowych ATS",
+    "howBody": "Systemy rekrutacyjne ATS dzielą CV na ustrukturyzowane pola i pozwalają rekruterom filtrować kandydatów po narzędziach, certyfikatach i kluczowych frazach. Używanie dokładnych sformułowań z ogłoszenia — np. optymalizacja dla wyszukiwarek (SEO) lub zarządzanie projektami — pomaga zarówno filtrom, jak i człowiekowi.",
+    "tipsHeading": "Dobre praktyki (bez sztucznego upychania słów)",
+    "tips": [
+      {
+        "lead": "Celuj w 65%-85% pokrycia:",
+        "body": "100% rzadko jest konieczne. Skup się na twardych umiejętnościach, narzędziach i certyfikatach realnie wymaganych w ofercie."
+      },
+      {
+        "lead": "Wplataj terminy w rezultaty:",
+        "body": "Zamiast ukrywać listy słów na dole strony, umieszczaj je w punktach osiągnięć popartych liczbami."
+      },
+      {
+        "lead": "Stosuj skrót i pełną nazwę:",
+        "body": "Użyj przynajmniej raz pełnej nazwy pojęć takich jak Customer Relationship Management (CRM) czy KPI."
+      },
+      {
+        "lead": "Łącz z mocnymi czasownikami:",
+        "body": "Po dopasowaniu słów kluczowych wzmocnij słabsze zdania za pomocą narzędzia {tool}."
+      }
+    ],
+    "verbToolText": "Wyszukiwarka czasowników akcji",
+    "faqHeading": "Najczęściej zadawane pytania",
+    "faqs": [
+      {
+        "q": "Czy moje CV jest przesyłane lub zapisywane?",
+        "a": "Nie. Cała analiza działa lokalnie w przeglądarce przy użyciu JavaScript. Zamknięcie lub odświeżenie karty trwale usuwa tekst."
+      },
+      {
+        "q": "Czy wyższy wynik gwarantuje zaproszenie na rozmowę?",
+        "a": "Nie. Dopasowanie słów pomaga przejść wstępne filtrowanie; o zaproszeniu decydują mierzalne osiągnięcia, odpowiedni staż i przejrzystość CV."
+      }
+    ]
+  }
+}

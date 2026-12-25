@@ -5,6 +5,7 @@ export const LOCALIZED_TOOL_SLUGS: LocalizedToolSlug[] = [
   'cv-photo-cropper',
   'salary-to-hourly-converter',
   'global-gpa-converter',
+  'ats-keyword-matcher',
 ];
 
 const toolPageModules = import.meta.glob<{ default?: unknown }>(

@@ -1,0 +1,144 @@
+{
+  "code": "en",
+  "slug": "ats-keyword-matcher",
+  "meta": {
+    "title": "Free ATS Keyword Matcher — Check Resume Match Score",
+    "description": "Paste your job description and resume to calculate your ATS keyword match percentage, spot missing skills, and verify key resume sections. 100% private in your browser.",
+    "heading": "ATS Keyword Matcher",
+    "summary": "Paste a job description and your resume text below to see which important skills match, which terms are missing, and whether your CV passes basic applicant tracking checks. Nothing leaves your browser.",
+    "breadcrumbLabel": "ATS Keyword Matcher",
+    "privacyNote": "100% local matching - your resume text never leaves your device",
+    "nextStepHeading": "Suggested Next Step",
+    "schemaName": "ATS Keyword Matcher",
+    "schemaDescription": "Free browser-based tool that compares your resume against a job description to identify matched keywords, missing terms, and formatting essentials."
+  },
+  "nextSteps": [
+    {
+      "key": "pdf-ats-simulator",
+      "title": "PDF ATS Simulator",
+      "desc": "Upload your finished PDF to check how text extraction and columns actually read."
+    },
+    {
+      "key": "action-verb-finder",
+      "title": "Action Verb Finder",
+      "desc": "Replace weak passive resume phrasing with measurable impact verbs."
+    },
+    {
+      "key": "cv-readability-checker",
+      "title": "CV Readability Checker",
+      "desc": "Audit word count, bullet length, pronouns, and passive phrasing quickly."
+    }
+  ],
+  "workspace": {
+    "jdLabel": "1. Job Description",
+    "jdPlaceholder": "Paste the full job posting (requirements, skills, responsibilities)...",
+    "cvLabel": "2. Your Resume / CV Text",
+    "cvPlaceholder": "Paste your plain-text resume or CV content here...",
+    "analyzeBtn": "Analyze Match",
+    "sampleBtn": "Load Sample Data",
+    "clearBtn": "Clear All",
+    "errShort": "Please paste both a job description and your resume text.",
+    "scoreHeading": "Keyword Match Score",
+    "scoreStrong": "Strong alignment with priority job keywords.",
+    "scoreModerate": "Moderate match. Review missing hard skills you genuinely possess.",
+    "scoreLow": "Low match. Tailor your skills and experience bullets to the posting.",
+    "checksHeading": "Essential Resume Checks",
+    "passTag": "[PASS]",
+    "checkTag": "[CHECK]",
+    "missingHeading": "Missing Keywords",
+    "copyAllBtn": "Copy All",
+    "copiedAllBtn": "Copied!",
+    "copiedChip": "Copied",
+    "chipTitle": "Click to copy",
+    "missingHint": "Click any chip to copy it. Add only the skills you genuinely have.",
+    "missingEmpty": "All detected priority keywords are present.",
+    "matchedHeading": "Matched Keywords",
+    "matchedHint": "These priority terms from the posting already appear on your resume.",
+    "matchedEmpty": "No priority keywords matched yet.",
+    "checkWordCount": "Word Count",
+    "wordCountDetail": "{words} words detected (ideal 1-2 page target: 350 to 900 words).",
+    "checkEmail": "Contact Email",
+    "emailPass": "Valid email format found.",
+    "emailFail": "Include a professional email address in your header.",
+    "checkMetrics": "Quantified Metrics",
+    "metricsDetail": "{count} measurable figure(s) found (aim for at least 3 to 5).",
+    "checkSections": "Core Section Headings",
+    "sectionsDetail": "Detected {found}/3 core sections (Experience, Education, Skills).",
+    "stopWords": [
+      "hiring",
+      "coordinator",
+      "specialist",
+      "plus",
+      "minimum",
+      "strong",
+      "using",
+      "across",
+      "within",
+      "including"
+    ],
+    "metricUnits": [
+      "years",
+      "months",
+      "users",
+      "clients",
+      "projects",
+      "sales",
+      "revenue",
+      "hours",
+      "subscribers"
+    ],
+    "sectionKeywords": {
+      "experience": [
+        "experience",
+        "employment",
+        "work history"
+      ],
+      "education": [
+        "education",
+        "academic"
+      ],
+      "skills": [
+        "skills",
+        "competencies",
+        "technologies"
+      ]
+    },
+    "sampleJd": "We are hiring a Digital Marketing Specialist to manage SEO, Google Analytics (GA4), paid search campaigns, and content strategy. Requirements: 2+ years in digital marketing, hands-on experience with SQL, Excel, HubSpot CRM, keyword research, A/B testing, conversion rate optimization, and email marketing automation. Familiarity with Looker Studio dashboards and B2B SaaS lead generation is a strong plus. Strong analytical skills and reporting to leadership.",
+    "sampleCv": "Alex Morgan | alex.morgan@example.com\nSummary: Digital marketer with 3 years of experience growing B2B SaaS traffic through SEO, content strategy, and email marketing.\n\nExperience:\nDigital Marketing Coordinator, Northstar Cloud\n- Grew organic search sessions by 48% in 12 months through technical SEO and keyword research.\n- Managed Google Analytics (GA4) reporting and weekly Excel dashboards for leadership.\n- Executed A/B testing across landing pages, increasing demo conversion rate by 22%.\n- Built HubSpot email marketing workflows reaching 18,000+ subscribers.\n\nEducation:\nB.A. in Communications, State University\n\nSkills:\nSEO, Google Analytics, GA4, HubSpot, Excel, Content Strategy, Keyword Research, A/B Testing, Email Marketing, B2B SaaS"
+  },
+  "guide": {
+    "howHeading": "How ATS Keyword Matching Works",
+    "howBody": "Applicant Tracking Systems (ATS) parse your resume into structured fields and let recruiters filter candidates by required tools, certifications, and core job phrases. Matching the exact phrasing used in the job description — for example writing search engine optimization (SEO) or project management — helps both automated filters and human reviewers scan your fit quickly.",
+    "tipsHeading": "Best Practices (Without Keyword Stuffing)",
+    "tips": [
+      {
+        "lead": "Target 65% to 85% overlap:",
+        "body": "You rarely need 100%. Focus on hard skills, software platforms, and certifications actually required for the role."
+      },
+      {
+        "lead": "Weave keywords into results:",
+        "body": "Instead of dumping raw terms into a hidden footer, integrate them inside achievement bullets paired with metrics."
+      },
+      {
+        "lead": "Keep both acronyms and full terms:",
+        "body": "Mention terms like Customer Relationship Management (CRM) or Key Performance Indicators (KPIs) once in full."
+      },
+      {
+        "lead": "Pair with strong verbs:",
+        "body": "Once your keywords are aligned, upgrade weak phrasing with our {tool}."
+      }
+    ],
+    "verbToolText": "Action Verb Finder",
+    "faqHeading": "Frequently Asked Questions",
+    "faqs": [
+      {
+        "q": "Is my resume uploaded or saved?",
+        "a": "No. All parsing happens locally inside your browser using JavaScript. Closing or refreshing the tab clears everything permanently."
+      },
+      {
+        "q": "Does a higher match score guarantee an interview?",
+        "a": "No. Keyword alignment gets your resume noticed during screening, while measurable outcomes, relevant seniority, and clear formatting convince the hiring manager to call you."
+      }
+    ]
+  }
+}

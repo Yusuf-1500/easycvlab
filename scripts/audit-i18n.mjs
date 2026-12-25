@@ -9,8 +9,21 @@ const HUBS_DIR = path.resolve('src/i18n/hubs');
 const TOOL_PAGES_DIR = path.resolve('src/i18n/tool-pages');
 const LEGAL_SLUGS = ['about', 'contact', 'editorial-policy', 'privacy-policy', 'terms'];
 const HUB_SLUGS = ['countries', 'resume-examples', 'cover-letters', 'email-scripts', 'interview-questions', 'guides'];
-const LOCALIZED_TOOL_SLUGS = ['cv-photo-cropper', 'salary-to-hourly-converter', 'global-gpa-converter'];
+const LOCALIZED_TOOL_SLUGS = [
+  'cv-photo-cropper',
+  'salary-to-hourly-converter',
+  'global-gpa-converter',
+  'ats-keyword-matcher',
+];
 const ORIGIN = 'https://www.easycvlab.com';
+
+const VARIABLE_STRING_ARRAY_PATHS = new Set([
+  'root.workspace.stopWords',
+  'root.workspace.metricUnits',
+  'root.workspace.sectionKeywords.experience',
+  'root.workspace.sectionKeywords.education',
+  'root.workspace.sectionKeywords.skills',
+]);
 
 const errors = [];
 const warnings = [];
@@ -32,6 +45,12 @@ function compareShape(ref, target, p, label) {
   if (Array.isArray(ref)) {
     if (!Array.isArray(target)) {
       errors.push(`[SCHEMA] ${label} ${p} dizi olmali`);
+      return;
+    }
+    if (VARIABLE_STRING_ARRAY_PATHS.has(p)) {
+      if (target.length === 0 || !target.every((x) => typeof x === 'string' && x.trim())) {
+        errors.push(`[BOS/TIP HATASI] ${label} ${p} bos olmayan string dizisi olmali`);
+      }
       return;
     }
     if (ref.length !== target.length) {
@@ -183,6 +202,20 @@ for (const slug of LOCALIZED_TOOL_SLUGS) {
       }
       if (!parsed.guide?.formulaBody?.includes('{formula}')) {
         errors.push(`[PLACEHOLDER] tool-pages/${slug}/${f} guide.formulaBody icinde {formula} olmali`);
+      }
+    }
+    if (slug === 'ats-keyword-matcher') {
+      if (!parsed.workspace?.wordCountDetail?.includes('{words}')) {
+        errors.push(`[PLACEHOLDER] tool-pages/${slug}/${f} wordCountDetail icinde {words} olmali`);
+      }
+      if (!parsed.workspace?.metricsDetail?.includes('{count}')) {
+        errors.push(`[PLACEHOLDER] tool-pages/${slug}/${f} metricsDetail icinde {count} olmali`);
+      }
+      if (!parsed.workspace?.sectionsDetail?.includes('{found}')) {
+        errors.push(`[PLACEHOLDER] tool-pages/${slug}/${f} sectionsDetail icinde {found} olmali`);
+      }
+      if (!parsed.guide?.tips?.[3]?.body?.includes('{tool}')) {
+        errors.push(`[PLACEHOLDER] tool-pages/${slug}/${f} guide.tips[3].body icinde {tool} olmali`);
       }
     }
   });

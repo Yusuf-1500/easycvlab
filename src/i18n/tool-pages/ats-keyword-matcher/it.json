@@ -1,0 +1,177 @@
+{
+  "code": "it",
+  "slug": "ats-keyword-matcher",
+  "meta": {
+    "title": "Confronto Parole Chiave ATS Gratis — Verifica Punteggio CV",
+    "description": "Incolla l'annuncio di lavoro e il tuo CV per calcolare la percentuale di corrispondenza ATS, individuare competenze mancanti e verificare le sezioni chiave. 100% privato nel browser.",
+    "heading": "Confronto Parole Chiave ATS",
+    "summary": "Incolla un annuncio di lavoro e il testo del tuo CV qui sotto per vedere quali competenze coincidono, quali termini mancano e se il curriculum supera i controlli ATS di base. Nulla lascia il tuo browser.",
+    "breadcrumbLabel": "Confronto ATS",
+    "privacyNote": "Analisi 100% locale - il testo del tuo CV non lascia mai il dispositivo",
+    "nextStepHeading": "Prossimo passo consigliato",
+    "schemaName": "Confronto Parole Chiave ATS",
+    "schemaDescription": "Strumento gratuito nel browser che confronta il tuo CV con un annuncio per identificare parole chiave corrispondenti, termini mancanti e controlli essenziali."
+  },
+  "nextSteps": [
+    {
+      "key": "pdf-ats-simulator",
+      "title": "Simulatore ATS PDF",
+      "desc": "Carica il PDF finale per controllare come vengono letti testo e colonne."
+    },
+    {
+      "key": "action-verb-finder",
+      "title": "Cercatore di verbi d'azione",
+      "desc": "Sostituisci le frasi passive con verbi d'impatto misurabili."
+    },
+    {
+      "key": "cv-readability-checker",
+      "title": "Controllo leggibilità CV",
+      "desc": "Analizza conteggio parole, lunghezza dei punti, pronomi e forma passiva."
+    }
+  ],
+  "workspace": {
+    "jdLabel": "1. Descrizione dell'offerta",
+    "jdPlaceholder": "Incolla l'annuncio completo (requisiti, competenze, responsabilità)...",
+    "cvLabel": "2. Testo del tuo CV / curriculum",
+    "cvPlaceholder": "Incolla qui il testo semplice del tuo curriculum...",
+    "analyzeBtn": "Analizza corrispondenza",
+    "sampleBtn": "Carica esempio",
+    "clearBtn": "Cancella tutto",
+    "errShort": "Incolla sia la descrizione dell'offerta sia il testo del tuo CV.",
+    "scoreHeading": "Punteggio di corrispondenza",
+    "scoreStrong": "Ottimo allineamento con le parole chiave prioritarie.",
+    "scoreModerate": "Corrispondenza discreta. Valuta le competenze tecniche mancanti che possiedi davvero.",
+    "scoreLow": "Corrispondenza bassa. Adatta competenze ed esperienze ai requisiti dell'annuncio.",
+    "checksHeading": "Controlli essenziali del CV",
+    "passTag": "[OK]",
+    "checkTag": "[VERIFICA]",
+    "missingHeading": "Parole chiave mancanti",
+    "copyAllBtn": "Copia tutto",
+    "copiedAllBtn": "Copiato!",
+    "copiedChip": "Copiato",
+    "chipTitle": "Clicca per copiare",
+    "missingHint": "Clicca su un'etichetta per copiarla. Aggiungi solo competenze che possiedi realmente.",
+    "missingEmpty": "Tutte le parole chiave prioritarie rilevate sono presenti.",
+    "matchedHeading": "Parole chiave corrispondenti",
+    "matchedHint": "Questi termini prioritari dell'annuncio compaiono già nel tuo CV.",
+    "matchedEmpty": "Nessuna parola chiave prioritaria trovata finora.",
+    "checkWordCount": "Conteggio parole",
+    "wordCountDetail": "{words} parole rilevate (obiettivo ideale 1-2 pagine: da 350 a 900 parole).",
+    "checkEmail": "E-mail di contatto",
+    "emailPass": "Trovato un indirizzo e-mail valido.",
+    "emailFail": "Inserisci un indirizzo e-mail professionale nell'intestazione.",
+    "checkMetrics": "Metriche quantificate",
+    "metricsDetail": "{count} dato/i misurabile/i trovato/i (punta ad almeno 3-5).",
+    "checkSections": "Sezioni principali",
+    "sectionsDetail": "Rilevate {found}/3 sezioni chiave (Esperienza, Istruzione, Competenze).",
+    "stopWords": [
+      "di",
+      "da",
+      "il",
+      "lo",
+      "la",
+      "i",
+      "gli",
+      "le",
+      "un",
+      "una",
+      "e",
+      "o",
+      "in",
+      "per",
+      "con",
+      "su",
+      "del",
+      "della",
+      "dei",
+      "delle",
+      "al",
+      "alla",
+      "alle",
+      "che",
+      "chi",
+      "più",
+      "come",
+      "sono",
+      "siamo",
+      "cerchiamo",
+      "requisiti",
+      "esperienza",
+      "anni",
+      "ruolo",
+      "team",
+      "azienda",
+      "competenze",
+      "ottima",
+      "buona",
+      "conoscenza"
+    ],
+    "metricUnits": [
+      "anni",
+      "anno",
+      "mesi",
+      "mese",
+      "utenti",
+      "clienti",
+      "progetti",
+      "vendite",
+      "ricavi",
+      "ore",
+      "iscritti"
+    ],
+    "sectionKeywords": {
+      "experience": [
+        "esperienza",
+        "esperienze",
+        "percorso lavorativo"
+      ],
+      "education": [
+        "istruzione",
+        "formazione",
+        "studi"
+      ],
+      "skills": [
+        "competenze",
+        "abilità",
+        "strumenti"
+      ]
+    },
+    "sampleJd": "Cerchiamo un Digital Marketing Specialist per gestire SEO, Google Analytics (GA4), campagne a pagamento e strategia di contenuti. Requisiti: 2+ anni di esperienza nel marketing digitale, SQL, Excel, HubSpot CRM, ricerca parole chiave, A/B testing, ottimizzazione delle conversioni e automazione email marketing. Looker Studio e generazione lead B2B SaaS rappresentano un plus.",
+    "sampleCv": "Alex Morgan | alex.morgan@example.com\nProfilo: Specialista marketing digitale con 3 anni di esperienza B2B SaaS in SEO, strategia di contenuti ed email marketing.\n\nEsperienza:\nDigital Marketing Coordinator, Northstar Cloud\n- Aumentate le sessioni organiche del 48% in 12 mesi tramite SEO tecnico e ricerca parole chiave.\n- Gestito il reporting Google Analytics (GA4) e dashboard settimanali in Excel.\n- Eseguiti test A/B su landing page, aumentando le conversioni demo del 22%.\n- Realizzati flussi email marketing su HubSpot raggiungendo 18.000+ iscritti.\n\nIstruzione:\nLaurea in Comunicazione\n\nCompetenze:\nSEO, Google Analytics, GA4, HubSpot, Excel, Strategia di Contenuti, Ricerca Parole Chiave, A/B Testing, Email Marketing, B2B SaaS"
+  },
+  "guide": {
+    "howHeading": "Come funziona il confronto delle parole chiave ATS",
+    "howBody": "I sistemi ATS strutturano il curriculum in campi ordinati consentendo ai selezionatori di filtrare i candidati per strumenti, certificazioni e competenze chiave. Riprendere la formulazione esatta dell'annuncio — ad esempio ottimizzazione per i motori di ricerca (SEO) o project management — aiuta sia il filtro automatico sia la lettura umana.",
+    "tipsHeading": "Buone pratiche (senza forzature)",
+    "tips": [
+      {
+        "lead": "Punta al 65%-85% di corrispondenza:",
+        "body": "Raramente serve il 100%. Concentrati su competenze tecniche, software e certificazioni davvero richieste per il ruolo."
+      },
+      {
+        "lead": "Inserisci le parole nei risultati:",
+        "body": "Invece di nascondere elenchi in fondo alla pagina, integra i termini in punti elenco legati a numeri concreti."
+      },
+      {
+        "lead": "Usa sigla e nome completo:",
+        "body": "Cita almeno una volta per esteso espressioni come Customer Relationship Management (CRM) o KPI."
+      },
+      {
+        "lead": "Affianca verbi efficaci:",
+        "body": "Una volta allineate le parole chiave, rafforza le frasi deboli con il nostro {tool}."
+      }
+    ],
+    "verbToolText": "Cercatore di verbi d'azione",
+    "faqHeading": "Domande frequenti",
+    "faqs": [
+      {
+        "q": "Il mio CV viene caricato o salvato?",
+        "a": "No. Tutta l'analisi avviene localmente nel tuo browser tramite JavaScript. Chiudendo o ricaricando la scheda tutto viene rimosso."
+      },
+      {
+        "q": "Un punteggio più alto garantisce un colloquio?",
+        "a": "No. L'allineamento delle parole chiave facilita la prima selezione; risultati misurabili, esperienza coerente e chiarezza convincono poi il selezionatore."
+      }
+    ]
+  }
+}

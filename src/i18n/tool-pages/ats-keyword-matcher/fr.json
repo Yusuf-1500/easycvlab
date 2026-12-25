@@ -1,0 +1,167 @@
+{
+  "code": "fr",
+  "slug": "ats-keyword-matcher",
+  "meta": {
+    "title": "Comparateur de Mots-clés ATS Gratuit — Score CV",
+    "description": "Collez l'offre d'emploi et votre CV pour calculer votre score de correspondance ATS, repérer les compétences manquantes et vérifier vos rubriques. 100% privé.",
+    "heading": "Comparateur de Mots-clés ATS",
+    "summary": "Collez une fiche de poste et le texte de votre CV pour identifier instantanément les compétences présentes, les termes manquants et les contrôles ATS essentiels.",
+    "breadcrumbLabel": "Comparateur ATS",
+    "privacyNote": "Analyse 100% locale - votre CV ne quitte jamais votre appareil",
+    "nextStepHeading": "Étape suivante recommandée",
+    "schemaName": "Comparateur de Mots-clés ATS",
+    "schemaDescription": "Outil gratuit dans le navigateur comparant votre CV à une offre pour détecter les mots-clés correspondants, manquants et les contrôles de structure."
+  },
+  "nextSteps": [
+    {
+      "key": "pdf-ats-simulator",
+      "title": "Simulateur ATS PDF",
+      "desc": "Importez votre PDF final pour vérifier la lecture du texte et des colonnes."
+    },
+    {
+      "key": "action-verb-finder",
+      "title": "Détecteur de verbes d'action",
+      "desc": "Remplacez les tournures passives par des verbes d'impact mesurables."
+    },
+    {
+      "key": "cv-readability-checker",
+      "title": "Vérificateur de lisibilité CV",
+      "desc": "Analysez nombre de mots, puces, pronoms et voix passive."
+    }
+  ],
+  "workspace": {
+    "jdLabel": "1. Offre d'emploi",
+    "jdPlaceholder": "Collez l'intégralité de l'offre (prérequis, compétences, missions)...",
+    "cvLabel": "2. Texte de votre CV",
+    "cvPlaceholder": "Collez ici le contenu texte brut de votre CV...",
+    "analyzeBtn": "Analyser la correspondance",
+    "sampleBtn": "Charger un exemple",
+    "clearBtn": "Tout effacer",
+    "errShort": "Veuillez coller à la fois l'offre d'emploi et le texte de votre CV.",
+    "scoreHeading": "Score de correspondance",
+    "scoreStrong": "Forte adéquation avec les mots-clés prioritaires.",
+    "scoreModerate": "Correspondance moyenne. Vérifiez les compétences manquantes que vous maîtrisez.",
+    "scoreLow": "Faible correspondance. Adaptez vos compétences et réalisations à l'annonce.",
+    "checksHeading": "Contrôles essentiels du CV",
+    "passTag": "[OK]",
+    "checkTag": "[À VÉRIFIER]",
+    "missingHeading": "Mots-clés manquants",
+    "copyAllBtn": "Tout copier",
+    "copiedAllBtn": "Copié !",
+    "copiedChip": "Copié",
+    "chipTitle": "Cliquer pour copier",
+    "missingHint": "Cliquez sur un terme pour le copier. Ajoutez uniquement des compétences réelles.",
+    "missingEmpty": "Tous les mots-clés prioritaires détectés sont présents.",
+    "matchedHeading": "Mots-clés correspondants",
+    "matchedHint": "Ces termes prioritaires de l'annonce apparaissent déjà dans votre CV.",
+    "matchedEmpty": "Aucun mot-clé prioritaire trouvé pour l'instant.",
+    "checkWordCount": "Nombre de mots",
+    "wordCountDetail": "{words} mots détectés (cible idéale 1-2 pages : 350 à 900 mots).",
+    "checkEmail": "E-mail de contact",
+    "emailPass": "Format d'e-mail valide détecté.",
+    "emailFail": "Ajoutez une adresse e-mail professionnelle dans l'en-tête.",
+    "checkMetrics": "Chiffres & résultats",
+    "metricsDetail": "{count} donnée(s) chiffrée(s) trouvée(s) (visez 3 à 5 minimum).",
+    "checkSections": "Rubriques principales",
+    "sectionsDetail": "{found}/3 rubriques clés détectées (Expérience, Formation, Compétences).",
+    "stopWords": [
+      "le",
+      "la",
+      "les",
+      "de",
+      "du",
+      "des",
+      "un",
+      "une",
+      "et",
+      "ou",
+      "en",
+      "pour",
+      "avec",
+      "sur",
+      "dans",
+      "par",
+      "plus",
+      "est",
+      "sont",
+      "nous",
+      "vous",
+      "votre",
+      "nos",
+      "aux",
+      "que",
+      "qui",
+      "recherchons",
+      "expérience",
+      "ans",
+      "poste",
+      "équipe",
+      "compétences",
+      "prérequis",
+      "missions"
+    ],
+    "metricUnits": [
+      "ans",
+      "mois",
+      "utilisateurs",
+      "clients",
+      "projets",
+      "ventes",
+      "heures",
+      "abonnés"
+    ],
+    "sectionKeywords": {
+      "experience": [
+        "expérience",
+        "parcours professionnel"
+      ],
+      "education": [
+        "formation",
+        "études",
+        "diplômes"
+      ],
+      "skills": [
+        "compétences",
+        "savoir-faire",
+        "outils"
+      ]
+    },
+    "sampleJd": "Nous recherchons un Spécialiste Marketing Digital pour piloter le SEO, Google Analytics (GA4), les campagnes payantes et la stratégie de contenu. Prérequis : 2+ ans d'expérience, SQL, Excel, HubSpot CRM, recherche de mots-clés, tests A/B, optimisation de conversion et email marketing automatisé. Looker Studio et génération de leads B2B SaaS sont un plus.",
+    "sampleCv": "Alex Morgan | alex.morgan@example.com\nProfil : Marketeur digital avec 3 ans d'expérience B2B SaaS en SEO, stratégie de contenu et email marketing.\n\nExpérience :\nCoordinateur Marketing Digital, Northstar Cloud\n- Augmentation de 48% des sessions organiques en 12 mois via SEO technique et recherche de mots-clés.\n- Pilotage Google Analytics (GA4) et tableaux Excel hebdomadaires.\n- Tests A/B sur landing pages augmentant les conversions de démos de 22%.\n- Création de scénarios HubSpot email marketing pour 18 000+ abonnés.\n\nFormation :\nLicence en Communication\n\nCompétences :\nSEO, Google Analytics, GA4, HubSpot, Excel, Stratégie de contenu, Recherche de mots-clés, Tests A/B, Email Marketing, B2B SaaS"
+  },
+  "guide": {
+    "howHeading": "Comment fonctionne l'analyse de mots-clés ATS",
+    "howBody": "Les logiciels ATS découpent votre CV en rubriques structurées pour filtrer les candidats par outils, certifications et compétences. Reprendre la formulation exacte de l'annonce — comme référencement naturel (SEO) ou gestion de projet — facilite le tri automatique comme la lecture humaine.",
+    "tipsHeading": "Bonnes pratiques (sans bourrage de mots-clés)",
+    "tips": [
+      {
+        "lead": "Visez 65% à 85% de correspondance :",
+        "body": "100% n'est presque jamais nécessaire. Ciblez les compétences techniques et certifications réellement demandées."
+      },
+      {
+        "lead": "Intégrez les termes dans vos résultats :",
+        "body": "Évitez les listes cachées ; placez vos mots-clés au sein de réalisations chiffrées."
+      },
+      {
+        "lead": "Conservez sigles et formes complètes :",
+        "body": "Mentionnez une fois en entier des notions comme Customer Relationship Management (CRM) ou KPI."
+      },
+      {
+        "lead": "Associez des verbes forts :",
+        "body": "Une fois vos termes alignés, renforcez vos phrases avec notre {tool}."
+      }
+    ],
+    "verbToolText": "Détecteur de verbes d'action",
+    "faqHeading": "Questions fréquentes",
+    "faqs": [
+      {
+        "q": "Mon CV est-il envoyé ou conservé ?",
+        "a": "Non. Tout le traitement se fait localement dans votre navigateur via JavaScript. Fermer ou recharger l'onglet efface tout."
+      },
+      {
+        "q": "Un score élevé garantit-il un entretien ?",
+        "a": "Non. La correspondance favorise le passage du premier tri ; les résultats concrets et la clarté du parcours décident ensuite."
+      }
+    ]
+  }
+}

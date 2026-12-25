@@ -1,7 +1,8 @@
 export type LocalizedToolSlug =
   | 'cv-photo-cropper'
   | 'salary-to-hourly-converter'
-  | 'global-gpa-converter';
+  | 'global-gpa-converter'
+  | 'ats-keyword-matcher';
 
 export interface PhotoCropperPresetText {
   optionLabel: string;
@@ -238,5 +239,80 @@ export interface GpaConverterMessages {
     formulaExpr: string;
     cvHeading: string;
     cvBody: string;
+  };
+}
+
+export interface AtsMatcherMessages {
+  code: string;
+  slug: 'ats-keyword-matcher';
+  meta: {
+    title: string;
+    description: string;
+    heading: string;
+    summary: string;
+    breadcrumbLabel: string;
+    privacyNote: string;
+    nextStepHeading: string;
+    schemaName: string;
+    schemaDescription: string;
+  };
+  nextSteps: {
+    key: 'pdf-ats-simulator' | 'action-verb-finder' | 'cv-readability-checker';
+    title: string;
+    desc: string;
+  }[];
+  workspace: {
+    jdLabel: string;
+    jdPlaceholder: string;
+    cvLabel: string;
+    cvPlaceholder: string;
+    analyzeBtn: string;
+    sampleBtn: string;
+    clearBtn: string;
+    errShort: string;
+    scoreHeading: string;
+    scoreStrong: string;
+    scoreModerate: string;
+    scoreLow: string;
+    checksHeading: string;
+    passTag: string;
+    checkTag: string;
+    missingHeading: string;
+    copyAllBtn: string;
+    copiedAllBtn: string;
+    copiedChip: string;
+    chipTitle: string;
+    missingHint: string;
+    missingEmpty: string;
+    matchedHeading: string;
+    matchedHint: string;
+    matchedEmpty: string;
+    checkWordCount: string;
+    wordCountDetail: string;
+    checkEmail: string;
+    emailPass: string;
+    emailFail: string;
+    checkMetrics: string;
+    metricsDetail: string;
+    checkSections: string;
+    sectionsDetail: string;
+    stopWords: string[];
+    metricUnits: string[];
+    sectionKeywords: {
+      experience: string[];
+      education: string[];
+      skills: string[];
+    };
+    sampleJd: string;
+    sampleCv: string;
+  };
+  guide: {
+    howHeading: string;
+    howBody: string;
+    tipsHeading: string;
+    tips: { lead: string; body: string }[];
+    verbToolText: string;
+    faqHeading: string;
+    faqs: { q: string; a: string }[];
   };
 }
