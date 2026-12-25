@@ -1,0 +1,567 @@
+---
+import ToolLayout from '../layouts/ToolLayout.astro';
+import { SITE } from '../data/site';
+import { getToolPageHref, getToolPageMessages } from '../i18n/toolPages';
+import type { Locale } from '../i18n/config';
+import type { StarInterviewMessages } from '../i18n/toolPagesTypes';
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const m = getToolPageMessages<StarInterviewMessages>('star-interview-builder', locale);
+const isDefault = locale === 'en';
+const pageUrl = isDefault
+  ? `${SITE.url}/tools/star-interview-builder/`
+  : `${SITE.url}/${locale}/tools/star-interview-builder/`;
+
+const schema = {
+  '@context': 'https://schema.org',
+  '@type': 'SoftwareApplication',
+  name: m.meta.schemaName,
+  applicationCategory: 'BusinessApplication',
+  operatingSystem: 'Any (Web Browser)',
+  inLanguage: locale,
+  offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
+  url: pageUrl,
+  description: m.meta.schemaDescription,
+};
+
+const nextSteps = m.nextSteps.map((s) => ({
+  title: s.title,
+  desc: s.desc,
+  href: getToolPageHref(s.key, locale),
+}));
+
+const cheatSheetHref = getToolPageHref('interview-cheat-sheet', locale);
+const bankIdx = m.guide.bankBody.indexOf('{tool}');
+const bankParts = bankIdx !== -1
+  ? [m.guide.bankBody.slice(0, bankIdx), m.guide.bankBody.slice(bankIdx + 6)]
+  : null;
+
+const clientI18n = {
+  locale,
+  speechLang: m.workspace.speechLang,
+  timingTemplate: m.workspace.timingTemplate,
+  copyBtn: m.workspace.copyBtn,
+  copiedBtn: m.workspace.copiedBtn,
+  dlQuestionPrefix: m.workspace.dlQuestionPrefix,
+  dlQuestionFallback: m.workspace.dlQuestionFallback,
+  fallbackS: m.workspace.fallbackS,
+  fallbackT: m.workspace.fallbackT,
+  fallbackA: m.workspace.fallbackA,
+  fallbackR: m.workspace.fallbackR,
+  zoneReady: m.workspace.zoneReady,
+  zoneBuilding: m.workspace.zoneBuilding,
+  zoneSweet: m.workspace.zoneSweet,
+  zoneWrap: m.workspace.zoneWrap,
+  startBtn: m.workspace.startBtn,
+  pauseBtn: m.workspace.pauseBtn,
+  resumeBtn: m.workspace.resumeBtn,
+  voiceUnavailable: m.workspace.voiceUnavailable,
+  voicePermissionErr: m.workspace.voicePermissionErr,
+  voiceStartErr: m.workspace.voiceStartErr,
+  voiceStartBtn: m.workspace.voiceStartBtn,
+  voiceStopBtn: m.workspace.voiceStopBtn,
+  wpmTemplate: m.workspace.wpmTemplate,
+  fillersNone: m.workspace.fillersNone,
+  listeningText: m.workspace.listeningText,
+  fillers: m.workspace.fillers,
+  sample: m.workspace.sample,
+};
+---
+
+<ToolLayout
+  lang={locale}
+  title={m.meta.title}
+  description={m.meta.description}
+  heading={m.meta.heading}
+  summary={m.meta.summary}
+  breadcrumbLabel={m.meta.breadcrumbLabel}
+  privacyNote={m.meta.privacyNote}
+  nextStepHeading={m.meta.nextStepHeading}
+  nextSteps={nextSteps}
+  schema={schema}
+>
+  <div slot="workspace" class="space-y-6">
+    <div class="grid gap-8 lg:grid-cols-12">
+      <form class="space-y-4 rounded-2xl border border-slate-200 bg-white p-6 shadow-xs lg:col-span-6">
+        <div>
+          <label for="st-prompt" class="block text-xs font-bold uppercase tracking-wider text-slate-700">{m.workspace.promptLabel}</label>
+          <select id="st-prompt" class="mt-1.5 w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm focus:border-blue-500 focus:outline-none">
+            <option value="conflict">{m.workspace.prompts.conflict}</option>
+            <option value="deadline">{m.workspace.prompts.deadline}</option>
+            <option value="mistake">{m.workspace.prompts.mistake}</option>
+            <option value="lead">{m.workspace.prompts.lead}</option>
+            <option value="improve">{m.workspace.prompts.improve}</option>
+          </select>
+        </div>
+
+        <div>
+          <label for="st-s" class="block text-xs font-bold text-slate-700">{m.workspace.sLabel}</label>
+          <textarea id="st-s" dir="auto" rows="2" placeholder={m.workspace.sPlaceholder} class="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2 text-sm focus:border-blue-500 focus:outline-none"></textarea>
+        </div>
+        <div>
+          <label for="st-t" class="block text-xs font-bold text-slate-700">{m.workspace.tLabel}</label>
+          <textarea id="st-t" dir="auto" rows="2" placeholder={m.workspace.tPlaceholder} class="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2 text-sm focus:border-blue-500 focus:outline-none"></textarea>
+        </div>
+        <div>
+          <label for="st-a" class="block text-xs font-bold text-slate-700">{m.workspace.aLabel}</label>
+          <textarea id="st-a" dir="auto" rows="3" placeholder={m.workspace.aPlaceholder} class="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2 text-sm focus:border-blue-500 focus:outline-none"></textarea>
+        </div>
+        <div>
+          <label for="st-r" class="block text-xs font-bold text-slate-700">{m.workspace.rLabel}</label>
+          <textarea id="st-r" dir="auto" rows="2" placeholder={m.workspace.rPlaceholder} class="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2 text-sm focus:border-blue-500 focus:outline-none"></textarea>
+        </div>
+
+        <div class="flex flex-wrap gap-2">
+          <button id="st-sample" type="button" class="cursor-pointer rounded-lg border border-slate-300 bg-white px-4 py-2 text-xs font-semibold text-slate-700 hover:bg-slate-50 transition">
+            {m.workspace.sampleBtn}
+          </button>
+          <button id="st-clear" type="button" class="cursor-pointer rounded-lg border border-slate-200 bg-white px-3.5 py-2 text-xs font-medium text-slate-500 hover:text-slate-800 transition">
+            {m.workspace.clearBtn}
+          </button>
+        </div>
+      </form>
+
+      <div class="flex flex-col gap-5 lg:col-span-6">
+        <div class="rounded-2xl border border-slate-200 bg-white p-6 shadow-xs">
+          <div class="flex flex-wrap items-center justify-between gap-3 border-b border-slate-100 pb-4">
+            <div>
+              <h2 class="text-base font-bold text-slate-900">{m.workspace.scriptHeading}</h2>
+              <p id="st-timing" class="text-xs font-semibold text-slate-500">{m.workspace.timingDefault}</p>
+            </div>
+            <div class="flex gap-2">
+              <button id="st-copy" type="button" class="cursor-pointer rounded-lg bg-blue-600 px-4 py-2 text-xs font-semibold text-white hover:bg-blue-700 transition">
+                {m.workspace.copyBtn}
+              </button>
+              <button id="st-dl" type="button" class="cursor-pointer rounded-lg border border-slate-300 bg-white px-4 py-2 text-xs font-semibold text-slate-700 hover:bg-slate-50 transition">
+                {m.workspace.dlBtn}
+              </button>
+            </div>
+          </div>
+          <pre id="st-preview" dir="auto" class="mt-4 max-h-60 overflow-auto whitespace-pre-wrap text-start font-sans text-sm leading-relaxed text-slate-800"></pre>
+        </div>
+
+        <div class="space-y-4 rounded-2xl border border-slate-200 bg-white p-6 shadow-xs">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <div>
+              <h2 class="text-base font-bold text-slate-900">{m.workspace.timerHeading}</h2>
+              <p class="text-xs text-slate-500">{m.workspace.timerSub}</p>
+            </div>
+            <span id="st-zone-badge" class="rounded-full bg-slate-100 px-2.5 py-0.5 text-[11px] font-bold text-slate-600">
+              {m.workspace.zoneReady}
+            </span>
+          </div>
+
+          <div class="flex flex-wrap items-center justify-between gap-4">
+            <p id="st-clock" dir="ltr" class="font-mono text-4xl font-extrabold tracking-tight text-slate-900">00:00</p>
+            <div class="flex flex-wrap gap-2">
+              <button id="st-timer-start" type="button" class="cursor-pointer rounded-lg bg-emerald-600 px-4 py-2 text-xs font-bold text-white hover:bg-emerald-700 transition">
+                {m.workspace.startBtn}
+              </button>
+              <button id="st-timer-reset" type="button" class="cursor-pointer rounded-lg border border-slate-300 bg-white px-3.5 py-2 text-xs font-semibold text-slate-700 hover:bg-slate-50 transition">
+                {m.workspace.resetBtn}
+              </button>
+            </div>
+          </div>
+
+          <div dir="ltr" class="space-y-1.5">
+            <div class="h-2.5 w-full overflow-hidden rounded-full bg-slate-100">
+              <div id="st-clock-bar" class="h-full rounded-full bg-blue-600 transition-all duration-200" style="width: 0%"></div>
+            </div>
+            <div class="flex justify-between text-[10px] font-semibold text-slate-400">
+              <span>{m.workspace.scale0}</span>
+              <span>{m.workspace.scale60}</span>
+              <span>{m.workspace.scale120}</span>
+              <span>{m.workspace.scale150}</span>
+            </div>
+          </div>
+
+          <div class="space-y-3 border-t border-slate-100 pt-4">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <div>
+                <p class="text-xs font-bold text-slate-800">{m.workspace.voiceHeading}</p>
+                <p id="st-voice-support" class="text-[11px] text-slate-500">{m.workspace.voiceSupportDefault}</p>
+              </div>
+              <button id="st-voice-btn" type="button" class="cursor-pointer rounded-lg border border-blue-200 bg-blue-50 px-3.5 py-1.5 text-xs font-bold text-blue-700 hover:bg-blue-100 transition disabled:cursor-not-allowed disabled:opacity-40">
+                {m.workspace.voiceStartBtn}
+              </button>
+            </div>
+
+            <div id="st-voice-stats" class="hidden grid gap-3 sm:grid-cols-2">
+              <div class="rounded-lg border border-slate-200 bg-slate-50 p-3">
+                <p class="text-[10px] font-bold uppercase tracking-wider text-slate-500">{m.workspace.wpmHeading}</p>
+                <p id="st-wpm" dir="ltr" class="mt-0.5 inline-block text-lg font-extrabold text-slate-900">0 WPM</p>
+                <p class="text-[10px] text-slate-500">{m.workspace.wpmTarget}</p>
+              </div>
+              <div class="rounded-lg border border-slate-200 bg-slate-50 p-3">
+                <p class="text-[10px] font-bold uppercase tracking-wider text-slate-500">{m.workspace.fillersHeading}</p>
+                <p id="st-fillers-count" dir="ltr" class="mt-0.5 inline-block text-lg font-extrabold text-amber-700">0</p>
+                <p id="st-fillers-list" class="truncate text-[10px] text-slate-500">{m.workspace.fillersPlaceholder}</p>
+              </div>
+            </div>
+
+            <p id="st-transcript" dir="auto" class="hidden max-h-24 overflow-auto rounded-lg border border-slate-200 bg-slate-50 p-2.5 text-start text-xs text-slate-700"></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div slot="guide" class="space-y-8">
+    <section>
+      <h2 class="text-2xl font-bold text-slate-900">{m.guide.ruleHeading}</h2>
+      <p class="mt-2">{m.guide.ruleBody}</p>
+    </section>
+
+    <section>
+      <h2 class="text-2xl font-bold text-slate-900">{m.guide.bankHeading}</h2>
+      <p class="mt-2">
+        {bankParts ? (
+          <>
+            {bankParts[0]}
+            <a href={cheatSheetHref} class="font-semibold text-blue-600 underline">{m.guide.cheatSheetToolText}</a>
+            {bankParts[1]}
+          </>
+        ) : (
+          m.guide.bankBody
+        )}
+      </p>
+    </section>
+
+    <section>
+      <h2 class="text-2xl font-bold text-slate-900">{m.guide.faqHeading}</h2>
+      <div class="mt-4 space-y-3">
+        {m.guide.faqs.map((faq) => (
+          <details class="rounded-xl border border-slate-200 bg-white p-4">
+            <summary class="cursor-pointer font-bold text-slate-900">{faq.q}</summary>
+            <p class="mt-2 text-sm text-slate-600">{faq.a}</p>
+          </details>
+        ))}
+      </div>
+    </section>
+  </div>
+
+  <script type="application/json" id="st-i18n" set:html={JSON.stringify(clientI18n).replaceAll('<', '\\u003c')} />
+
+  <script>
+    interface StarI18n {
+      locale: string;
+      speechLang: string;
+      timingTemplate: string;
+      copyBtn: string;
+      copiedBtn: string;
+      dlQuestionPrefix: string;
+      dlQuestionFallback: string;
+      fallbackS: string;
+      fallbackT: string;
+      fallbackA: string;
+      fallbackR: string;
+      zoneReady: string;
+      zoneBuilding: string;
+      zoneSweet: string;
+      zoneWrap: string;
+      startBtn: string;
+      pauseBtn: string;
+      resumeBtn: string;
+      voiceUnavailable: string;
+      voicePermissionErr: string;
+      voiceStartErr: string;
+      voiceStartBtn: string;
+      voiceStopBtn: string;
+      wpmTemplate: string;
+      fillersNone: string;
+      listeningText: string;
+      fillers: string[];
+      sample: { s: string; t: string; a: string; r: string };
+    }
+
+    const i18n = JSON.parse(document.getElementById('st-i18n')?.textContent || '{}') as StarI18n;
+    const rawLocale = i18n.locale || 'en';
+    const CJK_RX = /[\u3040-\u30FF\u4E00-\u9FFF]/;
+    const hasJaSegmenter = rawLocale === 'ja' && typeof Intl !== 'undefined' && 'Segmenter' in Intl;
+    const jaSegmenter = hasJaSegmenter
+      ? new (Intl as unknown as { Segmenter: new (loc: string, opts: { granularity: string }) => { segment: (s: string) => Iterable<{ isWordLike?: boolean }> } }).Segmenter('ja', { granularity: 'word' })
+      : null;
+
+    const countWords = (text: string): number => {
+      const clean = text.trim();
+      if (!clean) return 0;
+      if (jaSegmenter && CJK_RX.test(clean)) {
+        let count = 0;
+        for (const seg of jaSegmenter.segment(clean)) {
+          if (seg.isWordLike) count++;
+        }
+        return count;
+      }
+      return clean.split(/\s+/).filter(Boolean).length;
+    };
+
+    const escapeRx = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+    const countFiller = (text: string, filler: string): number => {
+      const f = filler.trim();
+      if (!f) return 0;
+      if (CJK_RX.test(f)) {
+        return text.split(f).length - 1;
+      }
+      const pattern = f.split(/\s+/).map(escapeRx).join('\\s+');
+      const rx = new RegExp(`(?<![\\p{L}\\p{N}])${pattern}(?![\\p{L}\\p{N}])`, 'giu');
+      return (text.match(rx) ?? []).length;
+    };
+
+    const pEl = document.getElementById('st-prompt') as HTMLSelectElement;
+    const sEl = document.getElementById('st-s') as HTMLTextAreaElement;
+    const tEl = document.getElementById('st-t') as HTMLTextAreaElement;
+    const aEl = document.getElementById('st-a') as HTMLTextAreaElement;
+    const rEl = document.getElementById('st-r') as HTMLTextAreaElement;
+    const sampleBtn = document.getElementById('st-sample') as HTMLButtonElement;
+    const clearBtn = document.getElementById('st-clear') as HTMLButtonElement;
+    const copyBtn = document.getElementById('st-copy') as HTMLButtonElement;
+    const dlBtn = document.getElementById('st-dl') as HTMLButtonElement;
+    const timingEl = document.getElementById('st-timing') as HTMLParagraphElement;
+    const prevEl = document.getElementById('st-preview') as HTMLPreElement;
+
+    const clockEl = document.getElementById('st-clock') as HTMLParagraphElement;
+    const clockBar = document.getElementById('st-clock-bar') as HTMLDivElement;
+    const zoneBadge = document.getElementById('st-zone-badge') as HTMLSpanElement;
+    const startBtn = document.getElementById('st-timer-start') as HTMLButtonElement;
+    const resetTimerBtn = document.getElementById('st-timer-reset') as HTMLButtonElement;
+
+    const voiceBtn = document.getElementById('st-voice-btn') as HTMLButtonElement;
+    const voiceSupportEl = document.getElementById('st-voice-support') as HTMLParagraphElement;
+    const voiceStatsEl = document.getElementById('st-voice-stats') as HTMLDivElement;
+    const wpmEl = document.getElementById('st-wpm') as HTMLParagraphElement;
+    const fillersCountEl = document.getElementById('st-fillers-count') as HTMLParagraphElement;
+    const fillersListEl = document.getElementById('st-fillers-list') as HTMLParagraphElement;
+    const transcriptEl = document.getElementById('st-transcript') as HTMLParagraphElement;
+
+    const buildText = () => {
+      const s = sEl.value.trim() || i18n.fallbackS;
+      const t = tEl.value.trim() || i18n.fallbackT;
+      const a = aEl.value.trim() || i18n.fallbackA;
+      const r = rEl.value.trim() || i18n.fallbackR;
+      return `${s}\n\n${t}\n\n${a}\n\n${r}`;
+    };
+
+    const renderScript = () => {
+      prevEl.textContent = buildText();
+      const filled = [sEl.value, tEl.value, aEl.value, rEl.value].join(' ').trim();
+      const wc = countWords(filled);
+      const sec = Math.round((wc / 135) * 60);
+      timingEl.textContent = i18n.timingTemplate
+        .replaceAll('{words}', String(wc))
+        .replaceAll('{sec}', String(sec));
+      timingEl.className = `text-xs font-semibold ${
+        sec >= 55 && sec <= 125 ? 'text-emerald-700' : sec === 0 ? 'text-slate-500' : 'text-amber-600'
+      }`;
+    };
+
+    let elapsedSec = 0;
+    let timerId: number | null = null;
+
+    const formatClock = (total: number) => {
+      const mins = Math.floor(total / 60);
+      const secs = total % 60;
+      return `${String(mins).padStart(2, '0')}:${String(secs).padStart(2, '0')}`;
+    };
+
+    const updateClockUI = () => {
+      clockEl.textContent = formatClock(elapsedSec);
+      const pct = Math.min(100, Math.round((elapsedSec / 150) * 100));
+      clockBar.style.width = `${pct}%`;
+
+      if (elapsedSec === 0) {
+        clockBar.className = 'h-full rounded-full bg-blue-600 transition-all duration-200';
+        zoneBadge.className = 'rounded-full bg-slate-100 px-2.5 py-0.5 text-[11px] font-bold text-slate-600';
+        zoneBadge.textContent = i18n.zoneReady;
+      } else if (elapsedSec < 55) {
+        clockBar.className = 'h-full rounded-full bg-blue-600 transition-all duration-200';
+        zoneBadge.className = 'rounded-full bg-blue-50 px-2.5 py-0.5 text-[11px] font-bold text-blue-700';
+        zoneBadge.textContent = i18n.zoneBuilding;
+      } else if (elapsedSec <= 120) {
+        clockBar.className = 'h-full rounded-full bg-emerald-500 transition-all duration-200';
+        zoneBadge.className = 'rounded-full bg-emerald-50 px-2.5 py-0.5 text-[11px] font-bold text-emerald-700';
+        zoneBadge.textContent = i18n.zoneSweet;
+      } else {
+        clockBar.className = 'h-full rounded-full bg-amber-500 transition-all duration-200';
+        zoneBadge.className = 'rounded-full bg-amber-50 px-2.5 py-0.5 text-[11px] font-bold text-amber-800';
+        zoneBadge.textContent = i18n.zoneWrap;
+      }
+    };
+
+    const stopTimer = () => {
+      if (timerId !== null) {
+        window.clearInterval(timerId);
+        timerId = null;
+      }
+      startBtn.textContent = elapsedSec > 0 ? i18n.resumeBtn : i18n.startBtn;
+      startBtn.className = 'cursor-pointer rounded-lg bg-emerald-600 px-4 py-2 text-xs font-bold text-white hover:bg-emerald-700 transition';
+    };
+
+    const startTimer = () => {
+      if (timerId !== null) return;
+      timerId = window.setInterval(() => {
+        elapsedSec++;
+        updateClockUI();
+      }, 1000);
+      startBtn.textContent = i18n.pauseBtn;
+      startBtn.className = 'cursor-pointer rounded-lg bg-amber-600 px-4 py-2 text-xs font-bold text-white hover:bg-amber-700 transition';
+    };
+
+    startBtn.addEventListener('click', () => {
+      if (timerId !== null) stopTimer();
+      else startTimer();
+    });
+
+    resetTimerBtn.addEventListener('click', () => {
+      stopTimer();
+      elapsedSec = 0;
+      updateClockUI();
+    });
+
+    interface RecResultAlt { transcript: string }
+    interface RecResult { isFinal: boolean; [idx: number]: RecResultAlt }
+    interface RecEvent { results: ArrayLike<RecResult> }
+    interface SimpleSpeechRec {
+      lang: string;
+      continuous: boolean;
+      interimResults: boolean;
+      onresult: ((e: RecEvent) => void) | null;
+      onerror: (() => void) | null;
+      onend: (() => void) | null;
+      start: () => void;
+      stop: () => void;
+    }
+
+    const winAny = window as unknown as Record<string, unknown>;
+    const SpeechCtor = (winAny.SpeechRecognition || winAny.webkitSpeechRecognition) as (new () => SimpleSpeechRec) | undefined;
+    const FILLERS = i18n.fillers ?? [];
+
+    let rec: SimpleSpeechRec | null = null;
+    let voiceActive = false;
+    let voiceStartMs = 0;
+
+    const analyzeTranscript = (text: string) => {
+      const clean = text.trim();
+      const words = countWords(clean);
+      const mins = Math.max(0.08, (Date.now() - voiceStartMs) / 60000);
+      const wpm = Math.round(words / mins);
+      wpmEl.textContent = i18n.wpmTemplate.replaceAll('{wpm}', String(wpm));
+
+      const counts: string[] = [];
+      let totalFillers = 0;
+      for (const f of FILLERS) {
+        const hits = countFiller(clean, f);
+        if (hits > 0) {
+          totalFillers += hits;
+          counts.push(`${f} (${hits})`);
+        }
+      }
+      fillersCountEl.textContent = String(totalFillers);
+      fillersListEl.textContent = counts.length ? counts.join(', ') : i18n.fillersNone;
+      transcriptEl.textContent = clean || i18n.listeningText;
+    };
+
+    const resetVoiceBtn = () => {
+      voiceBtn.textContent = i18n.voiceStartBtn;
+      voiceBtn.className = 'cursor-pointer rounded-lg border border-blue-200 bg-blue-50 px-3.5 py-1.5 text-xs font-bold text-blue-700 hover:bg-blue-100 transition';
+    };
+
+    if (!SpeechCtor) {
+      voiceBtn.disabled = true;
+      voiceSupportEl.textContent = i18n.voiceUnavailable;
+    } else {
+      voiceBtn.addEventListener('click', () => {
+        if (voiceActive && rec) {
+          rec.stop();
+          return;
+        }
+        try {
+          rec = new SpeechCtor();
+          rec.lang = i18n.speechLang || 'en-US';
+          rec.continuous = true;
+          rec.interimResults = true;
+          voiceActive = true;
+          voiceStartMs = Date.now();
+          elapsedSec = 0;
+          updateClockUI();
+          startTimer();
+
+          voiceStatsEl.classList.remove('hidden');
+          transcriptEl.classList.remove('hidden');
+          transcriptEl.textContent = i18n.listeningText;
+          voiceBtn.textContent = i18n.voiceStopBtn;
+          voiceBtn.className = 'cursor-pointer rounded-lg border border-rose-200 bg-rose-50 px-3.5 py-1.5 text-xs font-bold text-rose-700 hover:bg-rose-100 transition';
+
+          rec.onresult = (e: RecEvent) => {
+            let full = '';
+            for (let i = 0; i < e.results.length; i++) {
+              full += (e.results[i][0]?.transcript ?? '') + ' ';
+            }
+            analyzeTranscript(full);
+          };
+          rec.onerror = () => {
+            voiceSupportEl.textContent = i18n.voicePermissionErr;
+            voiceActive = false;
+            stopTimer();
+            resetVoiceBtn();
+          };
+          rec.onend = () => {
+            voiceActive = false;
+            stopTimer();
+            resetVoiceBtn();
+          };
+          rec.start();
+        } catch {
+          voiceActive = false;
+          voiceSupportEl.textContent = i18n.voiceStartErr;
+        }
+      });
+    }
+
+    sampleBtn.addEventListener('click', () => {
+      pEl.value = 'deadline';
+      sEl.value = i18n.sample.s;
+      tEl.value = i18n.sample.t;
+      aEl.value = i18n.sample.a;
+      rEl.value = i18n.sample.r;
+      renderScript();
+    });
+
+    clearBtn.addEventListener('click', () => {
+      sEl.value = '';
+      tEl.value = '';
+      aEl.value = '';
+      rEl.value = '';
+      renderScript();
+    });
+
+    [pEl, sEl, tEl, aEl, rEl].forEach((el) => {
+      el.addEventListener('input', renderScript);
+      el.addEventListener('change', renderScript);
+    });
+
+    copyBtn.addEventListener('click', () => {
+      navigator.clipboard?.writeText(buildText());
+      copyBtn.textContent = i18n.copiedBtn;
+      setTimeout(() => { copyBtn.textContent = i18n.copyBtn; }, 1200);
+    });
+
+    dlBtn.addEventListener('click', () => {
+      const label = pEl.options[pEl.selectedIndex]?.text ?? i18n.dlQuestionFallback;
+      const head = i18n.dlQuestionPrefix.replaceAll('{question}', label);
+      const blob = new Blob([`${head}\n\n${buildText()}`], { type: 'text/plain;charset=utf-8' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = 'star-interview-answer.txt';
+      a.click();
+      setTimeout(() => URL.revokeObjectURL(url), 2000);
+    });
+
+    renderScript();
+    updateClockUI();
+  </script>
+</ToolLayout>

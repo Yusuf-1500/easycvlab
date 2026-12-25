@@ -1,0 +1,129 @@
+{
+  "code": "pt",
+  "slug": "star-interview-builder",
+  "meta": {
+    "title": "Construtor STAR de Entrevista e Cronômetro",
+    "description": "Transforme experiências em respostas STAR objetivas de 60 a 120 segundos com cronômetro ao vivo, estimativa de palavras/minuto e detector opcional de vícios de fala.",
+    "heading": "Construtor STAR e Cronômetro de Ritmo",
+    "summary": "Estruture respostas comportamentais (Situação, Tarefa, Ação, Resultado) e ensaie em voz alta com cronômetro de 60 a 120 segundos.",
+    "breadcrumbLabel": "Construtor STAR",
+    "privacyNote": "Ensaio 100% local - seus roteiros ficam apenas no navegador",
+    "nextStepHeading": "Próximo passo sugerido",
+    "schemaName": "Construtor de Respostas STAR e Cronômetro",
+    "schemaDescription": "Organize respostas de entrevista usando STAR, cronometre de 60 a 120 segundos e avalie opcionalmente vícios de linguagem."
+  },
+  "nextSteps": [
+    {
+      "key": "interview-cheat-sheet",
+      "title": "Folha de Entrevista (Imprimir)",
+      "desc": "Resuma 3 histórias STAR prontas em 1 página imprimível."
+    },
+    {
+      "key": "remote-timezone-planner",
+      "title": "Planejador de Fusos Horários",
+      "desc": "Agende entrevistas internacionais considerando horário de verão."
+    },
+    {
+      "key": "job-application-tracker",
+      "title": "Quadro Kanban de candidaturas",
+      "desc": "Registre datas e acompanhamentos no seu painel local."
+    }
+  ],
+  "workspace": {
+    "speechLang": "pt-BR",
+    "promptLabel": "Pergunta comum de entrevista",
+    "prompts": {
+      "conflict": "Conte sobre um desacordo com um colega ou stakeholder.",
+      "deadline": "Conte sobre quando cumpriu um prazo apertado sob pressão.",
+      "mistake": "Conte sobre um erro que cometeu e o que aprendeu.",
+      "lead": "Conte sobre quando liderou sem autoridade formal.",
+      "improve": "Conte sobre um processo que melhorou para poupar tempo ou custo."
+    },
+    "sLabel": "S - Situação (Contexto breve, ~15%)",
+    "sPlaceholder": "Equipe, projeto e desafio em 1-2 linhas.",
+    "tLabel": "T - Tarefa (Sua responsabilidade, ~15%)",
+    "tPlaceholder": "Qual meta ou restrição estava sob sua conta?",
+    "aLabel": "A - Ação (Seus passos - Use 'eu', ~50%)",
+    "aPlaceholder": "Foque em decisões concretas, ferramentas e comunicação.",
+    "rLabel": "R - Resultado (Impacto com números + lição, ~20%)",
+    "rPlaceholder": "Mostre números, tempo economizado e feedback recebido.",
+    "sampleBtn": "Carregar exemplo",
+    "clearBtn": "Limpar campos",
+    "scriptHeading": "Seu roteiro de entrevista",
+    "timingDefault": "0 palavras | ~0 s falados",
+    "timingTemplate": "{words} palavras | ~{sec} s falados (meta: 60 a 120 s)",
+    "copyBtn": "Copiar resposta",
+    "copiedBtn": "Copiado!",
+    "dlBtn": "Baixar .txt",
+    "dlQuestionPrefix": "Pergunta: {question}",
+    "dlQuestionFallback": "Pergunta de entrevista",
+    "fallbackS": "[Situação: descreva brevemente equipe, cenário e problema.]",
+    "fallbackT": "[Tarefa: esclareça sua meta ou restrição pessoal.]",
+    "fallbackA": "[Ação: explique os passos exatos que você executou.]",
+    "fallbackR": "[Resultado: quantifique o desfecho e o aprendizado.]",
+    "timerHeading": "Cronômetro de ritmo ao vivo",
+    "timerSub": "Janela ideal para histórias STAR: 60 a 120 segundos",
+    "zoneReady": "Pronto",
+    "zoneBuilding": "Montando contexto",
+    "zoneSweet": "Faixa ideal (60-120 s)",
+    "zoneWrap": "Conclua em breve",
+    "startBtn": "Iniciar",
+    "pauseBtn": "Pausar",
+    "resumeBtn": "Retomar",
+    "resetBtn": "Zerar",
+    "scale0": "0 s",
+    "scale60": "60 s (mín. ideal)",
+    "scale120": "120 s (encerrar)",
+    "scale150": "150 s+",
+    "voiceHeading": "Verificação opcional de vícios por voz",
+    "voiceSupportDefault": "Usa a API de voz do navegador (melhor em Chrome / Edge). O áudio é processado pelo navegador.",
+    "voiceUnavailable": "Transcrição de voz indisponível neste navegador. Use o cronômetro manual acima.",
+    "voicePermissionErr": "Acesso ao microfone bloqueado ou interrompido. Verifique permissões ou use o cronômetro manual.",
+    "voiceStartErr": "Não foi possível iniciar o reconhecimento de voz nesta aba.",
+    "voiceStartBtn": "Treinar com microfone",
+    "voiceStopBtn": "Parar treino",
+    "wpmHeading": "Ritmo ao vivo",
+    "wpmTemplate": "{wpm} PPM",
+    "wpmTarget": "Meta: 120 a 155 palavras/min",
+    "fillersHeading": "Vícios detectados",
+    "fillersPlaceholder": "tipo, então, hum, basicamente...",
+    "fillersNone": "Nenhum detectado ainda",
+    "listeningText": "Ouvindo...",
+    "fillers": [
+      "é",
+      "hum",
+      "tipo",
+      "então",
+      "basicamente",
+      "na verdade",
+      "meio que",
+      "sabe",
+      "assim",
+      "né"
+    ],
+    "sample": {
+      "s": "Na minha empresa anterior, um cliente grande antecipou em 10 dias o lançamento de um dashboard para a reunião do conselho.",
+      "t": "Como analista líder, precisei validar três bases CSV antigas e entregar métricas confiáveis sem perder precisão.",
+      "a": "Negociei o escopo MVP para priorizar 4 KPIs principais. Depois dividi os testes em scripts SQL paralelos e conduzi daily de 15 minutos.",
+      "r": "Entregamos 2 dias antes do prazo com zero erros. O cliente renovou o contrato anual e reaproveitamos o template SQL em 12 projetos."
+    }
+  },
+  "guide": {
+    "ruleHeading": "Por que a regra de 60 a 120 segundos funciona",
+    "ruleBody": "Respostas com menos de 45 segundos parecem vagas. Acima de 2,5 minutos escondem a conclusão e tiram tempo de perguntas extras. Treinar em voz alta ajusta seu ritmo para 130 a 150 palavras por minuto focando metade do tempo na Ação.",
+    "bankHeading": "Monte um banco de 5 histórias",
+    "bankBody": "Em vez de decorar 40 respostas, prepare 5 histórias STAR flexíveis cobrindo conflito, prazo curto, erro, liderança e melhoria de processo. Leve os títulos para a nossa {tool} antes da conversa.",
+    "cheatSheetToolText": "Folha de Entrevista Imprimível de 1 Página",
+    "faqHeading": "Perguntas frequentes",
+    "faqs": [
+      {
+        "q": "O botão de voz funciona em todo navegador?",
+        "a": "Não. Ele depende da Web Speech API do navegador (mais confiável em Chrome e Edge desktop). Caso indisponível, o cronômetro manual funciona offline."
+      },
+      {
+        "q": "Devo dizer \"eu\" ou \"nós\" na Ação?",
+        "a": "Reconheça a equipe rapidamente em Situação e mude para \"eu\" em Ação para evidenciar exatamente o que você executou."
+      }
+    ]
+  }
+}

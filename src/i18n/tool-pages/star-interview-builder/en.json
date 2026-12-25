@@ -1,0 +1,131 @@
+{
+  "code": "en",
+  "slug": "star-interview-builder",
+  "meta": {
+    "title": "STAR Interview Builder & Pace Timer - Rehearse Out Loud",
+    "description": "Turn work stories into crisp 60-to-120-second STAR answers. Includes a live speaking stopwatch, WPM estimator, and optional browser filler-word counter.",
+    "heading": "STAR Interview Builder & Speaking Pace Timer",
+    "summary": "Organize behavioral answers (Situation, Task, Action, Result), then rehearse aloud against a live 60-to-120-second stopwatch so your story lands cleanly without rambling.",
+    "breadcrumbLabel": "STAR Interview Builder",
+    "privacyNote": "100% local rehearsal - scripts stay strictly in your browser",
+    "nextStepHeading": "Suggested Next Step",
+    "schemaName": "STAR Interview Answer Builder & Pace Timer",
+    "schemaDescription": "Structure behavioral interview answers using STAR prompts, practice with a live 60-to-120-second pace timer, and optionally measure spoken WPM and filler words."
+  },
+  "nextSteps": [
+    {
+      "key": "interview-cheat-sheet",
+      "title": "Interview Cheat Sheet (Print)",
+      "desc": "Condense 3 finished STAR stories onto a clean 1-page printable prep sheet."
+    },
+    {
+      "key": "remote-timezone-planner",
+      "title": "Remote Timezone Planner",
+      "desc": "Schedule interviews cleanly across international timezones with DST accuracy."
+    },
+    {
+      "key": "job-application-tracker",
+      "title": "Kanban Application Tracker",
+      "desc": "Log interview dates and follow-up notes on your private job tracker board."
+    }
+  ],
+  "workspace": {
+    "speechLang": "en-US",
+    "promptLabel": "Common Interview Question",
+    "prompts": {
+      "conflict": "Tell me about a disagreement with a teammate or stakeholder.",
+      "deadline": "Tell me about a time you met a tight deadline under pressure.",
+      "mistake": "Tell me about a mistake you made and what you learned.",
+      "lead": "Tell me about a time you led without formal authority.",
+      "improve": "Tell me about a process you improved to save time or cost."
+    },
+    "sLabel": "S - Situation (Brief Context, ~15%)",
+    "sPlaceholder": "Set the scene: team, project, and challenge in 1-2 lines.",
+    "tLabel": "T - Task (Your Specific Responsibility, ~15%)",
+    "tPlaceholder": "What goal or constraint were you personally accountable for?",
+    "aLabel": "A - Action (Steps You Took - Use 'I', ~50%)",
+    "aPlaceholder": "Focus on concrete choices, tools, and communication steps you took.",
+    "rLabel": "R - Result (Quantified Outcome + Lesson, ~20%)",
+    "rPlaceholder": "Share numbers, time saved, stakeholder feedback, and what stuck.",
+    "sampleBtn": "Load Sample Story",
+    "clearBtn": "Clear Fields",
+    "scriptHeading": "Your Interview Script",
+    "timingDefault": "0 words | ~0 sec spoken",
+    "timingTemplate": "{words} words | ~{sec} sec spoken (target: 60 to 120 sec)",
+    "copyBtn": "Copy Answer",
+    "copiedBtn": "Copied!",
+    "dlBtn": "Download .txt",
+    "dlQuestionPrefix": "Question: {question}",
+    "dlQuestionFallback": "Interview Question",
+    "fallbackS": "[Situation: describe the team, setting, and problem briefly.]",
+    "fallbackT": "[Task: clarify your personal goal or constraint.]",
+    "fallbackA": "[Action: explain the exact steps you took.]",
+    "fallbackR": "[Result: quantify the outcome and takeaway.]",
+    "timerHeading": "Live Speaking Pace Timer",
+    "timerSub": "Ideal behavioral story window: 60 to 120 seconds",
+    "zoneReady": "Ready",
+    "zoneBuilding": "Building Context",
+    "zoneSweet": "Sweet Spot (60-120s)",
+    "zoneWrap": "Wrap Up Soon",
+    "startBtn": "Start Timer",
+    "pauseBtn": "Pause Timer",
+    "resumeBtn": "Resume Timer",
+    "resetBtn": "Reset",
+    "scale0": "0s",
+    "scale60": "60s (min sweet spot)",
+    "scale120": "120s (wrap up)",
+    "scale150": "150s+",
+    "voiceHeading": "Optional Voice Filler-Word Check",
+    "voiceSupportDefault": "Uses your browser's speech API (Chrome / Edge best). Audio is processed by your browser engine.",
+    "voiceUnavailable": "Voice transcription is unavailable in this browser. Use the manual stopwatch above instead.",
+    "voicePermissionErr": "Microphone access blocked or interrupted. Check browser permissions or use the manual timer.",
+    "voiceStartErr": "Could not start speech recognition in this browser tab.",
+    "voiceStartBtn": "Start Mic Practice",
+    "voiceStopBtn": "Stop Mic Practice",
+    "wpmHeading": "Live Speaking Pace",
+    "wpmTemplate": "{wpm} WPM",
+    "wpmTarget": "Target: 120 to 155 WPM",
+    "fillersHeading": "Filler Words Detected",
+    "fillersPlaceholder": "um, uh, like, basically...",
+    "fillersNone": "None detected yet",
+    "listeningText": "Listening...",
+    "fillers": [
+      "um",
+      "uh",
+      "er",
+      "ah",
+      "like",
+      "basically",
+      "actually",
+      "literally",
+      "you know",
+      "kind of",
+      "sort of",
+      "i mean"
+    ],
+    "sample": {
+      "s": "At my previous company, a key enterprise client moved our analytics dashboard launch up by 10 days to coincide with their quarterly board meeting.",
+      "t": "As the lead analyst, I had to validate three legacy CSV feeds and deliver clean churn metrics without sacrificing accuracy or burning out the team.",
+      "a": "I first negotiated the MVP scope with the account manager so we prioritized the 4 executive KPIs over secondary charts. Next, I split data checks into parallel SQL scripts and ran a 15-minute daily stand-up to clear blockers quickly.",
+      "r": "We delivered the validated dashboard 2 days ahead of the revised deadline with zero data errors. The client renewed their annual contract, and we reused my SQL validation template across 12 later rollouts."
+    }
+  },
+  "guide": {
+    "ruleHeading": "Why the 60-to-120-Second Rule Works",
+    "ruleBody": "Behavioral answers under 45 seconds often feel light on detail and leave interviewers guessing what you actually did. Answers stretching past 2.5 minutes bury the punchline and eat up your chance to answer follow-up questions. Rehearsing aloud with the timer trains your natural pace around 130 to 150 words per minute, devoting half your time to the Action section.",
+    "bankHeading": "Build a 5-Story Interview Bank",
+    "bankBody": "Instead of memorizing 40 scripted answers, prepare 5 flexible STAR stories covering conflict, tight deadlines, recovering from a mistake, leadership/influence, and process improvement. Almost every behavioral interview question maps cleanly to one of those five arcs — copy your titles into our {tool} right before your call.",
+    "cheatSheetToolText": "Printable 1-Page Interview Cheat Sheet",
+    "faqHeading": "Frequently Asked Questions",
+    "faqs": [
+      {
+        "q": "Does the voice practice button work on every browser?",
+        "a": "No. Live transcription depends on the browser's built-in Web Speech API (supported reliably on Chrome and Edge desktop). If your browser does not support it, the manual stopwatch and word-count timer still work completely offline."
+      },
+      {
+        "q": "Should I say \"I\" or \"we\" in my STAR Action section?",
+        "a": "Acknowledge the team briefly in Situation, then switch deliberately to \"I\" during Action so the interviewer can distinguish your exact judgment and contribution from the group's work."
+      }
+    ]
+  }
+}

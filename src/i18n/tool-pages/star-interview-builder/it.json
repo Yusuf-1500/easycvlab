@@ -1,0 +1,129 @@
+{
+  "code": "it",
+  "slug": "star-interview-builder",
+  "meta": {
+    "title": "Costruttore STAR e Timer del Ritmo - Prova ad Alta Voce",
+    "description": "Trasforma le tue esperienze lavorative in risposte STAR chiare da 60 a 120 secondi. Include cronometro dal vivo, stima PPM e contatore opzionale di intercalari.",
+    "heading": "Costruttore STAR e Timer del Ritmo",
+    "summary": "Struttura le risposte comportamentali (Situazione, Compito, Azione, Risultato), poi prova ad alta voce con un cronometro da 60 a 120 secondi senza divagare.",
+    "breadcrumbLabel": "Costruttore STAR",
+    "privacyNote": "Prova 100% locale - i tuoi testi restano esclusivamente nel browser",
+    "nextStepHeading": "Prossimo passo consigliato",
+    "schemaName": "Costruttore Risposte STAR e Timer",
+    "schemaDescription": "Struttura risposte di colloquio con il metodo STAR, esercitati con un timer da 60 a 120 secondi e misura opzionalmente velocità e intercalari."
+  },
+  "nextSteps": [
+    {
+      "key": "interview-cheat-sheet",
+      "title": "Scheda Colloquio (Stampa)",
+      "desc": "Condensa 3 storie STAR pronte su una pagina stampabile ordinata."
+    },
+    {
+      "key": "remote-timezone-planner",
+      "title": "Pianificatore Fusi Orari",
+      "desc": "Fissa colloqui internazionali tenendo conto dell'ora legale."
+    },
+    {
+      "key": "job-application-tracker",
+      "title": "Tracker Kanban Candidature",
+      "desc": "Registra date dei colloqui e note di follow-up nella tua bacheca locale."
+    }
+  ],
+  "workspace": {
+    "speechLang": "it-IT",
+    "promptLabel": "Domanda frequente di colloquio",
+    "prompts": {
+      "conflict": "Raccontami di un disaccordo con un collega o uno stakeholder.",
+      "deadline": "Raccontami di quando hai rispettato una scadenza stretta sotto pressione.",
+      "mistake": "Raccontami di un errore commesso e di cosa hai imparato.",
+      "lead": "Raccontami di quando hai guidato il lavoro senza autorità formale.",
+      "improve": "Raccontami di un processo che hai migliorato per risparmiare tempo o costi."
+    },
+    "sLabel": "S - Situazione (Contesto breve, ~15%)",
+    "sPlaceholder": "Imposta lo scenario: team, progetto e difficoltà in 1-2 righe.",
+    "tLabel": "T - Compito / Task (Tua responsabilità, ~15%)",
+    "tPlaceholder": "Di quale obiettivo o vincolo rispondevi personalmente?",
+    "aLabel": "A - Azione (Passi compiuti - Usa 'io', ~50%)",
+    "aPlaceholder": "Concentrati su scelte concrete, strumenti e passaggi di comunicazione.",
+    "rLabel": "R - Risultato (Esito misurato + lezione, ~20%)",
+    "rPlaceholder": "Inserisci numeri, tempo risparmiato, feedback e insegnamento appreso.",
+    "sampleBtn": "Carica storia di esempio",
+    "clearBtn": "Svuota campi",
+    "scriptHeading": "Il tuo copione per il colloquio",
+    "timingDefault": "0 parole | ~0 sec parlati",
+    "timingTemplate": "{words} parole | ~{sec} sec parlati (target: 60-120 sec)",
+    "copyBtn": "Copia risposta",
+    "copiedBtn": "Copiata!",
+    "dlBtn": "Scarica .txt",
+    "dlQuestionPrefix": "Domanda: {question}",
+    "dlQuestionFallback": "Domanda di colloquio",
+    "fallbackS": "[Situazione: descrivi brevemente team, contesto e problema.]",
+    "fallbackT": "[Compito: chiarisci il tuo obiettivo o vincolo personale.]",
+    "fallbackA": "[Azione: spiega i passaggi esatti che hai compiuto.]",
+    "fallbackR": "[Risultato: quantifica l'esito e la lezione appresa.]",
+    "timerHeading": "Cronometro del ritmo dal vivo",
+    "timerSub": "Finestra ideale per una storia comportamentale: 60-120 secondi",
+    "zoneReady": "Pronto",
+    "zoneBuilding": "Contesto in corso",
+    "zoneSweet": "Zona ideale (60-120 s)",
+    "zoneWrap": "Chiudi a breve",
+    "startBtn": "Avvia timer",
+    "pauseBtn": "Pausa",
+    "resumeBtn": "Riprendi",
+    "resetBtn": "Azzera",
+    "scale0": "0 s",
+    "scale60": "60 s (min. ideale)",
+    "scale120": "120 s (chiusura)",
+    "scale150": "150 s+",
+    "voiceHeading": "Controllo vocale opzionale degli intercalari",
+    "voiceSupportDefault": "Usa le API vocali del browser (consigliati Chrome / Edge). L'audio viene elaborato dal motore del browser.",
+    "voiceUnavailable": "Trascrizione vocale non disponibile in questo browser. Usa il cronometro manuale qui sopra.",
+    "voicePermissionErr": "Accesso al microfono bloccato o interrotto. Controlla i permessi o usa il timer manuale.",
+    "voiceStartErr": "Impossibile avviare il riconoscimento vocale in questa scheda.",
+    "voiceStartBtn": "Prova col microfono",
+    "voiceStopBtn": "Ferma microfono",
+    "wpmHeading": "Ritmo dal vivo",
+    "wpmTemplate": "{wpm} PPM",
+    "wpmTarget": "Target: 120-155 parole/min",
+    "fillersHeading": "Intercalari rilevati",
+    "fillersPlaceholder": "ehm, cioè, praticamente, tipo...",
+    "fillersNone": "Nessuno rilevato finora",
+    "listeningText": "In ascolto...",
+    "fillers": [
+      "ehm",
+      "eh",
+      "cioè",
+      "praticamente",
+      "in pratica",
+      "tipo",
+      "diciamo",
+      "insomma",
+      "ecco",
+      "fondamentalmente"
+    ],
+    "sample": {
+      "s": "Nella mia azienda precedente, un cliente chiave ha anticipato di 10 giorni il lancio della dashboard analitica per la riunione trimestrale del consiglio.",
+      "t": "Come analista referente, dovevo validare tre flussi CSV legacy e consegnare metriche di churn pulite senza compromettere la precisione né sovraccaricare il team.",
+      "a": "Per prima cosa ho negoziato lo scope MVP con l'account manager dando priorità ai 4 KPI esecutivi rispetto ai grafici secondari. Poi ho diviso i controlli in script SQL paralleli e tenuto uno stand-up giornaliero di 15 minuti per sbloccare subito gli ostacoli.",
+      "r": "Abbiamo consegnato la dashboard validata con 2 giorni di anticipo e zero errori sui dati. Il cliente ha rinnovato il contratto annuale e abbiamo riutilizzato il mio template SQL in 12 lanci successivi."
+    }
+  },
+  "guide": {
+    "ruleHeading": "Perché funziona la regola dei 60-120 secondi",
+    "ruleBody": "Le risposte sotto i 45 secondi risultano spesso povere di dettagli e lasciano dubbi su ciò che hai fatto davvero. Superare i 2 minuti e mezzo nasconde il punto chiave e toglie tempo alle domande di approfondimento. Provare ad alta voce con il timer allena un ritmo naturale di 130-150 parole al minuto, dedicando metà tempo all'Azione.",
+    "bankHeading": "Costruisci una banca di 5 storie",
+    "bankBody": "Invece di imparare a memoria 40 risposte rigide, prepara 5 storie STAR flessibili su conflitto, scadenze strette, errore recuperato, leadership senza autorità e miglioramento di processo. Copia i titoli nella nostra {tool} prima della chiamata.",
+    "cheatSheetToolText": "Scheda Colloquio Stampabile (1 Pagina)",
+    "faqHeading": "Domande frequenti",
+    "faqs": [
+      {
+        "q": "Il pulsante vocale funziona su tutti i browser?",
+        "a": "No. La trascrizione dal vivo dipende dalla Web Speech API integrata nel browser (supportata in modo affidabile su Chrome ed Edge desktop). Se il browser non la supporta, il cronometro manuale e il conteggio parole funzionano completamente offline."
+      },
+      {
+        "q": "Devo dire \"io\" o \"noi\" nella sezione Azione?",
+        "a": "Riconosci brevemente il team nella Situazione, poi passa consapevolmente a \"io\" nell'Azione così che l'intervistatore possa distinguere con chiarezza le tue scelte e il tuo contributo."
+      }
+    ]
+  }
+}

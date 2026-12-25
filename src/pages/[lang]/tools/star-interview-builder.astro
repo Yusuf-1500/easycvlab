@@ -1,0 +1,20 @@
+---
+import LocalizedStarInterviewBuilder from '../../../components/LocalizedStarInterviewBuilder.astro';
+import { getNonDefaultToolPageLocales } from '../../../i18n/toolPages';
+import type { Locale } from '../../../i18n/config';
+
+export function getStaticPaths() {
+  return getNonDefaultToolPageLocales('star-interview-builder').map((lang) => ({
+    params: { lang },
+    props: { locale: lang },
+  }));
+}
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+---
+
+<LocalizedStarInterviewBuilder locale={locale} />

@@ -1,0 +1,130 @@
+{
+  "code": "tr",
+  "slug": "star-interview-builder",
+  "meta": {
+    "title": "STAR Mülakat Cevap Oluşturucu ve Süre Ölçer",
+    "description": "İş hikâyelerinizi 60-120 saniyelik net STAR yanıtlarına dönüştürün. Canlı konuşma kronometresi, WPM tahmini ve isteğe bağlı dolgu kelimesi sayacı içerir.",
+    "heading": "STAR Mülakat Cevap Oluşturucu ve Hız Zamanlayıcısı",
+    "summary": "Davranışsal cevaplarınızı (Durum, Görev, Aksiyon, Sonuç) yapılandırın ve canlı 60-120 saniyelik kronometreyle sesli prova yapın.",
+    "breadcrumbLabel": "STAR Mülakat Aracı",
+    "privacyNote": "%100 yerel prova - metinleriniz yalnızca tarayıcınızda kalır",
+    "nextStepHeading": "Önerilen Sonraki Adım",
+    "schemaName": "STAR Mülakat Cevap Oluşturucu ve Zamanlayıcı",
+    "schemaDescription": "STAR yönlendirmeleriyle mülakat yanıtı oluşturur, 60-120 saniyelik canlı sayaçla prova imkânı ve isteğe bağlı konuşma hızı/dolgu kelimesi analizi sunar."
+  },
+  "nextSteps": [
+    {
+      "key": "interview-cheat-sheet",
+      "title": "1 Sayfalık Mülakat Özeti",
+      "desc": "Hazırladığınız 3 STAR hikâyesini yazdırılabilir tek sayfaya sığdırın."
+    },
+    {
+      "key": "remote-timezone-planner",
+      "title": "Saat Dilimi Planlayıcı",
+      "desc": "Uluslararası mülakatları yaz saati farkını kaçırmadan planlayın."
+    },
+    {
+      "key": "job-application-tracker",
+      "title": "Kanban Başvuru Takip Panosu",
+      "desc": "Mülakat tarihlerini ve takip notlarını yerel panonuzda tutun."
+    }
+  ],
+  "workspace": {
+    "speechLang": "tr-TR",
+    "promptLabel": "Yaygın Mülakat Sorusu",
+    "prompts": {
+      "conflict": "Bir ekip arkadaşı veya paydaşla yaşadığınız bir anlaşmazlığı anlatın.",
+      "deadline": "Baskı altında sıkı bir teslim tarihine yetiştiğiniz bir anı anlatın.",
+      "mistake": "Yaptığınız bir hatayı ve bundan ne öğrendiğinizi paylaşın.",
+      "lead": "Resmi yetkiniz olmadan liderlik ettiğiniz bir durumu anlatın.",
+      "improve": "Zaman veya maliyet kazanmak için iyileştirdiğiniz bir süreci anlatın."
+    },
+    "sLabel": "S - Durum / Situation (Kısa Bağlam, ~%15)",
+    "sPlaceholder": "Ekip, proje ve sorunu 1-2 satırda özetleyin.",
+    "tLabel": "T - Görev / Task (Sizin Sorumluluğunuz, ~%15)",
+    "tPlaceholder": "Kişisel olarak sorumlu olduğunuz hedef veya kısıt neydi?",
+    "aLabel": "A - Aksiyon / Action (Attığınız Adımlar - 'Ben' dili, ~%50)",
+    "aPlaceholder": "Aldığınız somut kararları, araçları ve iletişim adımlarını yazın.",
+    "rLabel": "R - Sonuç / Result (Sayısal Çıktı + Ders, ~%20)",
+    "rPlaceholder": "Rakamları, kazanılan zamanı, geri bildirimi ve öğrenilen dersi yazın.",
+    "sampleBtn": "Örnek Hikâye Yükle",
+    "clearBtn": "Alanları Temizle",
+    "scriptHeading": "Mülakat Metniniz",
+    "timingDefault": "0 kelime | ~0 sn konuşma",
+    "timingTemplate": "{words} kelime | ~{sec} sn konuşma (hedef: 60-120 sn)",
+    "copyBtn": "Cevabı Kopyala",
+    "copiedBtn": "Kopyalandı!",
+    "dlBtn": ".txt İndir",
+    "dlQuestionPrefix": "Soru: {question}",
+    "dlQuestionFallback": "Mülakat Sorusu",
+    "fallbackS": "[Durum: ekibi, ortamı ve problemi kısaca açıklayın.]",
+    "fallbackT": "[Görev: kişisel hedefinizi veya kısıtınızı netleştirin.]",
+    "fallbackA": "[Aksiyon: tam olarak attığınız adımları sıralayın.]",
+    "fallbackR": "[Sonuç: sayısal sonucu ve çıkarılan dersi paylaşın.]",
+    "timerHeading": "Canlı Konuşma Hızı Sayacı",
+    "timerSub": "İdeal hikâye süresi: 60 - 120 saniye",
+    "zoneReady": "Hazır",
+    "zoneBuilding": "Bağlam Kuruluyor",
+    "zoneSweet": "İdeal Aralık (60-120 sn)",
+    "zoneWrap": "Toparlama Zamanı",
+    "startBtn": "Sayacı Başlat",
+    "pauseBtn": "Duraklat",
+    "resumeBtn": "Devam Et",
+    "resetBtn": "Sıfırla",
+    "scale0": "0 sn",
+    "scale60": "60 sn (alt sınır)",
+    "scale120": "120 sn (toparla)",
+    "scale150": "150 sn+",
+    "voiceHeading": "İsteğe Bağlı Sesli Dolgu Kelimesi Kontrolü",
+    "voiceSupportDefault": "Tarayıcının konuşma API'sini kullanır (en iyi Chrome / Edge). Ses tarayıcı motorunda işlenir.",
+    "voiceUnavailable": "Bu tarayıcıda sesli yazıya dökme kullanılamıyor. Yukarıdaki manuel kronometreyi kullanın.",
+    "voicePermissionErr": "Mikrofon erişimi engellendi veya kesildi. İzinleri kontrol edin veya manuel sayacı kullanın.",
+    "voiceStartErr": "Bu tarayıcı sekmesinde konuşma tanıma başlatılamadı.",
+    "voiceStartBtn": "Mikrofonla Prova",
+    "voiceStopBtn": "Provayı Durdur",
+    "wpmHeading": "Canlı Konuşma Hızı",
+    "wpmTemplate": "{wpm} kelime/dk",
+    "wpmTarget": "Hedef: 120 - 155 kelime/dk",
+    "fillersHeading": "Tespit Edilen Dolgu Kelimesi",
+    "fillersPlaceholder": "yani, işte, hani, aslında...",
+    "fillersNone": "Henüz tespit edilmedi",
+    "listeningText": "Dinleniyor...",
+    "fillers": [
+      "ıı",
+      "ee",
+      "yani",
+      "işte",
+      "açıkçası",
+      "aslında",
+      "gerçekten",
+      "hani",
+      "şey",
+      "falan",
+      "gibi"
+    ],
+    "sample": {
+      "s": "Önceki şirketimde önemli bir kurumsal müşteri, analitik pano yayınını yönetim kurulu toplantısı için 10 gün öne çekti.",
+      "t": "Kıdemli analist olarak doğruluktan ödün vermeden ve ekibi yormadan üç eski CSV akışını doğrulay?p net kayıp metrikleri teslim etmem gerekiyordu.",
+      "a": "Önce hesap yöneticisiyle MVP kapsamını konuşup ikincil grafikler yerine 4 ana KPI'ı önceliklendirdim. Ardından veri kontrollerini paralel SQL betiklerine bölüp engelleri kaldırmak için günlük 15 dakikalık stand-up yönettim.",
+      "r": "Doğrulanmış panoyu yeni teslim tarihinden 2 gün önce sıfır hatayla teslim ettik. Müşteri yıllık sözleşmesini yeniledi ve hazırladığım SQL şablonu sonraki 12 projede kullanıldı."
+    }
+  },
+  "guide": {
+    "ruleHeading": "60-120 Saniye Kuralı Neden İşe Yarar?",
+    "ruleBody": "45 saniyenin altındaki yanıtlar detaydan yoksun kalır ve sizin gerçekte ne yaptığınızı belirsiz bırakır. 2,5 dakikayı aşan anlatımlar ise ana mesajı boğar ve ek sorulara süre bırakmaz. Sayaçla sesli prova yapmak, sürenizin yarısını Aksiyon bölümüne ayırmanızı sağlar.",
+    "bankHeading": "5 Hikâyelik Bir Mülakat Bankası Kurun",
+    "bankBody": "40 farklı cevabı ezberlemek yerine anlaşmazlık, sıkı teslim, hata telafisi, liderlik ve süreç iyileştirme temalı 5 esnek STAR hikâyesi hazırlayın. Başlıklarını görüşme öncesi {tool} aracımıza aktarabilirsiniz.",
+    "cheatSheetToolText": "1 Sayfalık Yazdırılabilir Mülakat Özeti",
+    "faqHeading": "Sıkça Sorulan Sorular",
+    "faqs": [
+      {
+        "q": "Sesli prova butonu her tarayıcıda çalışır mı?",
+        "a": "Hayır. Canlı yazıya dökme tarayıcının yerleşik Web Speech API desteğine bağlıdır (masaüstü Chrome ve Edge en güveniliridir). Desteklenmeyen tarayıcılarda manuel kronometre ve kelime sayacı çevrimdışı çalışır."
+      },
+      {
+        "q": "Aksiyon bölümünde \"ben\" mi \"biz\" mi demeliyim?",
+        "a": "Durum kısmında ekipten kısaca bahsedin; ancak Aksiyon bölümünde bilinçli olarak \"ben\" diline geçin ki görüşmeci sizin somut katkınızı grubunkinden net ayırabilsin."
+      }
+    ]
+  }
+}

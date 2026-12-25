@@ -1,0 +1,129 @@
+{
+  "code": "de",
+  "slug": "star-interview-builder",
+  "meta": {
+    "title": "STAR-Interview-Builder & Sprech-Timer",
+    "description": "Verwandle Berufserfahrungen in prägnante 60-120-Sekunden-STAR-Antworten mit Stoppuhr, WPM-Schätzung und optionalem Füllwort-Zähler.",
+    "heading": "STAR-Antwort-Builder & Sprechtempo-Timer",
+    "summary": "Strukturiere Verhaltensantworten (Situation, Task, Action, Result) und übe laut gegen eine 60-120-Sekunden-Stoppuhr ohne abzuschweifen.",
+    "breadcrumbLabel": "STAR-Builder",
+    "privacyNote": "100% lokales Training - deine Skripte bleiben im Browser",
+    "nextStepHeading": "Empfohlener nächster Schritt",
+    "schemaName": "STAR-Interview-Antwort-Builder & Timer",
+    "schemaDescription": "Strukturiert Interviewantworten nach STAR, misst das Sprechtempo (60-120 s) und zählt optional Füllwörter."
+  },
+  "nextSteps": [
+    {
+      "key": "interview-cheat-sheet",
+      "title": "1-Seiten-Interview-Spickzettel",
+      "desc": "Fasse 3 fertige STAR-Storys auf einem druckbaren Blatt zusammen."
+    },
+    {
+      "key": "remote-timezone-planner",
+      "title": "Zeitzonen-Planer",
+      "desc": "Plane internationale Gespräche inklusive Sommerzeit korrekt."
+    },
+    {
+      "key": "job-application-tracker",
+      "title": "Kanban-Bewerbungstracker",
+      "desc": "Speichere Interviewtermine und Notizen lokal an einem Ort."
+    }
+  ],
+  "workspace": {
+    "speechLang": "de-DE",
+    "promptLabel": "Häufige Interviewfrage",
+    "prompts": {
+      "conflict": "Erzählen Sie von einer Meinungsverschiedenheit im Team oder mit Stakeholdern.",
+      "deadline": "Wann mussten Sie unter Zeitdruck eine enge Deadline einhalten?",
+      "mistake": "Erzählen Sie von einem Fehler und was Sie daraus gelernt haben.",
+      "lead": "Wann haben Sie ohne formelle Weisungsbefugnis Führung übernommen?",
+      "improve": "Welchen Prozess haben Sie verbessert, um Zeit oder Kosten zu sparen?"
+    },
+    "sLabel": "S - Situation (Kurzer Kontext, ~15%)",
+    "sPlaceholder": "Team, Projekt und Herausforderung in 1-2 Sätzen schildern.",
+    "tLabel": "T - Task (Eigene Aufgabe, ~15%)",
+    "tPlaceholder": "Für welches Ziel oder welche Vorgabe warst du persönlich verantwortlich?",
+    "aLabel": "A - Action (Deine Schritte - 'Ich' nutzen, ~50%)",
+    "aPlaceholder": "Konkrete Entscheidungen, Tools und Kommunikationsschritte beschreiben.",
+    "rLabel": "R - Result (Messbares Ergebnis + Learning, ~20%)",
+    "rPlaceholder": "Zahlen, gesparte Zeit, Feedback und Erkenntnis nennen.",
+    "sampleBtn": "Beispielstory laden",
+    "clearBtn": "Felder leeren",
+    "scriptHeading": "Dein Interview-Skript",
+    "timingDefault": "0 Wörter | ~0 Sek. gesprochen",
+    "timingTemplate": "{words} Wörter | ~{sec} Sek. gesprochen (Ziel: 60-120 Sek.)",
+    "copyBtn": "Antwort kopieren",
+    "copiedBtn": "Kopiert!",
+    "dlBtn": ".txt herunterladen",
+    "dlQuestionPrefix": "Frage: {question}",
+    "dlQuestionFallback": "Interviewfrage",
+    "fallbackS": "[Situation: Team, Umfeld und Problem kurz beschreiben.]",
+    "fallbackT": "[Task: persönliches Ziel oder Rahmenbedingung klären.]",
+    "fallbackA": "[Action: eigene konkrete Schritte erläutern.]",
+    "fallbackR": "[Result: Ergebnis mit Zahlen und Lernerfolg nennen.]",
+    "timerHeading": "Live-Sprechtempo-Timer",
+    "timerSub": "Ideales Zeitfenster für STAR-Storys: 60 bis 120 Sekunden",
+    "zoneReady": "Bereit",
+    "zoneBuilding": "Kontext aufbauen",
+    "zoneSweet": "Optimal (60-120 s)",
+    "zoneWrap": "Bald abschließen",
+    "startBtn": "Timer starten",
+    "pauseBtn": "Pause",
+    "resumeBtn": "Fortsetzen",
+    "resetBtn": "Zurücksetzen",
+    "scale0": "0 s",
+    "scale60": "60 s (Minimum)",
+    "scale120": "120 s (Abschluss)",
+    "scale150": "150 s+",
+    "voiceHeading": "Optionale Füllwort-Prüfung per Mikrofon",
+    "voiceSupportDefault": "Nutzt die Sprach-API des Browsers (am besten Chrome / Edge). Verarbeitung im Browser.",
+    "voiceUnavailable": "Spracherkennung ist in diesem Browser nicht verfügbar. Nutze die manuelle Stoppuhr oben.",
+    "voicePermissionErr": "Mikrofonzugriff blockiert oder unterbrochen. Berechtigung prüfen oder Timer manuell nutzen.",
+    "voiceStartErr": "Spracherkennung konnte in diesem Tab nicht gestartet werden.",
+    "voiceStartBtn": "Mikrofon-Training starten",
+    "voiceStopBtn": "Training stoppen",
+    "wpmHeading": "Live-Sprechtempo",
+    "wpmTemplate": "{wpm} W/Min.",
+    "wpmTarget": "Ziel: 120 bis 155 Wörter/Min.",
+    "fillersHeading": "Erkannte Füllwörter",
+    "fillersPlaceholder": "äh, ähm, also, quasi...",
+    "fillersNone": "Noch keine erkannt",
+    "listeningText": "Höre zu...",
+    "fillers": [
+      "äh",
+      "ähm",
+      "also",
+      "sozusagen",
+      "eigentlich",
+      "quasi",
+      "halt",
+      "irgendwie",
+      "ja",
+      "naja"
+    ],
+    "sample": {
+      "s": "Bei meinem letzten Arbeitgeber zog ein Großkunde den Launch unseres Dashboards um 10 Tage vor das Quartalsmeeting vor.",
+      "t": "Als leitender Analyst musste ich drei CSV-Datenströme prüfen und saubere Churn-Kennzahlen ohne Qualitätsverlust liefern.",
+      "a": "Zuerst priorisierte ich mit dem Account Manager 4 Kern-KPIs statt Nebendiagrammen. Danach teilte ich die Prüfungen in parallele SQL-Skripte auf und leitete tägliche 15-Minuten-Stand-ups.",
+      "r": "Wir lieferten 2 Tage vor dem neuen Termin fehlerfrei. Der Kunde verlängerte den Jahresvertrag und unsere SQL-Vorlage wurde für 12 weitere Projekte genutzt."
+    }
+  },
+  "guide": {
+    "ruleHeading": "Warum die 60-bis-120-Sekunden-Regel wirkt",
+    "ruleBody": "Antworten unter 45 Sekunden wirken oft oberflächlich. Über 2,5 Minuten verliert man den roten Faden und nimmt Zeit für Rückfragen. Lautes Üben mit Timer trainiert 130 bis 150 Wörter pro Minute und lenkt die Hälfte der Zeit auf die Action-Phase.",
+    "bankHeading": "Eine 5-Story-Interview-Bank aufbauen",
+    "bankBody": "Statt 40 Antworten auswendig zu lernen, bereite 5 flexible STAR-Storys vor: Konflikt, Deadline, Fehler, Führung und Prozessverbesserung. ?bertrage die Titel vor dem Call in unseren {tool}.",
+    "cheatSheetToolText": "1-Seiten-Interview-Spickzettel",
+    "faqHeading": "Häufige Fragen",
+    "faqs": [
+      {
+        "q": "Funktioniert das Mikrofon-Training in jedem Browser?",
+        "a": "Nein. Die Live-Transkription hängt von der Web Speech API ab (zuverlässig auf Chrome und Edge Desktop). Ohne API laufen Stoppuhr und Wortzähler komplett offline."
+      },
+      {
+        "q": "Sollte ich \"ich\" oder \"wir\" in Action sagen?",
+        "a": "Erwähne das Team kurz in Situation, wechsle aber in Action bewusst zu \"ich\", damit dein eigener Beitrag erkennbar bleibt."
+      }
+    ]
+  }
+}

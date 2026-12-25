@@ -1,0 +1,129 @@
+{
+  "code": "fr",
+  "slug": "star-interview-builder",
+  "meta": {
+    "title": "Constructeur de Réponses STAR & Chrono d'Entretien",
+    "description": "Transformez vos expériences en réponses STAR claires de 60 à 120 secondes avec chronomètre, estimation MPM et détecteur optionnel de tics verbaux.",
+    "heading": "Constructeur STAR & Chronomètre de Débit",
+    "summary": "Structurez vos réponses comportementales (Situation, Tâche, Action, Résultat) puis répétez à voix haute avec un chrono de 60 à 120 secondes.",
+    "breadcrumbLabel": "Constructeur STAR",
+    "privacyNote": "Répétition 100% locale - vos textes restent dans le navigateur",
+    "nextStepHeading": "Étape suivante recommandée",
+    "schemaName": "Constructeur de Réponses STAR & Chrono",
+    "schemaDescription": "Structurez vos récits d'entretien STAR, mesurez votre temps (60-120 s) et suivez vos tics de langage."
+  },
+  "nextSteps": [
+    {
+      "key": "interview-cheat-sheet",
+      "title": "Fiche Mémo Entretien (PDF)",
+      "desc": "Condensez 3 histoires STAR sur une seule page imprimable."
+    },
+    {
+      "key": "remote-timezone-planner",
+      "title": "Planificateur Fuseaux Horaires",
+      "desc": "Planifiez vos entretiens internationaux sans erreur d'heure d'été."
+    },
+    {
+      "key": "job-application-tracker",
+      "title": "Suivi Kanban de candidatures",
+      "desc": "Suivez dates d'entretien et relances en local."
+    }
+  ],
+  "workspace": {
+    "speechLang": "fr-FR",
+    "promptLabel": "Question fréquente d'entretien",
+    "prompts": {
+      "conflict": "Parlez-moi d'un désaccord avec un collègue ou un partenaire.",
+      "deadline": "Parlez-moi d'un délai très serré tenu sous pression.",
+      "mistake": "Parlez-moi d'une erreur commise et de ce que vous en avez appris.",
+      "lead": "Parlez-moi d'une situation où vous avez mené sans autorité formelle.",
+      "improve": "Parlez-moi d'un processus amélioré pour gagner du temps ou réduire les coûts."
+    },
+    "sLabel": "S - Situation (Contexte bref, ~15%)",
+    "sPlaceholder": "Plantez le décor : équipe, projet et défi en 1-2 lignes.",
+    "tLabel": "T - Tâche (Votre responsabilité, ~15%)",
+    "tPlaceholder": "De quel objectif ou contrainte étiez-vous personnellement responsable ?",
+    "aLabel": "A - Action (Vos étapes - Utilisez 'je', ~50%)",
+    "aPlaceholder": "Détaillez vos choix concrets, outils et échanges.",
+    "rLabel": "R - Résultat (Impact chiffré + leçon, ~20%)",
+    "rPlaceholder": "Partagez chiffres, temps gagné, retours et enseignements.",
+    "sampleBtn": "Charger un exemple",
+    "clearBtn": "Effacer les champs",
+    "scriptHeading": "Votre script d'entretien",
+    "timingDefault": "0 mots | ~0 s parlées",
+    "timingTemplate": "{words} mots | ~{sec} s parlées (cible : 60 à 120 s)",
+    "copyBtn": "Copier la réponse",
+    "copiedBtn": "Copié !",
+    "dlBtn": "Télécharger .txt",
+    "dlQuestionPrefix": "Question : {question}",
+    "dlQuestionFallback": "Question d'entretien",
+    "fallbackS": "[Situation : décrivez brièvement l'équipe, le cadre et le problème.]",
+    "fallbackT": "[Tâche : précisez votre objectif ou contrainte personnelle.]",
+    "fallbackA": "[Action : expliquez les étapes exactes que vous avez suivies.]",
+    "fallbackR": "[Résultat : chiffrez le résultat et ce que vous en retenez.]",
+    "timerHeading": "Chronomètre de débit en direct",
+    "timerSub": "Fenêtre idéale pour un récit STAR : 60 à 120 secondes",
+    "zoneReady": "Prêt",
+    "zoneBuilding": "Pose du contexte",
+    "zoneSweet": "Zone idéale (60-120 s)",
+    "zoneWrap": "Conclure bientôt",
+    "startBtn": "Démarrer",
+    "pauseBtn": "Pause",
+    "resumeBtn": "Reprendre",
+    "resetBtn": "Réinitialiser",
+    "scale0": "0 s",
+    "scale60": "60 s (min. idéal)",
+    "scale120": "120 s (conclure)",
+    "scale150": "150 s+",
+    "voiceHeading": "Contrôle vocal optionnel des tics de langage",
+    "voiceSupportDefault": "Utilise l'API vocale du navigateur (Chrome / Edge conseillés). Traitement via le moteur du navigateur.",
+    "voiceUnavailable": "La transcription vocale n'est pas disponible dans ce navigateur. Utilisez le chrono manuel.",
+    "voicePermissionErr": "Accès micro bloqué ou interrompu. Vérifiez les autorisations ou utilisez le chrono manuel.",
+    "voiceStartErr": "Impossible de lancer la reconnaissance vocale dans cet onglet.",
+    "voiceStartBtn": "Tester au micro",
+    "voiceStopBtn": "Arrêter le test",
+    "wpmHeading": "Débit en direct",
+    "wpmTemplate": "{wpm} MPM",
+    "wpmTarget": "Cible : 120 à 155 mots/min",
+    "fillersHeading": "Tics verbaux détectés",
+    "fillersPlaceholder": "euh, ben, en fait, du coup...",
+    "fillersNone": "Aucun détecté pour l'instant",
+    "listeningText": "Écoute en cours...",
+    "fillers": [
+      "euh",
+      "ben",
+      "donc",
+      "en fait",
+      "du coup",
+      "genre",
+      "voilà",
+      "disons",
+      "bah",
+      "enfin"
+    ],
+    "sample": {
+      "s": "Dans mon poste précédent, un client grand compte a avancé de 10 jours le lancement de notre tableau de bord pour son comité trimestriel.",
+      "t": "En tant qu'analyste principal, je devais valider trois flux CSV anciens et livrer des indicateurs fiables sans épuiser l'équipe.",
+      "a": "J'ai d'abord priorisé 4 KPI clés avec le chargé de compte. Puis j'ai divisé les vérifications en scripts SQL parallèles avec un point quotidien de 15 minutes.",
+      "r": "Le tableau a été livré 2 jours avant l'échéance sans erreur. Le client a renouvelé son contrat annuel et mon modèle SQL a servi pour 12 déploiements."
+    }
+  },
+  "guide": {
+    "ruleHeading": "Pourquoi la règle des 60 à 120 secondes fonctionne",
+    "ruleBody": "En dessous de 45 secondes, une réponse manque souvent de substance. Au-delà de 2 min 30, la conclusion se dilue et réduit le temps des questions suivantes. Répéter à voix haute cale un débit naturel de 130 à 150 mots par minute centré sur l'Action.",
+    "bankHeading": "Constituez une banque de 5 histoires",
+    "bankBody": "Au lieu d'apprendre 40 réponses, préparez 5 récits STAR : conflit, urgence, erreur, leadership et amélioration de processus. Reportez leurs titres dans notre {tool} avant l'appel.",
+    "cheatSheetToolText": "Fiche Mémo Entretien Imprimable (1 page)",
+    "faqHeading": "Questions fréquentes",
+    "faqs": [
+      {
+        "q": "Le bouton vocal marche-t-il sur tous les navigateurs ?",
+        "a": "Non. La transcription repose sur la Web Speech API (fiable sur Chrome et Edge bureau). Sinon, le chrono manuel fonctionne hors ligne."
+      },
+      {
+        "q": "Faut-il dire \"je\" ou \"nous\" dans Action ?",
+        "a": "Citez brièvement l'équipe dans Situation, puis passez volontairement à \"je\" dans Action afin que votre contribution reste claire."
+      }
+    ]
+  }
+}

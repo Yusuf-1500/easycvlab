@@ -1,0 +1,129 @@
+{
+  "code": "pl",
+  "slug": "star-interview-builder",
+  "meta": {
+    "title": "Kreator Odpowiedzi STAR i Stoper Tempa Mówienia",
+    "description": "Zamień historie zawodowe w zwięzłe odpowiedzi STAR na 60-120 sekund. Zawiera stoper na żywo, szacowanie WPM oraz opcjonalny licznik wypełniaczy.",
+    "heading": "Kreator STAR i Stoper Tempa Mówienia",
+    "summary": "Uporządkuj odpowiedzi behawioralne (Sytuacja, Zadanie, Działanie, Rezultat), a następnie przećwicz je na głos ze stoperem 60-120 sekund bez dygresji.",
+    "breadcrumbLabel": "Kreator STAR",
+    "privacyNote": "Ćwiczenie w 100% lokalne - Twoje skrypty zostają w przeglądarce",
+    "nextStepHeading": "Sugerowany kolejny krok",
+    "schemaName": "Kreator Odpowiedzi STAR i Stoper Tempa",
+    "schemaDescription": "Strukturyzuje odpowiedzi rekrutacyjne metodą STAR, oferuje stoper 60-120 sekund i opcjonalnie liczy słowa na minutę oraz wypełniacze."
+  },
+  "nextSteps": [
+    {
+      "key": "interview-cheat-sheet",
+      "title": "Karta na Rozmowę (Do Druku)",
+      "desc": "Streść 3 gotowe historie STAR na czystej 1-stronicowej karcie."
+    },
+    {
+      "key": "remote-timezone-planner",
+      "title": "Planer Stref Czasowych",
+      "desc": "Umawiaj rozmowy międzynarodowe z uwzględnieniem zmiany czasu."
+    },
+    {
+      "key": "job-application-tracker",
+      "title": "Tablica Kanban aplikacji",
+      "desc": "Zapisuj daty rozmów i notatki w prywatnej tablicy lokalnej."
+    }
+  ],
+  "workspace": {
+    "speechLang": "pl-PL",
+    "promptLabel": "Popularne pytanie rekrutacyjne",
+    "prompts": {
+      "conflict": "Opowiedz o sytuacji, w której nie zgadzałeś się z członkiem zespołu lub interesariuszem.",
+      "deadline": "Opowiedz o sytuacji, gdy dotrzymałeś napiętego terminu pod presją.",
+      "mistake": "Opowiedz o błędzie, który popełniłeś, i czego się dzięki niemu nauczyłeś.",
+      "lead": "Opowiedz o sytuacji, gdy kierowałeś działaniami bez formalnej władzy.",
+      "improve": "Opowiedz o procesie, który usprawniłeś, aby zaoszczędzić czas lub koszty."
+    },
+    "sLabel": "S - Sytuacja (krótki kontekst, ~15%)",
+    "sPlaceholder": "Opisz zespół, projekt i wyzwanie w 1-2 zdaniach.",
+    "tLabel": "T - Zadanie (Twoja odpowiedzialność, ~15%)",
+    "tPlaceholder": "Za jaki cel lub ograniczenie odpowiadałeś osobiście?",
+    "aLabel": "A - Działanie (Twoje kroki - używaj 'ja', ~50%)",
+    "aPlaceholder": "Skup się na konkretnych decyzjach, narzędziach i komunikacji.",
+    "rLabel": "R - Rezultat (Wynik w liczbach + lekcja, ~20%)",
+    "rPlaceholder": "Podaj liczby, zaoszczędzony czas, opinie i wyciągnięte wnioski.",
+    "sampleBtn": "Załaduj przykładową historię",
+    "clearBtn": "Wyczyść pola",
+    "scriptHeading": "Twój skrypt odpowiedzi",
+    "timingDefault": "0 słów | ~0 s mówienia",
+    "timingTemplate": "{words} słów | ~{sec} s mówienia (cel: 60-120 s)",
+    "copyBtn": "Kopiuj odpowiedź",
+    "copiedBtn": "Skopiowano!",
+    "dlBtn": "Pobierz .txt",
+    "dlQuestionPrefix": "Pytanie: {question}",
+    "dlQuestionFallback": "Pytanie rekrutacyjne",
+    "fallbackS": "[Sytuacja: krótko opisz zespół, kontekst i problem.]",
+    "fallbackT": "[Zadanie: doprecyzuj swój cel lub ograniczenie.]",
+    "fallbackA": "[Działanie: opisz dokładne kroki, które podjąłeś.]",
+    "fallbackR": "[Rezultat: podaj liczby i główną lekcję.]",
+    "timerHeading": "Stoper tempa mówienia na żywo",
+    "timerSub": "Optymalny czas historii behawioralnej: 60 do 120 sekund",
+    "zoneReady": "Gotowy",
+    "zoneBuilding": "Budowanie kontekstu",
+    "zoneSweet": "Idealnie (60-120 s)",
+    "zoneWrap": "Kończ powoli",
+    "startBtn": "Uruchom stoper",
+    "pauseBtn": "Wstrzymaj",
+    "resumeBtn": "Wznów",
+    "resetBtn": "Resetuj",
+    "scale0": "0 s",
+    "scale60": "60 s (min. idealne)",
+    "scale120": "120 s (podsumuj)",
+    "scale150": "150 s+",
+    "voiceHeading": "Opcjonalna kontrola wypełniaczy głosem",
+    "voiceSupportDefault": "Wykorzystuje API mowy przeglądarki (najlepiej Chrome / Edge). Dźwięk przetwarza silnik przeglądarki.",
+    "voiceUnavailable": "Transkrypcja głosowa jest niedostępna w tej przeglądarce. Użyj stopera ręcznego powyżej.",
+    "voicePermissionErr": "Dostęp do mikrofonu zablokowany lub przerwany. Sprawdź uprawnienia lub użyj stopera.",
+    "voiceStartErr": "Nie udało się uruchomić rozpoznawania mowy w tej karcie.",
+    "voiceStartBtn": "Test z mikrofonem",
+    "voiceStopBtn": "Zatrzymaj test",
+    "wpmHeading": "Tempo na żywo",
+    "wpmTemplate": "{wpm} sł./min",
+    "wpmTarget": "Cel: 120 do 155 słów/min",
+    "fillersHeading": "Wykryte wypełniacze",
+    "fillersPlaceholder": "yyy, eee, właściwie, jakby...",
+    "fillersNone": "Jeszcze nic nie wykryto",
+    "listeningText": "Słucham...",
+    "fillers": [
+      "yyy",
+      "eee",
+      "znaczy",
+      "właściwie",
+      "tak naprawdę",
+      "generalnie",
+      "jakby",
+      "no",
+      "wiesz",
+      "po prostu"
+    ],
+    "sample": {
+      "s": "W poprzedniej firmie kluczowy klient korporacyjny przyspieszył uruchomienie naszego dashboardu analitycznego o 10 dni na spotkanie zarządu.",
+      "t": "Jako główny analityk musiałem zweryfikować trzy starsze pliki CSV i dostarczyć poprawne metryki odejść bez utraty dokładności.",
+      "a": "Najpierw ustaliłem zakres MVP z opiekunem klienta, stawiając 4 kluczowe KPI ponad wykresy poboczne. Następnie rozdzieliłem testy na równoległe skrypty SQL i prowadziłem 15-minutowy daily stand-up.",
+      "r": "Dostarczyliśmy zweryfikowany dashboard 2 dni przed nowym terminem bez żadnych błędów. Klient przedłużył roczny kontrakt, a mój szablon SQL posłużył w 12 kolejnych wdrożeniach."
+    }
+  },
+  "guide": {
+    "ruleHeading": "Dlaczego zasada 60-120 sekund działa",
+    "ruleBody": "Odpowiedzi krótsze niż 45 sekund często są zbyt ogólne i nie pokazują Twojego realnego wkładu. Opowieści ponad 2,5 minuty rozmywają puentę i zabierają czas na pytania pogłębiające. Głośna próba ze stoperem wyrabia naturalne tempo 130-150 słów/min i skupia połowę czasu na Działaniu.",
+    "bankHeading": "Zbuduj bank 5 historii na rozmowę",
+    "bankBody": "Zamiast wkuwać 40 gotowców, przygotuj 5 elastycznych historii STAR: konflikt, napięty termin, naprawiony błąd, przywództwo oraz usprawnienie procesu. Przed rozmową przenieś ich tytuły do narzędzia {tool}.",
+    "cheatSheetToolText": "1-Stronicowa Karta na Rozmowę (Do Druku)",
+    "faqHeading": "Najczęściej zadawane pytania",
+    "faqs": [
+      {
+        "q": "Czy przycisk mikrofonu działa w każdej przeglądarce?",
+        "a": "Nie. Transkrypcja na żywo wymaga wbudowanego Web Speech API (najpewniej działa w desktopowym Chrome i Edge). W innych przeglądarkach ręczny stoper i licznik słów działają w pełni offline."
+      },
+      {
+        "q": "Czy w sekcji Działanie mówić \"ja\" czy \"my\"?",
+        "a": "Wspomnij krótko o zespole w Sytuacji, ale w Działaniu celowo przejdź na \"ja\", aby rekruter widział dokładnie Twoje decyzje i wykonanie."
+      }
+    ]
+  }
+}

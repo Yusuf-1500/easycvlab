@@ -26,6 +26,7 @@ const LOCALIZED_TOOL_SLUGS = [
   'cover-letter-generator',
   'resume-summary-generator',
   'interview-cheat-sheet',
+  'star-interview-builder',
 ];
 const ORIGIN = 'https://www.easycvlab.com';
 
@@ -39,6 +40,7 @@ const VARIABLE_STRING_ARRAY_PATHS = new Set([
   'root.workspace.weakOpeners',
   'root.workspace.buzzwords',
   'root.workspace.pronouns',
+  'root.workspace.fillers',
 ]);
 
 const errors = [];
@@ -494,6 +496,21 @@ for (const slug of LOCALIZED_TOOL_SLUGS) {
       }
       if (!w.txtCompNoticeTemplate?.includes('{comp}') || !w.txtCompNoticeTemplate?.includes('{notice}')) {
         errors.push(`[PLACEHOLDER] tool-pages/${slug}/${f} txtCompNoticeTemplate icinde {comp}/{notice} olmali`);
+      }
+    }
+    if (slug === 'star-interview-builder') {
+      const w = parsed.workspace ?? {};
+      if (!w.timingTemplate?.includes('{words}') || !w.timingTemplate?.includes('{sec}')) {
+        errors.push(`[PLACEHOLDER] tool-pages/${slug}/${f} timingTemplate icinde {words}/{sec} olmali`);
+      }
+      if (!w.wpmTemplate?.includes('{wpm}')) {
+        errors.push(`[PLACEHOLDER] tool-pages/${slug}/${f} wpmTemplate icinde {wpm} olmali`);
+      }
+      if (!w.dlQuestionPrefix?.includes('{question}')) {
+        errors.push(`[PLACEHOLDER] tool-pages/${slug}/${f} dlQuestionPrefix icinde {question} olmali`);
+      }
+      if (!parsed.guide?.bankBody?.includes('{tool}')) {
+        errors.push(`[PLACEHOLDER] tool-pages/${slug}/${f} guide.bankBody icinde {tool} olmali`);
       }
     }
   });

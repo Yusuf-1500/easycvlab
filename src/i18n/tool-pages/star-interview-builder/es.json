@@ -1,0 +1,130 @@
+{
+  "code": "es",
+  "slug": "star-interview-builder",
+  "meta": {
+    "title": "Creador de Respuestas STAR y Temporizador",
+    "description": "Convierte tus experiencias en respuestas STAR claras de 60 a 120 segundos. Incluye cronómetro en vivo, estimación de palabras/minuto y detector opcional de muletillas.",
+    "heading": "Creador STAR y Temporizador de Ritmo",
+    "summary": "Estructura tus respuestas conductuales (Situación, Tarea, Acción, Resultado) y ensaya en voz alta con un cronómetro de 60 a 120 segundos.",
+    "breadcrumbLabel": "Creador STAR",
+    "privacyNote": "Ensayo 100% local - tus guiones permanecen en el navegador",
+    "nextStepHeading": "Siguiente paso sugerido",
+    "schemaName": "Creador de Respuestas STAR y Temporizador",
+    "schemaDescription": "Estructura respuestas de entrevista con el método STAR, cronómetro de 60-120 segundos y conteo opcional de muletillas."
+  },
+  "nextSteps": [
+    {
+      "key": "interview-cheat-sheet",
+      "title": "Hoja de Entrevista (Imprimir)",
+      "desc": "Resume 3 historias STAR en una ficha limpia de 1 página."
+    },
+    {
+      "key": "remote-timezone-planner",
+      "title": "Planificador de Zonas Horarias",
+      "desc": "Agenda entrevistas internacionales sin errores de horario de verano."
+    },
+    {
+      "key": "job-application-tracker",
+      "title": "Tablero Kanban de candidaturas",
+      "desc": "Registra fechas de entrevistas y seguimientos en local."
+    }
+  ],
+  "workspace": {
+    "speechLang": "es-ES",
+    "promptLabel": "Pregunta frecuente de entrevista",
+    "prompts": {
+      "conflict": "Cuéntame sobre un desacuerdo con un compañero o stakeholder.",
+      "deadline": "Cuéntame cuándo cumpliste un plazo muy ajustado bajo presión.",
+      "mistake": "Cuéntame sobre un error que cometiste y qué aprendiste.",
+      "lead": "Cuéntame cuándo lideraste sin autoridad formal.",
+      "improve": "Cuéntame sobre un proceso que mejoraste para ahorrar tiempo o costes."
+    },
+    "sLabel": "S - Situación (Contexto breve, ~15%)",
+    "sPlaceholder": "Describe equipo, proyecto y reto en 1-2 líneas.",
+    "tLabel": "T - Tarea (Tu responsabilidad específica, ~15%)",
+    "tPlaceholder": "¿De qué meta o restricción eras responsable personalmente?",
+    "aLabel": "A - Acción (Pasos que diste - Usa 'yo', ~50%)",
+    "aPlaceholder": "Céntrate en decisiones concretas, herramientas y comunicación.",
+    "rLabel": "R - Resultado (Impacto cuantificado + aprendizaje, ~20%)",
+    "rPlaceholder": "Incluye cifras, tiempo ahorrado, feedback y aprendizaje.",
+    "sampleBtn": "Cargar historia de ejemplo",
+    "clearBtn": "Limpiar campos",
+    "scriptHeading": "Tu guion de entrevista",
+    "timingDefault": "0 palabras | ~0 s hablados",
+    "timingTemplate": "{words} palabras | ~{sec} s hablados (meta: 60 a 120 s)",
+    "copyBtn": "Copiar respuesta",
+    "copiedBtn": "¡Copiada!",
+    "dlBtn": "Descargar .txt",
+    "dlQuestionPrefix": "Pregunta: {question}",
+    "dlQuestionFallback": "Pregunta de entrevista",
+    "fallbackS": "[Situación: describe brevemente el equipo, contexto y problema.]",
+    "fallbackT": "[Tarea: aclara tu objetivo o restricción personal.]",
+    "fallbackA": "[Acción: explica los pasos exactos que tomaste.]",
+    "fallbackR": "[Resultado: cuantifica el resultado y el aprendizaje.]",
+    "timerHeading": "Cronómetro de ritmo en vivo",
+    "timerSub": "Ventana ideal para historias conductuales: 60 a 120 segundos",
+    "zoneReady": "Listo",
+    "zoneBuilding": "Creando contexto",
+    "zoneSweet": "Punto ideal (60-120 s)",
+    "zoneWrap": "Cierra pronto",
+    "startBtn": "Iniciar cronómetro",
+    "pauseBtn": "Pausar",
+    "resumeBtn": "Reanudar",
+    "resetBtn": "Reiniciar",
+    "scale0": "0 s",
+    "scale60": "60 s (mín. ideal)",
+    "scale120": "120 s (cierre)",
+    "scale150": "150 s+",
+    "voiceHeading": "Revisión opcional de muletillas por voz",
+    "voiceSupportDefault": "Usa la API de voz del navegador (mejor en Chrome / Edge). El audio se procesa en tu navegador.",
+    "voiceUnavailable": "La transcripción de voz no está disponible en este navegador. Usa el cronómetro manual.",
+    "voicePermissionErr": "Acceso al micrófono bloqueado o interrumpido. Revisa permisos o usa el cronómetro manual.",
+    "voiceStartErr": "No se pudo iniciar el reconocimiento de voz en esta pestaña.",
+    "voiceStartBtn": "Practicar con micrófono",
+    "voiceStopBtn": "Detener práctica",
+    "wpmHeading": "Ritmo en vivo",
+    "wpmTemplate": "{wpm} PPM",
+    "wpmTarget": "Meta: 120 a 155 palabras/min",
+    "fillersHeading": "Muletillas detectadas",
+    "fillersPlaceholder": "eh, em, este, bueno, o sea...",
+    "fillersNone": "Ninguna detectada aún",
+    "listeningText": "Escuchando...",
+    "fillers": [
+      "eh",
+      "em",
+      "mmm",
+      "este",
+      "bueno",
+      "o sea",
+      "básicamente",
+      "realmente",
+      "tipo",
+      "pues",
+      "digamos"
+    ],
+    "sample": {
+      "s": "En mi empresa anterior, un cliente clave adelantó 10 días el lanzamiento del panel analítico para su junta trimestral.",
+      "t": "Como analista principal, debía validar tres fuentes CSV heredadas y entregar métricas limpias sin sacrificar precisión.",
+      "a": "Primero negocié el alcance MVP para priorizar los 4 KPI ejecutivos. Luego dividí las validaciones en scripts SQL paralelos y coordiné reuniones diarias de 15 minutos.",
+      "r": "Entregamos el panel 2 días antes con cero errores. El cliente renovó su contrato anual y reutilizamos la plantilla SQL en 12 despliegues."
+    }
+  },
+  "guide": {
+    "ruleHeading": "Por qué funciona la regla de 60 a 120 segundos",
+    "ruleBody": "Respuestas por debajo de 45 segundos suelen carecer de detalle y dejan dudas sobre tu aporte real. Pasar de 2,5 minutos oculta la conclusión y resta tiempo a otras preguntas. Ensayar en voz alta entrena un ritmo natural de 130 a 150 palabras por minuto dedicando la mitad a la Acción.",
+    "bankHeading": "Crea un banco de 5 historias",
+    "bankBody": "En lugar de memorizar 40 respuestas, prepara 5 historias STAR flexibles: conflicto, plazo ajustado, error, liderazgo y mejora de procesos. Copia tus titulares en nuestra {tool} antes de la entrevista.",
+    "cheatSheetToolText": "Hoja de Entrevista Imprimible de 1 Página",
+    "faqHeading": "Preguntas frecuentes",
+    "faqs": [
+      {
+        "q": "¿Funciona el botón de voz en todos los navegadores?",
+        "a": "No. Depende de la Web Speech API del navegador (fiable en Chrome y Edge de escritorio). Si no está disponible, el cronómetro manual funciona sin conexión."
+      },
+      {
+        "q": "¿Debo decir \"yo\" o \"nosotros\" en la Acción?",
+        "a": "Menciona brevemente al equipo en Situación y pasa deliberadamente a \"yo\" en Acción para dejar claro tu criterio y contribución."
+      }
+    ]
+  }
+}

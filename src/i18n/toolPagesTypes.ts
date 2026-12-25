@@ -14,7 +14,8 @@ export type LocalizedToolSlug =
   | 'country-cv-comparator'
   | 'cover-letter-generator'
   | 'resume-summary-generator'
-  | 'interview-cheat-sheet';
+  | 'interview-cheat-sheet'
+  | 'star-interview-builder';
 
 export interface PhotoCropperPresetText {
   optionLabel: string;
@@ -1222,6 +1223,107 @@ export interface InterviewCheatSheetMessages {
     sections: {
       heading: string;
       body: string;
+    }[];
+  };
+}
+
+export interface StarInterviewMessages {
+  code: string;
+  slug: 'star-interview-builder';
+  meta: {
+    title: string;
+    description: string;
+    heading: string;
+    summary: string;
+    breadcrumbLabel: string;
+    privacyNote: string;
+    nextStepHeading: string;
+    schemaName: string;
+    schemaDescription: string;
+  };
+  nextSteps: {
+    key: 'interview-cheat-sheet' | 'remote-timezone-planner' | 'job-application-tracker';
+    title: string;
+    desc: string;
+  }[];
+  workspace: {
+    speechLang: string;
+    promptLabel: string;
+    prompts: {
+      conflict: string;
+      deadline: string;
+      mistake: string;
+      lead: string;
+      improve: string;
+    };
+    sLabel: string;
+    sPlaceholder: string;
+    tLabel: string;
+    tPlaceholder: string;
+    aLabel: string;
+    aPlaceholder: string;
+    rLabel: string;
+    rPlaceholder: string;
+    sampleBtn: string;
+    clearBtn: string;
+    scriptHeading: string;
+    timingDefault: string;
+    timingTemplate: string;
+    copyBtn: string;
+    copiedBtn: string;
+    dlBtn: string;
+    dlQuestionPrefix: string;
+    dlQuestionFallback: string;
+    fallbackS: string;
+    fallbackT: string;
+    fallbackA: string;
+    fallbackR: string;
+    timerHeading: string;
+    timerSub: string;
+    zoneReady: string;
+    zoneBuilding: string;
+    zoneSweet: string;
+    zoneWrap: string;
+    startBtn: string;
+    pauseBtn: string;
+    resumeBtn: string;
+    resetBtn: string;
+    scale0: string;
+    scale60: string;
+    scale120: string;
+    scale150: string;
+    voiceHeading: string;
+    voiceSupportDefault: string;
+    voiceUnavailable: string;
+    voicePermissionErr: string;
+    voiceStartErr: string;
+    voiceStartBtn: string;
+    voiceStopBtn: string;
+    wpmHeading: string;
+    wpmTemplate: string;
+    wpmTarget: string;
+    fillersHeading: string;
+    fillersPlaceholder: string;
+    fillersNone: string;
+    listeningText: string;
+    fillers: string[];
+    sample: {
+      s: string;
+      t: string;
+      a: string;
+      r: string;
+    };
+  };
+  guide: {
+    ruleHeading: string;
+    ruleBody: string;
+    bankHeading: string;
+    bankBody: string;
+    cheatSheetToolText: string;
+    faqHeading: string;
+    faqs: {
+      q: string;
+      a: string;
     }[];
   };
 }
