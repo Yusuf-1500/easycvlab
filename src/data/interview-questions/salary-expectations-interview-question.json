@@ -1,0 +1,42 @@
+{
+  "topic": "What Are Your Salary Expectations?",
+  "category": "Compensation & Closing",
+  "difficulty": "Strategic",
+  "title": "How to Answer Salary Expectations Questions Smoothly",
+  "description": "Navigate early recruiter screens on pay with calm market-range scripts, total-compensation reminders, and deflection options when scope is still unclear.",
+  "lastUpdated": "December 2026",
+  "overview": "Being asked about pay during a 15-minute recruiter call feels tricky: quote too low and you leave thousands behind; quote blindly too high and you may exit the funnel early. The cleanest strategy combines market research, total-package framing, and calm collaboration.",
+  "whatTheyTest": [
+    "Whether your target aligns with the employer's approved budget band.",
+    "Whether you researched current local market pay realistically.",
+    "Your professionalism and flexibility when discussing money."
+  ],
+  "answerFramework": [
+    { "step": "Clarify Role Scope First (Optional)", "tip": "Politely ask for the budgeted range if the posting did not publish one." },
+    { "step": "Anchor With a Narrow Researched Range", "tip": "Place your real target near the lower-middle of your stated band." },
+    { "step": "Frame Total Compensation", "tip": "Signal openness to bonus, equity, PTO, remote flexibility, and growth." }
+  ],
+  "sampleAnswers": [
+    {
+      "label": "Option A: Ask Budget Band First",
+      "answer": "I want to make sure we are aligned on the full scope and expectations of the role before locking into a single number. Could you share the budgeted compensation range approved for this position?"
+    },
+    {
+      "label": "Option B: Give a Researched Market Range",
+      "answer": "Based on the responsibilities we discussed and current market benchmarks for this role and location, I am targeting a base salary in the range of [Low Target] to [High Target]. That said, I look at the total package - including bonus, benefits, PTO, and flexibility - so I am very open to discussing the full picture as we move forward."
+    }
+  ],
+  "redFlags": [
+    "Disclosing your current low paycheck where local law does not require it.",
+    "Giving an ultra-wide meaningless range like '$50K to $120K'.",
+    "Saying 'Anything works for me' before checking true cost of living."
+  ],
+  "questionsToAskBack": [
+    "Does this role include an annual performance bonus, equity, or employer pension match?",
+    "How often are compensation bands reviewed after joining?"
+  ],
+  "faqs": [
+    { "q": "How wide should my salary range be?", "a": "Keep your range fairly tight—roughly 10% to 15% wide—with your actual minimum comfortable number at the bottom." },
+    { "q": "How do I compare hourly contracting vs. salaried expectations?", "a": "Use our Freelance Rate Calculator and Salary to Hourly Converter before the screening call so you never accidentally quote a raw salaried hourly rate." }
+  ]
+}

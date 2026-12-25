@@ -1,0 +1,29 @@
+{
+  "scenario": "Salary Counter-Offer",
+  "stage": "Offer & Negotiation",
+  "timing": "Within 24 - 48 hours of written offer",
+  "title": "Salary Negotiation & Counter-Offer Email Scripts",
+  "description": "Negotiate base salary, sign-on bonus, or PTO politely and objectively with market-anchored phrasing that preserves goodwill with your future manager.",
+  "lastUpdated": "December 2026",
+  "overview": "Employers expect reasonable, respectful negotiation—especially when anchored to role scope and market value. Always open with genuine enthusiasm for joining the team, state one clear specific number or package adjustment, and leave space for a collaborative conversation.",
+  "subjectOptions": [
+    "[Role Title] offer - quick follow-up",
+    "Excited about [Company Name] - [Role Title] compensation question",
+    "Follow-up on the [Role Title] offer details"
+  ],
+  "sampleEmail": "Hi [Recruiter or Hiring Manager Name],\n\nThank you very much for sending over the formal offer for the [Role Title] role. I truly enjoyed meeting the team and am very excited about the opportunity to contribute to [specific initiative].\n\nI reviewed the full package carefully alongside the scope of the role and current market benchmarks for [city/level]. Would there be flexibility to bring the base salary closer to [Target Figure], or bridge the difference through a sign-on bonus or earlier performance review?\n\nI am confident I can hit the ground running and deliver strong value right away, and I would be happy to hop on a quick call to discuss what works best on your side.\n\nBest regards,\n[Your Name]",
+  "customizationTips": [
+    "Ask for a concrete figure (e.g., $94,000) rather than vague words like 'a bit more'.",
+    "If base salary is locked by band limits, consider negotiating sign-on bonus, extra PTO, remote days, or certification stipends.",
+    "Run both options through our Job Offer Comparator before replying so you know your real hourly gap."
+  ],
+  "avoidPhrases": [
+    "My rent just went up so I need more money.",
+    "If you cannot pay X, I am walking away immediately.",
+    "Accepting this offer feels insulting given my experience."
+  ],
+  "faqs": [
+    { "q": "Can a company revoke an offer simply for negotiating politely?", "a": "Rarely—professional, enthusiastic, market-based counter-offers are standard business practice. Only aggressive ultimatums or dishonest claims risk damaging goodwill." },
+    { "q": "Should I counter over email or phone?", "a": "Email lets you write clearly without nerves and gives the recruiter exact wording to take internally to HR/finance approvals." }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "scenario": "Employment Gap Explanation",
+  "category": "Transitions",
+  "targetAudience": "Candidates returning after caregiving, health recovery, layoff, study, or sabbatical.",
+  "title": "Cover Letter Explaining an Employment Gap (Calm & Direct)",
+  "description": "Address a career break or layoff smoothly in 1-2 sentences without oversharing private medical or family details, then pivot immediately back to value.",
+  "lastUpdated": "December 2026",
+  "idealLength": "210 - 280 words",
+  "overview": "Recruiters see employment gaps constantly—layoffs, parental leave, caregiving, study, and travel are completely normal. The mistake is either hiding dates awkwardly or writing a long, emotional apology. Give one brief, neutral sentence explaining the break is concluded, note any skill refreshers completed, and spend 80% of the letter on the value you bring today.",
+  "subjectLine": "Application: [Role Title] - [Your Name]",
+  "structure": [
+    { "part": "Strong Value Lead", "purpose": "Open with your years of expertise and best domain proof - never open with the gap." },
+    { "part": "One-Sentence Neutral Context", "purpose": "State calmly why you stepped away and confirm you are fully ready to return." },
+    { "part": "Current Readiness Signal", "purpose": "Reference recent certifications, side projects, or industry reading showing sharp skills." },
+    { "part": "Confident Re-Entry Close", "purpose": "Link your past track record straight to the employer's current needs." }
+  ],
+  "sampleLetter": "Dear [Hiring Manager Name],\n\nI am writing to apply for the Senior Project Manager role at [Company Name]. Prior to a planned 14-month family caregiving break, I spent six years leading cross-functional IT and ERP deployments valued up to $1.5M, consistently delivering projects on schedule and within budget.\n\nAt [Previous Company], I guided a 16-person team through a multi-region billing migration two weeks ahead of deadline while lowering vendor overrun risk by 30%. During my time away from full-time work, I remained active in the field - renewing my PMP credentials, completing an Agile Scaling workshop, and advising a local community organization on event budgeting.\n\nThat personal chapter is now fully resolved, and I am energized to return to a full-time leadership role. [Company Name]'s upcoming platform rollout aligns directly with the stakeholder governance work I enjoy most.\n\nThank you for your consideration. I would welcome the opportunity to discuss how I can contribute immediately to your delivery goals.\n\nBest regards,\n[Your Full Name]\n[Your Email] | [Your Phone] | [LinkedIn URL]",
+  "dos": [
+    "Keep the gap explanation factual, calm, and under two sentences.",
+    "Reassure the reader implicitly that the reason for the break is resolved and you are ready full-time.",
+    "Spotlight any course, volunteer advisory role, or freelance check-in done recently."
+  ],
+  "donts": [
+    "Never overshare private medical diagnoses or family conflict details.",
+    "Do not apologize repeatedly or sound defensive about normal life pauses.",
+    "Avoid fudging employment dates on your CV to disguise months off."
+  ],
+  "relatedTools": [
+    { "label": "Cover Letter Generator", "href": "/tools/cover-letter-generator" },
+    { "label": "Cash Runway Planner", "href": "/tools/cash-runway-planner" },
+    { "label": "STAR Interview Builder", "href": "/tools/star-interview-builder" }
+  ],
+  "faqs": [
+    { "q": "Do I always need to mention a short 2-3 month gap?", "a": "No. Gaps under 3-4 months rarely raise questions—focus strictly on value unless the break lasted 6+ months or longer." },
+    { "q": "How should I explain a company layoff?", "a": "Keep it neutral and brief: 'Following a company-wide restructuring in March 2026...' and pivot straight into your verified achievements." }
+  ]
+}

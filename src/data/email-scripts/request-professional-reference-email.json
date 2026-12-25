@@ -1,0 +1,29 @@
+{
+  "scenario": "Reference Request",
+  "stage": "Final Stage",
+  "timing": "Before giving names to a recruiter",
+  "title": "How to Ask Someone to Be a Professional Reference (Email)",
+  "description": "Ask former managers or peers to serve as a reference politely, confirm they feel comfortable vouching positively, and prep them with the role context.",
+  "lastUpdated": "December 2026",
+  "overview": "Never hand a recruiter someone's phone number or email without asking permission first. A thoughtful reference request gives the person an easy way to decline if busy and shares 2 bullet reminders of projects you worked on together so their endorsement hits squarely on the skills the new employer cares about.",
+  "subjectOptions": [
+    "Quick request - would you be comfortable serving as a reference?",
+    "Reaching out from [Your Name] - job reference check",
+    "Catch-up & quick reference question"
+  ],
+  "sampleEmail": "Hi [Manager or Colleague Name],\n\nI hope everything has been going well since we worked together at [Previous Company].\n\nI am currently in the final stage for a [Target Role] position at [Target Company], and they asked for a couple of professional references. Would you feel comfortable providing a positive reference for me over a brief call or email check?\n\nIf you have the time, the role leans heavily on [Skill 1] and [Skill 2] - similar to when we partnered on [Specific Project]. Of course, no pressure at all if your schedule is packed right now.\n\nEither way, thank you so much - I am happy to send over the job description and my latest CV if you say yes.\n\nWarm regards,\n[Your Name]",
+  "customizationTips": [
+    "Include an explicit 'comfortable providing a positive reference' check to avoid lukewarm surprises.",
+    "Always reply with a quick thank-you note once they finish the call, plus an update when you land the offer.",
+    "Keep their contact details in a separate sheet rather than printing them on public CV uploads."
+  ],
+  "avoidPhrases": [
+    "I already gave your cell phone to HR - they are calling tomorrow.",
+    "Can you tell them I worked 2 extra years here?",
+    "Zero context on what job you applied for."
+  ],
+  "faqs": [
+    { "q": "Who makes the best job reference?", "a": "Ideally a direct manager or senior team lead who actually observed your work over the past 3 to 5 years—peers or repeat clients are strong secondary options." },
+    { "q": "How many references should I prepare?", "a": "Have 2 to 3 confirmed contacts ready ahead of final-stage interviews so you never delay an offer packet." }
+  ]
+}

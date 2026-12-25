@@ -1,0 +1,29 @@
+{
+  "scenario": "Declining a Job Offer",
+  "stage": "Offer & Negotiation",
+  "timing": "Promptly once your decision is final",
+  "title": "How to Politely Decline a Job Offer (Email Templates)",
+  "description": "Turn down a job offer gracefully so you protect your professional network and leave the door open for future collaboration.",
+  "lastUpdated": "December 2026",
+  "overview": "Industries are small—the hiring manager whose offer you decline today may be a collaborator or client two years later. Reply promptly, show sincere gratitude for their time, keep the reason neutral and brief, and offer to stay connected on LinkedIn.",
+  "subjectOptions": [
+    "[Role Title] offer - [Your Name]",
+    "Thank you and update regarding [Role Title]",
+    "Following up on the [Company Name] offer"
+  ],
+  "sampleEmail": "Hi [Hiring Manager or Recruiter Name],\n\nThank you very much for extending the offer for the [Role Title] role and for all the time you and the team invested in speaking with me over the past few weeks.\n\nAfter careful consideration, I have decided to accept another opportunity that aligns more closely with my current long-term goals [or: focus / location needs], so I will need to respectfully decline the offer.\n\nI genuinely enjoyed learning about [Company Name] and would love to stay connected on LinkedIn. I wish you and the team every success ahead.\n\nWarm regards,\n[Your Name]",
+  "customizationTips": [
+    "Respond as soon as you sign elsewhere so the team can promptly move forward with their backup candidate.",
+    "Never criticize the salary, manager, or interview process inside a decline note.",
+    "Offer to connect on LinkedIn only if you genuinely enjoyed meeting them."
+  ],
+  "avoidPhrases": [
+    "Your pay was way below market anyway.",
+    "Actually your interviews felt unorganized.",
+    "Ghosted silence after receiving a written offer."
+  ],
+  "faqs": [
+    { "q": "Do I have to share where I accepted a new job?", "a": "No. You are welcome to keep it general ('another opportunity') if you prefer privacy." },
+    { "q": "Is it okay to decline strictly by email?", "a": "Yes—though if you had a close personal rapport across several calls, a brief polite phone call followed by a short email summary is an extra-classy touch." }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "scenario": "International Relocation",
+  "category": "Remote & Global",
+  "targetAudience": "Professionals applying to jobs abroad with or without current local work authorization.",
+  "title": "Relocation & International Job Cover Letter Example",
+  "description": "Reassure overseas employers about your relocation timeline, work authorization or visa readiness, language levels, and cross-border impact.",
+  "lastUpdated": "December 2026",
+  "idealLength": "230 - 300 words",
+  "overview": "Overseas hiring managers often hesitate on foreign applicants simply because they fear uncertain timelines, visa confusion, or slow starts. Remove friction immediately: clearly state your planned relocation window, transparent work-permit/sponsorship status, relevant language fluency (CEFR), and a measurable achievement that transfers globally.",
+  "subjectLine": "[Role Title] - [Your Name] (Relocating to [City] / [Visa or EU Status])",
+  "structure": [
+    { "part": "Clear Fit + Relocation Window", "purpose": "Lead with profession and concrete move timeline or eligibility upfront." },
+    { "part": "Transferable Global Proof", "purpose": "Showcase recognized tools, international standards (IFRS, ISO, AWS, Agile), and metrics." },
+    { "part": "Local Readiness", "purpose": "Mention language level (e.g., German B2, English C1), credential recognition, or realistic start date." },
+    { "part": "Collaborative Close", "purpose": "Invite an initial video screen matched easily to their local timezone." }
+  ],
+  "sampleLetter": "Dear [Hiring Manager Name],\n\nI am writing to apply for the Software Engineer role in [Target City] at [Company Name]. I am a mid-level backend engineer with four years of production TypeScript, Node.js, and PostgreSQL experience, planning my relocation to [Target Country] with [e.g., EU citizenship / valid work-permit eligibility] and readiness to start within [30-60 days].\n\nAt [Current Employer], I redesigned core REST APIs and introduced Redis caching, lowering p95 latency by 75% for 120K daily users, and partnered daily with distributed product teams across Europe and North America. Alongside strong engineering fundamentals, I bring [English C1 / local language level] communication and clean technical documentation habits.\n\nI have been following [Company Name]'s expansion across European logistics customers and would welcome the chance to contribute directly to your engineering team onsite.\n\nThank you for your time. I am happy to arrange a video interview at any slot convenient for your local team.\n\nBest regards,\n[Your Full Name]\n[Your Email] | [Phone with Country Code] | [LinkedIn / GitHub URL]",
+  "dos": [
+    "Be completely transparent about work authorization or sponsorship requirements.",
+    "Anchor achievements in internationally recognized metrics and tech/regulatory standards.",
+    "Check country CV rules (photo, paper size, GDPR footer) before attaching your PDF."
+  ],
+  "donts": [
+    "Never conceal sponsorship needs expecting to 'surprise them at offer stage'.",
+    "Avoid saying 'I love visiting your city as a tourist' as your main motivation.",
+    "Do not send a US Letter photo-free resume where local norms differ blindly without checking."
+  ],
+  "relatedTools": [
+    { "label": "Country CV Comparator", "href": "/tools/country-cv-comparator" },
+    { "label": "Country CV Checklist", "href": "/tools/country-cv-checklist" },
+    { "label": "Remote Timezone Planner", "href": "/tools/remote-timezone-planner" }
+  ],
+  "faqs": [
+    { "q": "Should I put my current home country phone number?", "a": "Yes—always format with the full international country code (e.g., +90, +91, +49) and verify WhatsApp/email reachability." },
+    { "q": "Should I mention whether I need relocation money?", "a": "Keep relocation package negotiation out of the initial cover letter; focus first on earning the interview and proving clear role fit." }
+  ]
+}

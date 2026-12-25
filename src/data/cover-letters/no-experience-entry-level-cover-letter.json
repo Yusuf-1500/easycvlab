@@ -1,0 +1,37 @@
+{
+  "scenario": "No Experience / Entry-Level",
+  "category": "Early Career",
+  "targetAudience": "Students, recent graduates, bootcamp alumni, and first-time corporate applicants.",
+  "title": "Entry-Level Cover Letter Example (No Formal Experience)",
+  "description": "Learn how to write a credible entry-level cover letter with zero full-time experience by spotlighting internships, academic capstones, part-time grit, and fast learning.",
+  "lastUpdated": "December 2026",
+  "idealLength": "200 - 270 words",
+  "overview": "When hiring graduates or junior staff, employers do not expect a decade of enterprise results—they screen for coachability, follow-through, clear writing, and genuine effort. Your strongest proof comes from hands-on coursework, student clubs, freelance projects, or part-time service jobs where you showed reliability.",
+  "subjectLine": "Application for [Junior Role Title] - [Your Name]",
+  "structure": [
+    { "part": "Clear Role Opening", "purpose": "State your degree/training milestone and genuine interest in this specific company." },
+    { "part": "Project or Internship Proof", "purpose": "Walk through one concrete deliverable you built, researched, or shipped." },
+    { "part": "Work Ethic & Teamwork", "purpose": "Briefly cite a part-time role, club, or volunteer win proving dependability under pressure." },
+    { "part": "Confident Close", "purpose": "Thank the reader cleanly without begging or apologizing." }
+  ],
+  "sampleLetter": "Dear [Hiring Manager Name],\n\nI am excited to apply for the Marketing Assistant position at [Company Name]. As a recent B.A. Communications graduate from [University], I have focused my coursework and hands-on projects on SEO research, social content scheduling, and Google Analytics reporting.\n\nDuring my final semester capstone, I partnered with a local nonprofit to overhaul its email newsletter and landing page copy, lifting monthly event sign-ups by 34% across a 2,500-subscriber list. Alongside my studies, I worked 20 hours per week in campus hospitality - managing peak weekend shifts while maintaining a 3.6 GPA and meeting every assignment deadline.\n\nI admire how [Company Name] breaks down technical products into approachable educational guides, and I would love to bring my writing discipline, fast research habits, and curiosity to your content team.\n\nThank you for considering my application. I look forward to the opportunity to speak with you.\n\nBest regards,\n[Your Full Name]\n[Your Email] | [Your Phone] | [LinkedIn / Portfolio URL]",
+  "dos": [
+    "Show exact numbers from class capstones, hackathons, tutoring, or student societies.",
+    "Proofread twice - clean, concise writing already outperforms half of entry-level applications.",
+    "Demonstrate you actually opened the company website and noticed one real product or article."
+  ],
+  "donts": [
+    "Do not write 'I have no experience yet, please give me a chance'.",
+    "Avoid fluffy adjectives ('hardworking, passionate, fast learner') with zero examples.",
+    "Do not copy an identical template without swapping the company-specific sentence."
+  ],
+  "relatedTools": [
+    { "label": "Cover Letter Generator", "href": "/tools/cover-letter-generator" },
+    { "label": "Global GPA Converter", "href": "/tools/global-gpa-converter" },
+    { "label": "CV Readability Checker", "href": "/tools/cv-readability-checker" }
+  ],
+  "faqs": [
+    { "q": "Does non-related part-time work belong in a cover letter?", "a": "Yes—retail, warehouse, tutoring, or hospitality jobs prove punctuality, teamwork, calm communication, and deadline reliability." },
+    { "q": "Who should I address the letter to if no name is listed?", "a": "Write 'Dear Hiring Team,' or 'Dear [Department] Hiring Team,' rather than the outdated 'To Whom It May Concern'." }
+  ]
+}

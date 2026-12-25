@@ -1,0 +1,29 @@
+{
+  "scenario": "Interview Thank-You",
+  "stage": "Post-Interview",
+  "timing": "Within 12 - 24 hours",
+  "title": "Interview Thank-You Email Templates (Short & Memorable)",
+  "description": "Send a crisp, specific thank-you email within 24 hours after an interview to reinforce fit and stay memorable without sounding desperate or generic.",
+  "lastUpdated": "December 2026",
+  "overview": "A strong thank-you note takes under 90 words. Instead of repeating your entire resume, thank the interviewer for one concrete insight you heard, connect one brief proof point to their upcoming priority, and close cleanly.",
+  "subjectOptions": [
+    "Thank you - [Role Title] interview",
+    "Great speaking with you today, [Interviewer Name]",
+    "Following up on our [Role Title] conversation"
+  ],
+  "sampleEmail": "Hi [Interviewer Name],\n\nThank you again for taking the time to speak with me today about the [Role Title] position at [Company Name]. I especially enjoyed hearing how your team is approaching [specific project or challenge discussed].\n\nOur conversation reinforced how closely my experience with [relevant skill/win] aligns with what you need over the next quarter. Please let me know if I can share any additional examples ahead of next steps.\n\nBest regards,\n[Your Name]\n[Phone Number]",
+  "customizationTips": [
+    "Reference one exact detail only someone who paid attention in the call would remember.",
+    "Send an individual short note to each panelist rather than pasting one group email.",
+    "Proofread interviewer names and company spelling carefully before hitting send."
+  ],
+  "avoidPhrases": [
+    "I really, really need this job.",
+    "Sorry I messed up the answer about...",
+    "Please hire me - I will work harder than anyone."
+  ],
+  "faqs": [
+    { "q": "Does a thank-you email actually help?", "a": "It rarely overrides a weak interview, yet when two finalists score closely, a crisp, thoughtful follow-up reinforces professionalism and communication clarity." },
+    { "q": "What if I do not have the interviewer's email address?", "a": "Send one warm note to your recruiter coordinator asking them to pass your thanks along to the hiring manager." }
+  ]
+}

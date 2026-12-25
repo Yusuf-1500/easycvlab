@@ -1,0 +1,37 @@
+{
+  "scenario": "Career Change",
+  "category": "Transitions",
+  "targetAudience": "Professionals pivoting industries or job functions without the exact prior title.",
+  "title": "Career Change Cover Letter Example & Transferable Skills Guide",
+  "description": "Write a convincing career-change cover letter that bridges transferable outcomes, recent reskilling, and real motivation instead of apologizing for missing titles.",
+  "lastUpdated": "December 2026",
+  "idealLength": "220 - 300 words",
+  "overview": "Career changers often fail in the first two lines by apologizing for lacking a traditional title. Hiring managers care about risk reduction: prove you already executed the core skills under a different job title, show concrete training or portfolio proof, and state clearly why this specific industry is your deliberate next step.",
+  "subjectLine": "Application: [Target Job Title] - [Your Name] (Transferable Background in [Core Skill])",
+  "structure": [
+    { "part": "Opening Hook", "purpose": "Name the target role, your deliberate pivot, and the single strongest transferable overlap." },
+    { "part": "Proof Bridge (1 Concrete Win)", "purpose": "Tie a past measurable outcome directly to a top problem inside the new job description." },
+    { "part": "Reskilling Signal", "purpose": "Highlight certifications, practical projects, or volunteer work proving real commitment (not just curiosity)." },
+    { "part": "Forward-Looking Close", "purpose": "Explain why this company fits your long-term track and invite a focused conversation." }
+  ],
+  "sampleLetter": "Dear [Hiring Manager Name],\n\nI am writing to apply for the Junior Data Analyst role at [Company Name]. Over the past four years as an Operations Coordinator in retail logistics, the part of my job that consistently created the biggest win was turning messy spreadsheet exports into clear staffing and inventory decisions - which sparked my deliberate transition into full-time analytics.\n\nAt [Previous Employer], I redesigned weekly fulfillment trackers covering six regional warehouses, reducing reporting time by 10 hours per week and helping cut late-shipment penalties by 16%. To back up those instincts with technical depth, I completed the Microsoft Power BI Data Analyst (PL-300) certification and built two public SQL and BigQuery retention dashboards (linked on my GitHub).\n\nWhat excites me about [Company Name] is your focus on transparent supply-chain forecasting for mid-market brands. I would bring both practical operational context and ready-to-use SQL/BI execution from week one.\n\nThank you for your time and consideration. I would welcome the chance to discuss how my operations background and analytical training can support your team.\n\nBest regards,\n[Your Full Name]\n[Your Email] | [Your Phone] | [LinkedIn / Portfolio URL]",
+  "dos": [
+    "Highlight measurable wins using the vocabulary of the target job description.",
+    "Include verifiable proof of preparation (live project, course capstones, GitHub, certifications).",
+    "Frame your previous career as a domain advantage, not a detour."
+  ],
+  "donts": [
+    "Never start with 'Although I do not have experience as a...'.",
+    "Avoid saying 'I am bored in my current field' or 'I just want to try something new'.",
+    "Do not retell your entire resume chronologically."
+  ],
+  "relatedTools": [
+    { "label": "Cover Letter Generator", "href": "/tools/cover-letter-generator" },
+    { "label": "ATS Keyword Matcher", "href": "/tools/ats-keyword-matcher" },
+    { "label": "Resume Summary Generator", "href": "/tools/resume-summary-generator" }
+  ],
+  "faqs": [
+    { "q": "How long should a career-change cover letter be?", "a": "Aim for 220 to 300 words across four tight paragraphs. Every sentence should reduce hiring risk." },
+    { "q": "Should I address why I am leaving my old field?", "a": "Briefly and positively in one sentence—focus forward on what pulled you toward the new discipline rather than complaining about your old industry." }
+  ]
+}

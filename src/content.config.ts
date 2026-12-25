@@ -73,4 +73,89 @@ const resumes = defineCollection({
   }),
 });
 
-export const collections = { countries, resumes };
+const coverLetters = defineCollection({
+  loader: glob({ pattern: '*.json', base: './src/data/cover-letters' }),
+  schema: z.object({
+    scenario: z.string(),
+    category: z.string(),
+    targetAudience: z.string(),
+    title: z.string(),
+    description: z.string(),
+    lastUpdated: z.string(),
+    idealLength: z.string(),
+    overview: z.string(),
+    subjectLine: z.string(),
+    structure: z.array(z.object({
+      part: z.string(),
+      purpose: z.string(),
+    })),
+    sampleLetter: z.string(),
+    dos: z.array(z.string()),
+    donts: z.array(z.string()),
+    relatedTools: z.array(z.object({
+      label: z.string(),
+      href: z.string(),
+    })),
+    faqs: z.array(z.object({
+      q: z.string(),
+      a: z.string(),
+    })),
+  }),
+});
+
+const emailScripts = defineCollection({
+  loader: glob({ pattern: '*.json', base: './src/data/email-scripts' }),
+  schema: z.object({
+    scenario: z.string(),
+    stage: z.string(),
+    timing: z.string(),
+    title: z.string(),
+    description: z.string(),
+    lastUpdated: z.string(),
+    overview: z.string(),
+    subjectOptions: z.array(z.string()),
+    sampleEmail: z.string(),
+    customizationTips: z.array(z.string()),
+    avoidPhrases: z.array(z.string()),
+    faqs: z.array(z.object({
+      q: z.string(),
+      a: z.string(),
+    })),
+  }),
+});
+
+const interviewQuestions = defineCollection({
+  loader: glob({ pattern: '*.json', base: './src/data/interview-questions' }),
+  schema: z.object({
+    topic: z.string(),
+    category: z.string(),
+    difficulty: z.string(),
+    title: z.string(),
+    description: z.string(),
+    lastUpdated: z.string(),
+    overview: z.string(),
+    whatTheyTest: z.array(z.string()),
+    answerFramework: z.array(z.object({
+      step: z.string(),
+      tip: z.string(),
+    })),
+    sampleAnswers: z.array(z.object({
+      label: z.string(),
+      answer: z.string(),
+    })),
+    redFlags: z.array(z.string()),
+    questionsToAskBack: z.array(z.string()),
+    faqs: z.array(z.object({
+      q: z.string(),
+      a: z.string(),
+    })),
+  }),
+});
+
+export const collections = {
+  countries,
+  resumes,
+  coverLetters,
+  emailScripts,
+  interviewQuestions,
+};

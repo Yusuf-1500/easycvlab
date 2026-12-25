@@ -1,0 +1,37 @@
+{
+  "scenario": "Remote Job Application",
+  "category": "Remote & Global",
+  "targetAudience": "Candidates competing globally for fully remote or async-first roles.",
+  "title": "Remote Job Cover Letter Example (Async & Timezone Ready)",
+  "description": "Stand out in crowded remote applicant pools by proving self-direction, crisp written communication, async documentation habits, and timezone overlap.",
+  "lastUpdated": "December 2026",
+  "idealLength": "200 - 275 words",
+  "overview": "Remote job postings attract hundreds of applicants globally. Companies screening distributed candidates worry about two risks: silent blockers and weak written updates. Use your cover letter to demonstrate asynchronous communication, timezone overlap with the core team, and measurable output achieved without constant supervision.",
+  "subjectLine": "[Role Title] (Remote - [Your Timezone]) - [Your Name]",
+  "structure": [
+    { "part": "Role + Timezone Signal", "purpose": "Open immediately with role fit, remote readiness, and daily overlap hours." },
+    { "part": "Autonomous Outcome Proof", "purpose": "Share one measurable deliverable completed independently across distributed teams." },
+    { "part": "Async Stack & Habits", "purpose": "Name tools and rhythms (written briefs, Loom demos, Notion specs, clear SLA updates)." },
+    { "part": "Crisp Close", "purpose": "Keep formatting tight - your letter itself is a sample of your remote writing." }
+  ],
+  "sampleLetter": "Dear [Hiring Manager Name],\n\nI am applying for the remote Customer Support Specialist position at [Company Name]. Based in UTC+2 with full overlap across European and US East Coast mornings, I bring three years of experience resolving high-volume B2B SaaS queues independently in distributed teams.\n\nIn my current remote role at [Previous Employer], I manage 50+ daily Zendesk and live-chat tickets at a 96% CSAT score without daily micromanagement. To help teammates in other timezones handle complex escalations faster, I created 25 clear Help Center playbooks and short Loom walkthroughs - cutting repeat Tier-1 tickets by 22%.\n\nAsync-first teams rely on written clarity and proactive status notes, which are core strengths of mine. I am familiar with Notion, Slack, Jira, and Zendesk workflows and thrive when measured on reliable outcomes rather than office hours.\n\nThank you for reviewing my application. I would be glad to share how I can keep [Company Name]'s customers supported smoothly across timezones.\n\nBest regards,\n[Your Full Name]\n[Your Email] | [Your Timezone] | [LinkedIn URL]",
+  "dos": [
+    "Explicitly state your timezone offset and overlap hours with the hiring team.",
+    "Cite measurable independent wins and tools like Notion, Slack, Jira, Linear, or Loom.",
+    "Keep paragraphs short (2-3 sentences max) to mirror great async writing."
+  ],
+  "donts": [
+    "Do not write 'I want this job so I can work in pajamas / travel cheaply'.",
+    "Avoid saying 'I am great at communication' without showing how you document updates.",
+    "Never ignore country eligibility restrictions stated in the remote job ad."
+  ],
+  "relatedTools": [
+    { "label": "Remote Timezone Planner", "href": "/tools/remote-timezone-planner" },
+    { "label": "Job Scam Scanner", "href": "/tools/job-scam-scanner" },
+    { "label": "Cover Letter Generator", "href": "/tools/cover-letter-generator" }
+  ],
+  "faqs": [
+    { "q": "Should I include my location on a remote cover letter?", "a": "Yes—employers still need to confirm tax/payroll jurisdiction and timezone overlap even for remote-first openings." },
+    { "q": "What if I have never worked fully remote before?", "a": "Highlight hybrid days, independent projects, coordinating with vendors/clients in other cities, and strong written status reporting." }
+  ]
+}

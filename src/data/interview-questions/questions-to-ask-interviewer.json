@@ -1,0 +1,46 @@
+{
+  "topic": "Questions to Ask the Interviewer",
+  "category": "Closing & Strategy",
+  "difficulty": "Common",
+  "title": "Smart Questions to Ask an Interviewer (Role, Team & Risk)",
+  "description": "Stand out in the final 10 minutes of any interview by asking sharp questions that uncover 90-day success metrics, workload health, and hidden red flags.",
+  "lastUpdated": "December 2026",
+  "overview": "Interviews run both ways. Saying 'I think you covered everything' signals low curiosity and wastes your single best chance to spot burnout cultures, fuzzy ownership, or unrealistic quotas before accepting a job.",
+  "whatTheyTest": [
+    "Genuine strategic interest in how the team actually operates.",
+    "Preparation depth beyond skimming the homepage tagline.",
+    "Maturity in evaluating role expectations and career growth."
+  ],
+  "answerFramework": [
+    { "step": "Ask About Success (1st Question)", "tip": "Surface clear 90-day and 6-month expectations right away." },
+    { "step": "Probe Team Workflow (2nd Question)", "tip": "Check decision speed, competing priorities, and crunch-week norms." },
+    { "step": "Confirm Process & Timeline (Final)", "tip": "Clarify remaining stages and decision timing so follow-ups stay crisp." }
+  ],
+  "sampleAnswers": [
+    {
+      "label": "For the Hiring Manager",
+      "answer": "1. What would make you look back 90 days after hiring someone and feel confident you made the right choice?\n2. What is the biggest bottleneck or recurring headache this role is meant to relieve first?\n3. How does the team typically handle shifting deadlines or competing requests?"
+    },
+    {
+      "label": "For a Future Teammate / Peer",
+      "answer": "1. What surprised you most about the team or culture after your first few months?\n2. How does work usually get prioritized on a normal Monday vs. a busy launch week?\n3. What is one process you wish the team had time to fix?"
+    },
+    {
+      "label": "For the Recruiter (Early Screen)",
+      "answer": "1. Is this a newly created role or a backfill?\n2. How many interview stages remain and what is your target timeline to make a decision?\n3. What is the approved compensation range and remote/hybrid policy for the position?"
+    }
+  ],
+  "redFlags": [
+    "Asking zero questions ('Nope, I am all good!').",
+    "Asking basic facts listed in sentence one of the website or job description.",
+    "Leading with vacation days or minimum-effort loopholes in the very first call."
+  ],
+  "questionsToAskBack": [
+    "Would you recommend speaking with anyone else on the cross-functional team before a final decision?",
+    "Is there anything in my background you would like me to expand on right now?"
+  ],
+  "faqs": [
+    { "q": "How many questions should I bring?", "a": "Write down 5 to 6 inside our Printable Interview Cheat Sheet, expecting time to ask 2 or 3 thoughtfully." },
+    { "q": "How can I detect a toxic culture from the answer?", "a": "Watch for evasive or defensive answers to workload/turnover questions, or praise strictly for constant weekend heroics." }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "topic": "Why Should We Hire You?",
+  "category": "Fit & Value Pitch",
+  "difficulty": "Common",
+  "title": "How to Answer 'Why Should We Hire You?' With Evidence",
+  "description": "Stand out from generic candidates by mapping two verified achievements directly to the company's biggest 90-day challenge.",
+  "lastUpdated": "December 2026",
+  "overview": "This question is your closing sales argument without arrogance. Rather than listing generic adjectives ('passionate, dedicated, quick learner'), mirror the top 2-3 requirements from the job description and pair each directly with a quantified result you already delivered elsewhere.",
+  "whatTheyTest": [
+    "Whether you understand the real business problem this role exists to solve.",
+    "Proof of immediate impact vs. vague enthusiasm.",
+    "Confidence paired with collaborative cultural fit."
+  ],
+  "answerFramework": [
+    { "step": "Anchor to Their Priority (10 sec)", "tip": "State clearly what seems most critical for success based on the posting and call." },
+    { "step": "Match 2 Proven Strengths (35 sec)", "tip": "Cite two exact skills backed by concrete metrics from past projects." },
+    { "step": "Differentiator + Team Fit (15 sec)", "tip": "Highlight one bonus edge (bilingual fluency, rare tool mix, industry context)." }
+  ],
+  "sampleAnswers": [
+    {
+      "label": "Operations / Analyst Track",
+      "answer": "From our conversation, you need someone who can clean up fragmented reporting fast while partnering comfortably with non-technical managers. First, I have done that exact turnaround before - consolidating 40+ manual supplier feeds into automated dashboards that saved 12 hours a week and slashed reconciliation errors by 92%. Second, my background in logistics means I already speak the language of carrier delays and margins, so you will not spend months ramping me up on domain context. Together, that lets me contribute reliable insight within my first month."
+    }
+  ],
+  "redFlags": [
+    "Saying 'Because I am a hard worker and really need a chance'.",
+    "Trash-talking competing candidates or assuming you know their flaws.",
+    "Listing five soft traits without attaching a single number or real story."
+  ],
+  "questionsToAskBack": [
+    "Based on what we discussed, is there any area of my background you would like me to clarify further?",
+    "What is the biggest bottleneck you hope this new hire removes by month three?"
+  ],
+  "faqs": [
+    { "q": "How do I avoid sounding arrogant?", "a": "Ground every claim in calm facts and verifiable numbers ('I reduced X by Y%') rather than bragging labels ('I am the best developer you will meet')." },
+    { "q": "What if I do not have 100% of the requested experience?", "a": "Focus directly on the 70-80% overlap where you are strong, plus one clear example proving how quickly you mastered an unfamiliar tool previously." }
+  ]
+}

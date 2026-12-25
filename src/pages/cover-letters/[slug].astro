@@ -1,0 +1,204 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import AdSlot from '../../components/AdSlot.astro';
+import { getCollection, type CollectionEntry } from 'astro:content';
+
+export async function getStaticPaths() {
+  const entries = await getCollection('coverLetters');
+  return entries.map((entry) => ({
+    params: { slug: entry.id },
+    props: { entry },
+  }));
+}
+
+interface Props {
+  entry: CollectionEntry<'coverLetters'>;
+}
+
+const { entry } = Astro.props;
+const { data, id } = entry;
+const others = (await getCollection('coverLetters')).filter((x) => x.id !== id).slice(0, 4);
+
+const tocItems = [
+  { id: 'sample', label: 'Copy-Ready Letter' },
+  { id: 'structure', label: 'Paragraph Blueprint' },
+  { id: 'dos-donts', label: 'Dos & Donts' },
+  { id: 'faq', label: 'FAQ' },
+];
+
+const schema = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'Article',
+      headline: data.title,
+      description: data.description,
+      dateModified: data.lastUpdated,
+      mainEntityOfPage: `https://easycvlab.com/cover-letters/${id}`,
+      publisher: { '@type': 'Organization', name: 'EasyCVLab', url: 'https://easycvlab.com' },
+    },
+    {
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://easycvlab.com/' },
+        { '@type': 'ListItem', position: 2, name: 'Cover Letters', item: 'https://easycvlab.com/cover-letters' },
+        { '@type': 'ListItem', position: 3, name: data.scenario, item: `https://easycvlab.com/cover-letters/${id}` },
+      ],
+    },
+    {
+      '@type': 'FAQPage',
+      mainEntity: data.faqs.map((f) => ({
+        '@type': 'Question',
+        name: f.q,
+        acceptedAnswer: { '@type': 'Answer', text: f.a },
+      })),
+    },
+  ],
+};
+---
+
+<BaseLayout title={data.title} description={data.description} schema={schema}>
+  <section class="border-b border-slate-200 bg-white">
+    <div class="mx-auto max-w-6xl px-4 py-12 sm:px-6">
+      <nav class="text-xs font-medium text-slate-500">
+        <a href="/" class="hover:text-blue-600">Home</a>
+        <span class="mx-2">/</span>
+        <a href="/cover-letters" class="hover:text-blue-600">Cover Letters</a>
+        <span class="mx-2">/</span>
+        <span class="text-slate-800">{data.scenario}</span>
+      </nav>
+      <div class="mt-4 flex flex-wrap items-center justify-between gap-3">
+        <div class="flex flex-wrap items-center gap-2">
+          <span class="rounded-full bg-blue-50 px-3 py-1 text-xs font-semibold text-blue-700">{data.category}</span>
+          <span class="rounded-full bg-slate-100 px-3 py-1 text-xs font-medium text-slate-700">{data.idealLength}</span>
+          <span class="text-xs text-slate-500">Updated: {data.lastUpdated}</span>
+        </div>
+        <button type="button" onclick="window.print()" class="no-print cursor-pointer rounded-lg border border-slate-200 bg-white px-3 py-1.5 text-xs font-semibold text-slate-700 hover:bg-slate-50 transition">
+          Print / Save PDF
+        </button>
+      </div>
+      <h1 class="mt-3 max-w-4xl text-3xl font-extrabold tracking-tight text-slate-900 sm:text-4xl">{data.title}</h1>
+      <p class="mt-4 max-w-3xl text-base leading-relaxed text-slate-600 sm:text-lg">{data.overview}</p>
+      <p class="mt-4 text-xs text-slate-500"><strong>Best for:</strong> {data.targetAudience}</p>
+    </div>
+  </section>
+
+  <div class="mx-auto grid max-w-6xl gap-10 px-4 py-12 sm:px-6 lg:grid-cols-[minmax(0,1fr)_250px]">
+    <article class="space-y-12 text-slate-700 leading-relaxed">
+      <AdSlot size="banner" slot="cl-top" />
+
+      <section id="sample" class="scroll-mt-24">
+        <div class="flex flex-wrap items-center justify-between gap-3">
+          <h2 class="text-2xl font-bold text-slate-900">Copy-Ready Sample Letter</h2>
+          <button id="cl-copy-btn" type="button" class="no-print cursor-pointer rounded-lg bg-blue-600 px-4 py-2 text-xs font-semibold text-white hover:bg-blue-700 transition">
+            Copy Letter
+          </button>
+        </div>
+        <p class="mt-2 rounded-lg bg-slate-100 px-3.5 py-2 text-xs text-slate-700">
+          <strong>Email Subject Line:</strong> {data.subjectLine}
+        </p>
+        <pre id="cl-sample-body" class="mt-4 overflow-x-auto whitespace-pre-wrap rounded-xl border border-slate-300 bg-white p-6 font-sans text-sm leading-relaxed text-slate-800 shadow-xs">{data.sampleLetter}</pre>
+      </section>
+
+      <section id="structure" class="scroll-mt-24">
+        <h2 class="text-2xl font-bold text-slate-900">Recommended Paragraph Blueprint</h2>
+        <ol class="mt-5 space-y-3">
+          {data.structure.map((s, idx) => (
+            <li class="flex gap-4 rounded-xl border border-slate-200 bg-white p-4">
+              <span class="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-blue-600 text-xs font-bold text-white">{idx + 1}</span>
+              <div>
+                <h3 class="font-bold text-slate-900">{s.part}</h3>
+                <p class="mt-1 text-sm text-slate-600">{s.purpose}</p>
+              </div>
+            </li>
+          ))}
+        </ol>
+      </section>
+
+      <AdSlot size="rectangle" slot="cl-mid" />
+
+      <section id="dos-donts" class="scroll-mt-24 grid gap-6 md:grid-cols-2">
+        <div class="rounded-xl border border-emerald-200 bg-emerald-50/40 p-6">
+          <h2 class="text-lg font-bold text-emerald-950">What Works</h2>
+          <ul class="mt-3 list-disc space-y-2 pl-5 text-sm text-slate-700">
+            {data.dos.map((d) => <li>{d}</li>)}
+          </ul>
+        </div>
+        <div class="rounded-xl border border-rose-200 bg-rose-50/40 p-6">
+          <h2 class="text-lg font-bold text-rose-950">What to Avoid</h2>
+          <ul class="mt-3 list-disc space-y-2 pl-5 text-sm text-slate-700">
+            {data.donts.map((d) => <li>{d}</li>)}
+          </ul>
+        </div>
+      </section>
+
+      <section class="no-print rounded-xl border border-blue-200 bg-blue-50/60 p-6">
+        <h2 class="text-lg font-bold text-slate-900">Helpful Tools for This Application</h2>
+        <div class="mt-4 flex flex-wrap gap-2">
+          {data.relatedTools.map((rt) => (
+            <a href={rt.href} class="rounded-lg border border-slate-300 bg-white px-3.5 py-2 text-xs font-semibold text-slate-800 hover:border-blue-400 hover:text-blue-600 transition">
+              {rt.label} &rarr;
+            </a>
+          ))}
+        </div>
+      </section>
+
+      <section id="faq" class="scroll-mt-24">
+        <h2 class="text-2xl font-bold text-slate-900">Frequently Asked Questions</h2>
+        <div class="mt-4 space-y-4">
+          {data.faqs.map((faq) => (
+            <div class="rounded-xl border border-slate-200 bg-white p-5">
+              <h3 class="font-bold text-slate-900">{faq.q}</h3>
+              <p class="mt-2 text-sm text-slate-600">{faq.a}</p>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      <section class="no-print border-t border-slate-200 pt-8">
+        <h2 class="text-lg font-bold text-slate-900">More Cover Letter Scenarios</h2>
+        <div class="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+          {others.map((o) => (
+            <a href={`/cover-letters/${o.id}`} class="rounded-lg border border-slate-200 bg-white p-3.5 text-sm font-semibold text-slate-800 hover:border-blue-300 hover:text-blue-600 transition">
+              {o.data.scenario} &rarr;
+            </a>
+          ))}
+        </div>
+      </section>
+    </article>
+
+    <aside data-pagefind-ignore class="no-print hidden lg:block">
+      <div class="sticky top-24 space-y-5">
+        <nav aria-label="Table of contents" class="rounded-xl border border-slate-200 bg-white p-5 shadow-xs">
+          <p class="text-[11px] font-bold uppercase tracking-wider text-slate-500">On This Page</p>
+          <ul class="mt-3 space-y-2 text-sm">
+            {tocItems.map((item) => (
+              <li><a href={`#${item.id}`} class="block text-slate-600 hover:text-blue-600 transition">{item.label}</a></li>
+            ))}
+          </ul>
+        </nav>
+        <div class="rounded-xl border border-slate-200 bg-slate-900 p-5 text-white">
+          <p class="text-xs font-bold uppercase tracking-wider text-emerald-300">Customize Fast</p>
+          <p class="mt-2 text-sm font-bold">Build a personalized letter</p>
+          <p class="mt-1 text-xs text-slate-300">Fill your title, company, and metrics locally with zero sign-up.</p>
+          <a href="/tools/cover-letter-generator" class="mt-4 inline-flex rounded-lg bg-blue-600 px-3.5 py-2 text-xs font-semibold text-white hover:bg-blue-500 transition">
+            Open Generator &rarr;
+          </a>
+        </div>
+        <AdSlot size="sidebar" slot="cl-sidebar" />
+      </div>
+    </aside>
+  </div>
+
+  <script>
+    const btn = document.getElementById('cl-copy-btn') as HTMLButtonElement | null;
+    const body = document.getElementById('cl-sample-body') as HTMLPreElement | null;
+    if (btn && body) {
+      btn.addEventListener('click', () => {
+        navigator.clipboard?.writeText(body.textContent ?? '');
+        btn.textContent = 'Copied!';
+        setTimeout(() => { btn.textContent = 'Copy Letter'; }, 1200);
+      });
+    }
+  </script>
+</BaseLayout>

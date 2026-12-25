@@ -1,0 +1,29 @@
+{
+  "scenario": "Application Follow-Up",
+  "stage": "Application",
+  "timing": "7 - 10 business days after applying",
+  "title": "Job Application Follow-Up Email Template (Polite Check-In)",
+  "description": "Check in professionally on a silent job application or post-interview delay without coming across as pushy or impatient.",
+  "lastUpdated": "December 2026",
+  "overview": "Recruiting pipelines stall constantly due to busy managers, holidays, or shifting approvals. One polite, concise check-in note sent 7 to 10 business days after applying (or 5 days after a promised update date) shows steady interest while giving the reader an easy out to respond.",
+  "subjectOptions": [
+    "Quick check-in: [Role Title] application",
+    "Following up - [Your Name], [Role Title]",
+    "Checking in on [Role Title] timeline"
+  ],
+  "sampleEmail": "Hi [Recruiter or Hiring Manager Name],\n\nI hope your week is going well. I wanted to follow up briefly on my application for the [Role Title] position submitted on [Date].\n\nI remain very interested in supporting [Company Name]'s work on [short team focus], and I would be glad to provide any additional work samples or answer quick questions about my background.\n\nNo rush if the team is still reviewing candidates - thank you for keeping me updated when you have a moment.\n\nBest regards,\n[Your Name]\n[LinkedIn URL]",
+  "customizationTips": [
+    "Keep the entire message under 100 words so it reads comfortably on mobile.",
+    "Limit follow-ups to once (or twice max after live interviews), then shift energy toward fresh leads.",
+    "Log every follow-up date inside your Kanban Application Tracker."
+  ],
+  "avoidPhrases": [
+    "Did you even read my resume?",
+    "Just bumping this to the top of your inbox for the 4th time.",
+    "I deserve at least a yes or no immediately."
+  ],
+  "faqs": [
+    { "q": "When should I stop following up?", "a": "After one polite check-in with no reply post-application (or two spaced check-ins after live interviews), assume the team moved forward and keep focusing on active leads." },
+    { "q": "Should I re-attach my resume PDF?", "a": "Attaching it again cleanly (if emailing a recruiter directly) saves them from digging back through inbox threads." }
+  ]
+}

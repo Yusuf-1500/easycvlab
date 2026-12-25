@@ -1,0 +1,42 @@
+{
+  "topic": "What Is Your Greatest Weakness?",
+  "category": "Behavioral & Self-Awareness",
+  "difficulty": "Challenging",
+  "title": "How to Answer 'What Is Your Greatest Weakness?' Honestly",
+  "description": "Give a credible, self-aware weakness answer backed by concrete mitigation habits - without fake humblebrags like 'I work too hard'.",
+  "lastUpdated": "December 2026",
+  "overview": "Hiring managers ask this question to test self-awareness, emotional maturity, and coachability. Fake humblebrags ('I am a perfectionist who cares too much') instantly kill credibility. Instead, pick a real, non-fatal skill gap and spend most of your answer detailing the concrete system you built to improve it.",
+  "whatTheyTest": [
+    "Honest self-reflection vs. rehearsed corporate cliches.",
+    "Whether you take active ownership to fix skill gaps instead of blaming teammates.",
+    "That the weakness does not directly disqualify you from core duties of the role."
+  ],
+  "answerFramework": [
+    { "step": "Name One Real Skill Habit (10 sec)", "tip": "Choose a fixable working habit or secondary tool gap - never the #1 core requirement." },
+    { "step": "Brief Honest Example (15 sec)", "tip": "Explain briefly how it showed up before you corrected it." },
+    { "step": "Concrete Mitigation System (35 sec)", "tip": "Show the checklist, coaching, deadline rule, or practice habit you use now and the improved result." }
+  ],
+  "sampleAnswers": [
+    {
+      "label": "Saying 'Yes' Too Quickly / Over-Committing",
+      "answer": "Earlier in my career, I tended to accept ad-hoc requests immediately to be helpful, which occasionally squeezed focus time for bigger project deadlines. To fix that, I built a habit of checking my weekly capacity first, confirming priority trade-offs with my manager, and offering a realistic delivery date instead of an instant yes. Over the past year, that cut rushed revisions sharply and kept every flagship milestone on schedule."
+    },
+    {
+      "label": "Public Speaking / Executive Presentations",
+      "answer": "Speaking spontaneously in front of large executive rooms used to make me rush through data points. I addressed it deliberately by volunteering to run shorter internal demo recaps every two weeks, outlining my three key takeaways upfront, and rehearsing against a two-minute timer beforehand. I am still mindful of pacing, yet stakeholder Q&A calls feel far more calm and clear now."
+    }
+  ],
+  "redFlags": [
+    "Saying 'I do not really have any weaknesses'.",
+    "Using tired cliches like 'I work too hard' or 'I am too much of a perfectionist'.",
+    "Naming a fatal core flaw (e.g., an accountant saying 'I am terrible with numbers and details')."
+  ],
+  "questionsToAskBack": [
+    "How does feedback typically work on this team - regular check-ins or quarterly reviews?",
+    "What skills tend to separate someone who ramps quickly here?"
+  ],
+  "faqs": [
+    { "q": "Can I mention a technical tool I am still learning?", "a": "Yes—if it is listed as a 'nice-to-have' rather than the central requirement, note your current foundation and exact course/project steps underway." },
+    { "q": "How long should this answer take?", "a": "Keep it tight: 45 to 60 seconds total, devoting over half the time to the solution habit." }
+  ]
+}

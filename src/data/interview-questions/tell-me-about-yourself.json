@@ -1,0 +1,42 @@
+{
+  "topic": "Tell Me About Yourself",
+  "category": "Opening & Pitch",
+  "difficulty": "Common",
+  "title": "How to Answer 'Tell Me About Yourself' (Present-Past-Future)",
+  "description": "Structure the classic 60-to-90-second opening pitch using Present-Past-Future without reciting your whole biography or hobbies.",
+  "lastUpdated": "December 2026",
+  "overview": "This opening prompt sets the tone for the entire interview. Recruiters are not asking for your childhood story or a chronological read-through of your CV—they want a confident 60-to-90-second summary proving why your current strengths connect naturally to this exact role.",
+  "whatTheyTest": [
+    "Whether you can communicate clearly and concisely under light pressure.",
+    "Whether your core career trajectory matches the role priorities.",
+    "Your confidence, energy, and genuine preparation for this specific company."
+  ],
+  "answerFramework": [
+    { "step": "Present (20 sec)", "tip": "Name your current role/focus, years of context, and one standout recent metric." },
+    { "step": "Past (25 sec)", "tip": "Share 1-2 foundational experiences or skills from earlier roles that prove depth." },
+    { "step": "Future (20 sec)", "tip": "Connect why THIS specific role and company are your logical next chapter." }
+  ],
+  "sampleAnswers": [
+    {
+      "label": "Experienced Professional (Mid-Level)",
+      "answer": "I am currently a Data Analyst at Northbridge Logistics, where I build SQL and Power BI dashboards tracking carrier SLAs and margins across eight hubs - most recently cutting weekly manual reporting by 12 hours and flagging route delays that dropped late shipments by 17%. Before that, I spent two years in retail analytics modeling customer retention and cohort behavior in Python. I really enjoy turning messy operational feeds into decisions teams act on quickly, which is why your opening focused on unifying self-serve analytics immediately stood out to me."
+    },
+    {
+      "label": "Recent Graduate / Entry-Level",
+      "answer": "I recently graduated with a B.A. in Communications, where I focused heavily on digital content, SEO research, and audience analytics. For my senior capstone, I rebuilt a local nonprofit's email flows and landing copy, lifting monthly event sign-ups by 34%. Outside class, I balanced a 20-hour hospitality role that sharpened my teamwork and calm execution during busy shifts. Now I am excited to join a structured marketing team like yours where I can bring strong writing and fast research habits from day one."
+    }
+  ],
+  "redFlags": [
+    "Talking continuously for 4+ minutes or reciting every job back to high school.",
+    "Oversharing personal life stories unrelated to job performance.",
+    "Reading your resume bullet-by-bullet word for word."
+  ],
+  "questionsToAskBack": [
+    "What prompted the team to hire for this role right now?",
+    "Which priority from the job description will matter most in the first 90 days?"
+  ],
+  "faqs": [
+    { "q": "How long should my 'Tell me about yourself' answer be?", "a": "Aim strictly for 60 to 90 seconds (roughly 140 to 200 spoken words). Practice out loud inside our STAR Builder & Pace Timer." },
+    { "q": "Should I end by handing control back?", "a": "Yes—finishing with 'Happy to dive deeper into any of those projects' gives the interviewer an easy next prompt." }
+  ]
+}
