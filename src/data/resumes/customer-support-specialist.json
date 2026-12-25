@@ -1,0 +1,51 @@
+{
+  "role": "Customer Support Specialist",
+  "industry": "Customer Experience",
+  "experienceLevel": "Entry to Mid-Level (1-4 Years)",
+  "title": "Customer Support Specialist Resume Example & CSAT Keywords",
+  "description": "ATS-ready Customer Support resume example featuring Zendesk/Intercom keywords, CSAT, FRT, SLA metrics, ticket volume examples, and copyable plain-text template.",
+  "lastUpdated": "December 2026",
+  "overview": "Great Customer Support resumes go far beyond stating 'friendly communicator'. Hiring leads evaluate operational metrics—tickets resolved per day, Customer Satisfaction (CSAT), First Response Time (FRT), SLA compliance, and help-center documentation that prevents repeat tickets.",
+  "recommendedFormat": "Reverse-Chronological (Metrics Led)",
+  "idealLength": "1 page",
+  "topKeywords": ["Zendesk", "Intercom", "Salesforce Service Cloud", "Freshdesk", "CSAT", "NPS", "SLA Compliance", "First Response Time (FRT)", "Ticket Triage", "De-escalation", "Omnichannel Support", "Live Chat", "Technical Troubleshooting", "Knowledge Base", "Help Center Documentation", "Bug Reproduction", "Jira", "Customer Retention"],
+  "certifications": [
+    "Zendesk Support Administrator Certification",
+    "HubSpot Service Hub Software Certification",
+    "ITIL 4 Foundation (for IT/Technical Helpdesk)",
+    "Salesforce Certified Service Cloud Consultant"
+  ],
+  "bulletComparisons": [
+    {
+      "weak": "Answered customer emails, chats, and phone calls and tried to keep users happy.",
+      "strong": "Resolved 55+ omnichannel tickets daily across Zendesk email and live chat, sustaining a 96.4% CSAT score and 18-minute median first response time.",
+      "why": "Replaces vague kindness claims with daily volume, channel coverage, CSAT, and FRT speed."
+    },
+    {
+      "weak": "Wrote help articles when customers kept asking the same question.",
+      "strong": "Authored 28 self-service Help Center guides on billing and SSO setup, cutting Tier-1 repeat ticket volume by 23% over two quarters.",
+      "why": "Shows proactive ticket deflection that scales the entire support team."
+    },
+    {
+      "weak": "Reported software problems to developers.",
+      "strong": "Reproduced and logged high-priority bugs in Jira with HAR files and step-by-step videos, reducing average engineering escalation cycle time by 35%.",
+      "why": "Demonstrates technical rigor bridging customer pain and product fixes."
+    }
+  ],
+  "sampleResume": "SOFIA ALVAREZ\nMadrid, Spain (Remote EU) | +34 600 555 219 | sofia.alvarez@example.com | linkedin.com/in/sofiaalvarez-cx\n\nPROFESSIONAL SUMMARY\nBilingual (English C1 / Spanish Native) Customer Support Specialist with 3+ years supporting B2B SaaS users via Zendesk, Intercom, and live chat. Consistently hits top-quartile CSAT and SLA targets while deflecting repeat tickets through clear documentation and accurate technical bug escalation.\n\nSKILLS & TOOLS\nSupport Platforms: Zendesk, Intercom, Freshdesk, Jira, Slack, Notion, Stripe Dashboard\nCore Strengths: Tier-1/Tier-2 Troubleshooting, Billing & Refunds, SLA Management, Escalation De-escalation, Help Center Writing, Onboarding Walkthroughs\nMetrics: CSAT, FRT, Resolution Time, Deflection Rate, Retention\nLanguages: Spanish (Native), English (C1 Fluent)\n\nEXPERIENCE\nCustomer Support Specialist | CloudDesk SaaS | Remote (Madrid, Spain) | 04/2024 - Present\n- Resolve 55+ daily inquiries across email, live chat, and priority Slack channels while maintaining 96.4% CSAT and 99% SLA adherence.\n- Reduced median First Response Time from 42 minutes to 18 minutes by creating 35 reusable Zendesk macros and tag routing triggers.\n- Authored 28 searchable Help Center tutorials for billing and SSO integrations, lowering Tier-1 repeat questions by 23%.\n- Partner with engineering via structured Jira bug reports (logs, Loom videos, repro steps), shrinking escalation resolution time by 35%.\n\nCustomer Service Associate | Iberia Mobile Retail | Madrid, Spain | 09/2022 - 03/2024\n- Handled 70+ daily phone and chat cases covering SIM activation, plan upgrades, and billing disputes with 88% first-contact resolution.\n- De-escalated cancellation requests by matching usage plans cleanly, retaining 19% of at-risk monthly accounts.\n\nEDUCATION\nB.A. in Communication Studies | Complutense University of Madrid | 06/2022",
+  "sectionTips": [
+    { "heading": "Put Languages Near the Top", "tip": "Remote European and global support teams filter heavily by exact CEFR fluency across English, Spanish, German, French, or Arabic." },
+    { "heading": "List Support Ticket Volume", "tip": "Include daily ticket load and channel mix (phone, chat, email) so hiring leads see you handle real queue pace." },
+    { "heading": "Highlight Cross-Team Bridges", "tip": "Mention Jira/Linear bug escalation or product feedback tagging to stand out for higher-paying Tier-2 SaaS roles." }
+  ],
+  "relatedCountries": [
+    { "label": "Spain CV Format", "slug": "spain-cv-format" },
+    { "label": "Ireland CV Format", "slug": "ireland-cv-format" },
+    { "label": "Netherlands CV Format", "slug": "netherlands-cv-format" },
+    { "label": "US Resume Format", "slug": "united-states-cv-format" }
+  ],
+  "faqs": [
+    { "q": "What if I do not remember my exact CSAT score?", "a": "Use verifiable operational facts you do know—average daily queue volume, shift hours, SLA response target, number of help guides authored, or onboarding calls completed." },
+    { "q": "Can retail or hospitality experience count for remote SaaS support?", "a": "Yes—emphasize high-volume conflict de-escalation, fast queue handling, POS/CRM accuracy, and empathy under pressure." }
+  ]
+}

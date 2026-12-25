@@ -1,0 +1,50 @@
+{
+  "role": "Sales Representative",
+  "industry": "Sales & Growth",
+  "experienceLevel": "Mid-Level (2-6 Years)",
+  "title": "Sales Representative Resume Example, Quota & CRM Keywords",
+  "description": "High-converting Sales Representative resume sample packed with quota attainment, ARR, pipeline, Salesforce/HubSpot CRM keywords, and before/after revenue bullets.",
+  "lastUpdated": "December 2026",
+  "overview": "Sales hiring managers scan resumes with one lens: can this person reliably build pipeline and close revenue? Lead directly with quota attainment percentages, annual bookings (ARR), average deal size, sales cycle length, and CRM discipline rather than soft traits like 'people person'.",
+  "recommendedFormat": "Reverse-Chronological (Revenue Numbers First)",
+  "idealLength": "1 page (2 for enterprise AE)",
+  "topKeywords": ["B2B Sales", "Quota Attainment", "Pipeline Generation", "Salesforce CRM", "HubSpot CRM", "Cold Outreach", "Discovery Calls", "MEDDIC", "SPIN Selling", "Contract Negotiation", "Account Expansion", "Upselling & Cross-Selling", "Forecast Accuracy", "Territory Management", "SalesLoft", "Apollo.io", "Annual Recurring Revenue (ARR)", "Closing Ratio"],
+  "certifications": [
+    "HubSpot Inbound Sales Certification",
+    "Salesforce Sales Operations / CRM Basics",
+    "MEDDICC / Sandler / Challenger Sales Training"
+  ],
+  "bulletComparisons": [
+    {
+      "weak": "Called leads, gave product demos, and sold software to businesses.",
+      "strong": "Exceeded $650K annual new-business quota by 124% ($806K closed-won ARR), finishing #2 out of 18 Account Executives across North America.",
+      "why": "Gives quota target, exact attainment, closed dollar volume, and peer ranking."
+    },
+    {
+      "weak": "Used cold email and LinkedIn to look for new prospects.",
+      "strong": "Generated $1.9M in self-sourced qualified pipeline via personalized multi-touch email and LinkedIn sequences, lifting reply rates from 3.1% to 7.8%.",
+      "why": "Demonstrates repeatable outbound discipline backed by conversion lift."
+    },
+    {
+      "weak": "Kept Salesforce updated and worked with customer success after closing.",
+      "strong": "Maintained 95%+ forecast accuracy in Salesforce and built clean handoff briefs with CS teams, cutting 90-day new-logo churn to under 3%.",
+      "why": "Shows revenue quality and leadership trust, not just deal volume."
+    }
+  ],
+  "sampleResume": "MARCUS REID\nChicago, IL | +1 (555) 892-3104 | marcus.reid@example.com | linkedin.com/in/marcusreid-sales\n\nPROFESSIONAL SUMMARY\nQuota-crushing B2B Sales Representative with 4+ years of full-cycle SaaS and mid-market closing experience. Proven track record achieving 118%-124% of annual quota, sourcing $1.9M+ in self-generated pipeline, and guiding complex multi-stakeholder deals smoothly via Salesforce and MEDDIC discovery.\n\nSALES SKILLS & STACK\nMethodologies: Full-Cycle Closing, MEDDIC, SPIN Selling, Discovery & Demos, Value-Based Negotiation, Territory Planning, Executive Prospecting\nCRM & Tools: Salesforce, HubSpot CRM, Gong, Outreach, SalesLoft, LinkedIn Sales Navigator, ZoomInfo, DocuSign\n\nEXPERIENCE\nAccount Executive (Mid-Market) | BeaconOps Software | Chicago, IL | 01/2024 - Present\n- Closed $806K in net-new ARR against a $650K quota (124% attainment), ranking #2 of 18 regional Account Executives.\n- Self-sourced $1.9M in qualified pipeline using targeted Outreach and LinkedIn sequences, raising prospect reply rates from 3.1% to 7.8%.\n- Shortened average sales cycle from 68 days to 49 days by mapping economic buyers and security sign-offs early with MEDDIC.\n- Maintained 95%+ quarterly forecast accuracy in Salesforce and led seamless post-sale handoffs keeping 90-day churn under 3%.\n\nSales Development Representative (SDR) | FleetGrid Logistics | Chicago, IL | 06/2022 - 12/2023\n- Averaged 132% of monthly SQL quota (24+ qualified demos booked/month) through 60 daily calls and tailored email cadences.\n- Promoted to Account Executive in 18 months after generating $1.4M in closed-won team revenue.\n\nEDUCATION\nB.S. in Business Administration | Indiana University | 05/2022",
+  "sectionTips": [
+    { "heading": "Use Hard Quota Percentages", "tip": "Always anchor closed dollars beside target quota (e.g., $800K closed / 124% of quota) so reviewers see real benchmark performance." },
+    { "heading": "Clarify Sales Cycle & Deal Size", "tip": "Transactional 1-week sales differ wildly from 9-month enterprise procurement—state typical ACV and cycle length." },
+    { "heading": "Highlight Promotion Speed", "tip": "Moving from SDR/BDR to AE in 12-18 months is one of the strongest signals in tech sales recruiting." }
+  ],
+  "relatedCountries": [
+    { "label": "US Resume Format", "slug": "united-states-cv-format" },
+    { "label": "UK CV Format", "slug": "united-kingdom-cv-format" },
+    { "label": "Canada Resume Format", "slug": "canada-cv-format" },
+    { "label": "Australia Resume Format", "slug": "australia-cv-format" }
+  ],
+  "faqs": [
+    { "q": "What if I work in commission sales without strict quota numbers?", "a": "Share monthly unit volume, average ticket size, customer conversion rate, year-over-year territory growth, or retention percentage." },
+    { "q": "Should I name my CRM and outbound software explicitly?", "a": "Yes—employers routinely filter applicants for Salesforce, HubSpot, Sales Navigator, Gong, or Apollo so onboarding takes days rather than months." }
+  ]
+}

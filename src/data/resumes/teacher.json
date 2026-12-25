@@ -1,0 +1,51 @@
+{
+  "role": "Teacher",
+  "industry": "Education",
+  "experienceLevel": "Mid-Level (3-7 Years)",
+  "title": "Teacher Resume Example, Classroom Metrics & Keywords",
+  "description": "Free Teacher resume example with state license placement, differentiated instruction, IEP/504, assessment metrics, EdTech keywords, and copyable plain-text CV.",
+  "lastUpdated": "December 2026",
+  "overview": "School principals and hiring committees scan teaching resumes rapidly for three essentials: active teaching licensure/endorsements, grade-band and subject fit, and measurable evidence of student growth and classroom management. Replace vague statements about 'loving to teach' with assessment gains, curriculum design, and parent communication.",
+  "recommendedFormat": "Reverse-Chronological (Licensure First)",
+  "idealLength": "1-2 pages",
+  "topKeywords": ["Curriculum Development", "Differentiated Instruction", "Classroom Management", "Formative Assessment", "Summative Assessment", "IEP & 504 Accommodations", "Lesson Planning", "Student Engagement", "Literacy & Numeracy", "Parent-Teacher Communication", "Google Classroom", "Canvas LMS", "Social-Emotional Learning (SEL)", "ESOL / ESL Support", "Data-Driven Instruction", "Collaborative PLC", "Rubric Design", "Mentoring"],
+  "certifications": [
+    "Active State / National Teaching License (QTS in UK, Provincial Cert in CA)",
+    "ESL / TESOL / CELTA Endorsement",
+    "Special Education / Reading Specialist Endorsement",
+    "CPR & First Aid / Safeguarding Certified"
+  ],
+  "bulletComparisons": [
+    {
+      "weak": "Taught math lessons and graded tests for middle school students.",
+      "strong": "Delivered standards-aligned Grade 7 mathematics instruction for 115 students across 5 sections, raising state benchmark proficiency from 62% to 78% in one academic year.",
+      "why": "Includes subject, grade level, class load, and concrete student mastery gain."
+    },
+    {
+      "weak": "Helped students who had different learning needs.",
+      "strong": "Implemented differentiated small-group stations and IEP/504 accommodations for 14 diverse learners, closing reading-comprehension gaps by an average of 1.3 grade levels.",
+      "why": "Names exact inclusive teaching strategies and measured progress."
+    },
+    {
+      "weak": "Used Google Classroom and communicated with parents.",
+      "strong": "Streamlined weekly family updates and rubric feedback in Google Classroom, increasing parent conference participation from 68% to 91%.",
+      "why": "Connects EdTech tool usage straight to stronger family engagement."
+    }
+  ],
+  "sampleResume": "HANNAH CARTER, M.Ed.\nDenver, CO | +1 (555) 704-9821 | hannah.carter@example.com | linkedin.com/in/hannahcarter-edu\nLicensed Secondary Mathematics & STEM Educator (Active Colorado Initial/Professional License)\n\nPROFESSIONAL SUMMARY\nStudent-focused Middle School Teacher (M.Ed.) with 5 years of classroom experience teaching Grades 6-8 Mathematics and STEM electives. Skilled in data-driven differentiated instruction, IEP/504 collaboration, and restorative classroom management with a proven record of lifting student benchmark proficiency.\n\nLICENSES & ENDORSEMENTS\n- Colorado Teaching License: Middle School Mathematics (Grades 6-8) - Active\n- Culturally & Linguistically Diverse (CLD) / ESL Endorsement\n- First Aid, CPR & AED Certified\n\nCORE TEACHING SKILLS\nInstruction: Differentiated Instruction, Standards-Based Grading, Inquiry Learning, IEP/504 Accommodations, Formative Assessment, Restorative Practices\nEdTech & Tools: Google Classroom, Canvas LMS, Desmos, Khan Academy, IXL, SMART Board, Excel\n\nTEACHING EXPERIENCE\nGrade 7 Mathematics Teacher | Oakridge Middle School | Denver, CO | 08/2023 - Present\n- Plan and teach standards-aligned math lessons for 115 students across 5 daily sections, lifting end-of-year benchmark proficiency from 62% to 78%.\n- Design tiered math stations and IEP/504 visual scaffolds supporting 14 diverse learners and 9 multilingual students.\n- Facilitate weekly Professional Learning Community (PLC) data reviews to align common unit assessments across 4 teachers.\n- Maintain bi-weekly family progress digests via Google Classroom, boosting parent conference turnout from 68% to 91%.\n\nGrade 6 Math & Science Teacher | Pineview Charter Academy | Aurora, CO | 08/2021 - 07/2023\n- Built hands-on STEM robotics elective enrolling 48 students and coached the school team to 2nd place at the regional showcase.\n- Reduced classroom office referrals by 34% by introducing clear visual routines and proactive restorative check-ins.\n\nEDUCATION\nM.Ed. in Curriculum & Instruction | University of Colorado Denver | 05/2021\nB.S. in Mathematics | Colorado State University | 05/2019",
+  "sectionTips": [
+    { "heading": "Show Licenses Immediately", "tip": "Schools filter strictly by active license, QTS, or subject endorsement—place it right beneath your name." },
+    { "heading": "Specify Grade & Class Size", "tip": "State exact age group, section counts, and student totals so principals judge classroom scope rapidly." },
+    { "heading": "Add Extracurricular Impact", "tip": "Coaching, robotics clubs, tutoring, or mentoring committees often tip hiring decisions at K-12 schools." }
+  ],
+  "relatedCountries": [
+    { "label": "US Resume Format", "slug": "united-states-cv-format" },
+    { "label": "UK CV Format", "slug": "united-kingdom-cv-format" },
+    { "label": "Australia Resume Format", "slug": "australia-cv-format" },
+    { "label": "UAE CV Format", "slug": "uae-cv-format" }
+  ],
+  "faqs": [
+    { "q": "Should a Teacher resume be 1 or 2 pages?", "a": "Two clean pages is widely accepted in education—especially once you have 4+ years of classroom roles, endorsements, committees, and extracurricular leadership." },
+    { "q": "What should student teachers put first?", "a": "List your teaching license/program status and Student Teaching placements prominently with grade bands, subjects taught, and solo-teaching weeks." }
+  ]
+}

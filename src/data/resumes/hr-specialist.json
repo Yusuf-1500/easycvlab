@@ -1,0 +1,51 @@
+{
+  "role": "HR Specialist",
+  "industry": "Human Resources",
+  "experienceLevel": "Mid-Level (3-6 Years)",
+  "title": "HR Specialist Resume Example, HRIS Keywords & Guide",
+  "description": "ATS-friendly Human Resources Specialist resume example covering Workday/BambooHR, recruiting metrics, onboarding, labor compliance, SHRM/CIPD certs, and bullet rewrites.",
+  "lastUpdated": "December 2026",
+  "overview": "Human Resources hiring teams reward measurable operational reliability: time-to-fill reduction, onboarding completion, retention gains, HRIS accuracy, and spotless employment-law compliance. Show how your people programs improved business outcomes rather than repeating 'handled HR tasks'.",
+  "recommendedFormat": "Reverse-Chronological (Metrics & Compliance)",
+  "idealLength": "1-2 pages",
+  "topKeywords": ["HRIS", "Workday", "BambooHR", "Greenhouse ATS", "Full-Cycle Recruiting", "Onboarding", "Employee Relations", "Performance Management", "Labor Law Compliance", "Compensation Benchmarking", "Payroll Coordination", "Benefits Administration", "Engagement Surveys", "Retention Strategy", "Policy Development", "GDPR / Data Privacy", "Time-to-Fill", "Conflict Resolution"],
+  "certifications": [
+    "SHRM-CP (Society for Human Resource Management)",
+    "PHR (Professional in Human Resources - HRCI)",
+    "CIPD Level 5 / Level 7 (UK & Europe)",
+    "Workday / Greenhouse Admin Training"
+  ],
+  "bulletComparisons": [
+    {
+      "weak": "Scheduled interviews, posted jobs, and helped onboard new employees.",
+      "strong": "Managed full-cycle recruiting and onboarding for 65+ annual hires across engineering and operations, cutting average time-to-fill from 46 days to 31.",
+      "why": "Combines volume, department scope, and concrete hiring speed gain."
+    },
+    {
+      "weak": "Handled employee questions about policies, benefits, and leaves.",
+      "strong": "Consolidated policy FAQs and leave workflows inside BambooHR, dropping repetitive HR ticket volume by 38% across a 280-person workforce.",
+      "why": "Turns reactive admin work into scalable employee-service efficiency."
+    },
+    {
+      "weak": "Ran annual engagement surveys for staff.",
+      "strong": "Launched semi-annual pulse surveys (89% participation) and partnered with managers on action plans, lifting voluntary retention by 7 percentage points.",
+      "why": "Links people analytics directly to measurable retention impact."
+    }
+  ],
+  "sampleResume": "PRIYA NAIR, SHRM-CP\nDublin, Ireland | +353 87 555 0194 | priya.nair@example.com | linkedin.com/in/priyanair-hr\n\nPERSONAL PROFILE\nSHRM-CP certified HR Specialist with 4+ years of generalist and talent-operations experience supporting 250-350 employee European organizations. Experienced across Workday, BambooHR, full-cycle recruitment, structured onboarding, employee relations, and GDPR-compliant employment documentation.\n\nCORE HR SKILLS & SYSTEMS\nHR Tech: Workday HCM, BambooHR, Greenhouse ATS, Lattice, DocuSign, Excel\nPeople Ops: Full-Cycle Recruiting, Onboarding & Offboarding, Employee Relations, Leave Management, Policy Drafting, Benefits Admin, Engagement Pulse Surveys, EU/Irish Employment Law\n\nEMPLOYMENT HISTORY\nHR Specialist | Emerald Tech Solutions | Dublin, Ireland | 05/2024 - Present\n- Support HR operations, onboarding, and policy guidance for a 280-person hybrid team across Ireland, the UK, and Germany.\n- Managed 65+ annual requisitions in Greenhouse ATS, lowering average time-to-fill from 46 days to 31 while keeping offer acceptance at 86%.\n- Redesigned digital onboarding workflows inside BambooHR, raising 30-day new-hire readiness scores from 74% to 92% and cutting manual HR emails by 38%.\n- Coordinated annual engagement surveys (89% completion) and coached team leads on retention plans, lifting annual retention by 7 percentage points.\n\nHR Coordinator | Liffey Health Group | Dublin, Ireland | 07/2022 - 04/2024\n- Administered contracts, right-to-work verification checks, probation reviews, and payroll change logs with 99.8% accuracy.\n- Supported external HR compliance audits and GDPR record retention reviews with zero documentation findings.\n\nEDUCATION\nMSc in Human Resource Management | University College Dublin | 06/2022\n\nCERTIFICATIONS\nSHRM-CP (Active) | CIPD Level 5 Associate Member",
+  "sectionTips": [
+    { "heading": "State Headcount Supported", "tip": "Always specify whether you supported 40, 300, or 3,000 employees and how many countries/states were covered." },
+    { "heading": "Highlight Exact HRIS Tools", "tip": "Workday, BambooHR, SAP SuccessFactors, HiBob, and ADP are top ATS filter terms across HR hiring." },
+    { "heading": "Respect Confidentiality", "tip": "Never name specific employees or sensitive grievance details inside bullet examples—stick to anonymized volume and policy outcomes." }
+  ],
+  "relatedCountries": [
+    { "label": "Ireland CV Format", "slug": "ireland-cv-format" },
+    { "label": "UK CV Format", "slug": "united-kingdom-cv-format" },
+    { "label": "US Resume Format", "slug": "united-states-cv-format" },
+    { "label": "Germany Lebenslauf", "slug": "germany-cv-format" }
+  ],
+  "faqs": [
+    { "q": "Is SHRM-CP or CIPD better on an HR CV?", "a": "SHRM-CP and PHR dominate North America; CIPD is the recognized gold standard in the UK, Ireland, and much of the Middle East." },
+    { "q": "Can I combine recruiting and HR generalist skills on one page?", "a": "Yes—group Core Skills cleanly into Talent Acquisition, HR Operations/Compliance, and HRIS Software so both audiences scan fast." }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "role": "Graphic Designer",
+  "industry": "Design & Creative",
+  "experienceLevel": "Mid-Level (2-5 Years)",
+  "title": "Graphic Designer Resume Example, Portfolio Tips & Keywords",
+  "description": "ATS-friendly Graphic Designer resume example balancing clean layout with portfolio links, Adobe Creative Cloud/Figma keywords, campaign metrics, and bullet rewrites.",
+  "lastUpdated": "December 2026",
+  "overview": "Even in visual careers, online application portals still run through ATS scanners before a creative director clicks your portfolio. Keep your resume PDF clean, single-column, and text-selectable—let your linked portfolio showcase bold typography, motion, and visual range.",
+  "recommendedFormat": "Clean Single-Column ATS PDF + Linked Portfolio",
+  "idealLength": "1 page",
+  "topKeywords": ["Adobe Photoshop", "Adobe Illustrator", "Adobe InDesign", "Figma", "Brand Identity", "Typography", "Print Production", "Layout Design", "Social Media Assets", "Art Direction", "Packaging Design", "Design Systems", "After Effects", "Motion Graphics", "Color Theory", "Pre-Press", "Campaign Creative", "Visual Storytelling"],
+  "certifications": [
+    "Adobe Certified Professional in Graphic Design & Illustration",
+    "Figma Design System / UI Foundations Certificate",
+    "Google UX Design Professional Certificate (helpful for digital roles)"
+  ],
+  "bulletComparisons": [
+    {
+      "weak": "Made social media graphics, banners, and brochures for clients.",
+      "strong": "Designed 140+ cross-channel paid social, email, and event assets for 4 seasonal product launches, lifting paid ad CTR from 1.2% to 2.4%.",
+      "why": "Pairs deliverable volume and channel variety directly with marketing performance."
+    },
+    {
+      "weak": "Helped update the company brand look and style guide.",
+      "strong": "Built a 64-page brand identity guide and modular Figma/InDesign template kit used by 12 marketers, cutting campaign asset turnaround time by 45%.",
+      "why": "Highlights systems thinking and team efficiency beyond one-off art files."
+    },
+    {
+      "weak": "Prepared files for the printing company.",
+      "strong": "Executed CMYK pre-press production and vendor proofing for 18 retail packaging SKUs with zero reprint errors across a 50,000-unit run.",
+      "why": "Proves technical print reliability that saves real production budget."
+    }
+  ],
+  "sampleResume": "LUCAS MEYER\nBerlin, Germany | +49 170 555 0148 | lucas.meyer@example.com | Portfolio: lucasmeyer-design.example.com | linkedin.com/in/lucasmeyer\n\nPROFESSIONAL SUMMARY\nGraphic Designer with 4 years of experience delivering brand identity systems, paid digital campaign visuals, and print-ready packaging for B2C and SaaS teams. Skilled in Adobe Creative Cloud, Figma, typography, and fast-turnaround template systems that elevate brand consistency and click-through performance.\n\nDESIGN SKILLS & SOFTWARE\nTools: Figma, Adobe Illustrator, InDesign, Photoshop, After Effects, Canva Enterprise\nDisciplines: Brand Identity, Typography, Print Production & Pre-Press (CMYK/Pantone), Packaging, Paid Social Creative, Presentation Decks, Design Systems\nLanguages: German (Native), English (C1)\n\nEXPERIENCE\nGraphic Designer | Nordik Outdoor Goods | Berlin, Germany | 02/2024 - Present\n- Lead visual execution across 4 annual seasonal launches, producing 140+ web, email, paid social, and retail print assets.\n- Increased Meta and display ad CTR from 1.2% to 2.4% through rapid A/B testing of hierarchy, contrast, and product framing.\n- Created a modular Figma and InDesign template library adopted by 12 marketing staff, shortening design turnaround time by 45%.\n- Managed CMYK pre-press specs and vendor proofing across 18 packaging SKUs with zero reprint defects over 50,000 units.\n\nJunior Designer | Kante Creative Studio | Hamburg, Germany | 07/2022 - 01/2024\n- Supported brand refreshes for 7 mid-sized clients, designing logo lockups, color palettes, pitch decks, and exhibition booths.\n- Collaborated directly with copywriters and print vendors to deliver 25+ trade-show brochures and catalogs ahead of deadlines.\n\nEDUCATION\nB.A. in Communication Design | HTW Berlin | 06/2022",
+  "sectionTips": [
+    { "heading": "Put Your Portfolio First", "tip": "Make your clickable portfolio URL unmistakable in the header—password-free, fast-loading, and featuring 5-7 sharp case studies over 30 raw images." },
+    { "heading": "Separate Print vs. Digital", "tip": "Spell out CMYK/pre-press vs. Figma/motion clearly so agencies and SaaS teams immediately spot your match." },
+    { "heading": "Do Not Over-Design the ATS Copy", "tip": "Keep one clean, text-selectable PDF for online portals; save expressive layout spreads for direct creative-director emails." }
+  ],
+  "relatedCountries": [
+    { "label": "Germany Lebenslauf", "slug": "germany-cv-format" },
+    { "label": "Netherlands CV Format", "slug": "netherlands-cv-format" },
+    { "label": "UK CV Format", "slug": "united-kingdom-cv-format" },
+    { "label": "US Resume Format", "slug": "united-states-cv-format" }
+  ],
+  "faqs": [
+    { "q": "Should a Graphic Designer send a heavily styled Canva or Illustrator CV?", "a": "Avoid complex graphical columns when submitting through online job portals (ATS bots often scramble text boxes and icons). Test your PDF in our PDF ATS Simulator before sending." },
+    { "q": "How many projects should be in my design portfolio?", "a": "Curate 5 to 8 strong, end-to-end projects showing your brief, iteration thinking, and final deliverables in context." }
+  ]
+}

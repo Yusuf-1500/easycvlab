@@ -1,0 +1,51 @@
+{
+  "role": "Mechanical Engineer",
+  "industry": "Engineering",
+  "experienceLevel": "Mid-Level (3-6 Years)",
+  "title": "Mechanical Engineer Resume Example, CAD/FEA Keywords & Guide",
+  "description": "ATS-friendly Mechanical Engineer resume sample with SolidWorks, AutoCAD, FEA, GD&T, DFMA keywords, manufacturing cost metrics, and copyable plain-text template.",
+  "lastUpdated": "December 2026",
+  "overview": "Engineering managers want tangible hardware proof: CAD/CAE packages mastered, tolerance and regulatory standards (GD&T, ASME, ISO), prototyping-to-production launches, and quantified reductions in part weight, unit cost, scrap, or failure rates.",
+  "recommendedFormat": "Reverse-Chronological (Technical Stack High)",
+  "idealLength": "1-2 pages",
+  "topKeywords": ["SolidWorks", "AutoCAD", "CATIA", "Siemens NX", "ANSYS FEA", "GD&T (ASME Y14.5)", "DFM / DFA", "Root Cause Analysis", "FMEA", "Injection Molding", "Sheet Metal", "CNC Machining", "3D Printing / Prototyping", "BOM Management", "PLM (Teamcenter/Windchill)", "ISO 9001", "Thermal Analysis", "Tolerance Stack-Up"],
+  "certifications": [
+    "Engineer-in-Training (EIT) / Fundamentals of Engineering (FE)",
+    "Professional Engineer (PE) or Chartered Engineer (CEng)",
+    "Certified SolidWorks Professional (CSWP)",
+    "Six Sigma Green Belt"
+  ],
+  "bulletComparisons": [
+    {
+      "weak": "Designed brackets and machine parts using SolidWorks for factory projects.",
+      "strong": "Redesigned 14 stamped steel chassis brackets in SolidWorks with ANSYS FEA validation, trimming assembly weight by 18% and saving $92K annually in material cost.",
+      "why": "Specifies CAD/FEA tools, manufacturing process, weight reduction, and yearly BOM savings."
+    },
+    {
+      "weak": "Fixed product defects during testing and worked with suppliers.",
+      "strong": "Led 8D root-cause analysis and tolerance stack-up updates on a leaking valve housing, driving production scrap rate down from 4.6% to 0.9%.",
+      "why": "Proves structured engineering problem-solving linked directly to yield improvement."
+    },
+    {
+      "weak": "Created technical drawings for production teams.",
+      "strong": "Authored 60+ GD&T-compliant (ASME Y14.5) manufacturing drawings and Windchill BOM releases supporting a 25,000-unit annual launch with zero tooling rework.",
+      "why": "Shows formal drawing rigor and scale of production launch."
+    }
+  ],
+  "sampleResume": "JONAS WEBER, CSWP\nMunich, Germany | +49 160 555 0132 | jonas.weber@example.com | linkedin.com/in/jonasweber-mech\n\nPROFESSIONAL SUMMARY\nMechanical Engineer (M.Sc.) with 4+ years taking industrial automation and electro-mechanical assemblies from CAD concept through mass production. Skilled in SolidWorks, ANSYS FEA, GD&T, and DFM/DFA cost optimization across CNC machining, sheet metal, and injection molding.\n\nTECHNICAL SKILLS\nCAD & Simulation: SolidWorks (CSWP), Siemens NX, AutoCAD, ANSYS Mechanical (Static/Modal FEA), Thermal Analysis\nManufacturing & Quality: GD&T (ASME Y14.5 / ISO GPS), DFM/DFA, FMEA, 8D Root Cause Analysis, Sheet Metal, CNC, Injection Molding, Rapid Prototyping\nPLM & Standards: PTC Windchill, SAP BOM, ISO 9001, CE Machinery Compliance\nLanguages: German (Native), English (C1)\n\nWORK EXPERIENCE\nMechanical Design Engineer | Alpine Robotics GmbH | Munich, Germany | 03/2024 - Present\n- Designed and released 40+ actuator housing and chassis parts in SolidWorks for collaborative warehouse robots.\n- Performed ANSYS FEA and material optimization on steel brackets, cutting total unit weight by 18% and reducing BOM cost by EUR 84K/year.\n- Resolved recurring bearing misalignment via tolerance stack-up modeling and 8D analysis, shrinking line scrap from 4.6% to 0.9%.\n- Authored GD&T manufacturing prints and coordinated tooling DFM reviews with 5 European CNC and molding suppliers.\n\nJunior Mechanical Engineer | Rhein Industrial Systems | Stuttgart, Germany | 08/2022 - 02/2024\n- Built functional alpha prototypes via SLA/FDM 3D printing and oversaw validation test rigs logging 1,200+ endurance cycle hours.\n- Maintained Windchill PLM change requests (ECOs) and BOM structures across 2 flagship packaging machinery lines.\n\nEDUCATION\nM.Sc. in Mechanical Engineering | Technical University of Munich (TUM) | 06/2022\n\nCERTIFICATIONS\nCertified SolidWorks Professional (CSWP) | Six Sigma Yellow Belt",
+  "sectionTips": [
+    { "heading": "Name Your Manufacturing Processes", "tip": "Recruiters filter specifically for sheet metal, injection molding, die casting, HVAC, or robotics—list the processes you have shipped." },
+    { "heading": "Link Hardware Portfolio (Sanitized)", "tip": "Include non-confidential CAD renders, student formula team builds, or GitHub/GrabCAD links when allowed by NDA." },
+    { "heading": "Lead With Standards & PLM", "tip": "Explicitly state ASME Y14.5, ISO GPS, Teamcenter, or Windchill so aerospace, auto, and medtech ATS queries pick you up." }
+  ],
+  "relatedCountries": [
+    { "label": "Germany Lebenslauf", "slug": "germany-cv-format" },
+    { "label": "Switzerland CV Format", "slug": "switzerland-cv-format" },
+    { "label": "US Resume Format", "slug": "united-states-cv-format" },
+    { "label": "Austria CV Format", "slug": "austria-cv-format" }
+  ],
+  "faqs": [
+    { "q": "Should a Mechanical Engineer list specific CAD software versions?", "a": "List exact platforms (SolidWorks, CATIA V5, Creo, NX, AutoCAD) and key modules (Sheet Metal, Surfacing, FEA/CFD); version numbers are optional unless very old." },
+    { "q": "Are personal/university capstone builds worth listing?", "a": "Yes for graduates and early-career engineers (Formula Student, robotics, machining builds). Trim them once you have 4+ years of production launches." }
+  ]
+}

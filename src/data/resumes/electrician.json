@@ -1,0 +1,51 @@
+{
+  "role": "Electrician",
+  "industry": "Skilled Trades",
+  "experienceLevel": "Journeyman / Licensed (3-8 Years)",
+  "title": "Electrician Resume Example, Licenses & Safety Keywords",
+  "description": "ATS-friendly Licensed Electrician resume example featuring NEC/BS 7671 code keywords, OSHA safety, panel/conduit experience, license placement, and bullet rewrites.",
+  "lastUpdated": "December 2026",
+  "overview": "Electrical contractors and facilities managers screen candidates immediately for active trade licenses, safety certifications, voltage/system range (residential, commercial, or industrial 3-phase), and zero-incident reliability. Keep formatting straightforward and list tickets and licenses right at the top.",
+  "recommendedFormat": "Reverse-Chronological (Licenses & Tickets First)",
+  "idealLength": "1-2 pages",
+  "topKeywords": ["NEC Compliance", "BS 7671 / IEC Standards", "Troubleshooting", "3-Phase Power", "Conduit Bending (EMT/Rigid)", "Switchgear & Panels", "PLC Basics", "Blueprint Reading", "Load Calculations", "Preventive Maintenance", "Lockout / Tagout (LOTO)", "OSHA 10 / 30", "EV Charger Installation", "Solar PV Wiring", "VFDs & Motors", "Thermal Imaging", "Multimeter & Megger Testing", "Low-Voltage Systems"],
+  "certifications": [
+    "Licensed Journeyman / Master Electrician (State or Provincial Ticket)",
+    "OSHA 10 / OSHA 30 Construction Safety (US) or CSCS / ECS Card (UK)",
+    "NFPA 70E Arc Flash & LOTO Safety Certification",
+    "First Aid / CPR & Aerial Lift (MEWP) Certified"
+  ],
+  "bulletComparisons": [
+    {
+      "weak": "Installed wiring, outlets, and lights on commercial job sites.",
+      "strong": "Executed commercial conduit routing (EMT/rigid), 480V 3-phase switchgear wiring, and LED lighting retrofits across 12 retail build-outs ahead of inspection schedules.",
+      "why": "Specifies voltage scope, material skills, site volume, and inspection reliability."
+    },
+    {
+      "weak": "Fixed electrical problems and checked machines when they stopped.",
+      "strong": "Diagnosed motor-control, VFD, and PLC I/O faults using multimeters and Megger testing, cutting unplanned production line downtime by 29%.",
+      "why": "Shows diagnostic tools and direct business cost reduction."
+    },
+    {
+      "weak": "Always followed safety rules on the job.",
+      "strong": "Maintained zero recordable safety incidents across 4 years while enforcing NFPA 70E Lockout/Tagout (LOTO) procedures and supervising 2 apprentices.",
+      "why": "Converts generic safety claims into verifiable record and leadership."
+    }
+  ],
+  "sampleResume": "DAVID O'CONNOR\nPhoenix, AZ | +1 (555) 419-7730 | david.oconnor@example.com\nActive Arizona Commercial Journeyman Electrician | OSHA 30 & NFPA 70E Certified | Clean Driver License\n\nPROFESSIONAL SUMMARY\nSafety-driven Licensed Journeyman Electrician with 6 years of commercial and light-industrial experience covering 120V-480V 3-phase distribution, EMT/rigid conduit installation, panel upgrades, EV charging stations, and rapid fault troubleshooting. Known for passing city inspections on the first walkthrough with zero recordable safety incidents.\n\nLICENSES, TICKETS & SAFETY\n- Licensed Journeyman Electrician (Active, Good Standing)\n- OSHA 30-Hour Construction Safety | NFPA 70E Arc Flash & LOTO\n- Aerial Scissor/Boom Lift Operator Card | First Aid / CPR\n\nCORE TRADE SKILLS\nInstallations: 480V 3-Phase Distribution, Switchgear & Transformers, EMT & Rigid Conduit Bending, Branch Circuits, Commercial LED Retrofits, EV Chargers (Level 2 / DCFC), Fire Alarm & Low-Voltage Prep\nDiagnostics & Code: NEC Code Compliance, Blueprint & Schematic Reading, Multimeter / Clamp / Megger Testing, Motor Controls & VFDs, Preventive Maintenance\n\nWORK HISTORY\nCommercial Electrician | Sonoran Electric Contractors | Phoenix, AZ | 04/2023 - Present\n- Lead rough-in, wire pull, termination, and panel commissioning for 12 commercial tenant build-outs valued up to $450K electrical scope.\n- Achieved 100% first-pass city/municipal electrical inspection rate across all assigned projects.\n- Installed 30+ commercial Level 2 EV charging stations and associated load-balancing subpanels under tight occupancy deadlines.\n- Supervised and mentored 2 electrical apprentices while enforcing daily toolbox talks and strict LOTO safety procedures.\n\nMaintenance Electrician | Desert Ridge Packaging | Mesa, AZ | 06/2020 - 03/2023\n- Performed preventive maintenance and infrared thermography across 480V conveyor drives, reducing unplanned downtime by 29%.\n- Resolved daily PLC sensor, relay, and VFD faults accurately using electrical schematics and Fluke diagnostic meters.\n\nEDUCATION & APPRENTICESHIP\n4-Year Electrical Apprenticeship Program (8,000+ OJT Hours) | IEC Southern Arizona | Completed 2020",
+  "sectionTips": [
+    { "heading": "Put Active Tickets Right Under Your Name", "tip": "Contractors scan first for Journeyman/Master ticket, OSHA/ECS/CSCS cards, and driver license class—make them impossible to miss." },
+    { "heading": "Specify Voltage & Sector", "tip": "Differentiate residential service calls vs. commercial 277/480V vs. industrial automation (PLCs, VFDs, HV/MV)." },
+    { "heading": "Mention First-Pass Inspections", "tip": "Clean inspection rates and zero OSHA incidents speak louder to trades employers than buzzwords." }
+  ],
+  "relatedCountries": [
+    { "label": "US Resume Format", "slug": "united-states-cv-format" },
+    { "label": "Canada Resume Format", "slug": "canada-cv-format" },
+    { "label": "Australia Resume Format", "slug": "australia-cv-format" },
+    { "label": "New Zealand CV Format", "slug": "new-zealand-cv-format" }
+  ],
+  "faqs": [
+    { "q": "Should electricians include a professional summary?", "a": "Keep it short (2-3 lines) covering years licensed, sector (residential/commercial/industrial), voltage range, and safety record." },
+    { "q": "How do I list electrical work from another country?", "a": "State completed apprenticeship hours, voltage systems (e.g., 230/400V 3-phase), code standards (IEC/BS 7671), and note any active license conversion/recognition steps." }
+  ]
+}

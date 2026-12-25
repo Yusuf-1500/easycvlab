@@ -1,0 +1,50 @@
+{
+  "role": "Executive Assistant",
+  "industry": "Administration & Operations",
+  "experienceLevel": "Senior (5+ Years)",
+  "title": "Executive Assistant Resume Example, C-Suite Keywords & Guide",
+  "description": "Polished Executive Assistant resume sample with calendar/travel management, board prep, budget reconciliation, confidentiality, SaaS tools, and strong bullet rewrites.",
+  "lastUpdated": "December 2026",
+  "overview": "Executives do not hire assistants just to answer emails—they hire strategic force-multipliers who protect leadership hours, keep international travel running smoothly, prepare spotless board decks, and handle confidential matters calmly. Quantify calendar complexity, executive count supported, budget managed, and time saved.",
+  "recommendedFormat": "Reverse-Chronological (Scope & Discretion)",
+  "idealLength": "1-2 pages",
+  "topKeywords": ["C-Suite Support", "Calendar Management", "International Travel Logistics", "Board Deck Preparation", "Meeting Minutes", "Expense Reconciliation", "Concur / Expensify", "Google Workspace", "Microsoft 365", "Slack & Notion", "Stakeholder Coordination", "Event & Offsite Planning", "Vendor Negotiation", "Confidential Information", "Cross-Timezone Scheduling", "Inbox Triage", "Budget Tracking", "Project Coordination"],
+  "certifications": [
+    "Certified Administrative Professional (CAP - IAAP)",
+    "Microsoft Office Specialist: Associate / Expert",
+    "Project Management Basics (helpful for Chief-of-Staff tracks)"
+  ],
+  "bulletComparisons": [
+    {
+      "weak": "Managed the CEO's calendar, emails, and travel bookings.",
+      "strong": "Directed complex cross-timezone scheduling and international travel for the CEO and CFO across 14 annual board/investor trips, recovering 8+ executive hours weekly.",
+      "why": "Demonstrates executive count, global logistics scope, and time returned to leadership."
+    },
+    {
+      "weak": "Planned company offsites and team meetings.",
+      "strong": "Organized 2 annual leadership offsites (65 attendees, $110K budget) end-to-end—negotiating venue and catering contracts 12% under budget.",
+      "why": "Shows vendor negotiation, headcount scale, and real cost stewardship."
+    },
+    {
+      "weak": "Helped prepare presentations and processed receipts.",
+      "strong": "Assembled quarterly board packets in PowerPoint/Notion ahead of schedule and reconciled $18K+ in monthly corporate card expenses in Concur with zero audit delays.",
+      "why": "Proves executive-level accuracy and compliance reliability."
+    }
+  ],
+  "sampleResume": "CLAIRE MONROE\nLondon, UK | +44 20 7946 0521 | claire.monroe@example.com | linkedin.com/in/clairemonroe-ea\n\nPERSONAL PROFILE\nTrusted Executive Assistant with 6 years of experience partnering with C-suite founders, CFOs, and global boards inside high-growth fintech and consulting firms. Combines calm discretion, cross-timezone scheduling precision, seamless international travel coordination, and disciplined budget management to return hours every week to leadership.\n\nCORE SKILLS & TOOLS\nExecutive Support: Multi-Executive Calendar & Inbox Triage, Board Packet Prep, Meeting Minutes & Action Tracking, International Travel & Visas, Vendor Contracts, Offsite Logistics, Stakeholder Relations\nSoftware: Microsoft 365 (Outlook, PowerPoint, Excel), Google Workspace, SAP Concur, Expensify, Notion, Slack, Zoom, DocuSign\n\nEMPLOYMENT HISTORY\nSenior Executive Assistant to CEO & CFO | ThamesPay Fintech | London, UK | 02/2024 - Present\n- Protect and manage calendars, inbox triage, and stakeholder priorities for the CEO and CFO across UK, EU, and US East Coast timezones, reclaiming 8+ hours weekly.\n- Coordinate complex multi-city international travel, visa timelines, and investor roadshows (14+ trips annually) with zero missed connections.\n- Assemble quarterly board decks, agendas, and confidential minutes for an 8-member board, distributing packs 5 days prior to every session.\n- Planned two annual leadership offsites for 65 attendees (GBP 85K budget), negotiating hotel and AV rates 12% below initial quotes.\n- Reconcile GBP 15K+ monthly leadership expenses in SAP Concur with 100% policy compliance.\n\nExecutive Assistant | Kensington Advisory Partners | London, UK | 09/2020 - 01/2024\n- Supported 3 Managing Directors with client meeting prep, pitch deck formatting, and high-touch hospitality for Fortune 500 guests.\n- Built a shared onboarding checklist and vendor directory in Notion used by 4 regional office coordinators.\n\nEDUCATION\nBA (Hons) Business & Communications | University of Leeds | 06/2019",
+  "sectionTips": [
+    { "heading": "State Executive Titles & Scope", "tip": "Specify whether you supported 1 CEO, 3 VPs, or a global Board of Directors across multiple timezones." },
+    { "heading": "Quantify Travel & Budget Scale", "tip": "Include event budgets, attendee counts, monthly Concur reconciliations, and recurring contract savings." },
+    { "heading": "Signal Discretion Without Fluff", "tip": "Reference board packets, M&A/investor roadshows, or executive offsites rather than just writing 'trustworthy'." }
+  ],
+  "relatedCountries": [
+    { "label": "UK CV Format", "slug": "united-kingdom-cv-format" },
+    { "label": "US Resume Format", "slug": "united-states-cv-format" },
+    { "label": "Switzerland CV Format", "slug": "switzerland-cv-format" },
+    { "label": "UAE CV Format", "slug": "uae-cv-format" }
+  ],
+  "faqs": [
+    { "q": "How do Executive Assistants show impact without sales quotas?", "a": "Highlight executive hours reclaimed, board-packet deadlines met, offsite headcount and budget variance, travel trips coordinated, and vendor savings negotiated." },
+    { "q": "Should I list software ecosystems like both Google Workspace and Microsoft 365?", "a": "Yes—many startups run Google/Slack/Notion while enterprise boards rely on Outlook/PowerPoint/Teams. Listing true proficiency in both widens your opportunities immediately." }
+  ]
+}

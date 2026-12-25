@@ -1,0 +1,50 @@
+{
+  "role": "UX Designer",
+  "industry": "Product & Design",
+  "experienceLevel": "Mid-Level (3-5 Years)",
+  "title": "UX Designer Resume Example, Figma/Research Keywords & Guide",
+  "description": "ATS-friendly UX/Product Designer resume sample with Figma, usability testing, WCAG accessibility, design systems keywords, conversion metrics, and portfolio tips.",
+  "lastUpdated": "December 2026",
+  "overview": "Product and UX Design hiring managers look for clear problem-solving rigor backed by measurable user outcomes—not just pretty screens. Pair a clean single-column ATS resume with a focused portfolio URL, highlighting research methods, usability iteration cycles, WCAG accessibility, design-system adoption, and conversion or retention lifts.",
+  "recommendedFormat": "Single-Column ATS PDF + Password-Free Portfolio",
+  "idealLength": "1 page",
+  "topKeywords": ["Figma", "Prototyping", "User Research", "Usability Testing", "Information Architecture", "Wireframing", "Design Systems", "WCAG Accessibility", "Interaction Design", "Journey Mapping", "Design Thinking", "A/B Testing", "Responsive Web Design", "Mobile App UX", "Heuristic Evaluation", "Product Discovery", "Developer Handoff", "Stakeholder Workshops"],
+  "certifications": [
+    "Nielsen Norman Group (NN/g) UX Certification",
+    "Google UX Design Professional Certificate",
+    "IAAP Certified Professional in Accessibility Core Competencies (CPACC)"
+  ],
+  "bulletComparisons": [
+    {
+      "weak": "Designed wireframes and mockups in Figma for the web app.",
+      "strong": "Redesigned the B2B onboarding flow in Figma after 18 moderated usability interviews, cutting time-to-first-value from 24 minutes to 9 and lifting activation by 21%.",
+      "why": "Connects research volume, prototype execution, and concrete product activation gain."
+    },
+    {
+      "weak": "Maintained UI components so developers could build faster.",
+      "strong": "Built and governed a WCAG 2.1 AA Figma component library (65 tokens & variants) adopted across 4 product squads, shrinking UI QA bugs by 44%.",
+      "why": "Shows cross-team systems leadership, accessibility compliance, and engineering velocity."
+    },
+    {
+      "weak": "Worked with product managers to improve checkout.",
+      "strong": "Simplified mobile checkout from 5 steps to 2 based on funnel drop-off analytics, driving a 13% increase in completed subscriptions.",
+      "why": "Pairs product data with measurable commercial revenue impact."
+    }
+  ],
+  "sampleResume": "NINA SATO\nVancouver, BC | +1 (555) 622-0943 | nina.sato@example.com | Portfolio: ninasato-ux.example.com | linkedin.com/in/ninasato-ux\n\nPROFESSIONAL SUMMARY\nUX / Product Designer with 4 years of experience simplifying complex SaaS workflows into accessible, high-converting interfaces. Bridges qualitative user research, interactive Figma prototyping, WCAG AA design systems, and close engineering handoff to ship measurable product outcomes.\n\nDESIGN SKILLS & TOOLS\nResearch & Strategy: Moderated Usability Testing, User Interviews, Journey Mapping, Information Architecture, Heuristic Audits, Maze, Hotjar\nUI & Systems: Figma (Auto Layout, Variables, Prototypes), Design Systems, WCAG 2.1 AA Accessibility, Responsive Web & iOS/Android Patterns, Storyboarding\nCollaboration: Jira, Linear, Notion, FigJam, Agile Product Squads, HTML/CSS Literacy\n\nEXPERIENCE\nProduct / UX Designer | FinPulse Analytics | Vancouver, BC | 03/2024 - Present\n- Led end-to-end redesign of self-serve workspace onboarding across 18 user tests, cutting setup time from 24 min to 9 min and boosting activation by 21%.\n- Architected a multi-brand Figma design system (65 accessible components/tokens) deployed across 4 engineering squads, reducing visual QA defects by 44%.\n- Simplified mobile billing checkout from 5 screens to 2 after funnel cohort analysis, increasing completed upgrades by 13%.\n- Facilitated bi-weekly design critiques and discovery workshops uniting PMs, researchers, and frontend engineers.\n\nUX Designer | Pacific Digital Studio | Seattle, WA | 07/2022 - 02/2024\n- Delivered wireframes, interactive prototypes, and accessibility audits for 6 enterprise healthcare and e-commerce web platforms.\n- Reduced task-completion error rates by 32% on a clinic scheduling portal by restructuring form grouping and inline validation.\n\nEDUCATION\nB.Des. in Interaction Design | Emily Carr University | 05/2022\n\nCERTIFICATIONS\nNN/g UX Certification (Interaction Design Specialty)",
+  "sectionTips": [
+    { "heading": "Feature 3-4 Deep Case Studies", "tip": "Link a fast portfolio highlighting problem framing, failed iterations, trade-offs, and shipped impact—not just glossy Dribbble shots." },
+    { "heading": "Quantify UX Metrics", "tip": "Track task success rate, SUS score, support-ticket drops, activation %, conversion %, or time-on-task reductions." },
+    { "heading": "Mention WCAG Accessibility", "tip": "Accessibility compliance is mandatory across EU/US/Canada government and enterprise software contracts." }
+  ],
+  "relatedCountries": [
+    { "label": "Canada Resume Format", "slug": "canada-cv-format" },
+    { "label": "US Resume Format", "slug": "united-states-cv-format" },
+    { "label": "Sweden CV Format", "slug": "sweden-cv-format" },
+    { "label": "Netherlands CV Format", "slug": "netherlands-cv-format" }
+  ],
+  "faqs": [
+    { "q": "Is a plain single-column resume really better for UX roles?", "a": "Yes—it directly proves your information hierarchy and usability judgment while guaranteeing ATS software parses 100% of your keywords accurately." },
+    { "q": "Should I put HTML/CSS or React on a UX Designer resume?", "a": "Include web/code literacy if genuinely comfortable communicating with engineers or inspecting CSS/accessibility DOM behavior." }
+  ]
+}

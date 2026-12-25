@@ -1,0 +1,51 @@
+{
+  "role": "Accountant",
+  "industry": "Finance & Accounting",
+  "experienceLevel": "Mid-Level (3-6 Years)",
+  "title": "Accountant Resume Example, GAAP/IFRS Keywords & Guide",
+  "description": "Free ATS-ready Accountant resume sample featuring month-end close metrics, GAAP/IFRS keywords, ERP software (NetSuite, SAP, QuickBooks), CPA/ACCA credentials, and bullet rewrites.",
+  "lastUpdated": "December 2026",
+  "overview": "Accounting recruiters look immediately for regulatory rigor, close-cycle speed, reconciliation accuracy, and ERP fluency. Strong Accountant resumes replace generic bookkeeping descriptions with audit outcomes, reporting timelines, entity counts, and exact accounting standards such as GAAP or IFRS.",
+  "recommendedFormat": "Reverse-Chronological (Credentials High)",
+  "idealLength": "1-2 pages",
+  "topKeywords": ["GAAP", "IFRS", "Month-End Close", "General Ledger", "Account Reconciliation", "Accounts Payable", "Accounts Receivable", "Financial Reporting", "Variance Analysis", "Budgeting & Forecasting", "Journal Entries", "Audit Preparation", "Tax Compliance", "Fixed Assets", "NetSuite", "SAP S/4HANA", "QuickBooks", "Excel Pivot Tables"],
+  "certifications": [
+    "Certified Public Accountant (CPA)",
+    "Association of Chartered Certified Accountants (ACCA)",
+    "Certified Management Accountant (CMA)",
+    "QuickBooks Online ProAdvisor"
+  ],
+  "bulletComparisons": [
+    {
+      "weak": "Handled monthly closing tasks, journal entries, and bank reconciliations.",
+      "strong": "Led month-end and quarter-end close for 4 regional entities using NetSuite, cutting close cycle duration from 10 business days to 6 while maintaining zero audit adjustments.",
+      "why": "Specifies ERP system, entity scope, measurable cycle compression, and clean audit accuracy."
+    },
+    {
+      "weak": "Prepared financial reports and checked expenses against the budget.",
+      "strong": "Delivered monthly P&L variance analyses across a $14M operating budget, surfacing $185K in duplicate SaaS vendor spend and recurring contract leakage.",
+      "why": "Connects routine reporting directly to executive insight and cash savings."
+    },
+    {
+      "weak": "Helped external auditors every year with paperwork.",
+      "strong": "Owned external audit PBC schedules covering revenue recognition and fixed assets across 3 consecutive FY audits with zero material weaknesses.",
+      "why": "Shows end-to-end compliance ownership using real audit terminology."
+    }
+  ],
+  "sampleResume": "ELENA ROSSI, CPA\nToronto, ON | +1 (555) 318-4402 | elena.rossi@example.com | linkedin.com/in/elenarossi-cpa\n\nPROFESSIONAL SUMMARY\nCPA-licensed Accountant with 5 years of experience owning full-cycle general ledger operations, multi-entity month-end close, and audit readiness under both IFRS and US GAAP. Proficient in NetSuite, SAP, and advanced Excel modeling with a record of tightening reporting timelines and preventing cost leakage.\n\nCORE COMPETENCIES & SYSTEMS\nAccounting Standards: US GAAP, IFRS, ASC 606 Revenue Recognition, SOX Controls\nOperations: Month-End & Year-End Close, Bank & Subledger Reconciliations, AP/AR, Fixed Assets, Payroll Accruals, Variance Analysis\nSoftware: NetSuite, SAP S/4HANA, QuickBooks Online, BlackLine, Excel (XLOOKUP, Pivot Tables, Power Query)\n\nWORK EXPERIENCE\nSenior Staff Accountant | Meridian Distribution Inc. | Toronto, ON | 03/2024 - Present\n- Lead month-end and quarter-end close for 4 North American legal entities in NetSuite, compressing close from 10 business days to 6.\n- Reconcile $28M+ in monthly cash, AR, inventory, and prepaid balances via BlackLine with 100% on-time sign-off.\n- Partner with FP&A on monthly $14M budget-vs-actual variance reviews, flagging $185K in overlapping vendor subscriptions.\n- Serve as primary contact for annual external audits, completing 100% of PBC requests ahead of schedule with zero material findings.\n\nStaff Accountant | Harborview Retail Group | Mississauga, ON | 06/2021 - 02/2024\n- Recorded 180+ monthly adjusting journal entries covering leases, deferred revenue, and inventory shrinkage.\n- Automated bank feed imports and AP batch coding in QuickBooks Online, lowering manual data-entry hours by 14 hours per month.\n- Supported GST/HST and state sales tax filings across 9 jurisdictions with zero late penalties.\n\nEDUCATION\nBachelor of Commerce (Accounting) | York University | 05/2021\n\nCERTIFICATIONS\nChartered Professional Accountant (CPA) - Active",
+  "sectionTips": [
+    { "heading": "Match Regional Standards", "tip": "Lead with US GAAP for US roles, IFRS for Europe/UK/Canada/APAC, and list local bodies (CPA, ACCA, SAICA, CA) right after your name." },
+    { "heading": "Quantify Dollar & Close Scale", "tip": "Mention annual revenue/budget size, entity counts, transaction volumes, and days shaved off month-end close." },
+    { "heading": "Name Exact ERPs", "tip": "ATS screens filter heavily for NetSuite, SAP, Oracle, Xero, or QuickBooks rather than generic accounting software." }
+  ],
+  "relatedCountries": [
+    { "label": "Canada Resume Format", "slug": "canada-cv-format" },
+    { "label": "UK CV Format", "slug": "united-kingdom-cv-format" },
+    { "label": "US Resume Format", "slug": "united-states-cv-format" },
+    { "label": "Switzerland CV Format", "slug": "switzerland-cv-format" }
+  ],
+  "faqs": [
+    { "q": "Should I put CPA Candidate or Passed Exams on my resume?", "a": "Yes. Write CPA Candidate (4/4 Exams Passed) or ACCA Part-Qualified with exact remaining papers so recruiters understand your timeline cleanly." },
+    { "q": "Does Excel still matter on modern accounting resumes?", "a": "Yes—be specific (Pivot Tables, Power Query, XLOOKUP, macros) rather than just writing Microsoft Excel." }
+  ]
+}
