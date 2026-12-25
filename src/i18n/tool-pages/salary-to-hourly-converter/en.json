@@ -1,0 +1,74 @@
+{
+  "code": "en",
+  "slug": "salary-to-hourly-converter",
+  "meta": {
+    "title": "Salary to Hourly Converter — Annual, Monthly & Take-Home Estimator",
+    "description": "Convert annual salary to hourly, daily, weekly, bi-weekly, semi-monthly, and monthly pay across USD, GBP, EUR, CAD, AUD, JPY, CHF, and TRY.",
+    "heading": "Salary to Hourly Converter",
+    "summary": "Enter any job offer figure — annual salary, monthly retainer, or hourly rate — to compare every pay period side by side before negotiating or accepting.",
+    "breadcrumbLabel": "Salary to Hourly Converter",
+    "privacyNote": "100% local calculation - your salary figures never leave your device",
+    "nextStepHeading": "Suggested Next Step",
+    "schemaName": "Salary to Hourly Converter",
+    "schemaDescription": "Global pay converter turning annual, monthly, bi-weekly, semi-monthly, weekly, daily, and hourly compensation into a clean breakdown across 8 currencies."
+  },
+  "nextSteps": [
+    {
+      "key": "job-offer-comparator",
+      "title": "Job Offer Comparator",
+      "desc": "Compare Offer A vs. B including bonus, PTO, remote savings, and commute hours."
+    },
+    {
+      "key": "freelance-rate-calculator",
+      "title": "Freelance Rate Calculator",
+      "desc": "Calculate minimum hourly and day rates from target take-home and billable hours."
+    },
+    {
+      "key": "notice-period-calculator",
+      "title": "Notice Period Calculator",
+      "desc": "Find your exact last working day, remaining weekdays, and next start date."
+    }
+  ],
+  "workspace": {
+    "currencyLabel": "Currency",
+    "periodLabel": "Input Pay Period",
+    "periods": {
+      "annual": "Annual Salary",
+      "monthly": "Monthly Pay",
+      "biweekly": "Bi-weekly (26/yr)",
+      "semimonthly": "Semi-monthly (24/yr)",
+      "weekly": "Weekly Pay",
+      "daily": "Daily Rate",
+      "hourly": "Hourly Rate"
+    },
+    "amountLabel": "Gross Amount",
+    "hoursLabel": "Hours / Week",
+    "daysLabel": "Days / Week",
+    "weeksLabel": "Paid Weeks / Yr",
+    "taxLabel": "Optional Estimated Tax Rate (%)",
+    "taxNote": "Manual flat estimate only — does not model country-specific tax brackets, deductions, or social contributions.",
+    "rowLabels": {
+      "annual": "Annual",
+      "monthly": "Monthly (12/yr)",
+      "semimonthly": "Semi-monthly (24/yr)",
+      "biweekly": "Bi-weekly (26/yr)",
+      "weekly": "Weekly ({weeks}/yr)",
+      "daily": "Daily ({days} days)",
+      "hourly": "Hourly ({hours} hrs)"
+    },
+    "takeHomeLabel": "Est. take-home: {amount}",
+    "basisTemplate": "Basis: {hoursPerWeek} hrs/week × {weeksPerYear} paid weeks = {hoursPerYear} total hours/year ({daysPerYear} working days/year)."
+  },
+  "guide": {
+    "sections": [
+      {
+        "heading": "Bi-Weekly vs. Semi-Monthly Paychecks",
+        "body": "Many job seekers confuse these two schedules. Bi-weekly pay happens every two weeks, resulting in 26 paychecks per year (two months each year have three paydays). Semi-monthly pay happens twice per month (typically the 1st and 15th), resulting in 24 slightly larger paychecks per year."
+      },
+      {
+        "heading": "Comparing Freelance Hourly Rates vs. Full-Time Salary",
+        "body": "Contractors rarely get paid for all 52 weeks. Try lowering Paid Weeks / Yr from 52 to 48 to reflect unpaid vacation and public holidays, and remember that freelance rates also need to cover self-funded health insurance, pension contributions, software, and taxes."
+      }
+    ]
+  }
+}

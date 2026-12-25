@@ -1,0 +1,74 @@
+{
+  "code": "it",
+  "slug": "salary-to-hourly-converter",
+  "meta": {
+    "title": "Convertitore Stipendio-Paga Oraria — Stima Annua, Mensile e Netta",
+    "description": "Converti lo stipendio annuo in paga oraria, giornaliera, settimanale, bisettimanale, semimensile e mensile in USD, GBP, EUR, CAD, AUD, JPY, CHF e TRY.",
+    "heading": "Convertitore Stipendio-Paga Oraria",
+    "summary": "Inserisci qualsiasi cifra di un'offerta — stipendio annuo, compenso mensile o tariffa oraria — per confrontare ogni periodo di paga fianco a fianco prima di negoziare o accettare.",
+    "breadcrumbLabel": "Convertitore stipendio-orario",
+    "privacyNote": "Calcolo 100% locale - i tuoi dati salariali non lasciano mai il dispositivo",
+    "nextStepHeading": "Prossimo passo consigliato",
+    "schemaName": "Convertitore Stipendio-Paga Oraria",
+    "schemaDescription": "Convertitore retributivo globale che suddivide compensi annui, mensili, bisettimanali, semimensili, settimanali, giornalieri e orari in 8 valute."
+  },
+  "nextSteps": [
+    {
+      "key": "job-offer-comparator",
+      "title": "Comparatore offerte di lavoro",
+      "desc": "Confronta offerta A e B con bonus, ferie, risparmio remoto e ore di tragitto."
+    },
+    {
+      "key": "freelance-rate-calculator",
+      "title": "Calcolatore tariffa freelance",
+      "desc": "Calcola la tariffa oraria e giornaliera minima da netto obiettivo e ore fatturabili."
+    },
+    {
+      "key": "notice-period-calculator",
+      "title": "Calcolatore periodo di preavviso",
+      "desc": "Trova l'ultimo giorno lavorativo esatto, i feriali residui e la nuova data di inizio."
+    }
+  ],
+  "workspace": {
+    "currencyLabel": "Valuta",
+    "periodLabel": "Periodo di inserimento",
+    "periods": {
+      "annual": "Stipendio annuo",
+      "monthly": "Paga mensile",
+      "biweekly": "Bisettimanale (26/anno)",
+      "semimonthly": "Semimensile (24/anno)",
+      "weekly": "Paga settimanale",
+      "daily": "Tariffa giornaliera",
+      "hourly": "Tariffa oraria"
+    },
+    "amountLabel": "Importo lordo",
+    "hoursLabel": "Ore / settimana",
+    "daysLabel": "Giorni / settimana",
+    "weeksLabel": "Settimane pagate / anno",
+    "taxLabel": "Aliquota fiscale stimata opzionale (%)",
+    "taxNote": "Solo stima fissa manuale — non modella scaglioni fiscali nazionali, detrazioni o contributi sociali.",
+    "rowLabels": {
+      "annual": "Annuo",
+      "monthly": "Mensile (12/anno)",
+      "semimonthly": "Semimensile (24/anno)",
+      "biweekly": "Bisettimanale (26/anno)",
+      "weekly": "Settimanale ({weeks}/anno)",
+      "daily": "Giornaliero ({days} giorni)",
+      "hourly": "Orario ({hours} ore)"
+    },
+    "takeHomeLabel": "Netto stimato: {amount}",
+    "basisTemplate": "Base: {hoursPerWeek} ore/settimana × {weeksPerYear} settimane pagate = {hoursPerYear} ore totali/anno ({daysPerYear} giorni lavorativi/anno)."
+  },
+  "guide": {
+    "sections": [
+      {
+        "heading": "Bisettimanale (26) vs. Semimensile (24)",
+        "body": "Molti candidati confondono questi due calendari. La paga bisettimanale (bi-weekly) arriva ogni due settimane e genera 26 cedolini all'anno (due mesi hanno tre giorni di paga). La paga semimensile (semi-monthly) avviene due volte al mese (di solito l'1 e il 15), generando 24 pagamenti leggermente più alti."
+      },
+      {
+        "heading": "Confrontare tariffa oraria freelance e stipendio fisso",
+        "body": "I collaboratori autonomi raramente vengono pagati per tutte le 52 settimane. Prova a ridurre Settimane pagate / anno da 52 a 48 per riflettere ferie non pagate e festività, e ricorda che la tariffa freelance deve coprire assicurazione sanitaria, previdenza, software e imposte."
+      }
+    ]
+  }
+}

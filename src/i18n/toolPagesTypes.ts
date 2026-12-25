@@ -1,4 +1,4 @@
-export type LocalizedToolSlug = 'cv-photo-cropper';
+export type LocalizedToolSlug = 'cv-photo-cropper' | 'salary-to-hourly-converter';
 
 export interface PhotoCropperPresetText {
   optionLabel: string;
@@ -79,5 +79,59 @@ export interface PhotoCropperMessages {
     tips: { lead: string; body: string }[];
     faqHeading: string;
     faqs: { q: string; a: string }[];
+  };
+}
+
+export interface SalaryConverterMessages {
+  code: string;
+  slug: 'salary-to-hourly-converter';
+  meta: {
+    title: string;
+    description: string;
+    heading: string;
+    summary: string;
+    breadcrumbLabel: string;
+    privacyNote: string;
+    nextStepHeading: string;
+    schemaName: string;
+    schemaDescription: string;
+  };
+  nextSteps: {
+    key: 'job-offer-comparator' | 'freelance-rate-calculator' | 'notice-period-calculator';
+    title: string;
+    desc: string;
+  }[];
+  workspace: {
+    currencyLabel: string;
+    periodLabel: string;
+    periods: {
+      annual: string;
+      monthly: string;
+      biweekly: string;
+      semimonthly: string;
+      weekly: string;
+      daily: string;
+      hourly: string;
+    };
+    amountLabel: string;
+    hoursLabel: string;
+    daysLabel: string;
+    weeksLabel: string;
+    taxLabel: string;
+    taxNote: string;
+    rowLabels: {
+      annual: string;
+      monthly: string;
+      semimonthly: string;
+      biweekly: string;
+      weekly: string;
+      daily: string;
+      hourly: string;
+    };
+    takeHomeLabel: string;
+    basisTemplate: string;
+  };
+  guide: {
+    sections: { heading: string; body: string }[];
   };
 }

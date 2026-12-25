@@ -1,0 +1,74 @@
+{
+  "code": "pl",
+  "slug": "salary-to-hourly-converter",
+  "meta": {
+    "title": "Przelicznik Pensji na Godzinę — Stawka Roczna, Miesięczna i Netto",
+    "description": "Przelicz roczne wynagrodzenie na stawkę godzinową, dzienną, tygodniową, dwutygodniową, półmiesięczną i miesięczną w USD, GBP, EUR, CAD, AUD, JPY, CHF i TRY.",
+    "heading": "Przelicznik Pensji na Godzinę",
+    "summary": "Wpisz dowolną kwotę z oferty — pensję roczną, miesięczną lub stawkę godzinową — aby porównać wszystkie okresy wypłaty obok siebie przed negocjacjami lub przyjęciem oferty.",
+    "breadcrumbLabel": "Przelicznik pensji na godzinę",
+    "privacyNote": "Obliczenia w 100% lokalne - Twoje dane finansowe nie opuszczają urządzenia",
+    "nextStepHeading": "Sugerowany kolejny krok",
+    "schemaName": "Przelicznik Pensji na Godzinę",
+    "schemaDescription": "Globalny przelicznik wynagrodzeń rozbijający stawkę roczną, miesięczną, dwutygodniową, półmiesięczną, tygodniową, dzienną i godzinową w 8 walutach."
+  },
+  "nextSteps": [
+    {
+      "key": "job-offer-comparator",
+      "title": "Porównywarka ofert pracy",
+      "desc": "Porównaj ofertę A i B z premią, urlopem, oszczędnością zdalną i dojazdem."
+    },
+    {
+      "key": "freelance-rate-calculator",
+      "title": "Kalkulator stawki freelance",
+      "desc": "Oblicz minimalną stawkę godzinową i dzienną na podstawie celu netto i godzin."
+    },
+    {
+      "key": "notice-period-calculator",
+      "title": "Kalkulator okresu wypowiedzenia",
+      "desc": "Oblicz ostatni dzień pracy, pozostałe dni robocze i nową datę rozpoczęcia."
+    }
+  ],
+  "workspace": {
+    "currencyLabel": "Waluta",
+    "periodLabel": "Okres wejściowy",
+    "periods": {
+      "annual": "Pensja roczna",
+      "monthly": "Pensja miesięczna",
+      "biweekly": "Co 2 tygodnie (26/rok)",
+      "semimonthly": "Półmiesięcznie (24/rok)",
+      "weekly": "Tygodniowo",
+      "daily": "Stawka dzienna",
+      "hourly": "Stawka godzinowa"
+    },
+    "amountLabel": "Kwota brutto",
+    "hoursLabel": "Godziny / tydzień",
+    "daysLabel": "Dni / tydzień",
+    "weeksLabel": "Płatne tygodnie / rok",
+    "taxLabel": "Opcjonalna szacowana stawka podatku (%)",
+    "taxNote": "Wyłącznie ręczny szacunek ryczałtowy — nie uwzględnia krajowych progów podatkowych, ulg ani składek społecznych.",
+    "rowLabels": {
+      "annual": "Rocznie",
+      "monthly": "Miesięcznie (12/rok)",
+      "semimonthly": "Półmiesięcznie (24/rok)",
+      "biweekly": "Co 2 tygodnie (26/rok)",
+      "weekly": "Tygodniowo ({weeks}/rok)",
+      "daily": "Dziennie ({days} dni)",
+      "hourly": "Godzinowo ({hours} godz.)"
+    },
+    "takeHomeLabel": "Szacowane netto: {amount}",
+    "basisTemplate": "Podstawa: {hoursPerWeek} godz./tydz. × {weeksPerYear} płatnych tyg. = {hoursPerYear} godz. rocznie ({daysPerYear} dni roboczych/rok)."
+  },
+  "guide": {
+    "sections": [
+      {
+        "heading": "Wypłata co dwa tygodnie (26) vs. półmiesięczna (24)",
+        "body": "Wielu kandydatów myli oba harmonogramy. Wypłata dwutygodniowa (bi-weekly) trafia co dwa tygodnie, co daje 26 wypłat rocznie (dwa miesiące mają trzy dni wypłaty). Wypłata półmiesięczna (semi-monthly) odbywa się dwa razy w miesiącu (zwykle 1. i 15. dnia), dając 24 nieco wyższe przelewy rocznie."
+      },
+      {
+        "heading": "Porównywanie stawki godzinowej freelance z etatem",
+        "body": "Freelancerzy rzadko otrzymują wynagrodzenie za pełne 52 tygodnie. Spróbuj obniżyć Płatne tygodnie / rok z 52 do 48, aby uwzględnić bezpłatny urlop i święta, i pamiętaj, że stawka B2B musi pokryć własne ubezpieczenie zdrowotne, emeryturę, oprogramowanie oraz podatki."
+      }
+    ]
+  }
+}

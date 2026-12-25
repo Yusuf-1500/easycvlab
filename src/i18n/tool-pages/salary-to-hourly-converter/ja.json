@@ -1,0 +1,74 @@
+{
+  "code": "ja",
+  "slug": "salary-to-hourly-converter",
+  "meta": {
+    "title": "年収・時給換算ツール — 月給・日給・手取り目安シミュレーション",
+    "description": "USD・GBP・EUR・CAD・AUD・JPY・CHF・TRYの8通貨で、年俸を時給・日給・週給・隔週給・月2回給・月給へ一括換算します。",
+    "heading": "年収・時給換算ツール",
+    "summary": "年俸・月給・時給などオファー提示額をそのまま入力し、交渉や内定承諾前にすべての支給周期を並べて比較できます。",
+    "breadcrumbLabel": "年収・時給換算",
+    "privacyNote": "100%ローカル計算 — 給与データは端末外へ送信されません",
+    "nextStepHeading": "次におすすめのステップ",
+    "schemaName": "年収・時給換算ツール",
+    "schemaDescription": "主要8通貨で年俸・月給・隔週給・月2回給・週給・日給・時給を相互換算するグローバル給与計算ツール。"
+  },
+  "nextSteps": [
+    {
+      "key": "job-offer-comparator",
+      "title": "オファー条件比較ツール",
+      "desc": "賞与・有給・リモート節約額・通勤時間を含めてA社とB社の条件を比較します。"
+    },
+    {
+      "key": "freelance-rate-calculator",
+      "title": "フリーランス単価計算機",
+      "desc": "目標手取り額と稼働時間から最低時給・日額単価を算出します。"
+    },
+    {
+      "key": "notice-period-calculator",
+      "title": "退職予告期間計算機",
+      "desc": "最終出社日・残りの平日日数・次の転職先への入社日を正確に計算します。"
+    }
+  ],
+  "workspace": {
+    "currencyLabel": "通貨",
+    "periodLabel": "入力する支給周期",
+    "periods": {
+      "annual": "年俸（年額）",
+      "monthly": "月給",
+      "biweekly": "隔週給（年26回）",
+      "semimonthly": "月2回給（年24回）",
+      "weekly": "週給",
+      "daily": "日給",
+      "hourly": "時給"
+    },
+    "amountLabel": "額面金額",
+    "hoursLabel": "週あたりの労働時間",
+    "daysLabel": "週あたりの勤務日数",
+    "weeksLabel": "年間の有給週数",
+    "taxLabel": "任意の概算税率（%）",
+    "taxNote": "一律率による簡易試算のみ — 各国の累進税率・控除・社会保険料は反映されません。",
+    "rowLabels": {
+      "annual": "年額",
+      "monthly": "月額（年12回）",
+      "semimonthly": "月2回（年24回）",
+      "biweekly": "隔週（年26回）",
+      "weekly": "週額（年{weeks}回）",
+      "daily": "日額（年間{days}日）",
+      "hourly": "時給（年間{hours}時間）"
+    },
+    "takeHomeLabel": "手取り目安：{amount}",
+    "basisTemplate": "計算条件：週{hoursPerWeek}時間 × 年{weeksPerYear}週 = 年間合計{hoursPerYear}時間（年間{daysPerYear}営業日）。"
+  },
+  "guide": {
+    "sections": [
+      {
+        "heading": "隔週払い（年26回）と月2回払い（年24回）の違い",
+        "body": "海外オファーではこの2つの支給方式がよく混同されます。隔週払い（bi-weekly）は2週間ごとに支払われるため年間26回（年2回、月に3回支給される月が発生）になります。月2回払い（semi-monthly）は毎月1日と15日など年24回のため、1回あたりの金額はわずかに高くなります。"
+      },
+      {
+        "heading": "フリーランス時給と正社員の年俸を比較するコツ",
+        "body": "業務委託では年間52週すべて稼働・課金できるケースは稀です。無給休暇や祝日を考慮して「年間の有給週数」を52から48へ下げて試算し、さらに健康保険・年金・ソフト費用・税金も単価に含める必要がある点を意識しましょう。"
+      }
+    ]
+  }
+}

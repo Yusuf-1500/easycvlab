@@ -9,7 +9,7 @@ const HUBS_DIR = path.resolve('src/i18n/hubs');
 const TOOL_PAGES_DIR = path.resolve('src/i18n/tool-pages');
 const LEGAL_SLUGS = ['about', 'contact', 'editorial-policy', 'privacy-policy', 'terms'];
 const HUB_SLUGS = ['countries', 'resume-examples', 'cover-letters', 'email-scripts', 'interview-questions', 'guides'];
-const LOCALIZED_TOOL_SLUGS = ['cv-photo-cropper'];
+const LOCALIZED_TOOL_SLUGS = ['cv-photo-cropper', 'salary-to-hourly-converter'];
 const ORIGIN = 'https://www.easycvlab.com';
 
 const errors = [];
@@ -154,6 +154,21 @@ for (const slug of LOCALIZED_TOOL_SLUGS) {
       }
       if (!parsed.workspace?.dlStatusTemplate?.includes('{file}') || !parsed.workspace?.dlStatusTemplate?.includes('{size}')) {
         errors.push(`[PLACEHOLDER] tool-pages/${slug}/${f} workspace.dlStatusTemplate icinde {file}/{size} olmali`);
+      }
+    }
+    if (slug === 'salary-to-hourly-converter') {
+      const rl = parsed.workspace?.rowLabels;
+      if (!rl?.weekly?.includes('{weeks}') || !rl?.daily?.includes('{days}') || !rl?.hourly?.includes('{hours}')) {
+        errors.push(`[PLACEHOLDER] tool-pages/${slug}/${f} rowLabels icinde {weeks}/{days}/{hours} olmali`);
+      }
+      if (!parsed.workspace?.takeHomeLabel?.includes('{amount}')) {
+        errors.push(`[PLACEHOLDER] tool-pages/${slug}/${f} takeHomeLabel icinde {amount} olmali`);
+      }
+      const bt = parsed.workspace?.basisTemplate ?? '';
+      for (const tok of ['{hoursPerWeek}', '{weeksPerYear}', '{hoursPerYear}', '{daysPerYear}']) {
+        if (!bt.includes(tok)) {
+          errors.push(`[PLACEHOLDER] tool-pages/${slug}/${f} basisTemplate icinde ${tok} olmali`);
+        }
       }
     }
   });

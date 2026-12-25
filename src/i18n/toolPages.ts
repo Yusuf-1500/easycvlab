@@ -1,7 +1,10 @@
 import { LOCALE_META, SUPPORTED_LOCALES, type Locale } from './config';
 import type { LocalizedToolSlug } from './toolPagesTypes';
 
-export const LOCALIZED_TOOL_SLUGS: LocalizedToolSlug[] = ['cv-photo-cropper'];
+export const LOCALIZED_TOOL_SLUGS: LocalizedToolSlug[] = [
+  'cv-photo-cropper',
+  'salary-to-hourly-converter',
+];
 
 const toolPageModules = import.meta.glob<{ default?: unknown }>(
   './tool-pages/*/*.json',

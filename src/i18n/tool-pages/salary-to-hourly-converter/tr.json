@@ -1,0 +1,74 @@
+{
+  "code": "tr",
+  "slug": "salary-to-hourly-converter",
+  "meta": {
+    "title": "Maaş - Saatlik Ücret Dönüştürücü — Yıllık, Aylık ve Net Tahmini",
+    "description": "Yıllık maaşı USD, GBP, EUR, CAD, AUD, JPY, CHF ve TRY birimlerinde saatlik, günlük, haftalık, iki haftalık ve aylık tutarlara dönüştürün.",
+    "heading": "Maaş - Saatlik Ücret Dönüştürücü",
+    "summary": "Pazarlık etmeden veya teklifi kabul etmeden önce yıllık maaş, aylık ücret ya da saatlik rakam girerek tüm ödeme dönemlerini yan yana karşılaştırın.",
+    "breadcrumbLabel": "Maaş - Saatlik Dönüştürücü",
+    "privacyNote": "%100 yerel hesaplama - maaş verileriniz cihazınızdan hiç çıkmaz",
+    "nextStepHeading": "Önerilen Sonraki Adım",
+    "schemaName": "Maaş - Saatlik Ücret Dönüştürücü",
+    "schemaDescription": "Yıllık, aylık, iki haftalık, yarım aylık, haftalık, günlük ve saatlik ücreti 8 para biriminde hesaplayan küresel maaş dönüştürücü."
+  },
+  "nextSteps": [
+    {
+      "key": "job-offer-comparator",
+      "title": "İş Teklifi Karşılaştırıcı",
+      "desc": "A ve B tekliflerini prim, izin, uzaktan tasarruf ve yol süresiyle kıyaslayın."
+    },
+    {
+      "key": "freelance-rate-calculator",
+      "title": "Freelance Ücret Hesaplayıcı",
+      "desc": "Hedef net gelirden ve faturalanabilir saatlerden minimum saatlik/günlük ücreti bulun."
+    },
+    {
+      "key": "notice-period-calculator",
+      "title": "İhbar Süresi Hesaplayıcı",
+      "desc": "Son iş gününüzü, kalan iş günlerini ve yeni başlangıç tarihini net olarak bulun."
+    }
+  ],
+  "workspace": {
+    "currencyLabel": "Para Birimi",
+    "periodLabel": "Girilen Ödeme Dönemi",
+    "periods": {
+      "annual": "Yıllık Maaş",
+      "monthly": "Aylık Ücret",
+      "biweekly": "İki Haftada Bir (yılda 26)",
+      "semimonthly": "Ayda İki Kez (yılda 24)",
+      "weekly": "Haftalık Ücret",
+      "daily": "Günlük Ücret",
+      "hourly": "Saatlik Ücret"
+    },
+    "amountLabel": "Brüt Tutar",
+    "hoursLabel": "Saat / Hafta",
+    "daysLabel": "Gün / Hafta",
+    "weeksLabel": "Ücretli Hafta / Yıl",
+    "taxLabel": "İsteğe Bağlı Tahmini Vergi Oranı (%)",
+    "taxNote": "Yalnızca manuel düz oran tahminidir — ülkeye özel vergi dilimlerini, kesintileri veya sosyal güvenlik primlerini modellemez.",
+    "rowLabels": {
+      "annual": "Yıllık",
+      "monthly": "Aylık (yılda 12)",
+      "semimonthly": "Ayda İki Kez (yılda 24)",
+      "biweekly": "İki Haftada Bir (yılda 26)",
+      "weekly": "Haftalık (yılda {weeks})",
+      "daily": "Günlük ({days} gün)",
+      "hourly": "Saatlik ({hours} saat)"
+    },
+    "takeHomeLabel": "Tahmini net ele geçen: {amount}",
+    "basisTemplate": "Temel: haftada {hoursPerWeek} saat × {weeksPerYear} ücretli hafta = yılda toplam {hoursPerYear} saat ({daysPerYear} iş günü)."
+  },
+  "guide": {
+    "sections": [
+      {
+        "heading": "İki Haftada Bir (Bi-Weekly) ve Ayda İki Kez (Semi-Monthly) Farkı",
+        "body": "Birçok aday bu iki ödeme düzenini karıştırır. İki haftada bir (bi-weekly) ödeme her iki haftada bir yapılır ve yılda 26 maaş günü anlamına gelir (yılda iki ayda üç ödeme yapılır). Ayda iki kez (semi-monthly) ödeme ise genellikle ayın 1'i ve 15'inde yapılır ve yılda 24 biraz daha yüksek ödeme oluşturur."
+      },
+      {
+        "heading": "Freelance Saatlik Ücret ile Tam Zamanlı Maaşı Kıyaslamak",
+        "body": "Sözleşmeli çalışanlar nadiren 52 haftanın tamamında ücret alır. Ücretsiz izin ve resmi tatilleri yansıtmak için Ücretli Hafta / Yıl alanını 52'den 48'e düşürmeyi deneyin; freelance tarifelerinin sağlık sigortası, emeklilik, yazılım ve vergileri de karşılaması gerektiğini unutmayın."
+      }
+    ]
+  }
+}

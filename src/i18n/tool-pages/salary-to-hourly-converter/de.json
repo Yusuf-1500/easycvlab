@@ -1,0 +1,74 @@
+{
+  "code": "de",
+  "slug": "salary-to-hourly-converter",
+  "meta": {
+    "title": "Gehalt-in-Stundenlohn-Rechner — Jahres-, Monats- & Nettoschätzung",
+    "description": "Rechne dein Jahresgehalt in Stunden-, Tages-, Wochen-, Zweiwochen-, Halbmonats- und Monatslohn in USD, GBP, EUR, CAD, AUD, JPY, CHF und TRY um.",
+    "heading": "Gehalt-in-Stundenlohn-Rechner",
+    "summary": "Gib ein beliebiges Angebot ein — Jahresgehalt, Monatspauschale oder Stundensatz — und vergleiche alle Zahlungsintervalle vor der Verhandlung direkt nebeneinander.",
+    "breadcrumbLabel": "Gehalt-in-Stundenlohn-Rechner",
+    "privacyNote": "100% lokale Berechnung - deine Gehaltsdaten verlassen niemals dein Gerät",
+    "nextStepHeading": "Empfohlener nächster Schritt",
+    "schemaName": "Gehalt-in-Stundenlohn-Rechner",
+    "schemaDescription": "Globaler Gehaltsrechner zur Umrechnung von Jahres-, Monats-, Zweiwochen-, Halbmonats-, Wochen-, Tages- und Stundenlohn in 8 Währungen."
+  },
+  "nextSteps": [
+    {
+      "key": "job-offer-comparator",
+      "title": "Jobangebots-Vergleich",
+      "desc": "Vergleiche Angebot A vs. B mit Bonus, Urlaub, Remote-Ersparnis und Pendelzeit."
+    },
+    {
+      "key": "freelance-rate-calculator",
+      "title": "Freelance-Stundensatzrechner",
+      "desc": "Berechne deinen Mindeststunden- und Tagessatz aus Wunsch-Netto und abrechenbaren Stunden."
+    },
+    {
+      "key": "notice-period-calculator",
+      "title": "Kündigungsfrist-Rechner",
+      "desc": "Finde deinen genauen letzten Arbeitstag, verbleibende Werktage und den neuen Starttermin."
+    }
+  ],
+  "workspace": {
+    "currencyLabel": "Währung",
+    "periodLabel": "Eingabe-Zeitraum",
+    "periods": {
+      "annual": "Jahresgehalt",
+      "monthly": "Monatsgehalt",
+      "biweekly": "Alle zwei Wochen (26/Jahr)",
+      "semimonthly": "Halbmonatlich (24/Jahr)",
+      "weekly": "Wochengehalt",
+      "daily": "Tagessatz",
+      "hourly": "Stundensatz"
+    },
+    "amountLabel": "Bruttobetrag",
+    "hoursLabel": "Stunden / Woche",
+    "daysLabel": "Tage / Woche",
+    "weeksLabel": "Bezahlte Wochen / Jahr",
+    "taxLabel": "Optionale geschätzte Steuerquote (%)",
+    "taxNote": "Nur pauschale Eigenschätzung — bildet keine länderspezifischen Steuerklassen, Freibeträge oder Sozialabgaben ab.",
+    "rowLabels": {
+      "annual": "Jährlich",
+      "monthly": "Monatlich (12/Jahr)",
+      "semimonthly": "Halbmonatlich (24/Jahr)",
+      "biweekly": "Alle 2 Wochen (26/Jahr)",
+      "weekly": "Wöchentlich ({weeks}/Jahr)",
+      "daily": "Täglich ({days} Tage)",
+      "hourly": "Stündlich ({hours} Std.)"
+    },
+    "takeHomeLabel": "Gesch. Netto: {amount}",
+    "basisTemplate": "Basis: {hoursPerWeek} Std./Woche × {weeksPerYear} bezahlte Wochen = {hoursPerYear} Gesamtstunden/Jahr ({daysPerYear} Arbeitstage/Jahr)."
+  },
+  "guide": {
+    "sections": [
+      {
+        "heading": "Alle zwei Wochen (Bi-Weekly) vs. halbmonatlich (Semi-Monthly)",
+        "body": "Viele Bewerber verwechseln beide Rhythmen. Bi-weekly bedeutet Auszahlung alle zwei Wochen und ergibt 26 Gehaltszahlungen pro Jahr (zwei Monate haben drei Zahlungstage). Semi-monthly erfolgt zweimal im Monat (meist am 1. und 15.) und ergibt 24 etwas höhere Zahlungen pro Jahr."
+      },
+      {
+        "heading": "Freelance-Stundensatz vs. Festanstellung vergleichen",
+        "body": "Selbstständige werden selten alle 52 Wochen bezahlt. Senke Bezahlte Wochen / Jahr testweise von 52 auf 48 für unbezahlten Urlaub und Feiertage und plane Krankenversicherung, Altersvorsorge, Software sowie eigene Steuern ein."
+      }
+    ]
+  }
+}

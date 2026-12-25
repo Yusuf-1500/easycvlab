@@ -1,0 +1,74 @@
+{
+  "code": "fr",
+  "slug": "salary-to-hourly-converter",
+  "meta": {
+    "title": "Convertisseur Salaire en Taux Horaire — Annuel, Mensuel & Net Estimé",
+    "description": "Convertissez un salaire annuel en taux horaire, journalier, hebdomadaire, toutes les deux semaines, bimensuel et mensuel en USD, GBP, EUR, CAD, AUD, JPY, CHF et TRY.",
+    "heading": "Convertisseur Salaire en Taux Horaire",
+    "summary": "Saisissez n'importe quel montant d'offre — salaire annuel, forfait mensuel ou taux horaire — pour comparer chaque période côte à côte avant de négocier ou d'accepter.",
+    "breadcrumbLabel": "Convertisseur salaire / heure",
+    "privacyNote": "Calcul 100% local - vos données salariales ne quittent jamais votre appareil",
+    "nextStepHeading": "Étape suivante recommandée",
+    "schemaName": "Convertisseur Salaire en Taux Horaire",
+    "schemaDescription": "Convertisseur mondial détaillant la rémunération annuelle, mensuelle, bimensuelle, toutes les deux semaines, hebdomadaire, journalière et horaire en 8 devises."
+  },
+  "nextSteps": [
+    {
+      "key": "job-offer-comparator",
+      "title": "Comparateur d'offres d'emploi",
+      "desc": "Comparez l'offre A et B selon primes, congés, télétravail et temps de trajet."
+    },
+    {
+      "key": "freelance-rate-calculator",
+      "title": "Calculateur de tarif freelance",
+      "desc": "Déterminez vos tarifs horaires et journaliers minimums selon vos objectifs nets."
+    },
+    {
+      "key": "notice-period-calculator",
+      "title": "Calculateur de préavis",
+      "desc": "Trouvez votre dernier jour travaillé, les jours ouvrés restants et la date de reprise."
+    }
+  ],
+  "workspace": {
+    "currencyLabel": "Devise",
+    "periodLabel": "Période saisie",
+    "periods": {
+      "annual": "Salaire annuel",
+      "monthly": "Salaire mensuel",
+      "biweekly": "Aux deux semaines (26/an)",
+      "semimonthly": "Bimensuel (24/an)",
+      "weekly": "Salaire hebdomadaire",
+      "daily": "Taux journalier",
+      "hourly": "Taux horaire"
+    },
+    "amountLabel": "Montant brut",
+    "hoursLabel": "Heures / semaine",
+    "daysLabel": "Jours / semaine",
+    "weeksLabel": "Semaines payées / an",
+    "taxLabel": "Taux d'imposition estimé optionnel (%)",
+    "taxNote": "Estimation forfaitaire manuelle uniquement — ne modélise pas les tranches fiscales nationales, déductions ni cotisations sociales.",
+    "rowLabels": {
+      "annual": "Annuel",
+      "monthly": "Mensuel (12/an)",
+      "semimonthly": "Bimensuel (24/an)",
+      "biweekly": "Aux 2 semaines (26/an)",
+      "weekly": "Hebdomadaire ({weeks}/an)",
+      "daily": "Journalier ({days} jours)",
+      "hourly": "Horaire ({hours} h)"
+    },
+    "takeHomeLabel": "Net estimé : {amount}",
+    "basisTemplate": "Base : {hoursPerWeek} h/semaine × {weeksPerYear} semaines payées = {hoursPerYear} heures totales/an ({daysPerYear} jours ouvrés/an)."
+  },
+  "guide": {
+    "sections": [
+      {
+        "heading": "Paiement toutes les deux semaines (26) vs. bimensuel (24)",
+        "body": "Beaucoup de candidats confondent ces deux calendriers. Le versement toutes les deux semaines (bi-weekly) représente 26 paies par an (deux mois comptent trois paiements). Le versement bimensuel (semi-monthly) a lieu deux fois par mois (souvent le 1er et le 15), soit 24 paies légèrement plus élevées."
+      },
+      {
+        "heading": "Comparer un tarif horaire freelance à un salaire fixe",
+        "body": "Les indépendants sont rarement facturés les 52 semaines de l'année. Essayez de baisser Semaines payées / an de 52 à 48 pour intégrer congés non payés et jours fériés, et n'oubliez pas de couvrir santé, retraite, logiciels et impôts."
+      }
+    ]
+  }
+}

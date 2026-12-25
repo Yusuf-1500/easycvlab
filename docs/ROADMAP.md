@@ -85,4 +85,5 @@
 - [x] Phase 9C: Localize legal/trust pages (about, contact, editorial-policy, privacy-policy, terms) across 11 languages (191 pages, 77 reciprocal hreflang pages)
 - [x] Phase 9D: Localize remaining 6 category hub pages (countries, resume-examples, cover-letters, email-scripts, interview-questions, guides) across 11 languages (251 pages, 143 reciprocal hreflang pages)
 - [x] Phase 9E: Localize cv-photo-cropper interactive tool (Canvas UI, presets, guide, FAQs) across 11 languages (261 pages, 154 reciprocal hreflang pages)
-- [ ] Phase 9F: Localize next interactive tools (e.g. ats-keyword-matcher, salary-to-hourly-converter) or add 12th language (uz)
+- [x] Phase 9F: Localize salary-to-hourly-converter interactive tool (8 currencies, tax estimate, ToolLayout, RTL-safe numbers) across 11 languages (271 pages, 165 reciprocal hreflang pages)
+- [ ] Phase 9G: Localize next interactive tool (global-gpa-converter, ats-keyword-matcher, or pdf-ats-simulator) or add 12th language (uz)

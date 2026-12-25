@@ -1,0 +1,289 @@
+---
+import ToolLayout from '../layouts/ToolLayout.astro';
+import { SITE } from '../data/site';
+import { getToolPageHref, getToolPageMessages } from '../i18n/toolPages';
+import type { Locale } from '../i18n/config';
+import type { SalaryConverterMessages } from '../i18n/toolPagesTypes';
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const m = getToolPageMessages<SalaryConverterMessages>('salary-to-hourly-converter', locale);
+const isDefault = locale === 'en';
+const pageUrl = isDefault
+  ? `${SITE.url}/tools/salary-to-hourly-converter/`
+  : `${SITE.url}/${locale}/tools/salary-to-hourly-converter/`;
+
+const schema = {
+  '@context': 'https://schema.org',
+  '@type': 'SoftwareApplication',
+  name: m.meta.schemaName,
+  applicationCategory: 'FinanceApplication',
+  operatingSystem: 'Any (Web Browser)',
+  inLanguage: locale,
+  offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
+  url: pageUrl,
+  description: m.meta.schemaDescription,
+};
+
+const nextSteps = m.nextSteps.map((s) => ({
+  title: s.title,
+  desc: s.desc,
+  href: getToolPageHref(s.key, locale),
+}));
+
+const clientI18n = {
+  locale,
+  rowLabels: m.workspace.rowLabels,
+  takeHomeLabel: m.workspace.takeHomeLabel,
+  basisTemplate: m.workspace.basisTemplate,
+};
+---
+
+<ToolLayout
+  lang={locale}
+  title={m.meta.title}
+  description={m.meta.description}
+  heading={m.meta.heading}
+  summary={m.meta.summary}
+  breadcrumbLabel={m.meta.breadcrumbLabel}
+  privacyNote={m.meta.privacyNote}
+  nextStepHeading={m.meta.nextStepHeading}
+  nextSteps={nextSteps}
+  schema={schema}
+>
+  <div slot="workspace" class="grid gap-8 lg:grid-cols-12">
+    <form id="sal-form" class="space-y-4 rounded-xl border border-slate-200 bg-white p-6 shadow-xs lg:col-span-5">
+      <div class="grid gap-4 sm:grid-cols-2">
+        <div>
+          <label for="sal-currency" class="block text-xs font-bold uppercase tracking-wider text-slate-700">{m.workspace.currencyLabel}</label>
+          <select id="sal-currency" dir="ltr" class="mt-1.5 w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm focus:border-blue-500 focus:outline-none">
+            <option value="USD">USD ($)</option>
+            <option value="EUR">EUR (&euro;)</option>
+            <option value="GBP">GBP (&pound;)</option>
+            <option value="CAD">CAD (CA$)</option>
+            <option value="AUD">AUD (A$)</option>
+            <option value="CHF">CHF</option>
+            <option value="JPY">JPY (&yen;)</option>
+            <option value="TRY">TRY (&#8378;)</option>
+          </select>
+        </div>
+        <div>
+          <label for="sal-period" class="block text-xs font-bold uppercase tracking-wider text-slate-700">{m.workspace.periodLabel}</label>
+          <select id="sal-period" class="mt-1.5 w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm focus:border-blue-500 focus:outline-none">
+            <option value="annual" selected>{m.workspace.periods.annual}</option>
+            <option value="monthly">{m.workspace.periods.monthly}</option>
+            <option value="biweekly">{m.workspace.periods.biweekly}</option>
+            <option value="semimonthly">{m.workspace.periods.semimonthly}</option>
+            <option value="weekly">{m.workspace.periods.weekly}</option>
+            <option value="daily">{m.workspace.periods.daily}</option>
+            <option value="hourly">{m.workspace.periods.hourly}</option>
+          </select>
+        </div>
+      </div>
+
+      <div>
+        <label for="sal-amount" class="block text-xs font-bold uppercase tracking-wider text-slate-700">{m.workspace.amountLabel}</label>
+        <input id="sal-amount" type="number" dir="ltr" min="0" step="any" value="65000" class="mt-1.5 w-full rounded-lg border border-slate-300 px-3 py-2.5 text-lg font-bold text-slate-900 focus:border-blue-500 focus:outline-none" />
+      </div>
+
+      <div class="grid gap-4 sm:grid-cols-3">
+        <div>
+          <label for="sal-hours" class="block text-xs font-bold text-slate-700">{m.workspace.hoursLabel}</label>
+          <input id="sal-hours" type="number" dir="ltr" min="1" max="100" step="0.5" value="40" class="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2 text-sm focus:border-blue-500 focus:outline-none" />
+        </div>
+        <div>
+          <label for="sal-days" class="block text-xs font-bold text-slate-700">{m.workspace.daysLabel}</label>
+          <input id="sal-days" type="number" dir="ltr" min="1" max="7" step="0.5" value="5" class="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2 text-sm focus:border-blue-500 focus:outline-none" />
+        </div>
+        <div>
+          <label for="sal-weeks" class="block text-xs font-bold text-slate-700">{m.workspace.weeksLabel}</label>
+          <input id="sal-weeks" type="number" dir="ltr" min="1" max="52" step="1" value="52" class="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2 text-sm focus:border-blue-500 focus:outline-none" />
+        </div>
+      </div>
+
+      <div class="border-t border-slate-100 pt-4">
+        <div class="flex items-center justify-between text-xs font-bold text-slate-700">
+          <label for="sal-tax">{m.workspace.taxLabel}</label>
+          <span id="sal-tax-label" dir="ltr" class="text-blue-600">0%</span>
+        </div>
+        <input id="sal-tax" type="range" min="0" max="60" step="1" value="0" class="mt-2 w-full accent-blue-600" />
+        <p class="mt-1 text-[11px] text-slate-500">{m.workspace.taxNote}</p>
+      </div>
+    </form>
+
+    <div class="space-y-4 lg:col-span-7">
+      <div id="sal-results" class="grid gap-4 sm:grid-cols-2"></div>
+      <div id="sal-formula-note" class="rounded-xl border border-slate-200 bg-slate-50 p-4 text-xs text-slate-600"></div>
+    </div>
+  </div>
+
+  <div slot="guide" class="space-y-6">
+    {m.guide.sections.map((sec) => (
+      <section>
+        <h2 class="text-2xl font-bold text-slate-900">{sec.heading}</h2>
+        <p class="mt-2">{sec.body}</p>
+      </section>
+    ))}
+  </div>
+
+  <script type="application/json" id="sal-i18n" set:html={JSON.stringify(clientI18n).replaceAll('<', '\\u003c')} />
+
+  <script>
+    interface SalaryI18n {
+      locale: string;
+      rowLabels: {
+        annual: string;
+        monthly: string;
+        semimonthly: string;
+        biweekly: string;
+        weekly: string;
+        daily: string;
+        hourly: string;
+      };
+      takeHomeLabel: string;
+      basisTemplate: string;
+    }
+
+    const i18nEl = document.getElementById('sal-i18n');
+    const i18n = JSON.parse(i18nEl?.textContent || '{}') as SalaryI18n;
+    const rawLocale = i18n.locale || 'en';
+    const numLocale = rawLocale === 'ar' ? 'ar-u-nu-latn' : rawLocale;
+
+    const curEl = document.getElementById('sal-currency') as HTMLSelectElement;
+    const perEl = document.getElementById('sal-period') as HTMLSelectElement;
+    const amtEl = document.getElementById('sal-amount') as HTMLInputElement;
+    const hrsEl = document.getElementById('sal-hours') as HTMLInputElement;
+    const daysEl = document.getElementById('sal-days') as HTMLInputElement;
+    const wksEl = document.getElementById('sal-weeks') as HTMLInputElement;
+    const taxEl = document.getElementById('sal-tax') as HTMLInputElement;
+    const taxLbl = document.getElementById('sal-tax-label') as HTMLSpanElement;
+    const resEl = document.getElementById('sal-results') as HTMLDivElement;
+    const noteEl = document.getElementById('sal-formula-note') as HTMLDivElement;
+
+    const fmtMoney = (value: number, currency: string) => {
+      const decimals = currency === 'JPY' ? 0 : 2;
+      try {
+        return new Intl.NumberFormat(numLocale, {
+          style: 'currency',
+          currency,
+          numberingSystem: 'latn',
+          minimumFractionDigits: decimals,
+          maximumFractionDigits: decimals,
+        }).format(value);
+      } catch {
+        return new Intl.NumberFormat('en-US', {
+          style: 'currency',
+          currency,
+          minimumFractionDigits: decimals,
+          maximumFractionDigits: decimals,
+        }).format(value);
+      }
+    };
+
+    const fmtNum = (value: number) => {
+      try {
+        return new Intl.NumberFormat(numLocale, { numberingSystem: 'latn' }).format(value);
+      } catch {
+        return value.toLocaleString('en-US');
+      }
+    };
+
+    const calculate = () => {
+      const currency = curEl.value;
+      const period = perEl.value;
+      const amount = Math.max(0, Number(amtEl.value) || 0);
+      const hoursPerWeek = Math.max(1, Number(hrsEl.value) || 40);
+      const daysPerWeek = Math.max(1, Number(daysEl.value) || 5);
+      const weeksPerYear = Math.max(1, Math.min(52, Number(wksEl.value) || 52));
+      const taxRate = Math.max(0, Math.min(60, Number(taxEl.value) || 0));
+
+      taxLbl.textContent = `${taxRate}%`;
+
+      const hoursPerYear = hoursPerWeek * weeksPerYear;
+      const daysPerYear = daysPerWeek * weeksPerYear;
+
+      let annual = amount;
+      if (period === 'monthly') annual = amount * 12;
+      else if (period === 'biweekly') annual = amount * 26;
+      else if (period === 'semimonthly') annual = amount * 24;
+      else if (period === 'weekly') annual = amount * weeksPerYear;
+      else if (period === 'daily') annual = amount * daysPerYear;
+      else if (period === 'hourly') annual = amount * hoursPerYear;
+
+      const netFactor = 1 - taxRate / 100;
+      const netAnnual = annual * netFactor;
+
+      const rl = i18n.rowLabels;
+      const rows = [
+        { key: 'annual', label: rl.annual, gross: annual, net: netAnnual },
+        { key: 'monthly', label: rl.monthly, gross: annual / 12, net: netAnnual / 12 },
+        { key: 'semimonthly', label: rl.semimonthly, gross: annual / 24, net: netAnnual / 24 },
+        { key: 'biweekly', label: rl.biweekly, gross: annual / 26, net: netAnnual / 26 },
+        { key: 'weekly', label: rl.weekly.replaceAll('{weeks}', fmtNum(weeksPerYear)), gross: annual / weeksPerYear, net: netAnnual / weeksPerYear },
+        { key: 'daily', label: rl.daily.replaceAll('{days}', fmtNum(daysPerYear)), gross: annual / daysPerYear, net: netAnnual / daysPerYear },
+        { key: 'hourly', label: rl.hourly.replaceAll('{hours}', fmtNum(hoursPerYear)), gross: annual / hoursPerYear, net: netAnnual / hoursPerYear },
+      ];
+
+      resEl.replaceChildren();
+      for (const row of rows) {
+        const card = document.createElement('div');
+        const isActive = row.key === period;
+        card.className = `rounded-xl border p-5 shadow-xs ${
+          isActive ? 'border-blue-400 bg-blue-50/50' : 'border-slate-200 bg-white'
+        }`;
+
+        const lbl = document.createElement('p');
+        lbl.className = 'text-xs font-bold uppercase tracking-wider text-slate-500';
+        lbl.textContent = row.label;
+
+        const grossWrap = document.createElement('p');
+        grossWrap.className = 'mt-2 text-2xl font-extrabold text-slate-900';
+        const grossVal = document.createElement('span');
+        grossVal.dir = 'ltr';
+        grossVal.className = 'inline-block';
+        grossVal.textContent = fmtMoney(row.gross, currency);
+        grossWrap.appendChild(grossVal);
+
+        card.appendChild(lbl);
+        card.appendChild(grossWrap);
+
+        if (taxRate > 0) {
+          const netLine = document.createElement('p');
+          netLine.className = 'mt-1.5 text-xs font-semibold text-emerald-700';
+          const formattedNet = fmtMoney(row.net, currency);
+          const parts = i18n.takeHomeLabel.split('{amount}');
+          if (parts.length === 2) {
+            netLine.appendChild(document.createTextNode(parts[0]));
+            const netSpan = document.createElement('span');
+            netSpan.dir = 'ltr';
+            netSpan.className = 'inline-block';
+            netSpan.textContent = formattedNet;
+            netLine.appendChild(netSpan);
+            netLine.appendChild(document.createTextNode(parts[1]));
+          } else {
+            netLine.textContent = i18n.takeHomeLabel.replaceAll('{amount}', formattedNet);
+          }
+          card.appendChild(netLine);
+        }
+
+        resEl.appendChild(card);
+      }
+
+      noteEl.textContent = i18n.basisTemplate
+        .replaceAll('{hoursPerWeek}', fmtNum(hoursPerWeek))
+        .replaceAll('{weeksPerYear}', fmtNum(weeksPerYear))
+        .replaceAll('{hoursPerYear}', fmtNum(hoursPerYear))
+        .replaceAll('{daysPerYear}', fmtNum(daysPerYear));
+    };
+
+    [curEl, perEl, amtEl, hrsEl, daysEl, wksEl, taxEl].forEach((el) => {
+      el.addEventListener('input', calculate);
+      el.addEventListener('change', calculate);
+    });
+
+    calculate();
+  </script>
+</ToolLayout>

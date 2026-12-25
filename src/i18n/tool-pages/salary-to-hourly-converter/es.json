@@ -1,0 +1,74 @@
+{
+  "code": "es",
+  "slug": "salary-to-hourly-converter",
+  "meta": {
+    "title": "Conversor de Salario a Hora — Anual, Mensual y Neto Estimado",
+    "description": "Convierte el salario anual en pago por hora, diario, semanal, bisemanal, quincenal y mensual en USD, GBP, EUR, CAD, AUD, JPY, CHF y TRY.",
+    "heading": "Conversor de Salario a Hora",
+    "summary": "Introduce cualquier cifra de una oferta — salario anual, iguala mensual o tarifa por hora — para comparar cada periodo de pago lado a lado antes de negociar o aceptar.",
+    "breadcrumbLabel": "Conversor de salario a hora",
+    "privacyNote": "Cálculo 100% local: tus cifras salariales nunca salen de tu dispositivo",
+    "nextStepHeading": "Siguiente paso sugerido",
+    "schemaName": "Conversor de Salario a Hora",
+    "schemaDescription": "Conversor global que transforma el salario anual, mensual, bisemanal, quincenal, semanal, diario y por hora en 8 divisas."
+  },
+  "nextSteps": [
+    {
+      "key": "job-offer-comparator",
+      "title": "Comparador de ofertas laborales",
+      "desc": "Compara dos ofertas incluyendo bonos, vacaciones, ahorro remoto y traslados."
+    },
+    {
+      "key": "freelance-rate-calculator",
+      "title": "Calculadora de tarifa freelance",
+      "desc": "Calcula tu tarifa mínima por hora y día según ingresos objetivo y horas facturables."
+    },
+    {
+      "key": "notice-period-calculator",
+      "title": "Calculadora de preaviso",
+      "desc": "Encuentra tu último día laboral exacto, días hábiles restantes y fecha de inicio."
+    }
+  ],
+  "workspace": {
+    "currencyLabel": "Divisa",
+    "periodLabel": "Periodo de entrada",
+    "periods": {
+      "annual": "Salario anual",
+      "monthly": "Pago mensual",
+      "biweekly": "Bisemanal (26/año)",
+      "semimonthly": "Quincenal (24/año)",
+      "weekly": "Pago semanal",
+      "daily": "Tarifa diaria",
+      "hourly": "Tarifa por hora"
+    },
+    "amountLabel": "Importe bruto",
+    "hoursLabel": "Horas / semana",
+    "daysLabel": "Días / semana",
+    "weeksLabel": "Semanas pagadas / año",
+    "taxLabel": "Tasa fiscal estimada opcional (%)",
+    "taxNote": "Solo estimación plana manual — no modela tramos impositivos nacionales, deducciones ni cotizaciones sociales.",
+    "rowLabels": {
+      "annual": "Anual",
+      "monthly": "Mensual (12/año)",
+      "semimonthly": "Quincenal (24/año)",
+      "biweekly": "Bisemanal (26/año)",
+      "weekly": "Semanal ({weeks}/año)",
+      "daily": "Diario ({days} días)",
+      "hourly": "Por hora ({hours} h)"
+    },
+    "takeHomeLabel": "Neto estimado: {amount}",
+    "basisTemplate": "Base: {hoursPerWeek} h/semana × {weeksPerYear} semanas pagadas = {hoursPerYear} horas totales/año ({daysPerYear} días laborables/año)."
+  },
+  "guide": {
+    "sections": [
+      {
+        "heading": "Pago bisemanal (26) vs. pago quincenal (24)",
+        "body": "Muchos candidatos confunden ambos calendarios. El pago bisemanal ocurre cada dos semanas y suma 26 pagos al año (dos meses tienen tres días de cobro). El pago quincenal (semi-monthly) se abona dos veces al mes (por lo general los días 1 y 15), lo que da 24 pagos ligeramente mayores al año."
+      },
+      {
+        "heading": "Comparar tarifa freelance por hora vs. salario fijo",
+        "body": "Los profesionales independientes rara vez cobran las 52 semanas completas. Prueba a bajar Semanas pagadas / año de 52 a 48 para reflejar vacaciones no remuneradas y festivos, y recuerda cubrir seguro médico, jubilación, software e impuestos propios."
+      }
+    ]
+  }
+}
