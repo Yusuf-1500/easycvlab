@@ -1,0 +1,179 @@
+{
+  "code": "en",
+  "slug": "job-application-tracker",
+  "meta": {
+    "title": "Free Kanban Job Application Tracker - Local-First & CSV Export",
+    "description": "Track every job application across Saved, Applied, Screening, Interview, Offer, and Closed stages. 100% private in browser localStorage with drag-and-drop, CSV export, and JSON backup.",
+    "heading": "Kanban Job Application Tracker",
+    "summary": "Organize your entire job search without spreadsheets or paid subscriptions. Everything saves automatically inside your browser's localStorage with one-click CSV and JSON backups.",
+    "breadcrumbLabel": "Application Tracker",
+    "privacyNote": "100% local-first (localStorage) - zero account, zero cloud sync",
+    "nextStepHeading": "Suggested Next Step",
+    "schemaName": "Kanban Job Application Tracker",
+    "schemaDescription": "Free local-first Kanban job application tracker stored exclusively in browser localStorage with drag-and-drop columns, follow-up date alerts, search, CSV export, and JSON backup/restore."
+  },
+  "nextSteps": [
+    {
+      "key": "job-scam-scanner",
+      "title": "Job Scam & Red-Flag Scanner",
+      "desc": "Screen unfamiliar postings before investing time applying."
+    },
+    {
+      "key": "star-interview-builder",
+      "title": "STAR Interview Builder",
+      "desc": "Turn every Interview-stage card into crisp 60-to-120-second stories."
+    },
+    {
+      "key": "job-offer-comparator",
+      "title": "Job Offer Comparator",
+      "desc": "Compare multiple Offer-stage cards side by side including commute and PTO."
+    }
+  ],
+  "workspace": {
+    "storageWarn": "Browser storage is restricted in this tab (e.g. strict private mode). Export a JSON backup before closing!",
+    "statTotalLabel": "Total Tracked",
+    "statActiveLabel": "Active Pipeline",
+    "statWinsLabel": "Interviews & Offers",
+    "statDueLabel": "Follow-Ups Due / Today",
+    "addBtn": "+ Add Application",
+    "searchPlaceholder": "Search company, role, location, or notes...",
+    "viewBoard": "Board",
+    "viewTable": "Table",
+    "exportCsvBtn": "Export CSV",
+    "exportJsonBtn": "Backup JSON",
+    "importJsonBtn": "Restore JSON",
+    "demoBtn": "Load Demo",
+    "thCompanyRole": "Company & Role",
+    "thStage": "Stage",
+    "thLocationPay": "Location / Pay",
+    "thApplied": "Applied",
+    "thFollowUp": "Follow-Up",
+    "thActions": "Actions",
+    "modalAddTitle": "Add Job Application",
+    "modalEditTitle": "Edit Application",
+    "closeBtn": "Close",
+    "companyLabel": "Company *",
+    "companyPlaceholder": "Northbridge Labs",
+    "roleLabel": "Job Title *",
+    "rolePlaceholder": "Data Analyst",
+    "stageLabel": "Stage",
+    "locationLabel": "Location / Mode",
+    "locationPlaceholder": "Remote / Berlin",
+    "salaryLabel": "Salary Range",
+    "salaryPlaceholder": "EUR 55k-65k",
+    "appliedLabel": "Date Applied",
+    "followUpLabel": "Follow-Up Date",
+    "urlLabel": "Job Posting URL (Optional)",
+    "urlPlaceholder": "https://company.com/careers/role",
+    "notesLabel": "Notes (Recruiter name, interview takeaways, version sent)",
+    "notesPlaceholder": "e.g. Sent v2 PDF tailored with Power BI keywords; recruiter screen scheduled.",
+    "deleteBtn": "Delete Card",
+    "confirmDeleteBtn": "Confirm Delete",
+    "cancelBtn": "Cancel",
+    "saveBtn": "Save Card",
+    "dropHere": "Drop card here",
+    "followUpDueTemplate": "Follow up: {date}",
+    "followUpNextTemplate": "Next: {date}",
+    "movePrevTitle": "Move to previous stage",
+    "moveNextTitle": "Move to next stage",
+    "linkLabel": "Link",
+    "editLabel": "Edit",
+    "emptyTable": "No matching applications found.",
+    "toastAdded": "Application added to your board.",
+    "toastUpdated": "Application updated.",
+    "toastRemoved": "Application removed.",
+    "toastDemoLoaded": "Sample entries loaded.",
+    "toastCsvExported": "CSV exported.",
+    "toastJsonExported": "JSON backup downloaded.",
+    "toastRestoredTemplate": "Restored {count} application(s) from backup.",
+    "toastRestoreError": "Could not restore backup file. Make sure it is a valid EasyCVLab JSON export.",
+    "csvHeader": [
+      "Company",
+      "Role",
+      "Stage",
+      "Location",
+      "Salary",
+      "Applied Date",
+      "Follow-Up Date",
+      "URL",
+      "Notes"
+    ],
+    "stages": {
+      "saved": "Saved",
+      "applied": "Applied",
+      "screening": "Screening",
+      "interview": "Interview",
+      "offer": "Offer",
+      "rejected": "Closed"
+    },
+    "demo": [
+      {
+        "id": "demo-1",
+        "company": "Northbridge Logistics",
+        "role": "Data Analyst",
+        "status": "interview",
+        "location": "Berlin / Hybrid",
+        "salary": "EUR 58k-66k",
+        "appliedOffset": -9,
+        "followUpOffset": 1,
+        "url": "https://example.com/jobs/data-analyst",
+        "notes": "Technical SQL screen passed; panel interview next week."
+      },
+      {
+        "id": "demo-2",
+        "company": "Clearwave Cloud",
+        "role": "Product Analyst",
+        "status": "applied",
+        "location": "Remote (EU)",
+        "salary": "EUR 60k-70k",
+        "appliedOffset": -5,
+        "followUpOffset": 2,
+        "url": "",
+        "notes": "Sent PDF checked in ATS simulator (score 96/100)."
+      },
+      {
+        "id": "demo-3",
+        "company": "Harbor Health",
+        "role": "BI Specialist",
+        "status": "screening",
+        "location": "London / Remote",
+        "salary": "GBP 52k",
+        "appliedOffset": -12,
+        "followUpOffset": -1,
+        "url": "",
+        "notes": "Recruiter call booked. Prepare Power BI portfolio link."
+      },
+      {
+        "id": "demo-4",
+        "company": "Apex Fintech",
+        "role": "Analytics Engineer",
+        "status": "saved",
+        "location": "Toronto / Hybrid",
+        "salary": "CAD 95k-110k",
+        "appliedOffset": null,
+        "followUpOffset": null,
+        "url": "",
+        "notes": "Tailor dbt and BigQuery bullets before submitting."
+      }
+    ]
+  },
+  "guide": {
+    "whyHeading": "Why Local-First Tracking Beats Cloud Job Spreadsheets",
+    "whyBody": "Your job search is sensitive — you rarely want current employers or third-party platforms analyzing which companies you interviewed with or what salaries you target. Storing cards directly inside your browser's localStorage keeps your pipeline private, instant, and free forever. Because browser data can be cleared when switching devices or clearing site history, click Backup JSON weekly (or export to CSV for Excel/Sheets).",
+    "cadenceHeading": "Practical Follow-Up Cadence",
+    "cadence": [
+      {
+        "lead": "After applying:",
+        "body": "Set a follow-up reminder 7 to 10 days out if you have a recruiter or hiring manager contact."
+      },
+      {
+        "lead": "After an interview:",
+        "body": "Send a short thank-you note within 24 hours referencing one concrete point discussed."
+      },
+      {
+        "lead": "Record CV version:",
+        "body": "Note which tailored PDF filename you sent so you walk into screening calls knowing the exact bullet metrics in front of the interviewer."
+      }
+    ]
+  }
+}

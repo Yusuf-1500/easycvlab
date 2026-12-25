@@ -21,6 +21,7 @@ export const LOCALIZED_TOOL_SLUGS: LocalizedToolSlug[] = [
   'star-interview-builder',
   'cash-runway-planner',
   'remote-timezone-planner',
+  'job-application-tracker',
 ];
 
 const toolPageModules = import.meta.glob<{ default?: unknown }>(

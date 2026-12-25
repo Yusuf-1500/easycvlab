@@ -1,0 +1,179 @@
+{
+  "code": "pl",
+  "slug": "job-application-tracker",
+  "meta": {
+    "title": "Darmowy Tracker Aplikacji Kanban - Lokalnie i CSV",
+    "description": "Śledź każdą aplikację na etapach Zapisane, Wysłane, Wstępna rozmowa, Rozmowa, Oferta i Zamknięte. 100% prywatnie w localStorage z przeciąganiem, CSV i kopią JSON.",
+    "heading": "Tablica Kanban do Śledzenia Aplikacji",
+    "summary": "Zorganizuj całe poszukiwania pracy bez arkuszy kalkulacyjnych i płatnych subskrypcji. Wszystko zapisuje się automatycznie w pamięci localStorage przeglądarki.",
+    "breadcrumbLabel": "Tracker Aplikacji",
+    "privacyNote": "100% lokalnie (localStorage) - bez konta i synchronizacji w chmurze",
+    "nextStepHeading": "Sugerowany kolejny krok",
+    "schemaName": "Tablica Kanban do Śledzenia Aplikacji",
+    "schemaDescription": "Lokalna tablica Kanban w localStorage z przeciąganiem kart, alertami terminów, wyszukiwarką, eksportem CSV i kopią zapasową JSON."
+  },
+  "nextSteps": [
+    {
+      "key": "job-scam-scanner",
+      "title": "Skaner Fałszywych Ofert",
+      "desc": "Sprawdź nieznane ogłoszenia, zanim poświęcisz czas na aplikowanie."
+    },
+    {
+      "key": "star-interview-builder",
+      "title": "Kreator STAR i Stoper",
+      "desc": "Zamień każdą kartę na etapie rozmowy w zwarty przykład na 60-120 sekund."
+    },
+    {
+      "key": "job-offer-comparator",
+      "title": "Porównywarka Ofert Pracy",
+      "desc": "Porównaj kilka ofert obok siebie z uwzględnieniem dojazdów i urlopu."
+    }
+  ],
+  "workspace": {
+    "storageWarn": "Pamięć przeglądarki jest ograniczona w tej karcie (np. tryb prywatny). Wyeksportuj kopię JSON przed zamknięciem!",
+    "statTotalLabel": "Łącznie zapisanych",
+    "statActiveLabel": "Aktywne procesy",
+    "statWinsLabel": "Rozmowy i oferty",
+    "statDueLabel": "Follow-up zaległe / dziś",
+    "addBtn": "+ Dodaj aplikację",
+    "searchPlaceholder": "Szukaj firmy, roli, lokalizacji lub notatek...",
+    "viewBoard": "Tablica",
+    "viewTable": "Tabela",
+    "exportCsvBtn": "Eksportuj CSV",
+    "exportJsonBtn": "Kopia JSON",
+    "importJsonBtn": "Przywróć JSON",
+    "demoBtn": "Załaduj demo",
+    "thCompanyRole": "Firma i stanowisko",
+    "thStage": "Etap",
+    "thLocationPay": "Lokalizacja / stawka",
+    "thApplied": "Wysłano",
+    "thFollowUp": "Przypomnienie",
+    "thActions": "Akcje",
+    "modalAddTitle": "Dodaj aplikację",
+    "modalEditTitle": "Edytuj aplikację",
+    "closeBtn": "Zamknij",
+    "companyLabel": "Firma *",
+    "companyPlaceholder": "Northbridge Labs",
+    "roleLabel": "Stanowisko *",
+    "rolePlaceholder": "Analityk Danych",
+    "stageLabel": "Etap",
+    "locationLabel": "Lokalizacja / tryb",
+    "locationPlaceholder": "Zdalnie / Warszawa",
+    "salaryLabel": "Widełki płacowe",
+    "salaryPlaceholder": "EUR 55k-65k",
+    "appliedLabel": "Data aplikacji",
+    "followUpLabel": "Data przypomnienia",
+    "urlLabel": "Link do ogłoszenia (opcjonalnie)",
+    "urlPlaceholder": "https://firma.pl/kariera/rola",
+    "notesLabel": "Notatki (rekruter, wnioski z rozmowy, wysłana wersja CV)",
+    "notesPlaceholder": "np. wysłano PDF v2 pod Power BI; umówiona rozmowa wstępna.",
+    "deleteBtn": "Usuń kartę",
+    "confirmDeleteBtn": "Potwierdź usunięcie",
+    "cancelBtn": "Anuluj",
+    "saveBtn": "Zapisz kartę",
+    "dropHere": "Upuść kartę tutaj",
+    "followUpDueTemplate": "Follow-up: {date}",
+    "followUpNextTemplate": "Następny: {date}",
+    "movePrevTitle": "Przenieś do poprzedniego etapu",
+    "moveNextTitle": "Przenieś do następnego etapu",
+    "linkLabel": "Link",
+    "editLabel": "Edytuj",
+    "emptyTable": "Nie znaleziono pasujących aplikacji.",
+    "toastAdded": "Dodano aplikację do tablicy.",
+    "toastUpdated": "Zaktualizowano aplikację.",
+    "toastRemoved": "Usunięto aplikację.",
+    "toastDemoLoaded": "Załadowano przykładowe wpisy.",
+    "toastCsvExported": "Wyeksportowano plik CSV.",
+    "toastJsonExported": "Pobrano kopię zapasową JSON.",
+    "toastRestoredTemplate": "Przywrócono {count} aplikacji z kopii zapasowej.",
+    "toastRestoreError": "Nie udało się przywrócić pliku. Upewnij się, że to poprawny eksport JSON EasyCVLab.",
+    "csvHeader": [
+      "Firma",
+      "Stanowisko",
+      "Etap",
+      "Lokalizacja",
+      "Wynagrodzenie",
+      "Data aplikacji",
+      "Przypomnienie",
+      "URL",
+      "Notatki"
+    ],
+    "stages": {
+      "saved": "Zapisane",
+      "applied": "Wysłane",
+      "screening": "Wstępna rozmowa",
+      "interview": "Rozmowa",
+      "offer": "Oferta",
+      "rejected": "Zamknięte"
+    },
+    "demo": [
+      {
+        "id": "demo-1",
+        "company": "Northbridge Logistics",
+        "role": "Data Analyst",
+        "status": "interview",
+        "location": "Berlin / Hybryda",
+        "salary": "EUR 58k-66k",
+        "appliedOffset": -9,
+        "followUpOffset": 1,
+        "url": "https://example.com/jobs/data-analyst",
+        "notes": "Test SQL zaliczony; panel rekrutacyjny w przyszłym tygodniu."
+      },
+      {
+        "id": "demo-2",
+        "company": "Clearwave Cloud",
+        "role": "Product Analyst",
+        "status": "applied",
+        "location": "Zdalnie (UE)",
+        "salary": "EUR 60k-70k",
+        "appliedOffset": -5,
+        "followUpOffset": 2,
+        "url": "",
+        "notes": "PDF sprawdzony w symulatorze ATS (wynik 96/100)."
+      },
+      {
+        "id": "demo-3",
+        "company": "Harbor Health",
+        "role": "Specjalista BI",
+        "status": "screening",
+        "location": "Londyn / Zdalnie",
+        "salary": "GBP 52k",
+        "appliedOffset": -12,
+        "followUpOffset": -1,
+        "url": "",
+        "notes": "Rozmowa z rekruterem umówiona. Przygotować link Power BI."
+      },
+      {
+        "id": "demo-4",
+        "company": "Apex Fintech",
+        "role": "Analytics Engineer",
+        "status": "saved",
+        "location": "Toronto / Hybryda",
+        "salary": "CAD 95k-110k",
+        "appliedOffset": null,
+        "followUpOffset": null,
+        "url": "",
+        "notes": "Dopasować punkty dbt i BigQuery przed wysłaniem."
+      }
+    ]
+  },
+  "guide": {
+    "whyHeading": "Dlaczego lokalne śledzenie przewyższa arkusze w chmurze",
+    "whyBody": "Poszukiwanie pracy jest poufne — nie chcesz, aby pracodawca lub zewnętrzne platformy analizowały, gdzie aplikujesz i jakich stawek oczekujesz. Przechowywanie kart bezpośrednio w localStorage przeglądarki jest prywatne, natychmiastowe i bezpłatne. Raz w tygodniu pobieraj kopię JSON lub eksportuj CSV do Excela.",
+    "cadenceHeading": "Praktyczny rytm przypomnień",
+    "cadence": [
+      {
+        "lead": "Po wysłaniu CV:",
+        "body": "Ustaw przypomnienie za 7-10 dni, jeśli masz kontakt do rekrutera lub menedżera."
+      },
+      {
+        "lead": "Po rozmowie:",
+        "body": "Wyślij krótkie podziękowanie w ciągu 24 godzin, nawiązując do jednego konkretnego tematu."
+      },
+      {
+        "lead": "Zapisuj wersję CV:",
+        "body": "Notuj nazwę wysłanego pliku PDF, aby dokładnie wiedzieć, jakie liczby ma przed sobą rozmówca."
+      }
+    ]
+  }
+}

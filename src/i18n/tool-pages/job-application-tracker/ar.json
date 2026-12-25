@@ -1,0 +1,179 @@
+{
+  "code": "ar",
+  "slug": "job-application-tracker",
+  "meta": {
+    "title": "لوحة Kanban مجانية لمتابعة طلبات التوظيف (محلي وCSV)",
+    "description": "تابع جميع طلبات التوظيف عبر مراحل: محفوظ، تم التقديم، فرز أولي، مقابلة، عرض، ومغلق. خصوصية 100% في localStorage مع السحب والإفلات وتصدير CSV ونسخ JSON.",
+    "heading": "لوحة Kanban لمتابعة طلبات التوظيف",
+    "summary": "نظّم بحثك عن عمل دون جداول بيانات معقّدة أو اشتراكات مدفوعة. يُحفظ كل شيء تلقائياً داخل localStorage في متصفحك مع نسخ CSV وJSON.",
+    "breadcrumbLabel": "متابعة الطلبات",
+    "privacyNote": "محلي 100% (localStorage) — دون حساب ودون مزامنة سحابية",
+    "nextStepHeading": "الخطوة التالية المقترحة",
+    "schemaName": "لوحة Kanban لمتابعة طلبات التوظيف",
+    "schemaDescription": "أداة Kanban محلية في localStorage مع سحب وإفلات الأعمدة وتنبيهات المتابعة والبحث وتصدير CSV واستعادة نسخ JSON."
+  },
+  "nextSteps": [
+    {
+      "key": "job-scam-scanner",
+      "title": "فاحص إعلانات التوظيف الوهمية",
+      "desc": "افحص الإعلانات غير المألوفة قبل استثمار وقتك في التقديم."
+    },
+    {
+      "key": "star-interview-builder",
+      "title": "منشئ إجابات STAR ومؤقت الإلقاء",
+      "desc": "حوّل كل بطاقة في مرحلة المقابلة إلى قصة مركّزة بين 60 و120 ثانية."
+    },
+    {
+      "key": "job-offer-comparator",
+      "title": "مقارن عروض العمل",
+      "desc": "قارن العروض جنباً إلى جنب مع احتساب التنقل والإجازات."
+    }
+  ],
+  "workspace": {
+    "storageWarn": "تخزين المتصفح مقيّد في هذا التبويب (مثل وضع التصفح الخاص). نزّل نسخة JSON قبل الإغلاق!",
+    "statTotalLabel": "إجمالي الطلبات",
+    "statActiveLabel": "الطلبات النشطة",
+    "statWinsLabel": "مقابلات وعروض",
+    "statDueLabel": "متابعات مستحقة / اليوم",
+    "addBtn": "+ إضافة طلب",
+    "searchPlaceholder": "ابحث بالشركة أو المسمى أو الموقع أو الملاحظات...",
+    "viewBoard": "لوحة",
+    "viewTable": "جدول",
+    "exportCsvBtn": "تصدير CSV",
+    "exportJsonBtn": "نسخ JSON",
+    "importJsonBtn": "استعادة JSON",
+    "demoBtn": "تحميل مثال",
+    "thCompanyRole": "الشركة والمسمى",
+    "thStage": "المرحلة",
+    "thLocationPay": "الموقع / الراتب",
+    "thApplied": "تاريخ التقديم",
+    "thFollowUp": "المتابعة",
+    "thActions": "إجراءات",
+    "modalAddTitle": "إضافة طلب توظيف",
+    "modalEditTitle": "تعديل الطلب",
+    "closeBtn": "إغلاق",
+    "companyLabel": "الشركة *",
+    "companyPlaceholder": "Northbridge Labs",
+    "roleLabel": "المسمى الوظيفي *",
+    "rolePlaceholder": "محلل بيانات",
+    "stageLabel": "المرحلة",
+    "locationLabel": "الموقع / النمط",
+    "locationPlaceholder": "عن بُعد / دبي",
+    "salaryLabel": "نطاق الراتب",
+    "salaryPlaceholder": "EUR 55k-65k",
+    "appliedLabel": "تاريخ التقديم",
+    "followUpLabel": "تاريخ المتابعة",
+    "urlLabel": "رابط الإعلان (اختياري)",
+    "urlPlaceholder": "https://company.com/careers/role",
+    "notesLabel": "ملاحظات (اسم مسؤول التوظيف، نتائج المقابلة، نسخة السيرة)",
+    "notesPlaceholder": "مثال: أرسلت نسخة PDF v2 مخصصة لـ Power BI وتم حجز مكالمة أولية.",
+    "deleteBtn": "حذف البطاقة",
+    "confirmDeleteBtn": "تأكيد الحذف",
+    "cancelBtn": "إلغاء",
+    "saveBtn": "حفظ البطاقة",
+    "dropHere": "أفلت البطاقة هنا",
+    "followUpDueTemplate": "متابعة: {date}",
+    "followUpNextTemplate": "القادم: {date}",
+    "movePrevTitle": "نقل للمرحلة السابقة",
+    "moveNextTitle": "نقل للمرحلة التالية",
+    "linkLabel": "رابط",
+    "editLabel": "تعديل",
+    "emptyTable": "لم يتم العثور على طلبات مطابقة.",
+    "toastAdded": "تمت إضافة الطلب إلى لوحتك.",
+    "toastUpdated": "تم تحديث الطلب.",
+    "toastRemoved": "تم حذف الطلب.",
+    "toastDemoLoaded": "تم تحميل البيانات التجريبية.",
+    "toastCsvExported": "تم تصدير ملف CSV.",
+    "toastJsonExported": "تم تنزيل نسخة JSON الاحتياطية.",
+    "toastRestoredTemplate": "تمت استعادة {count} طلب(ات) من النسخة الاحتياطية.",
+    "toastRestoreError": "تعذرت استعادة الملف. تأكد أنه ملف JSON صالح صادر من EasyCVLab.",
+    "csvHeader": [
+      "الشركة",
+      "المسمى",
+      "المرحلة",
+      "الموقع",
+      "الراتب",
+      "تاريخ التقديم",
+      "تاريخ المتابعة",
+      "الرابط",
+      "ملاحظات"
+    ],
+    "stages": {
+      "saved": "محفوظ",
+      "applied": "تم التقديم",
+      "screening": "فرز أولي",
+      "interview": "مقابلة",
+      "offer": "عرض",
+      "rejected": "مغلق"
+    },
+    "demo": [
+      {
+        "id": "demo-1",
+        "company": "Northbridge Logistics",
+        "role": "محلل بيانات",
+        "status": "interview",
+        "location": "برلين / هجين",
+        "salary": "EUR 58k-66k",
+        "appliedOffset": -9,
+        "followUpOffset": 1,
+        "url": "https://example.com/jobs/data-analyst",
+        "notes": "تم اجتياز فحص SQL التقني؛ مقابلة لجنة الأسبوع القادم."
+      },
+      {
+        "id": "demo-2",
+        "company": "Clearwave Cloud",
+        "role": "محلل منتج",
+        "status": "applied",
+        "location": "عن بُعد (أوروبا)",
+        "salary": "EUR 60k-70k",
+        "appliedOffset": -5,
+        "followUpOffset": 2,
+        "url": "",
+        "notes": "تم إرسال PDF بعد فحصه بمحاكاة ATS (الدرجة 96/100)."
+      },
+      {
+        "id": "demo-3",
+        "company": "Harbor Health",
+        "role": "أخصائي ذكاء أعمال BI",
+        "status": "screening",
+        "location": "لندن / عن بُعد",
+        "salary": "GBP 52k",
+        "appliedOffset": -12,
+        "followUpOffset": -1,
+        "url": "",
+        "notes": "تم تحديد مكالمة التوظيف. تجهيز رابط معرض أعمال Power BI."
+      },
+      {
+        "id": "demo-4",
+        "company": "Apex Fintech",
+        "role": "Analytics Engineer",
+        "status": "saved",
+        "location": "تورونتو / هجين",
+        "salary": "CAD 95k-110k",
+        "appliedOffset": null,
+        "followUpOffset": null,
+        "url": "",
+        "notes": "تخصيص نقاط dbt وBigQuery قبل التقديم."
+      }
+    ]
+  },
+  "guide": {
+    "whyHeading": "لماذا تتفوّق المتابعة المحلية على الجداول السحابية؟",
+    "whyBody": "بحثك عن عمل أمر حساس — نادراً ما ترغب في أن تحلّل المنصات الخارجية أو أصحاب العمل الحاليون الشركات التي تتفاوض معها أو الرواتب التي تستهدفها. حفظ البطاقات مباشرة في localStorage داخل المتصفح يبقي بياناتك خاصة وفورية ومجانية للأبد. نزّل نسخة JSON أسبوعياً أو صدّر CSV لـ Excel.",
+    "cadenceHeading": "إيقاع عملي للمتابعة",
+    "cadence": [
+      {
+        "lead": "بعد التقديم:",
+        "body": "اضبط تذكيراً بعد 7 إلى 10 أيام إذا كان لديك تواصل مباشر مع مسؤول التوظيف."
+      },
+      {
+        "lead": "بعد المقابلة:",
+        "body": "أرسل رسالة شكر موجزة خلال 24 ساعة تشير فيها إلى نقطة ملموسة جرى نقاشها."
+      },
+      {
+        "lead": "سجّل نسخة السيرة الذاتية:",
+        "body": "دوّن اسم ملف PDF المرسَل لتدخل المكالمة وأنت تعرف الأرقام الدقيقة التي أمام المُحاوِر."
+      }
+    ]
+  }
+}

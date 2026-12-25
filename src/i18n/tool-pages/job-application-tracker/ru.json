@@ -1,0 +1,179 @@
+{
+  "code": "ru",
+  "slug": "job-application-tracker",
+  "meta": {
+    "title": "Бесплатный Kanban-трекер откликов — локально и CSV",
+    "description": "Отслеживайте отклики по этапам: Сохранено, Отправлено, Скрининг, Интервью, Оффер и Закрыто. 100% локально в localStorage с drag-and-drop, CSV и резервной копией JSON.",
+    "heading": "Kanban-трекер откликов на вакансии",
+    "summary": "Организуйте поиск работы без таблиц и платных подписок. Всё сохраняется автоматически в localStorage браузера с экспортом в CSV и JSON.",
+    "breadcrumbLabel": "Трекер откликов",
+    "privacyNote": "100% локально (localStorage) — без аккаунта и облака",
+    "nextStepHeading": "Рекомендуемый следующий шаг",
+    "schemaName": "Kanban-трекер откликов на вакансии",
+    "schemaDescription": "Приватный локальный Kanban-трекер откликов в localStorage с перетаскиванием карточек, напоминаниями, поиском, экспортом CSV и бэкапом JSON."
+  },
+  "nextSteps": [
+    {
+      "key": "job-scam-scanner",
+      "title": "Проверка вакансий на мошенничество",
+      "desc": "Проверяйте незнакомые объявления до того, как тратить время на отклик."
+    },
+    {
+      "key": "star-interview-builder",
+      "title": "Конструктор STAR и таймер",
+      "desc": "Превращайте карточки со стадии интервью в чёткие кейсы на 60–120 секунд."
+    },
+    {
+      "key": "job-offer-comparator",
+      "title": "Сравнение офферов",
+      "desc": "Сравните несколько предложений рядом с учётом дороги и отпуска."
+    }
+  ],
+  "workspace": {
+    "storageWarn": "Хранилище браузера ограничено в этой вкладке (например, строгий приватный режим). Сохраните JSON-бэкап перед закрытием!",
+    "statTotalLabel": "Всего записей",
+    "statActiveLabel": "Активная воронка",
+    "statWinsLabel": "Интервью и офферы",
+    "statDueLabel": "Напоминания сегодня / просрочены",
+    "addBtn": "+ Добавить отклик",
+    "searchPlaceholder": "Поиск по компании, роли, городу или заметкам...",
+    "viewBoard": "Доска",
+    "viewTable": "Таблица",
+    "exportCsvBtn": "Экспорт CSV",
+    "exportJsonBtn": "Бэкап JSON",
+    "importJsonBtn": "Загрузить JSON",
+    "demoBtn": "Загрузить демо",
+    "thCompanyRole": "Компания и роль",
+    "thStage": "Этап",
+    "thLocationPay": "Локация / вилка",
+    "thApplied": "Отправлено",
+    "thFollowUp": "Follow-up",
+    "thActions": "Действия",
+    "modalAddTitle": "Добавить отклик",
+    "modalEditTitle": "Редактировать отклик",
+    "closeBtn": "Закрыть",
+    "companyLabel": "Компания *",
+    "companyPlaceholder": "Northbridge Labs",
+    "roleLabel": "Должность *",
+    "rolePlaceholder": "Аналитик данных",
+    "stageLabel": "Этап",
+    "locationLabel": "Локация / формат",
+    "locationPlaceholder": "Удалённо / Берлин",
+    "salaryLabel": "Вилка зарплаты",
+    "salaryPlaceholder": "EUR 55k-65k",
+    "appliedLabel": "Дата отклика",
+    "followUpLabel": "Дата напоминания",
+    "urlLabel": "Ссылка на вакансию (необязательно)",
+    "urlPlaceholder": "https://company.com/careers/role",
+    "notesLabel": "Заметки (рекрутер, итоги звонка, версия CV)",
+    "notesPlaceholder": "напр. отправлен PDF v2 под Power BI; назначен звонок.",
+    "deleteBtn": "Удалить карточку",
+    "confirmDeleteBtn": "Подтвердить удаление",
+    "cancelBtn": "Отмена",
+    "saveBtn": "Сохранить",
+    "dropHere": "Перетащите карточку сюда",
+    "followUpDueTemplate": "Follow-up: {date}",
+    "followUpNextTemplate": "Далее: {date}",
+    "movePrevTitle": "На предыдущий этап",
+    "moveNextTitle": "На следующий этап",
+    "linkLabel": "Ссылка",
+    "editLabel": "Изменить",
+    "emptyTable": "Подходящие отклики не найдены.",
+    "toastAdded": "Отклик добавлен на доску.",
+    "toastUpdated": "Отклик обновлён.",
+    "toastRemoved": "Отклик удалён.",
+    "toastDemoLoaded": "Примеры загружены.",
+    "toastCsvExported": "CSV выгружен.",
+    "toastJsonExported": "JSON-бэкап скачан.",
+    "toastRestoredTemplate": "Восстановлено откликов из бэкапа: {count}.",
+    "toastRestoreError": "Не удалось восстановить файл. Убедитесь, что это корректный JSON из EasyCVLab.",
+    "csvHeader": [
+      "Компания",
+      "Должность",
+      "Этап",
+      "Локация",
+      "Зарплата",
+      "Дата отклика",
+      "Напоминание",
+      "URL",
+      "Заметки"
+    ],
+    "stages": {
+      "saved": "Сохранено",
+      "applied": "Отправлено",
+      "screening": "Скрининг",
+      "interview": "Интервью",
+      "offer": "Оффер",
+      "rejected": "Закрыто"
+    },
+    "demo": [
+      {
+        "id": "demo-1",
+        "company": "Northbridge Logistics",
+        "role": "Data Analyst",
+        "status": "interview",
+        "location": "Берлин / Гибрид",
+        "salary": "EUR 58k-66k",
+        "appliedOffset": -9,
+        "followUpOffset": 1,
+        "url": "https://example.com/jobs/data-analyst",
+        "notes": "Технический SQL-скрининг пройден; панельное интервью на следующей неделе."
+      },
+      {
+        "id": "demo-2",
+        "company": "Clearwave Cloud",
+        "role": "Product Analyst",
+        "status": "applied",
+        "location": "Удалённо (ЕС)",
+        "salary": "EUR 60k-70k",
+        "appliedOffset": -5,
+        "followUpOffset": 2,
+        "url": "",
+        "notes": "Отправлен PDF после симулятора ATS (96/100)."
+      },
+      {
+        "id": "demo-3",
+        "company": "Harbor Health",
+        "role": "BI-специалист",
+        "status": "screening",
+        "location": "Лондон / Удалённо",
+        "salary": "GBP 52k",
+        "appliedOffset": -12,
+        "followUpOffset": -1,
+        "url": "",
+        "notes": "Созвон с рекрутером назначен. Подготовить ссылку на портфолио Power BI."
+      },
+      {
+        "id": "demo-4",
+        "company": "Apex Fintech",
+        "role": "Analytics Engineer",
+        "status": "saved",
+        "location": "Торонто / Гибрид",
+        "salary": "CAD 95k-110k",
+        "appliedOffset": null,
+        "followUpOffset": null,
+        "url": "",
+        "notes": "Усилить пункты про dbt и BigQuery перед отправкой."
+      }
+    ]
+  },
+  "guide": {
+    "whyHeading": "Почему локальный трекер лучше облачных таблиц",
+    "whyBody": "Поиск работы — чувствительная информация: вряд ли вы хотите, чтобы текущий работодатель или сторонние сервисы анализировали, с кем вы собеседуетесь и какую зарплату ищете. Хранение карточек в localStorage браузера делает данные приватными, мгновенными и бесплатными. Раз в неделю сохраняйте JSON-бэкап или экспортируйте CSV для Excel.",
+    "cadenceHeading": "Удобный ритм напоминаний",
+    "cadence": [
+      {
+        "lead": "После отклика:",
+        "body": "Поставьте напоминание через 7–10 дней, если есть прямой контакт рекрутера или нанимающего менеджера."
+      },
+      {
+        "lead": "После интервью:",
+        "body": "Отправьте короткое благодарственное письмо в течение 24 часов, упомянув один конкретный момент разговора."
+      },
+      {
+        "lead": "Фиксируйте версию CV:",
+        "body": "Записывайте имя отправленного PDF-файла, чтобы точно знать, какие цифры лежат перед интервьюером."
+      }
+    ]
+  }
+}

@@ -1,0 +1,179 @@
+{
+  "code": "ja",
+  "slug": "job-application-tracker",
+  "meta": {
+    "title": "無料Kanban応募管理ボード — ローカル保存＆CSV出力",
+    "description": "保存・応募済み・書類選考・面接・内定・終了の6段階で転職活動を管理。localStorageで完全プライベート保存、ドラッグ＆ドロップ、CSV出力、JSONバックアップ対応。",
+    "heading": "Kanban応募管理トラッカー",
+    "summary": "スプレッドシートや有料サービスなしで応募状況を一元管理。データはブラウザのlocalStorageに自動保存され、CSV出力やJSONバックアップもワンクリックです。",
+    "breadcrumbLabel": "応募管理ボード",
+    "privacyNote": "100%ローカル（localStorage）— アカウント不要・クラウド送信なし",
+    "nextStepHeading": "次におすすめのステップ",
+    "schemaName": "Kanban応募管理トラッカー",
+    "schemaDescription": "localStorageにのみ保存される無料ローカルKanban応募管理ツール。ドラッグ＆ドロップ・フォロー期限通知・検索・CSV出力・JSON復元に対応。"
+  },
+  "nextSteps": [
+    {
+      "key": "job-scam-scanner",
+      "title": "怪しい求人スキャナー",
+      "desc": "応募に時間を使う前に見慣れない求人の危険サインを確認します。"
+    },
+    {
+      "key": "star-interview-builder",
+      "title": "STAR回答ビルダー＆タイマー",
+      "desc": "面接段階の各カードを60〜120秒の明確なエピソードへ整えます。"
+    },
+    {
+      "key": "job-offer-comparator",
+      "title": "オファー条件比較ツール",
+      "desc": "複数の内定条件を通勤時間や休暇日数まで含めて横並び比較します。"
+    }
+  ],
+  "workspace": {
+    "storageWarn": "このタブではブラウザ保存領域が制限されています（厳格なシークレットモード等）。閉じる前にJSONバックアップを出力してください！",
+    "statTotalLabel": "登録合計",
+    "statActiveLabel": "進行中の応募",
+    "statWinsLabel": "面接・内定",
+    "statDueLabel": "本日・期限超過フォロー",
+    "addBtn": "+ 応募を追加",
+    "searchPlaceholder": "企業名・職種・勤務地・メモで検索...",
+    "viewBoard": "ボード",
+    "viewTable": "表形式",
+    "exportCsvBtn": "CSV出力",
+    "exportJsonBtn": "JSON保存",
+    "importJsonBtn": "JSON復元",
+    "demoBtn": "デモ読込",
+    "thCompanyRole": "企業名・職種",
+    "thStage": "ステータス",
+    "thLocationPay": "勤務地 / 給与",
+    "thApplied": "応募日",
+    "thFollowUp": "フォロー予定",
+    "thActions": "操作",
+    "modalAddTitle": "応募カードを追加",
+    "modalEditTitle": "応募カードを編集",
+    "closeBtn": "閉じる",
+    "companyLabel": "企業名 *",
+    "companyPlaceholder": "Northbridge Labs",
+    "roleLabel": "募集職種 *",
+    "rolePlaceholder": "データアナリスト",
+    "stageLabel": "ステータス",
+    "locationLabel": "勤務地 / 働き方",
+    "locationPlaceholder": "リモート / 東京",
+    "salaryLabel": "想定給与レンジ",
+    "salaryPlaceholder": "EUR 55k-65k",
+    "appliedLabel": "応募日",
+    "followUpLabel": "フォロー予定日",
+    "urlLabel": "求人URL（任意）",
+    "urlPlaceholder": "https://company.com/careers/role",
+    "notesLabel": "メモ（担当者名・面接所感・提出したCV版数）",
+    "notesPlaceholder": "例：Power BI重視のv2 PDFを送付、カジュアル面談の日程調整済み。",
+    "deleteBtn": "カード削除",
+    "confirmDeleteBtn": "削除を確定",
+    "cancelBtn": "キャンセル",
+    "saveBtn": "カードを保存",
+    "dropHere": "ここにドロップ",
+    "followUpDueTemplate": "要確認: {date}",
+    "followUpNextTemplate": "次回: {date}",
+    "movePrevTitle": "前のステータスへ移動",
+    "moveNextTitle": "次のステータスへ移動",
+    "linkLabel": "リンク",
+    "editLabel": "編集",
+    "emptyTable": "条件に一致する応募はありません。",
+    "toastAdded": "応募カードをボードに追加しました。",
+    "toastUpdated": "応募カードを更新しました。",
+    "toastRemoved": "応募カードを削除しました。",
+    "toastDemoLoaded": "サンプルデータを読み込みました。",
+    "toastCsvExported": "CSVファイルを出力しました。",
+    "toastJsonExported": "JSONバックアップを保存しました。",
+    "toastRestoredTemplate": "バックアップから{count}件の応募を復元しました。",
+    "toastRestoreError": "バックアップを復元できませんでした。有効なEasyCVLab JSONファイルか確認してください。",
+    "csvHeader": [
+      "企業名",
+      "職種",
+      "ステータス",
+      "勤務地",
+      "給与",
+      "応募日",
+      "フォロー日",
+      "URL",
+      "メモ"
+    ],
+    "stages": {
+      "saved": "保存済み",
+      "applied": "応募済み",
+      "screening": "書類選考",
+      "interview": "面接",
+      "offer": "内定",
+      "rejected": "終了"
+    },
+    "demo": [
+      {
+        "id": "demo-1",
+        "company": "Northbridge Logistics",
+        "role": "データアナリスト",
+        "status": "interview",
+        "location": "ベルリン / ハイブリッド",
+        "salary": "EUR 58k-66k",
+        "appliedOffset": -9,
+        "followUpOffset": 1,
+        "url": "https://example.com/jobs/data-analyst",
+        "notes": "SQL技術選考を通過。来週パネル面接を予定。"
+      },
+      {
+        "id": "demo-2",
+        "company": "Clearwave Cloud",
+        "role": "プロダクトアナリスト",
+        "status": "applied",
+        "location": "フルリモート（EU）",
+        "salary": "EUR 60k-70k",
+        "appliedOffset": -5,
+        "followUpOffset": 2,
+        "url": "",
+        "notes": "ATSシミュレーター検証済PDFを提出（96/100点）。"
+      },
+      {
+        "id": "demo-3",
+        "company": "Harbor Health",
+        "role": "BIスペシャリスト",
+        "status": "screening",
+        "location": "ロンドン / リモート",
+        "salary": "GBP 52k",
+        "appliedOffset": -12,
+        "followUpOffset": -1,
+        "url": "",
+        "notes": "担当者面談を予約済み。Power BIポートフォリオURLを準備。"
+      },
+      {
+        "id": "demo-4",
+        "company": "Apex Fintech",
+        "role": "Analytics Engineer",
+        "status": "saved",
+        "location": "トロント / ハイブリッド",
+        "salary": "CAD 95k-110k",
+        "appliedOffset": null,
+        "followUpOffset": null,
+        "url": "",
+        "notes": "応募前にdbtとBigQueryの実績表現を調整する。"
+      }
+    ]
+  },
+  "guide": {
+    "whyHeading": "クラウド表計算よりローカル管理が安心な理由",
+    "whyBody": "転職活動は機密性が高く、現職や外部プラットフォームに「どこへ応募し、いくら希望しているか」を分析されたくない方がほとんどです。ブラウザのlocalStorageにカードを保存すれば、完全無料・高速・プライベートに保てます。端末変更や履歴削除に備え、週1回JSON保存するかExcel向けにCSV出力しましょう。",
+    "cadenceHeading": "実用的なフォローアップの目安",
+    "cadence": [
+      {
+        "lead": "応募後：",
+        "body": "採用担当者や責任者の連絡先がある場合は、7〜10日後にフォロー予定を設定します。"
+      },
+      {
+        "lead": "面接後：",
+        "body": "24時間以内に、会話で出た具体論点へ1つ触れた短いお礼メールを送りましょう。"
+      },
+      {
+        "lead": "提出CV版数を記録：",
+        "body": "どのカスタマイズPDFを送ったかファイル名を控えておくと、面接官が見ている数値実績をすぐ把握できます。"
+      }
+    ]
+  }
+}

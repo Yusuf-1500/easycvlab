@@ -1,0 +1,179 @@
+{
+  "code": "fr",
+  "slug": "job-application-tracker",
+  "meta": {
+    "title": "Suivi Kanban de Candidatures Gratuit - Local & Export CSV",
+    "description": "Suivez vos candidatures sur Enregistré, Envoyé, Présélection, Entretien, Offre et Clôturé. 100% privé en localStorage avec glisser-déposer, CSV et backup JSON.",
+    "heading": "Tableau Kanban de Suivi de Candidatures",
+    "summary": "Pilotez toute votre recherche d'emploi sans tableur ni abonnement. Tout est sauvegardé automatiquement dans localStorage avec exports CSV et JSON.",
+    "breadcrumbLabel": "Suivi de Candidatures",
+    "privacyNote": "100% local (localStorage) - sans compte ni synchronisation cloud",
+    "nextStepHeading": "Étape suivante recommandée",
+    "schemaName": "Tableau Kanban de Suivi de Candidatures",
+    "schemaDescription": "Outil Kanban local stocké dans localStorage avec glisser-déposer, alertes de relance, recherche, export CSV et sauvegarde JSON."
+  },
+  "nextSteps": [
+    {
+      "key": "job-scam-scanner",
+      "title": "Détecteur d'Offres Frauduleuses",
+      "desc": "Vérifiez une annonce inconnue avant d'y consacrer du temps."
+    },
+    {
+      "key": "star-interview-builder",
+      "title": "Constructeur STAR d'Entretien",
+      "desc": "Transformez chaque carte en entretien en récit de 60 à 120 secondes."
+    },
+    {
+      "key": "job-offer-comparator",
+      "title": "Comparateur d'Offres d'Emploi",
+      "desc": "Comparez plusieurs offres côte à côte avec trajet et congés."
+    }
+  ],
+  "workspace": {
+    "storageWarn": "Le stockage local est restreint dans cet onglet. Exportez une sauvegarde JSON avant de fermer !",
+    "statTotalLabel": "Total suivi",
+    "statActiveLabel": "Pipeline actif",
+    "statWinsLabel": "Entretiens & offres",
+    "statDueLabel": "Relances dues / aujourd'hui",
+    "addBtn": "+ Ajouter une candidature",
+    "searchPlaceholder": "Rechercher entreprise, poste, lieu ou notes...",
+    "viewBoard": "Tableau",
+    "viewTable": "Liste",
+    "exportCsvBtn": "Export CSV",
+    "exportJsonBtn": "Sauvegarde JSON",
+    "importJsonBtn": "Restaurer JSON",
+    "demoBtn": "Charger démo",
+    "thCompanyRole": "Entreprise & poste",
+    "thStage": "Étape",
+    "thLocationPay": "Lieu / salaire",
+    "thApplied": "Envoyée",
+    "thFollowUp": "Relance",
+    "thActions": "Actions",
+    "modalAddTitle": "Ajouter une candidature",
+    "modalEditTitle": "Modifier la candidature",
+    "closeBtn": "Fermer",
+    "companyLabel": "Entreprise *",
+    "companyPlaceholder": "Northbridge Labs",
+    "roleLabel": "Intitulé du poste *",
+    "rolePlaceholder": "Data Analyst",
+    "stageLabel": "Étape",
+    "locationLabel": "Lieu / mode",
+    "locationPlaceholder": "Télétravail / Paris",
+    "salaryLabel": "Fourchette salariale",
+    "salaryPlaceholder": "EUR 55k-65k",
+    "appliedLabel": "Date d'envoi",
+    "followUpLabel": "Date de relance",
+    "urlLabel": "Lien de l'offre (optionnel)",
+    "urlPlaceholder": "https://entreprise.fr/carrieres/poste",
+    "notesLabel": "Notes (recruteur, points clés, version du CV envoyée)",
+    "notesPlaceholder": "ex. PDF v2 envoyé avec mots-clés Power BI ; entretien prévu.",
+    "deleteBtn": "Supprimer",
+    "confirmDeleteBtn": "Confirmer suppression",
+    "cancelBtn": "Annuler",
+    "saveBtn": "Enregistrer",
+    "dropHere": "Déposez une carte ici",
+    "followUpDueTemplate": "Relance : {date}",
+    "followUpNextTemplate": "Suivant : {date}",
+    "movePrevTitle": "Étape précédente",
+    "moveNextTitle": "Étape suivante",
+    "linkLabel": "Lien",
+    "editLabel": "Éditer",
+    "emptyTable": "Aucune candidature correspondante.",
+    "toastAdded": "Candidature ajoutée au tableau.",
+    "toastUpdated": "Candidature mise à jour.",
+    "toastRemoved": "Candidature supprimée.",
+    "toastDemoLoaded": "Exemples chargés.",
+    "toastCsvExported": "CSV exporté.",
+    "toastJsonExported": "Sauvegarde JSON téléchargée.",
+    "toastRestoredTemplate": "{count} candidature(s) restaurée(s).",
+    "toastRestoreError": "Restauration impossible. Vérifiez qu'il s'agit d'un export JSON EasyCVLab valide.",
+    "csvHeader": [
+      "Entreprise",
+      "Poste",
+      "Étape",
+      "Lieu",
+      "Salaire",
+      "Date envoi",
+      "Relance",
+      "URL",
+      "Notes"
+    ],
+    "stages": {
+      "saved": "Enregistré",
+      "applied": "Envoyé",
+      "screening": "Présélection",
+      "interview": "Entretien",
+      "offer": "Offre",
+      "rejected": "Clôturé"
+    },
+    "demo": [
+      {
+        "id": "demo-1",
+        "company": "Northbridge Logistics",
+        "role": "Data Analyst",
+        "status": "interview",
+        "location": "Berlin / Hybride",
+        "salary": "EUR 58k-66k",
+        "appliedOffset": -9,
+        "followUpOffset": 1,
+        "url": "https://example.com/jobs/data-analyst",
+        "notes": "Test SQL réussi ; entretien panel la semaine prochaine."
+      },
+      {
+        "id": "demo-2",
+        "company": "Clearwave Cloud",
+        "role": "Product Analyst",
+        "status": "applied",
+        "location": "Remote (UE)",
+        "salary": "EUR 60k-70k",
+        "appliedOffset": -5,
+        "followUpOffset": 2,
+        "url": "",
+        "notes": "PDF vérifié au simulateur ATS (96/100)."
+      },
+      {
+        "id": "demo-3",
+        "company": "Harbor Health",
+        "role": "Spécialiste BI",
+        "status": "screening",
+        "location": "Londres / Remote",
+        "salary": "GBP 52k",
+        "appliedOffset": -12,
+        "followUpOffset": -1,
+        "url": "",
+        "notes": "Appel recruteur fixé. Préparer le lien portfolio Power BI."
+      },
+      {
+        "id": "demo-4",
+        "company": "Apex Fintech",
+        "role": "Analytics Engineer",
+        "status": "saved",
+        "location": "Toronto / Hybride",
+        "salary": "CAD 95k-110k",
+        "appliedOffset": null,
+        "followUpOffset": null,
+        "url": "",
+        "notes": "Adapter les points dbt et BigQuery avant l'envoi."
+      }
+    ]
+  },
+  "guide": {
+    "whyHeading": "Pourquoi le suivi local surpasse les tableurs en ligne",
+    "whyBody": "Votre recherche d'emploi est confidentielle — inutile que des plateformes tierces analysent les entreprises contactées ou vos prétentions salariales. Stocker vos cartes dans localStorage préserve vos données gratuitement et instantanément. Faites une sauvegarde JSON chaque semaine ou un export CSV pour Excel.",
+    "cadenceHeading": "Cadence pratique de relance",
+    "cadence": [
+      {
+        "lead": "Après l'envoi :",
+        "body": "Planifiez un rappel à 7-10 jours si vous disposez d'un contact recruteur."
+      },
+      {
+        "lead": "Après un entretien :",
+        "body": "Envoyez un message de remerciement sous 24 h en citant un point précis abordé."
+      },
+      {
+        "lead": "Notez la version du CV :",
+        "body": "Indiquez le nom du PDF envoyé pour retrouver les chiffres exacts avant l'appel."
+      }
+    ]
+  }
+}

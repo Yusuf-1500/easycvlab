@@ -1,0 +1,179 @@
+{
+  "code": "tr",
+  "slug": "job-application-tracker",
+  "meta": {
+    "title": "Ücretsiz Kanban İş Başvuru Takip Panosu (CSV & Yedek)",
+    "description": "Tüm iş başvurularınızı Kaydedildi, Başvuruldu, Ön Eleme, Mülakat, Teklif ve Kapandı aşamalarında takip edin. %100 yerel localStorage, sürükle-bırak ve CSV/JSON dışa aktarım.",
+    "heading": "Kanban İş Başvuru Takip Panosu",
+    "summary": "E-tablolar veya ücretli abonelikler olmadan tüm iş arama sürecinizi düzenleyin. Her şey tarayıcınızın localStorage alanına otomatik kaydedilir.",
+    "breadcrumbLabel": "Başvuru Takibi",
+    "privacyNote": "%100 yerel (localStorage) - hesap yok, bulut senkronizasyonu yok",
+    "nextStepHeading": "Önerilen Sonraki Adım",
+    "schemaName": "Kanban İş Başvuru Takip Panosu",
+    "schemaDescription": "Sürükle-bırak sütunlar, takip tarihi uyarıları, arama, CSV dışa aktarım ve JSON yedekleme destekli yerel iş başvuru panosu."
+  },
+  "nextSteps": [
+    {
+      "key": "job-scam-scanner",
+      "title": "Sahte İlan Tarayıcı",
+      "desc": "Vakit ayırmadan önce tanımadığınız iş ilanlarını kontrol edin."
+    },
+    {
+      "key": "star-interview-builder",
+      "title": "STAR Mülakat Aracı",
+      "desc": "Mülakat aşamasındaki her kartı 60-120 saniyelik net hikâyelere dönüştürün."
+    },
+    {
+      "key": "job-offer-comparator",
+      "title": "İş Teklifi Karşılaştırıcı",
+      "desc": "Birden fazla teklifi yol süresi ve izin günleri dahil yan yana kıyaslayın."
+    }
+  ],
+  "workspace": {
+    "storageWarn": "Bu sekmede tarayıcı depolaması kısıtlı (gizli mod gibi). Kapatmadan önce JSON yedeği indirin!",
+    "statTotalLabel": "Toplam Kayıt",
+    "statActiveLabel": "Aktif Süreç",
+    "statWinsLabel": "Mülakat ve Teklif",
+    "statDueLabel": "Yaklaşan / Bugünkü Takip",
+    "addBtn": "+ Başvuru Ekle",
+    "searchPlaceholder": "Şirket, rol, konum veya not ara...",
+    "viewBoard": "Pano",
+    "viewTable": "Tablo",
+    "exportCsvBtn": "CSV İndir",
+    "exportJsonBtn": "JSON Yedek",
+    "importJsonBtn": "JSON Geri Yükle",
+    "demoBtn": "Örnek Yükle",
+    "thCompanyRole": "Şirket ve Pozisyon",
+    "thStage": "Aşama",
+    "thLocationPay": "Konum / Ücret",
+    "thApplied": "Başvuru",
+    "thFollowUp": "Takip",
+    "thActions": "İşlemler",
+    "modalAddTitle": "İş Başvurusu Ekle",
+    "modalEditTitle": "Başvuruyu Düzenle",
+    "closeBtn": "Kapat",
+    "companyLabel": "Şirket *",
+    "companyPlaceholder": "Northbridge Labs",
+    "roleLabel": "Pozisyon *",
+    "rolePlaceholder": "Veri Analisti",
+    "stageLabel": "Aşama",
+    "locationLabel": "Konum / Çalışma",
+    "locationPlaceholder": "Uzaktan / Berlin",
+    "salaryLabel": "Maaş Aralığı",
+    "salaryPlaceholder": "55k-65k EUR",
+    "appliedLabel": "Başvuru Tarihi",
+    "followUpLabel": "Takip Tarihi",
+    "urlLabel": "İlan Bağlantısı (İsteğe Bağlı)",
+    "urlPlaceholder": "https://sirket.com/kariyer/rol",
+    "notesLabel": "Notlar (İK adı, mülakat notları, gönderilen CV sürümü)",
+    "notesPlaceholder": "Örn. Power BI anahtar kelimeli v2 PDF gönderildi; ön görüşme ayarlandı.",
+    "deleteBtn": "Kartı Sil",
+    "confirmDeleteBtn": "Silmeyi Onayla",
+    "cancelBtn": "İptal",
+    "saveBtn": "Kartı Kaydet",
+    "dropHere": "Kartı buraya bırakın",
+    "followUpDueTemplate": "Takip: {date}",
+    "followUpNextTemplate": "Sonraki: {date}",
+    "movePrevTitle": "Önceki aşamaya taşı",
+    "moveNextTitle": "Sonraki aşamaya taşı",
+    "linkLabel": "İlan",
+    "editLabel": "Düzenle",
+    "emptyTable": "Eşleşen başvuru bulunamadı.",
+    "toastAdded": "Başvuru panonuza eklendi.",
+    "toastUpdated": "Başvuru güncellendi.",
+    "toastRemoved": "Başvuru silindi.",
+    "toastDemoLoaded": "Örnek kayıtlar yüklendi.",
+    "toastCsvExported": "CSV dosyası indirildi.",
+    "toastJsonExported": "JSON yedeği indirildi.",
+    "toastRestoredTemplate": "Yedekten {count} başvuru geri yüklendi.",
+    "toastRestoreError": "Yedek geri yüklenemedi. Geçerli bir EasyCVLab JSON dosyası seçtiğinizden emin olun.",
+    "csvHeader": [
+      "Şirket",
+      "Pozisyon",
+      "Aşama",
+      "Konum",
+      "Maaş",
+      "Başvuru Tarihi",
+      "Takip Tarihi",
+      "Bağlantı",
+      "Notlar"
+    ],
+    "stages": {
+      "saved": "Kaydedildi",
+      "applied": "Başvuruldu",
+      "screening": "Ön Eleme",
+      "interview": "Mülakat",
+      "offer": "Teklif",
+      "rejected": "Kapandı"
+    },
+    "demo": [
+      {
+        "id": "demo-1",
+        "company": "Northbridge Logistics",
+        "role": "Veri Analisti",
+        "status": "interview",
+        "location": "Berlin / Hibrit",
+        "salary": "58k-66k EUR",
+        "appliedOffset": -9,
+        "followUpOffset": 1,
+        "url": "https://example.com/jobs/data-analyst",
+        "notes": "Teknik SQL görüşmesi geçildi; haftaya panel mülakatı."
+      },
+      {
+        "id": "demo-2",
+        "company": "Clearwave Cloud",
+        "role": "Ürün Analisti",
+        "status": "applied",
+        "location": "Uzaktan (AB)",
+        "salary": "60k-70k EUR",
+        "appliedOffset": -5,
+        "followUpOffset": 2,
+        "url": "",
+        "notes": "ATS simülatöründen geçen PDF gönderildi (96/100)."
+      },
+      {
+        "id": "demo-3",
+        "company": "Harbor Health",
+        "role": "BI Uzmanı",
+        "status": "screening",
+        "location": "Londra / Uzaktan",
+        "salary": "52k GBP",
+        "appliedOffset": -12,
+        "followUpOffset": -1,
+        "url": "",
+        "notes": "İK görüşmesi planlandı. Power BI portföy linkini hazırla."
+      },
+      {
+        "id": "demo-4",
+        "company": "Apex Fintech",
+        "role": "Analytics Engineer",
+        "status": "saved",
+        "location": "Toronto / Hibrit",
+        "salary": "95k-110k CAD",
+        "appliedOffset": null,
+        "followUpOffset": null,
+        "url": "",
+        "notes": "Göndermeden önce dbt ve BigQuery maddelerini uyarla."
+      }
+    ]
+  },
+  "guide": {
+    "whyHeading": "Yerel Takip Neden Bulut E-Tablolarından Daha Güvenlidir?",
+    "whyBody": "İş arama süreciniz kişiseldir — hangi şirketlerle görüştüğünüzü veya maaş hedefinizi üçüncü taraf platformların analiz etmesini istemezsiniz. Kartları doğrudan tarayıcının localStorage alanında tutmak verilerinizi gizli, hızlı ve süresiz ücretsiz kılar. Cihaz değiştirirken veri kaybetmemek için haftalık JSON Yedek indirin veya Excel için CSV dışa aktarın.",
+    "cadenceHeading": "Pratik Takip Ritmi",
+    "cadence": [
+      {
+        "lead": "Başvurudan sonra:",
+        "body": "İK veya yönetici iletişiminiz varsa 7-10 gün sonrasına takip hatırlatıcısı kurun."
+      },
+      {
+        "lead": "Mülakattan sonra:",
+        "body": "24 saat içinde konuşulan somut bir noktaya değinen kısa bir teşekkür e-postası gönderin."
+      },
+      {
+        "lead": "CV sürümünü kaydedin:",
+        "body": "Hangi özelleştirilmiş PDF dosyasını gönderdiğinizi not edin; görüşmede karşınızdaki hangi metriklerin durduğunu bilirsiniz."
+      }
+    ]
+  }
+}

@@ -98,4 +98,5 @@
 - [x] Phase 9O-2: Localize star-interview-builder interactive tool (Web Speech API, Unicode/CJK filler words, pace timer, ja Segmenter, RTL-safe timer/transcript) across 11 languages (421 pages, 330 reciprocal hreflang pages)
 - [x] Phase 9P-1: Localize cash-runway-planner interactive tool (Intl currency/month formatting, Standard vs. Lean comparison, RTL-safe bars & values) across 11 languages (431 pages, 341 reciprocal hreflang pages)
 - [x] Phase 9P-2: Localize remote-timezone-planner interactive tool (IANA DST-accurate overlap finder, 17 localized timezones, 3-timezone reply, RTL-safe time cells) across 11 languages (441 pages, 352 reciprocal hreflang pages)
-- [ ] Phase 9Q: Localize final 4 heavy interactive tools (action-verb-finder, job-scam-scanner, job-application-tracker, email-signature-vcard) or add 12th language (uz)
+- [x] Phase 9Q-1: Localize job-application-tracker interactive tool (localStorage preserved, Kanban drag-and-drop, UTF-8 BOM CSV export, JSON backup/restore, RTL-safe card moves) across 11 languages (451 pages, 363 reciprocal hreflang pages)
+- [ ] Phase 9Q-2: Localize job-scam-scanner interactive tool across 11 languages

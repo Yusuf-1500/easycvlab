@@ -1,0 +1,179 @@
+{
+  "code": "it",
+  "slug": "job-application-tracker",
+  "meta": {
+    "title": "Tracker Kanban Candidature Gratis - Locale ed Export CSV",
+    "description": "Monitora ogni candidatura tra Salvato, Inviato, Screening, Colloquio, Offerta e Chiuso. 100% privato in localStorage con drag-and-drop, CSV e backup JSON.",
+    "heading": "Tracker Kanban delle Candidature",
+    "summary": "Organizza la ricerca di lavoro senza fogli di calcolo né abbonamenti. Tutto si salva automaticamente in localStorage con backup CSV e JSON in un clic.",
+    "breadcrumbLabel": "Tracker Candidature",
+    "privacyNote": "100% locale (localStorage) - nessun account, nessun cloud",
+    "nextStepHeading": "Prossimo passo consigliato",
+    "schemaName": "Tracker Kanban delle Candidature",
+    "schemaDescription": "Strumento Kanban locale salvato in localStorage con drag-and-drop, promemoria di follow-up, ricerca, export CSV e backup/ripristino JSON."
+  },
+  "nextSteps": [
+    {
+      "key": "job-scam-scanner",
+      "title": "Scanner Annunci Sospetti",
+      "desc": "Controlla annunci sconosciuti prima di investire tempo nella candidatura."
+    },
+    {
+      "key": "star-interview-builder",
+      "title": "Costruttore STAR e Timer",
+      "desc": "Trasforma ogni scheda in fase di colloquio in storie chiare da 60-120 secondi."
+    },
+    {
+      "key": "job-offer-comparator",
+      "title": "Comparatore Offerte di Lavoro",
+      "desc": "Confronta più offerte affiancate includendo spostamenti e ferie."
+    }
+  ],
+  "workspace": {
+    "storageWarn": "L'archiviazione del browser è limitata in questa scheda (es. navigazione in incognito). Esporta un backup JSON prima di chiudere!",
+    "statTotalLabel": "Totale tracciato",
+    "statActiveLabel": "Pipeline attiva",
+    "statWinsLabel": "Colloqui e offerte",
+    "statDueLabel": "Follow-up scaduti / oggi",
+    "addBtn": "+ Aggiungi candidatura",
+    "searchPlaceholder": "Cerca azienda, ruolo, città o note...",
+    "viewBoard": "Bacheca",
+    "viewTable": "Tabella",
+    "exportCsvBtn": "Esporta CSV",
+    "exportJsonBtn": "Backup JSON",
+    "importJsonBtn": "Ripristina JSON",
+    "demoBtn": "Carica demo",
+    "thCompanyRole": "Azienda e ruolo",
+    "thStage": "Fase",
+    "thLocationPay": "Sede / compenso",
+    "thApplied": "Inviata",
+    "thFollowUp": "Follow-up",
+    "thActions": "Azioni",
+    "modalAddTitle": "Aggiungi candidatura",
+    "modalEditTitle": "Modifica candidatura",
+    "closeBtn": "Chiudi",
+    "companyLabel": "Azienda *",
+    "companyPlaceholder": "Northbridge Labs",
+    "roleLabel": "Ruolo *",
+    "rolePlaceholder": "Analista Dati",
+    "stageLabel": "Fase",
+    "locationLabel": "Sede / modalità",
+    "locationPlaceholder": "Remoto / Milano",
+    "salaryLabel": "Fascia retributiva",
+    "salaryPlaceholder": "EUR 55k-65k",
+    "appliedLabel": "Data invio",
+    "followUpLabel": "Data follow-up",
+    "urlLabel": "URL annuncio (opzionale)",
+    "urlPlaceholder": "https://azienda.it/carriere/ruolo",
+    "notesLabel": "Note (recruiter, punti del colloquio, versione CV inviata)",
+    "notesPlaceholder": "es. Inviato PDF v2 adattato con Power BI; colloquio fissato.",
+    "deleteBtn": "Elimina scheda",
+    "confirmDeleteBtn": "Conferma eliminazione",
+    "cancelBtn": "Annulla",
+    "saveBtn": "Salva scheda",
+    "dropHere": "Trascina una scheda qui",
+    "followUpDueTemplate": "Follow-up: {date}",
+    "followUpNextTemplate": "Prossimo: {date}",
+    "movePrevTitle": "Sposta alla fase precedente",
+    "moveNextTitle": "Sposta alla fase successiva",
+    "linkLabel": "Link",
+    "editLabel": "Modifica",
+    "emptyTable": "Nessuna candidatura corrispondente trovata.",
+    "toastAdded": "Candidatura aggiunta alla bacheca.",
+    "toastUpdated": "Candidatura aggiornata.",
+    "toastRemoved": "Candidatura rimossa.",
+    "toastDemoLoaded": "Voci di esempio caricate.",
+    "toastCsvExported": "CSV esportato.",
+    "toastJsonExported": "Backup JSON scaricato.",
+    "toastRestoredTemplate": "Ripristinate {count} candidatura/e dal backup.",
+    "toastRestoreError": "Impossibile ripristinare il file. Assicurati che sia un JSON EasyCVLab valido.",
+    "csvHeader": [
+      "Azienda",
+      "Ruolo",
+      "Fase",
+      "Sede",
+      "Compenso",
+      "Data invio",
+      "Follow-up",
+      "URL",
+      "Note"
+    ],
+    "stages": {
+      "saved": "Salvato",
+      "applied": "Inviato",
+      "screening": "Screening",
+      "interview": "Colloquio",
+      "offer": "Offerta",
+      "rejected": "Chiuso"
+    },
+    "demo": [
+      {
+        "id": "demo-1",
+        "company": "Northbridge Logistics",
+        "role": "Data Analyst",
+        "status": "interview",
+        "location": "Berlino / Ibrido",
+        "salary": "EUR 58k-66k",
+        "appliedOffset": -9,
+        "followUpOffset": 1,
+        "url": "https://example.com/jobs/data-analyst",
+        "notes": "Screening tecnico SQL superato; colloquio panel la prossima settimana."
+      },
+      {
+        "id": "demo-2",
+        "company": "Clearwave Cloud",
+        "role": "Product Analyst",
+        "status": "applied",
+        "location": "Remoto (UE)",
+        "salary": "EUR 60k-70k",
+        "appliedOffset": -5,
+        "followUpOffset": 2,
+        "url": "",
+        "notes": "PDF verificato nel simulatore ATS (punteggio 96/100)."
+      },
+      {
+        "id": "demo-3",
+        "company": "Harbor Health",
+        "role": "Specialista BI",
+        "status": "screening",
+        "location": "Londra / Remoto",
+        "salary": "GBP 52k",
+        "appliedOffset": -12,
+        "followUpOffset": -1,
+        "url": "",
+        "notes": "Chiamata con recruiter fissata. Preparare link portfolio Power BI."
+      },
+      {
+        "id": "demo-4",
+        "company": "Apex Fintech",
+        "role": "Analytics Engineer",
+        "status": "saved",
+        "location": "Toronto / Ibrido",
+        "salary": "CAD 95k-110k",
+        "appliedOffset": null,
+        "followUpOffset": null,
+        "url": "",
+        "notes": "Adattare punti dbt e BigQuery prima di inviare."
+      }
+    ]
+  },
+  "guide": {
+    "whyHeading": "Perché il tracciamento locale batte i fogli nel cloud",
+    "whyBody": "La tua ricerca di lavoro è riservata — raramente vuoi che datori attuali o piattaforme terze analizzino con quali aziende fai colloqui o quali stipendi cerchi. Salvare le schede nel localStorage del browser mantiene i dati privati, veloci e gratuiti. Scarica un Backup JSON ogni settimana o esporta in CSV per Excel.",
+    "cadenceHeading": "Cadenza pratica di follow-up",
+    "cadence": [
+      {
+        "lead": "Dopo la candidatura:",
+        "body": "Imposta un promemoria a 7-10 giorni se hai un contatto diretto con recruiter o manager."
+      },
+      {
+        "lead": "Dopo un colloquio:",
+        "body": "Invia un breve ringraziamento entro 24 ore richiamando un punto concreto discusso."
+      },
+      {
+        "lead": "Annota la versione del CV:",
+        "body": "Registra il nome del PDF inviato così da ricordare le metriche esatte sotto gli occhi dell'intervistatore."
+      }
+    ]
+  }
+}

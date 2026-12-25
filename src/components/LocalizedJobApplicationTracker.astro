@@ -1,0 +1,897 @@
+---
+import ToolLayout from '../layouts/ToolLayout.astro';
+import { SITE } from '../data/site';
+import { getToolPageHref, getToolPageMessages } from '../i18n/toolPages';
+import type { Locale } from '../i18n/config';
+import type { JobApplicationTrackerMessages } from '../i18n/toolPagesTypes';
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const m = getToolPageMessages<JobApplicationTrackerMessages>('job-application-tracker', locale);
+const isDefault = locale === 'en';
+const pageUrl = isDefault
+  ? `${SITE.url}/tools/job-application-tracker/`
+  : `${SITE.url}/${locale}/tools/job-application-tracker/`;
+
+const schema = {
+  '@context': 'https://schema.org',
+  '@type': 'SoftwareApplication',
+  name: m.meta.schemaName,
+  applicationCategory: 'ProductivityApplication',
+  operatingSystem: 'Any (Web Browser)',
+  inLanguage: locale,
+  offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
+  url: pageUrl,
+  description: m.meta.schemaDescription,
+};
+
+const nextSteps = m.nextSteps.map((s) => ({
+  title: s.title,
+  desc: s.desc,
+  href: getToolPageHref(s.key, locale),
+}));
+
+const clientI18n = {
+  modalAddTitle: m.workspace.modalAddTitle,
+  modalEditTitle: m.workspace.modalEditTitle,
+  deleteBtn: m.workspace.deleteBtn,
+  confirmDeleteBtn: m.workspace.confirmDeleteBtn,
+  dropHere: m.workspace.dropHere,
+  followUpDueTemplate: m.workspace.followUpDueTemplate,
+  followUpNextTemplate: m.workspace.followUpNextTemplate,
+  movePrevTitle: m.workspace.movePrevTitle,
+  moveNextTitle: m.workspace.moveNextTitle,
+  linkLabel: m.workspace.linkLabel,
+  editLabel: m.workspace.editLabel,
+  emptyTable: m.workspace.emptyTable,
+  toastAdded: m.workspace.toastAdded,
+  toastUpdated: m.workspace.toastUpdated,
+  toastRemoved: m.workspace.toastRemoved,
+  toastDemoLoaded: m.workspace.toastDemoLoaded,
+  toastCsvExported: m.workspace.toastCsvExported,
+  toastJsonExported: m.workspace.toastJsonExported,
+  toastRestoredTemplate: m.workspace.toastRestoredTemplate,
+  toastRestoreError: m.workspace.toastRestoreError,
+  csvHeader: m.workspace.csvHeader,
+  stages: m.workspace.stages,
+  demo: m.workspace.demo,
+};
+---
+
+<ToolLayout
+  lang={locale}
+  title={m.meta.title}
+  description={m.meta.description}
+  heading={m.meta.heading}
+  summary={m.meta.summary}
+  breadcrumbLabel={m.meta.breadcrumbLabel}
+  privacyNote={m.meta.privacyNote}
+  nextStepHeading={m.meta.nextStepHeading}
+  nextSteps={nextSteps}
+  schema={schema}
+>
+  <div slot="workspace" class="space-y-6">
+    <div id="jt-storage-warn" class="hidden rounded-xl border border-amber-200 bg-amber-50 p-3.5 text-xs font-semibold text-amber-800">
+      {m.workspace.storageWarn}
+    </div>
+
+    <div class="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+      <div class="rounded-xl border border-slate-200 bg-white p-4 shadow-xs">
+        <p class="text-[11px] font-bold uppercase tracking-wider text-slate-500">{m.workspace.statTotalLabel}</p>
+        <p id="jt-stat-total" dir="ltr" class="mt-1 inline-block text-2xl font-extrabold text-slate-900">0</p>
+      </div>
+      <div class="rounded-xl border border-slate-200 bg-white p-4 shadow-xs">
+        <p class="text-[11px] font-bold uppercase tracking-wider text-blue-600">{m.workspace.statActiveLabel}</p>
+        <p id="jt-stat-active" dir="ltr" class="mt-1 inline-block text-2xl font-extrabold text-blue-700">0</p>
+      </div>
+      <div class="rounded-xl border border-slate-200 bg-white p-4 shadow-xs">
+        <p class="text-[11px] font-bold uppercase tracking-wider text-emerald-600">{m.workspace.statWinsLabel}</p>
+        <p id="jt-stat-wins" dir="ltr" class="mt-1 inline-block text-2xl font-extrabold text-emerald-700">0</p>
+      </div>
+      <div class="rounded-xl border border-slate-200 bg-white p-4 shadow-xs">
+        <p class="text-[11px] font-bold uppercase tracking-wider text-amber-600">{m.workspace.statDueLabel}</p>
+        <p id="jt-stat-due" dir="ltr" class="mt-1 inline-block text-2xl font-extrabold text-amber-600">0</p>
+      </div>
+    </div>
+
+    <div class="flex flex-wrap items-center justify-between gap-3 rounded-xl border border-slate-200 bg-white p-4 shadow-xs">
+      <div class="flex flex-1 flex-wrap items-center gap-2.5">
+        <button id="jt-add-btn" type="button" class="cursor-pointer rounded-lg bg-blue-600 px-4 py-2 text-xs font-bold text-white hover:bg-blue-700 transition">
+          {m.workspace.addBtn}
+        </button>
+        <input
+          id="jt-search"
+          type="search"
+          dir="auto"
+          placeholder={m.workspace.searchPlaceholder}
+          class="w-full rounded-lg border border-slate-300 px-3 py-2 text-xs focus:border-blue-500 focus:outline-none sm:w-64"
+        />
+        <div class="flex rounded-lg border border-slate-200 bg-slate-50 p-0.5 text-[11px] font-semibold">
+          <button id="jt-view-board" type="button" class="cursor-pointer rounded-md bg-white px-2.5 py-1 text-slate-900 shadow-xs">{m.workspace.viewBoard}</button>
+          <button id="jt-view-table" type="button" class="cursor-pointer rounded-md px-2.5 py-1 text-slate-500 hover:text-slate-800">{m.workspace.viewTable}</button>
+        </div>
+      </div>
+
+      <div class="flex flex-wrap items-center gap-2">
+        <button id="jt-export-csv" type="button" class="cursor-pointer rounded-lg border border-slate-300 bg-white px-3 py-1.5 text-xs font-semibold text-slate-700 hover:bg-slate-50 transition">
+          {m.workspace.exportCsvBtn}
+        </button>
+        <button id="jt-export-json" type="button" class="cursor-pointer rounded-lg border border-slate-300 bg-white px-3 py-1.5 text-xs font-semibold text-slate-700 hover:bg-slate-50 transition">
+          {m.workspace.exportJsonBtn}
+        </button>
+        <label for="jt-import-json" class="cursor-pointer rounded-lg border border-slate-300 bg-white px-3 py-1.5 text-xs font-semibold text-slate-700 hover:bg-slate-50 transition">
+          {m.workspace.importJsonBtn}
+        </label>
+        <input id="jt-import-json" type="file" accept="application/json,.json" class="sr-only" />
+        <button id="jt-demo-btn" type="button" class="cursor-pointer rounded-lg border border-slate-200 px-2.5 py-1.5 text-[11px] font-semibold text-slate-500 hover:text-slate-800">
+          {m.workspace.demoBtn}
+        </button>
+      </div>
+    </div>
+
+    <p id="jt-toast" class="hidden rounded-lg bg-emerald-50 px-3.5 py-2 text-xs font-semibold text-emerald-800 ring-1 ring-emerald-200"></p>
+
+    <div id="jt-board-view" class="overflow-x-auto pb-3">
+      <div id="jt-columns" class="grid min-w-[1460px] grid-cols-6 gap-4"></div>
+    </div>
+
+    <div id="jt-table-view" class="hidden overflow-x-auto rounded-xl border border-slate-200 bg-white shadow-xs">
+      <table class="w-full min-w-[780px] text-start text-xs">
+        <thead class="border-b border-slate-200 bg-slate-50 uppercase tracking-wider text-slate-600">
+          <tr>
+            <th class="px-4 py-3 text-start font-bold">{m.workspace.thCompanyRole}</th>
+            <th class="px-4 py-3 text-start font-bold">{m.workspace.thStage}</th>
+            <th class="px-4 py-3 text-start font-bold">{m.workspace.thLocationPay}</th>
+            <th class="px-4 py-3 text-start font-bold">{m.workspace.thApplied}</th>
+            <th class="px-4 py-3 text-start font-bold">{m.workspace.thFollowUp}</th>
+            <th class="px-4 py-3 text-end font-bold">{m.workspace.thActions}</th>
+          </tr>
+        </thead>
+        <tbody id="jt-table-body" class="divide-y divide-slate-100"></tbody>
+      </table>
+    </div>
+
+    <div id="jt-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-900/50 p-4 backdrop-blur-xs" role="dialog" aria-modal="true" aria-labelledby="jt-modal-title">
+      <form id="jt-form" class="w-full max-w-lg space-y-4 rounded-2xl border border-slate-200 bg-white p-6 shadow-2xl">
+        <div class="flex items-center justify-between border-b border-slate-100 pb-3">
+          <h2 id="jt-modal-title" class="text-base font-extrabold text-slate-900">{m.workspace.modalAddTitle}</h2>
+          <button id="jt-close-modal" type="button" class="cursor-pointer rounded-md border border-slate-200 px-2 py-1 text-xs font-semibold text-slate-500 hover:bg-slate-50">
+            {m.workspace.closeBtn}
+          </button>
+        </div>
+
+        <input id="jt-id" type="hidden" />
+
+        <div class="grid gap-3 sm:grid-cols-2">
+          <div>
+            <label for="jt-company" class="block text-xs font-bold text-slate-700">{m.workspace.companyLabel}</label>
+            <input id="jt-company" type="text" dir="auto" required placeholder={m.workspace.companyPlaceholder} class="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2 text-sm focus:border-blue-500 focus:outline-none" />
+          </div>
+          <div>
+            <label for="jt-role" class="block text-xs font-bold text-slate-700">{m.workspace.roleLabel}</label>
+            <input id="jt-role" type="text" dir="auto" required placeholder={m.workspace.rolePlaceholder} class="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2 text-sm focus:border-blue-500 focus:outline-none" />
+          </div>
+        </div>
+
+        <div class="grid gap-3 sm:grid-cols-3">
+          <div>
+            <label for="jt-status" class="block text-xs font-bold text-slate-700">{m.workspace.stageLabel}</label>
+            <select id="jt-status" class="mt-1 w-full rounded-lg border border-slate-300 bg-white px-2.5 py-2 text-sm">
+              <option value="saved">{m.workspace.stages.saved}</option>
+              <option value="applied" selected>{m.workspace.stages.applied}</option>
+              <option value="screening">{m.workspace.stages.screening}</option>
+              <option value="interview">{m.workspace.stages.interview}</option>
+              <option value="offer">{m.workspace.stages.offer}</option>
+              <option value="rejected">{m.workspace.stages.rejected}</option>
+            </select>
+          </div>
+          <div>
+            <label for="jt-location" class="block text-xs font-bold text-slate-700">{m.workspace.locationLabel}</label>
+            <input id="jt-location" type="text" dir="auto" placeholder={m.workspace.locationPlaceholder} class="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2 text-sm" />
+          </div>
+          <div>
+            <label for="jt-salary" class="block text-xs font-bold text-slate-700">{m.workspace.salaryLabel}</label>
+            <input id="jt-salary" type="text" dir="auto" placeholder={m.workspace.salaryPlaceholder} class="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2 text-sm" />
+          </div>
+        </div>
+
+        <div class="grid gap-3 sm:grid-cols-2">
+          <div>
+            <label for="jt-applied" class="block text-xs font-bold text-slate-700">{m.workspace.appliedLabel}</label>
+            <input id="jt-applied" type="date" dir="ltr" class="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2 text-sm" />
+          </div>
+          <div>
+            <label for="jt-followup" class="block text-xs font-bold text-slate-700">{m.workspace.followUpLabel}</label>
+            <input id="jt-followup" type="date" dir="ltr" class="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2 text-sm" />
+          </div>
+        </div>
+
+        <div>
+          <label for="jt-url" class="block text-xs font-bold text-slate-700">{m.workspace.urlLabel}</label>
+          <input id="jt-url" type="text" dir="ltr" placeholder={m.workspace.urlPlaceholder} class="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2 text-sm" />
+        </div>
+
+        <div>
+          <label for="jt-notes" class="block text-xs font-bold text-slate-700">{m.workspace.notesLabel}</label>
+          <textarea id="jt-notes" dir="auto" rows="3" placeholder={m.workspace.notesPlaceholder} class="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2 text-sm"></textarea>
+        </div>
+
+        <div class="flex flex-wrap items-center justify-between gap-2 border-t border-slate-100 pt-3">
+          <button id="jt-delete-btn" type="button" class="hidden cursor-pointer rounded-lg border border-rose-200 bg-rose-50 px-3.5 py-2 text-xs font-semibold text-rose-700 hover:bg-rose-100">
+            {m.workspace.deleteBtn}
+          </button>
+          <div class="ms-auto flex gap-2">
+            <button id="jt-cancel-btn" type="button" class="cursor-pointer rounded-lg border border-slate-300 bg-white px-4 py-2 text-xs font-semibold text-slate-700 hover:bg-slate-50">
+              {m.workspace.cancelBtn}
+            </button>
+            <button type="submit" class="cursor-pointer rounded-lg bg-blue-600 px-5 py-2 text-xs font-bold text-white hover:bg-blue-700">
+              {m.workspace.saveBtn}
+            </button>
+          </div>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <div slot="guide" class="space-y-8">
+    <section>
+      <h2 class="text-2xl font-bold text-slate-900">{m.guide.whyHeading}</h2>
+      <p class="mt-2">{m.guide.whyBody}</p>
+    </section>
+
+    <section>
+      <h2 class="text-2xl font-bold text-slate-900">{m.guide.cadenceHeading}</h2>
+      <ul class="mt-3 list-disc space-y-2 ps-5">
+        {m.guide.cadence.map((item) => (
+          <li><strong>{item.lead}</strong> {item.body}</li>
+        ))}
+      </ul>
+    </section>
+  </div>
+
+  <script type="application/json" id="jt-i18n" set:html={JSON.stringify(clientI18n).replaceAll('<', '\\u003c')} />
+
+  <script>
+    type StatusKey = 'saved' | 'applied' | 'screening' | 'interview' | 'offer' | 'rejected';
+
+    interface DemoTemplate {
+      id: string;
+      company: string;
+      role: string;
+      status: StatusKey;
+      location: string;
+      salary: string;
+      appliedOffset: number | null;
+      followUpOffset: number | null;
+      url: string;
+      notes: string;
+    }
+
+    interface TrackerI18n {
+      modalAddTitle: string;
+      modalEditTitle: string;
+      deleteBtn: string;
+      confirmDeleteBtn: string;
+      dropHere: string;
+      followUpDueTemplate: string;
+      followUpNextTemplate: string;
+      movePrevTitle: string;
+      moveNextTitle: string;
+      linkLabel: string;
+      editLabel: string;
+      emptyTable: string;
+      toastAdded: string;
+      toastUpdated: string;
+      toastRemoved: string;
+      toastDemoLoaded: string;
+      toastCsvExported: string;
+      toastJsonExported: string;
+      toastRestoredTemplate: string;
+      toastRestoreError: string;
+      csvHeader: string[];
+      stages: Record<StatusKey, string>;
+      demo: DemoTemplate[];
+    }
+
+    interface JobEntry {
+      id: string;
+      company: string;
+      role: string;
+      status: StatusKey;
+      location: string;
+      salary: string;
+      appliedDate: string;
+      followUpDate: string;
+      url: string;
+      notes: string;
+    }
+
+    const i18n = JSON.parse(document.getElementById('jt-i18n')?.textContent || '{}') as TrackerI18n;
+    const isRtl = document.documentElement.dir === 'rtl';
+
+    const STORAGE_KEY = 'easycvlab_job_tracker_v1';
+    const STATUS_META: Array<{ key: StatusKey; label: string; headCls: string }> = [
+      { key: 'saved', label: i18n.stages.saved, headCls: 'bg-slate-100 text-slate-700' },
+      { key: 'applied', label: i18n.stages.applied, headCls: 'bg-blue-50 text-blue-800' },
+      { key: 'screening', label: i18n.stages.screening, headCls: 'bg-indigo-50 text-indigo-800' },
+      { key: 'interview', label: i18n.stages.interview, headCls: 'bg-amber-50 text-amber-800' },
+      { key: 'offer', label: i18n.stages.offer, headCls: 'bg-emerald-50 text-emerald-800' },
+      { key: 'rejected', label: i18n.stages.rejected, headCls: 'bg-rose-50 text-rose-800' },
+    ];
+    const VALID_STATUS = new Set<string>(STATUS_META.map((s) => s.key));
+
+    const pad = (n: number) => String(n).padStart(2, '0');
+    const dateOffset = (days: number) => {
+      const d = new Date();
+      d.setDate(d.getDate() + days);
+      return `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}`;
+    };
+    const todayIso = dateOffset(0);
+
+    const demoEntries = (): JobEntry[] =>
+      (i18n.demo ?? []).map((d) => ({
+        id: d.id,
+        company: d.company,
+        role: d.role,
+        status: d.status,
+        location: d.location,
+        salary: d.salary,
+        appliedDate: d.appliedOffset === null ? '' : dateOffset(d.appliedOffset),
+        followUpDate: d.followUpOffset === null ? '' : dateOffset(d.followUpOffset),
+        url: d.url,
+        notes: d.notes,
+      }));
+
+    const storageWarn = document.getElementById('jt-storage-warn') as HTMLDivElement;
+    const toastEl = document.getElementById('jt-toast') as HTMLParagraphElement;
+    const colsEl = document.getElementById('jt-columns') as HTMLDivElement;
+    const boardView = document.getElementById('jt-board-view') as HTMLDivElement;
+    const tableView = document.getElementById('jt-table-view') as HTMLDivElement;
+    const tableBody = document.getElementById('jt-table-body') as HTMLTableSectionElement;
+    const viewBoardBtn = document.getElementById('jt-view-board') as HTMLButtonElement;
+    const viewTableBtn = document.getElementById('jt-view-table') as HTMLButtonElement;
+
+    const statTotal = document.getElementById('jt-stat-total') as HTMLParagraphElement;
+    const statActive = document.getElementById('jt-stat-active') as HTMLParagraphElement;
+    const statWins = document.getElementById('jt-stat-wins') as HTMLParagraphElement;
+    const statDue = document.getElementById('jt-stat-due') as HTMLParagraphElement;
+
+    const searchEl = document.getElementById('jt-search') as HTMLInputElement;
+    const addBtn = document.getElementById('jt-add-btn') as HTMLButtonElement;
+    const demoBtn = document.getElementById('jt-demo-btn') as HTMLButtonElement;
+    const csvBtn = document.getElementById('jt-export-csv') as HTMLButtonElement;
+    const jsonOutBtn = document.getElementById('jt-export-json') as HTMLButtonElement;
+    const jsonInEl = document.getElementById('jt-import-json') as HTMLInputElement;
+
+    const modal = document.getElementById('jt-modal') as HTMLDivElement;
+    const modalTitle = document.getElementById('jt-modal-title') as HTMLHeadingElement;
+    const form = document.getElementById('jt-form') as HTMLFormElement;
+    const closeModalBtn = document.getElementById('jt-close-modal') as HTMLButtonElement;
+    const cancelBtn = document.getElementById('jt-cancel-btn') as HTMLButtonElement;
+    const deleteBtn = document.getElementById('jt-delete-btn') as HTMLButtonElement;
+
+    const fId = document.getElementById('jt-id') as HTMLInputElement;
+    const fCompany = document.getElementById('jt-company') as HTMLInputElement;
+    const fRole = document.getElementById('jt-role') as HTMLInputElement;
+    const fStatus = document.getElementById('jt-status') as HTMLSelectElement;
+    const fLocation = document.getElementById('jt-location') as HTMLInputElement;
+    const fSalary = document.getElementById('jt-salary') as HTMLInputElement;
+    const fApplied = document.getElementById('jt-applied') as HTMLInputElement;
+    const fFollowUp = document.getElementById('jt-followup') as HTMLInputElement;
+    const fUrl = document.getElementById('jt-url') as HTMLInputElement;
+    const fNotes = document.getElementById('jt-notes') as HTMLTextAreaElement;
+
+    let toastTimer: number | undefined;
+    const toast = (msg: string, isError = false) => {
+      toastEl.textContent = msg;
+      toastEl.className = `rounded-lg px-3.5 py-2 text-xs font-semibold ring-1 ${
+        isError ? 'bg-rose-50 text-rose-700 ring-rose-200' : 'bg-emerald-50 text-emerald-800 ring-emerald-200'
+      }`;
+      window.clearTimeout(toastTimer);
+      toastTimer = window.setTimeout(() => toastEl.classList.add('hidden'), 2600);
+    };
+
+    const safeHref = (raw: string): string => {
+      const t = raw.trim();
+      if (!t) return '';
+      const candidate = /^https?:\/\//i.test(t) ? t : /^[a-z0-9.-]+\.[a-z]{2,}/i.test(t) ? `https://${t}` : '';
+      if (!candidate) return '';
+      try {
+        const u = new URL(candidate);
+        return u.protocol === 'http:' || u.protocol === 'https:' ? u.toString() : '';
+      } catch {
+        return '';
+      }
+    };
+
+    const sanitizeEntry = (raw: Partial<JobEntry>): JobEntry | null => {
+      const company = String(raw.company ?? '').trim();
+      const role = String(raw.role ?? '').trim();
+      if (!company || !role) return null;
+      const st = String(raw.status ?? 'applied');
+      return {
+        id: String(raw.id ?? `job-${Date.now()}-${Math.random().toString(36).slice(2, 7)}`),
+        company: company.slice(0, 120),
+        role: role.slice(0, 120),
+        status: (VALID_STATUS.has(st) ? st : 'applied') as StatusKey,
+        location: String(raw.location ?? '').trim().slice(0, 100),
+        salary: String(raw.salary ?? '').trim().slice(0, 60),
+        appliedDate: String(raw.appliedDate ?? '').slice(0, 10),
+        followUpDate: String(raw.followUpDate ?? '').slice(0, 10),
+        url: safeHref(String(raw.url ?? '')),
+        notes: String(raw.notes ?? '').trim().slice(0, 1000),
+      };
+    };
+
+    let entries: JobEntry[] = [];
+    let viewMode: 'board' | 'table' = 'board';
+    let dragId: string | null = null;
+    let confirmDeleteArmed = false;
+
+    const loadEntries = () => {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (raw === null) {
+          entries = demoEntries();
+          localStorage.setItem(STORAGE_KEY, JSON.stringify(entries));
+        } else {
+          const parsed = JSON.parse(raw);
+          entries = Array.isArray(parsed)
+            ? parsed.map((x) => sanitizeEntry(x)).filter((x): x is JobEntry => x !== null)
+            : [];
+        }
+      } catch {
+        storageWarn.classList.remove('hidden');
+        entries = demoEntries();
+      }
+    };
+
+    const saveEntries = () => {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(entries));
+      } catch {
+        storageWarn.classList.remove('hidden');
+      }
+    };
+
+    const openModal = (entry?: JobEntry) => {
+      confirmDeleteArmed = false;
+      deleteBtn.textContent = i18n.deleteBtn;
+      if (entry) {
+        modalTitle.textContent = i18n.modalEditTitle;
+        fId.value = entry.id;
+        fCompany.value = entry.company;
+        fRole.value = entry.role;
+        fStatus.value = entry.status;
+        fLocation.value = entry.location;
+        fSalary.value = entry.salary;
+        fApplied.value = entry.appliedDate;
+        fFollowUp.value = entry.followUpDate;
+        fUrl.value = entry.url;
+        fNotes.value = entry.notes;
+        deleteBtn.classList.remove('hidden');
+      } else {
+        modalTitle.textContent = i18n.modalAddTitle;
+        fId.value = '';
+        fCompany.value = '';
+        fRole.value = '';
+        fStatus.value = 'applied';
+        fLocation.value = '';
+        fSalary.value = '';
+        fApplied.value = todayIso;
+        fFollowUp.value = dateOffset(7);
+        fUrl.value = '';
+        fNotes.value = '';
+        deleteBtn.classList.add('hidden');
+      }
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+      fCompany.focus();
+    };
+
+    const closeModal = () => {
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    };
+
+    const moveCard = (id: string, target: StatusKey) => {
+      const it = entries.find((e) => e.id === id);
+      if (!it || it.status === target) return;
+      it.status = target;
+      saveEntries();
+      render();
+    };
+
+    const isDueSoon = (iso: string, status: StatusKey) =>
+      Boolean(iso) && status !== 'rejected' && iso <= todayIso;
+
+    const getFiltered = () => {
+      const q = searchEl.value.trim().toLowerCase();
+      if (!q) return entries;
+      return entries.filter(
+        (e) =>
+          e.company.toLowerCase().includes(q) ||
+          e.role.toLowerCase().includes(q) ||
+          e.location.toLowerCase().includes(q) ||
+          e.salary.toLowerCase().includes(q) ||
+          e.notes.toLowerCase().includes(q)
+      );
+    };
+
+    const renderStats = () => {
+      const total = entries.length;
+      const active = entries.filter((e) => e.status !== 'rejected' && e.status !== 'saved').length;
+      const wins = entries.filter((e) => e.status === 'interview' || e.status === 'offer').length;
+      const due = entries.filter((e) => isDueSoon(e.followUpDate, e.status)).length;
+      statTotal.textContent = String(total);
+      statActive.textContent = String(active);
+      statWins.textContent = String(wins);
+      statDue.textContent = String(due);
+    };
+
+    const renderBoard = (items: JobEntry[]) => {
+      colsEl.replaceChildren();
+      STATUS_META.forEach((col, colIdx) => {
+        const colItems = items.filter((e) => e.status === col.key);
+        const colBox = document.createElement('div');
+        colBox.className = 'flex min-h-[260px] flex-col rounded-xl border border-slate-200 bg-slate-100/70 p-2.5 transition';
+
+        colBox.addEventListener('dragover', (e) => {
+          e.preventDefault();
+          colBox.classList.add('border-blue-400', 'bg-blue-50/60');
+        });
+        colBox.addEventListener('dragleave', () => {
+          colBox.classList.remove('border-blue-400', 'bg-blue-50/60');
+        });
+        colBox.addEventListener('drop', (e) => {
+          e.preventDefault();
+          colBox.classList.remove('border-blue-400', 'bg-blue-50/60');
+          const id = dragId || e.dataTransfer?.getData('text/plain') || '';
+          if (id) moveCard(id, col.key);
+          dragId = null;
+        });
+
+        const head = document.createElement('div');
+        head.className = `mb-2.5 flex items-center justify-between rounded-lg px-3 py-2 text-xs font-bold ${col.headCls}`;
+        const hLabel = document.createElement('span');
+        hLabel.textContent = col.label;
+        const hCount = document.createElement('span');
+        hCount.dir = 'ltr';
+        hCount.className = 'rounded-full bg-white/80 px-2 py-0.5 text-[10px] font-extrabold';
+        hCount.textContent = String(colItems.length);
+        head.appendChild(hLabel);
+        head.appendChild(hCount);
+        colBox.appendChild(head);
+
+        const stack = document.createElement('div');
+        stack.className = 'flex-1 space-y-2.5';
+
+        if (colItems.length === 0) {
+          const empty = document.createElement('p');
+          empty.className = 'py-6 text-center text-[11px] text-slate-400';
+          empty.textContent = i18n.dropHere;
+          stack.appendChild(empty);
+        }
+
+        colItems.forEach((item) => {
+          const card = document.createElement('article');
+          card.draggable = true;
+          card.className = 'cursor-grab rounded-xl border border-slate-200 bg-white p-3.5 shadow-xs hover:border-blue-300 active:cursor-grabbing transition';
+          card.addEventListener('dragstart', (e) => {
+            dragId = item.id;
+            e.dataTransfer?.setData('text/plain', item.id);
+          });
+
+          const co = document.createElement('p');
+          co.dir = 'auto';
+          co.className = 'text-start text-xs font-extrabold text-slate-900';
+          co.textContent = item.company;
+
+          const role = document.createElement('p');
+          role.dir = 'auto';
+          role.className = 'mt-0.5 text-start text-xs font-semibold text-blue-700';
+          role.textContent = item.role;
+
+          card.appendChild(co);
+          card.appendChild(role);
+
+          if (item.location || item.salary) {
+            const meta = document.createElement('p');
+            meta.dir = 'auto';
+            meta.className = 'mt-1.5 text-start text-[11px] text-slate-500';
+            meta.textContent = [item.location, item.salary].filter(Boolean).join(' - ');
+            card.appendChild(meta);
+          }
+
+          if (item.followUpDate) {
+            const due = isDueSoon(item.followUpDate, item.status);
+            const badge = document.createElement('p');
+            badge.dir = 'auto';
+            badge.className = `mt-2 inline-block rounded px-2 py-0.5 text-[10px] font-bold ${
+              due ? 'bg-amber-100 text-amber-800' : 'bg-slate-100 text-slate-600'
+            }`;
+            const tpl = due ? i18n.followUpDueTemplate : i18n.followUpNextTemplate;
+            badge.textContent = tpl.replaceAll('{date}', item.followUpDate);
+            card.appendChild(badge);
+          }
+
+          if (item.notes) {
+            const note = document.createElement('p');
+            note.dir = 'auto';
+            note.className = 'mt-2 line-clamp-2 text-start text-[11px] leading-snug text-slate-600';
+            note.textContent = item.notes;
+            card.appendChild(note);
+          }
+
+          const footer = document.createElement('div');
+          footer.className = 'mt-3 flex items-center justify-between gap-1 border-t border-slate-100 pt-2';
+
+          const moveWrap = document.createElement('div');
+          moveWrap.className = 'flex gap-1';
+
+          const prevBtn = document.createElement('button');
+          prevBtn.type = 'button';
+          prevBtn.textContent = isRtl ? '\u2192' : '\u2190';
+          prevBtn.title = i18n.movePrevTitle;
+          prevBtn.setAttribute('aria-label', i18n.movePrevTitle);
+          prevBtn.disabled = colIdx === 0;
+          prevBtn.className = 'cursor-pointer rounded border border-slate-200 px-1.5 py-0.5 text-[10px] font-bold text-slate-600 hover:bg-slate-100 disabled:opacity-30';
+          prevBtn.addEventListener('click', () => moveCard(item.id, STATUS_META[colIdx - 1].key));
+
+          const nextBtn = document.createElement('button');
+          nextBtn.type = 'button';
+          nextBtn.textContent = isRtl ? '\u2190' : '\u2192';
+          nextBtn.title = i18n.moveNextTitle;
+          nextBtn.setAttribute('aria-label', i18n.moveNextTitle);
+          nextBtn.disabled = colIdx === STATUS_META.length - 1;
+          nextBtn.className = 'cursor-pointer rounded border border-slate-200 px-1.5 py-0.5 text-[10px] font-bold text-slate-600 hover:bg-slate-100 disabled:opacity-30';
+          nextBtn.addEventListener('click', () => moveCard(item.id, STATUS_META[colIdx + 1].key));
+
+          moveWrap.appendChild(prevBtn);
+          moveWrap.appendChild(nextBtn);
+
+          const rightWrap = document.createElement('div');
+          rightWrap.className = 'flex items-center gap-2';
+
+          if (item.url) {
+            const lk = document.createElement('a');
+            lk.href = item.url;
+            lk.target = '_blank';
+            lk.rel = 'noopener noreferrer';
+            lk.className = 'text-[10px] font-semibold text-blue-600 hover:underline';
+            lk.textContent = i18n.linkLabel;
+            rightWrap.appendChild(lk);
+          }
+
+          const editBtn = document.createElement('button');
+          editBtn.type = 'button';
+          editBtn.textContent = i18n.editLabel;
+          editBtn.className = 'cursor-pointer text-[10px] font-bold text-slate-700 hover:text-blue-600';
+          editBtn.addEventListener('click', () => openModal(item));
+          rightWrap.appendChild(editBtn);
+
+          footer.appendChild(moveWrap);
+          footer.appendChild(rightWrap);
+          card.appendChild(footer);
+          stack.appendChild(card);
+        });
+
+        colBox.appendChild(stack);
+        colsEl.appendChild(colBox);
+      });
+    };
+
+    const renderTable = (items: JobEntry[]) => {
+      tableBody.replaceChildren();
+      if (items.length === 0) {
+        const tr = document.createElement('tr');
+        const td = document.createElement('td');
+        td.colSpan = 6;
+        td.className = 'px-4 py-8 text-center text-sm text-slate-500';
+        td.textContent = i18n.emptyTable;
+        tr.appendChild(td);
+        tableBody.appendChild(tr);
+        return;
+      }
+
+      items.forEach((item) => {
+        const tr = document.createElement('tr');
+        tr.className = 'hover:bg-slate-50/70';
+
+        const td1 = document.createElement('td');
+        td1.className = 'px-4 py-3 text-start';
+        const cName = document.createElement('p');
+        cName.dir = 'auto';
+        cName.className = 'font-bold text-slate-900';
+        cName.textContent = item.company;
+        const rName = document.createElement('p');
+        rName.dir = 'auto';
+        rName.className = 'text-blue-700';
+        rName.textContent = item.role;
+        td1.appendChild(cName);
+        td1.appendChild(rName);
+
+        const td2 = document.createElement('td');
+        td2.className = 'px-4 py-3 text-start';
+        const sel = document.createElement('select');
+        sel.className = 'rounded border border-slate-300 bg-white px-2 py-1 text-[11px] font-semibold';
+        STATUS_META.forEach((m) => {
+          const opt = document.createElement('option');
+          opt.value = m.key;
+          opt.textContent = m.label;
+          opt.selected = m.key === item.status;
+          sel.appendChild(opt);
+        });
+        sel.addEventListener('change', () => moveCard(item.id, sel.value as StatusKey));
+        td2.appendChild(sel);
+
+        const td3 = document.createElement('td');
+        td3.dir = 'auto';
+        td3.className = 'px-4 py-3 text-start text-slate-600';
+        td3.textContent = [item.location, item.salary].filter(Boolean).join(' | ') || '-';
+
+        const td4 = document.createElement('td');
+        td4.dir = 'ltr';
+        td4.className = 'px-4 py-3 text-start text-slate-600';
+        td4.textContent = item.appliedDate || '-';
+
+        const td5 = document.createElement('td');
+        const due = isDueSoon(item.followUpDate, item.status);
+        td5.dir = 'ltr';
+        td5.className = `px-4 py-3 text-start font-semibold ${due ? 'text-amber-700' : 'text-slate-600'}`;
+        td5.textContent = item.followUpDate || '-';
+
+        const td6 = document.createElement('td');
+        td6.className = 'px-4 py-3 text-end';
+        const editBtn = document.createElement('button');
+        editBtn.type = 'button';
+        editBtn.textContent = i18n.editLabel;
+        editBtn.className = 'cursor-pointer font-bold text-blue-600 hover:underline';
+        editBtn.addEventListener('click', () => openModal(item));
+        td6.appendChild(editBtn);
+
+        tr.appendChild(td1);
+        tr.appendChild(td2);
+        tr.appendChild(td3);
+        tr.appendChild(td4);
+        tr.appendChild(td5);
+        tr.appendChild(td6);
+        tableBody.appendChild(tr);
+      });
+    };
+
+    const render = () => {
+      renderStats();
+      const filtered = getFiltered();
+      boardView.classList.toggle('hidden', viewMode !== 'board');
+      tableView.classList.toggle('hidden', viewMode !== 'table');
+      viewBoardBtn.className = `cursor-pointer rounded-md px-2.5 py-1 ${
+        viewMode === 'board' ? 'bg-white text-slate-900 shadow-xs' : 'text-slate-500 hover:text-slate-800'
+      }`;
+      viewTableBtn.className = `cursor-pointer rounded-md px-2.5 py-1 ${
+        viewMode === 'table' ? 'bg-white text-slate-900 shadow-xs' : 'text-slate-500 hover:text-slate-800'
+      }`;
+      if (viewMode === 'board') renderBoard(filtered);
+      else renderTable(filtered);
+    };
+
+    const csvEscape = (v: string) => {
+      const safe = /^[=+\-@\t\r]/.test(v) ? `'${v}` : v;
+      return `"${safe.replace(/"/g, '""')}"`;
+    };
+
+    const downloadFile = (content: string, name: string, mime: string) => {
+      const blob = new Blob([content], { type: mime });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = name;
+      a.click();
+      setTimeout(() => URL.revokeObjectURL(url), 2500);
+    };
+
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const built = sanitizeEntry({
+        id: fId.value || `job-${Date.now()}-${Math.random().toString(36).slice(2, 7)}`,
+        company: fCompany.value,
+        role: fRole.value,
+        status: fStatus.value as StatusKey,
+        location: fLocation.value,
+        salary: fSalary.value,
+        appliedDate: fApplied.value,
+        followUpDate: fFollowUp.value,
+        url: fUrl.value,
+        notes: fNotes.value,
+      });
+      if (!built) return;
+      const idx = entries.findIndex((x) => x.id === built.id);
+      if (idx >= 0) entries[idx] = built;
+      else entries.unshift(built);
+      saveEntries();
+      closeModal();
+      render();
+      toast(idx >= 0 ? i18n.toastUpdated : i18n.toastAdded);
+    });
+
+    deleteBtn.addEventListener('click', () => {
+      if (!confirmDeleteArmed) {
+        confirmDeleteArmed = true;
+        deleteBtn.textContent = i18n.confirmDeleteBtn;
+        return;
+      }
+      entries = entries.filter((x) => x.id !== fId.value);
+      saveEntries();
+      closeModal();
+      render();
+      toast(i18n.toastRemoved);
+    });
+
+    addBtn.addEventListener('click', () => openModal());
+    closeModalBtn.addEventListener('click', closeModal);
+    cancelBtn.addEventListener('click', closeModal);
+    modal.addEventListener('click', (e) => {
+      if (e.target === modal) closeModal();
+    });
+    window.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && !modal.classList.contains('hidden')) closeModal();
+    });
+
+    searchEl.addEventListener('input', render);
+    viewBoardBtn.addEventListener('click', () => { viewMode = 'board'; render(); });
+    viewTableBtn.addEventListener('click', () => { viewMode = 'table'; render(); });
+
+    demoBtn.addEventListener('click', () => {
+      const existing = new Set(entries.map((e) => e.id));
+      demoEntries().forEach((d) => {
+        if (!existing.has(d.id)) entries.push(d);
+      });
+      saveEntries();
+      render();
+      toast(i18n.toastDemoLoaded);
+    });
+
+    csvBtn.addEventListener('click', () => {
+      const rows = entries.map((e) =>
+        [e.company, e.role, i18n.stages[e.status] ?? e.status, e.location, e.salary, e.appliedDate, e.followUpDate, e.url, e.notes]
+          .map(csvEscape)
+          .join(',')
+      );
+      downloadFile(
+        '\uFEFF' + [i18n.csvHeader.map(csvEscape).join(','), ...rows].join('\r\n'),
+        `easycvlab-applications-${todayIso}.csv`,
+        'text/csv;charset=utf-8'
+      );
+      toast(i18n.toastCsvExported);
+    });
+
+    jsonOutBtn.addEventListener('click', () => {
+      downloadFile(JSON.stringify(entries, null, 2), `easycvlab-tracker-backup-${todayIso}.json`, 'application/json;charset=utf-8');
+      toast(i18n.toastJsonExported);
+    });
+
+    jsonInEl.addEventListener('change', async () => {
+      const file = jsonInEl.files?.[0];
+      jsonInEl.value = '';
+      if (!file) return;
+      try {
+        const parsed = JSON.parse(await file.text());
+        if (!Array.isArray(parsed)) throw new Error('Expected JSON array');
+        const cleaned = parsed.map((x) => sanitizeEntry(x)).filter((x): x is JobEntry => x !== null);
+        if (cleaned.length === 0) throw new Error('No valid entries found');
+        entries = cleaned;
+        saveEntries();
+        render();
+        toast(i18n.toastRestoredTemplate.replaceAll('{count}', String(cleaned.length)));
+      } catch {
+        toast(i18n.toastRestoreError, true);
+      }
+    });
+
+    loadEntries();
+    render();
+  </script>
+</ToolLayout>

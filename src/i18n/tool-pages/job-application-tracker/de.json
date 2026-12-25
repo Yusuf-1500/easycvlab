@@ -1,0 +1,179 @@
+{
+  "code": "de",
+  "slug": "job-application-tracker",
+  "meta": {
+    "title": "Kostenloser Kanban-Bewerbungstracker - Lokal & CSV-Export",
+    "description": "Verwalte Bewerbungen in den Spalten Gespeichert, Beworben, Screening, Interview, Angebot und Abgeschlossen. 100% lokal im Browser mit Drag-and-Drop und JSON-Backup.",
+    "heading": "Kanban-Bewerbungstracker",
+    "summary": "Organisiere deine gesamte Jobsuche ohne Tabellenchaos oder Abos. Alles wird automatisch im Browser-localStorage gespeichert — mit CSV- und JSON-Sicherung.",
+    "breadcrumbLabel": "Bewerbungstracker",
+    "privacyNote": "100% lokal (localStorage) - kein Konto, keine Cloud",
+    "nextStepHeading": "Empfohlener nächster Schritt",
+    "schemaName": "Kanban-Bewerbungstracker",
+    "schemaDescription": "Lokaler Kanban-Bewerbungstracker im Browser-localStorage mit Drag-and-Drop, Follow-up-Warnungen, Suche, CSV-Export und JSON-Backup."
+  },
+  "nextSteps": [
+    {
+      "key": "job-scam-scanner",
+      "title": "Job-Scam-Scanner",
+      "desc": "Prüfe unbekannte Stellenanzeigen, bevor du Zeit investierst."
+    },
+    {
+      "key": "star-interview-builder",
+      "title": "STAR-Interview-Builder",
+      "desc": "Verwandle Interview-Karten in klare 60-bis-120-Sekunden-Storys."
+    },
+    {
+      "key": "job-offer-comparator",
+      "title": "Jobangebots-Vergleich",
+      "desc": "Vergleiche mehrere Angebote inklusive Pendelzeit und Urlaub."
+    }
+  ],
+  "workspace": {
+    "storageWarn": "Der Browserspeicher ist in diesem Tab eingeschränkt. Exportiere vor dem Schließen ein JSON-Backup!",
+    "statTotalLabel": "Gesamt erfasst",
+    "statActiveLabel": "Aktive Pipeline",
+    "statWinsLabel": "Interviews & Angebote",
+    "statDueLabel": "Follow-ups fällig / heute",
+    "addBtn": "+ Bewerbung hinzufügen",
+    "searchPlaceholder": "Firma, Rolle, Ort oder Notiz suchen...",
+    "viewBoard": "Board",
+    "viewTable": "Tabelle",
+    "exportCsvBtn": "CSV-Export",
+    "exportJsonBtn": "JSON-Backup",
+    "importJsonBtn": "JSON laden",
+    "demoBtn": "Demo laden",
+    "thCompanyRole": "Unternehmen & Rolle",
+    "thStage": "Phase",
+    "thLocationPay": "Ort / Gehalt",
+    "thApplied": "Beworben",
+    "thFollowUp": "Follow-up",
+    "thActions": "Aktionen",
+    "modalAddTitle": "Bewerbung hinzufügen",
+    "modalEditTitle": "Bewerbung bearbeiten",
+    "closeBtn": "Schließen",
+    "companyLabel": "Unternehmen *",
+    "companyPlaceholder": "Northbridge Labs",
+    "roleLabel": "Position *",
+    "rolePlaceholder": "Data Analyst",
+    "stageLabel": "Phase",
+    "locationLabel": "Ort / Modell",
+    "locationPlaceholder": "Remote / Berlin",
+    "salaryLabel": "Gehaltsrahmen",
+    "salaryPlaceholder": "EUR 55k-65k",
+    "appliedLabel": "Beworben am",
+    "followUpLabel": "Follow-up-Datum",
+    "urlLabel": "Stellen-URL (optional)",
+    "urlPlaceholder": "https://firma.de/karriere/stelle",
+    "notesLabel": "Notizen (Kontakt, Eindrücke, gesendete CV-Version)",
+    "notesPlaceholder": "z. B. v2 PDF mit Power-BI-Keywords gesendet; Kennenlerngespräch gebucht.",
+    "deleteBtn": "Karte löschen",
+    "confirmDeleteBtn": "Endgültig löschen",
+    "cancelBtn": "Abbrechen",
+    "saveBtn": "Speichern",
+    "dropHere": "Karte hier ablegen",
+    "followUpDueTemplate": "Follow-up: {date}",
+    "followUpNextTemplate": "Nächster Termin: {date}",
+    "movePrevTitle": "Zur vorherigen Phase",
+    "moveNextTitle": "Zur nächsten Phase",
+    "linkLabel": "Link",
+    "editLabel": "Bearbeiten",
+    "emptyTable": "Keine passenden Bewerbungen gefunden.",
+    "toastAdded": "Bewerbung zum Board hinzugefügt.",
+    "toastUpdated": "Bewerbung aktualisiert.",
+    "toastRemoved": "Bewerbung gelöscht.",
+    "toastDemoLoaded": "Beispieldaten geladen.",
+    "toastCsvExported": "CSV exportiert.",
+    "toastJsonExported": "JSON-Backup heruntergeladen.",
+    "toastRestoredTemplate": "{count} Bewerbung(en) aus Backup wiederhergestellt.",
+    "toastRestoreError": "Backup konnte nicht geladen werden. Bitte gültige EasyCVLab-JSON-Datei wählen.",
+    "csvHeader": [
+      "Unternehmen",
+      "Position",
+      "Phase",
+      "Ort",
+      "Gehalt",
+      "Beworben am",
+      "Follow-up",
+      "URL",
+      "Notizen"
+    ],
+    "stages": {
+      "saved": "Gespeichert",
+      "applied": "Beworben",
+      "screening": "Screening",
+      "interview": "Interview",
+      "offer": "Angebot",
+      "rejected": "Geschlossen"
+    },
+    "demo": [
+      {
+        "id": "demo-1",
+        "company": "Northbridge Logistics",
+        "role": "Data Analyst",
+        "status": "interview",
+        "location": "Berlin / Hybrid",
+        "salary": "EUR 58k-66k",
+        "appliedOffset": -9,
+        "followUpOffset": 1,
+        "url": "https://example.com/jobs/data-analyst",
+        "notes": "SQL-Screening bestanden; Panel-Interview nächste Woche."
+      },
+      {
+        "id": "demo-2",
+        "company": "Clearwave Cloud",
+        "role": "Product Analyst",
+        "status": "applied",
+        "location": "Remote (EU)",
+        "salary": "EUR 60k-70k",
+        "appliedOffset": -5,
+        "followUpOffset": 2,
+        "url": "",
+        "notes": "PDF im ATS-Simulator geprüft (Score 96/100)."
+      },
+      {
+        "id": "demo-3",
+        "company": "Harbor Health",
+        "role": "BI Specialist",
+        "status": "screening",
+        "location": "London / Remote",
+        "salary": "GBP 52k",
+        "appliedOffset": -12,
+        "followUpOffset": -1,
+        "url": "",
+        "notes": "Recruiter-Call gebucht. Power-BI-Portfolio bereithalten."
+      },
+      {
+        "id": "demo-4",
+        "company": "Apex Fintech",
+        "role": "Analytics Engineer",
+        "status": "saved",
+        "location": "Toronto / Hybrid",
+        "salary": "CAD 95k-110k",
+        "appliedOffset": null,
+        "followUpOffset": null,
+        "url": "",
+        "notes": "dbt- und BigQuery-Punkte vor Versand anpassen."
+      }
+    ]
+  },
+  "guide": {
+    "whyHeading": "Warum lokales Tracking Cloud-Tabellen schlägt",
+    "whyBody": "Deine Jobsuche ist sensibel — weder Arbeitgeber noch Drittanbieter sollten auswerten, wo du dich bewirbst oder welches Gehalt du ansteuerst. Im Browser-localStorage bleibt alles privat, sofort verfügbar und dauerhaft kostenlos. Lade wöchentlich ein JSON-Backup herunter oder exportiere CSV für Excel.",
+    "cadenceHeading": "Praktischer Follow-up-Rhythmus",
+    "cadence": [
+      {
+        "lead": "Nach der Bewerbung:",
+        "body": "Setze eine Erinnerung für 7 bis 10 Tage später, wenn ein Ansprechpartner bekannt ist."
+      },
+      {
+        "lead": "Nach dem Interview:",
+        "body": "Sende binnen 24 Stunden eine kurze Dankesnachricht mit Bezug auf ein konkretes Gesprächsthema."
+      },
+      {
+        "lead": "CV-Version vermerken:",
+        "body": "Notiere den gesendeten Dateinamen, damit du genau weißt, welche Kennzahlen vor der Gegenseite liegen."
+      }
+    ]
+  }
+}

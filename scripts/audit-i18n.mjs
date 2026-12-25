@@ -29,6 +29,7 @@ const LOCALIZED_TOOL_SLUGS = [
   'star-interview-builder',
   'cash-runway-planner',
   'remote-timezone-planner',
+  'job-application-tracker',
 ];
 const ORIGIN = 'https://www.easycvlab.com';
 
@@ -94,7 +95,8 @@ function compareShape(ref, target, p, label) {
     }
     return;
   }
-  if (typeof target !== typeof ref || (typeof target === 'string' && !target.trim())) {
+  const allowEmpty = label.startsWith('tool-pages/job-application-tracker/') && /^root\.workspace\.demo\[\d+\]\.url$/.test(p);
+  if (typeof target !== typeof ref || (typeof target === 'string' && !allowEmpty && !target.trim())) {
     errors.push(`[BOS/TIP HATASI] ${label} ${p}`);
   }
 }
@@ -557,6 +559,21 @@ for (const slug of LOCALIZED_TOOL_SLUGS) {
       }
       if (Object.keys(w.zones ?? {}).length !== 17) {
         errors.push(`[ZONE SAYI] tool-pages/${slug}/${f} zones icinde 17 saat dilimi olmali`);
+      }
+    }
+    if (slug === 'job-application-tracker') {
+      const w = parsed.workspace ?? {};
+      if (!w.followUpDueTemplate?.includes('{date}') || !w.followUpNextTemplate?.includes('{date}')) {
+        errors.push(`[PLACEHOLDER] tool-pages/${slug}/${f} followUp template icinde {date} olmali`);
+      }
+      if (!w.toastRestoredTemplate?.includes('{count}')) {
+        errors.push(`[PLACEHOLDER] tool-pages/${slug}/${f} toastRestoredTemplate icinde {count} olmali`);
+      }
+      if (!Array.isArray(w.csvHeader) || w.csvHeader.length !== 9) {
+        errors.push(`[CSV] tool-pages/${slug}/${f} csvHeader 9 sutun olmali`);
+      }
+      if (!Array.isArray(w.demo) || w.demo.length !== 4) {
+        errors.push(`[DEMO] tool-pages/${slug}/${f} demo 4 kart icermeli`);
       }
     }
   });

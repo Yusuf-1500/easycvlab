@@ -1450,3 +1450,113 @@ export interface RemoteTimezoneMessages {
     }[];
   };
 }
+
+export interface JobApplicationTrackerMessages {
+  code: string;
+  slug: 'job-application-tracker';
+  meta: {
+    title: string;
+    description: string;
+    heading: string;
+    summary: string;
+    breadcrumbLabel: string;
+    privacyNote: string;
+    nextStepHeading: string;
+    schemaName: string;
+    schemaDescription: string;
+  };
+  nextSteps: {
+    key: 'job-scam-scanner' | 'star-interview-builder' | 'job-offer-comparator';
+    title: string;
+    desc: string;
+  }[];
+  workspace: {
+    storageWarn: string;
+    statTotalLabel: string;
+    statActiveLabel: string;
+    statWinsLabel: string;
+    statDueLabel: string;
+    addBtn: string;
+    searchPlaceholder: string;
+    viewBoard: string;
+    viewTable: string;
+    exportCsvBtn: string;
+    exportJsonBtn: string;
+    importJsonBtn: string;
+    demoBtn: string;
+    thCompanyRole: string;
+    thStage: string;
+    thLocationPay: string;
+    thApplied: string;
+    thFollowUp: string;
+    thActions: string;
+    modalAddTitle: string;
+    modalEditTitle: string;
+    closeBtn: string;
+    companyLabel: string;
+    companyPlaceholder: string;
+    roleLabel: string;
+    rolePlaceholder: string;
+    stageLabel: string;
+    locationLabel: string;
+    locationPlaceholder: string;
+    salaryLabel: string;
+    salaryPlaceholder: string;
+    appliedLabel: string;
+    followUpLabel: string;
+    urlLabel: string;
+    urlPlaceholder: string;
+    notesLabel: string;
+    notesPlaceholder: string;
+    deleteBtn: string;
+    confirmDeleteBtn: string;
+    cancelBtn: string;
+    saveBtn: string;
+    dropHere: string;
+    followUpDueTemplate: string;
+    followUpNextTemplate: string;
+    movePrevTitle: string;
+    moveNextTitle: string;
+    linkLabel: string;
+    editLabel: string;
+    emptyTable: string;
+    toastAdded: string;
+    toastUpdated: string;
+    toastRemoved: string;
+    toastDemoLoaded: string;
+    toastCsvExported: string;
+    toastJsonExported: string;
+    toastRestoredTemplate: string;
+    toastRestoreError: string;
+    csvHeader: string[];
+    stages: {
+      saved: string;
+      applied: string;
+      screening: string;
+      interview: string;
+      offer: string;
+      rejected: string;
+    };
+    demo: {
+      id: string;
+      company: string;
+      role: string;
+      status: 'saved' | 'applied' | 'screening' | 'interview' | 'offer' | 'rejected';
+      location: string;
+      salary: string;
+      appliedOffset: number | null;
+      followUpOffset: number | null;
+      url: string;
+      notes: string;
+    }[];
+  };
+  guide: {
+    whyHeading: string;
+    whyBody: string;
+    cadenceHeading: string;
+    cadence: {
+      lead: string;
+      body: string;
+    }[];
+  };
+}

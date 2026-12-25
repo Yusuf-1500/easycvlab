@@ -1,0 +1,179 @@
+{
+  "code": "es",
+  "slug": "job-application-tracker",
+  "meta": {
+    "title": "Tablero Kanban de Candidaturas Gratis (CSV y Backup JSON)",
+    "description": "Controla cada candidatura en Guardado, Enviado, Filtro, Entrevista, Oferta y Cerrado. 100% privado en localStorage con arrastrar y soltar y exportación CSV.",
+    "heading": "Tablero Kanban de Seguimiento de Candidaturas",
+    "summary": "Organiza toda tu búsqueda de empleo sin hojas de cálculo ni suscripciones. Todo se guarda automáticamente en localStorage con respaldo CSV y JSON.",
+    "breadcrumbLabel": "Seguimiento de Candidaturas",
+    "privacyNote": "100% local (localStorage) - sin cuenta ni sincronización en la nube",
+    "nextStepHeading": "Siguiente paso sugerido",
+    "schemaName": "Tablero Kanban de Candidaturas",
+    "schemaDescription": "Seguimiento Kanban local de candidaturas guardado en localStorage con arrastrar y soltar, alertas de seguimiento, búsqueda, CSV y respaldo JSON."
+  },
+  "nextSteps": [
+    {
+      "key": "job-scam-scanner",
+      "title": "Detector de Ofertas Fraudulentas",
+      "desc": "Revisa ofertas desconocidas antes de invertir tiempo postulando."
+    },
+    {
+      "key": "star-interview-builder",
+      "title": "Creador STAR de Entrevista",
+      "desc": "Convierte cada tarjeta en entrevista en historias claras de 60-120 segundos."
+    },
+    {
+      "key": "job-offer-comparator",
+      "title": "Comparador de Ofertas Laborales",
+      "desc": "Compara varias ofertas lado a lado con transporte y vacaciones."
+    }
+  ],
+  "workspace": {
+    "storageWarn": "El almacenamiento del navegador está restringido en esta pestaña. ¡Exporta un respaldo JSON antes de cerrar!",
+    "statTotalLabel": "Total registradas",
+    "statActiveLabel": "Proceso activo",
+    "statWinsLabel": "Entrevistas y ofertas",
+    "statDueLabel": "Seguimientos hoy / vencidos",
+    "addBtn": "+ Añadir candidatura",
+    "searchPlaceholder": "Buscar empresa, puesto, ubicación o notas...",
+    "viewBoard": "Tablero",
+    "viewTable": "Tabla",
+    "exportCsvBtn": "Exportar CSV",
+    "exportJsonBtn": "Backup JSON",
+    "importJsonBtn": "Restaurar JSON",
+    "demoBtn": "Cargar ejemplo",
+    "thCompanyRole": "Empresa y puesto",
+    "thStage": "Etapa",
+    "thLocationPay": "Ubicación / salario",
+    "thApplied": "Enviada",
+    "thFollowUp": "Seguimiento",
+    "thActions": "Acciones",
+    "modalAddTitle": "Añadir candidatura",
+    "modalEditTitle": "Editar candidatura",
+    "closeBtn": "Cerrar",
+    "companyLabel": "Empresa *",
+    "companyPlaceholder": "Northbridge Labs",
+    "roleLabel": "Puesto *",
+    "rolePlaceholder": "Analista de Datos",
+    "stageLabel": "Etapa",
+    "locationLabel": "Ubicación / modalidad",
+    "locationPlaceholder": "Remoto / Madrid",
+    "salaryLabel": "Rango salarial",
+    "salaryPlaceholder": "EUR 55k-65k",
+    "appliedLabel": "Fecha de envío",
+    "followUpLabel": "Fecha de seguimiento",
+    "urlLabel": "URL de la oferta (opcional)",
+    "urlPlaceholder": "https://empresa.com/empleo/rol",
+    "notesLabel": "Notas (reclutador, entrevista, versión de CV)",
+    "notesPlaceholder": "ej. Enviado PDF v2 adaptado con Power BI; llamada programada.",
+    "deleteBtn": "Eliminar tarjeta",
+    "confirmDeleteBtn": "Confirmar borrado",
+    "cancelBtn": "Cancelar",
+    "saveBtn": "Guardar tarjeta",
+    "dropHere": "Suelta una tarjeta aquí",
+    "followUpDueTemplate": "Seguimiento: {date}",
+    "followUpNextTemplate": "Próximo: {date}",
+    "movePrevTitle": "Mover a la etapa anterior",
+    "moveNextTitle": "Mover a la siguiente etapa",
+    "linkLabel": "Enlace",
+    "editLabel": "Editar",
+    "emptyTable": "No se encontraron candidaturas coincidentes.",
+    "toastAdded": "Candidatura añadida al tablero.",
+    "toastUpdated": "Candidatura actualizada.",
+    "toastRemoved": "Candidatura eliminada.",
+    "toastDemoLoaded": "Ejemplos cargados.",
+    "toastCsvExported": "CSV exportado.",
+    "toastJsonExported": "Respaldo JSON descargado.",
+    "toastRestoredTemplate": "Se restauraron {count} candidatura(s) del respaldo.",
+    "toastRestoreError": "No se pudo restaurar el archivo. Asegúrate de usar un JSON válido de EasyCVLab.",
+    "csvHeader": [
+      "Empresa",
+      "Puesto",
+      "Etapa",
+      "Ubicación",
+      "Salario",
+      "Fecha envío",
+      "Seguimiento",
+      "URL",
+      "Notas"
+    ],
+    "stages": {
+      "saved": "Guardado",
+      "applied": "Enviado",
+      "screening": "Filtro",
+      "interview": "Entrevista",
+      "offer": "Oferta",
+      "rejected": "Cerrado"
+    },
+    "demo": [
+      {
+        "id": "demo-1",
+        "company": "Northbridge Logistics",
+        "role": "Analista de Datos",
+        "status": "interview",
+        "location": "Berlín / Híbrido",
+        "salary": "EUR 58k-66k",
+        "appliedOffset": -9,
+        "followUpOffset": 1,
+        "url": "https://example.com/jobs/data-analyst",
+        "notes": "Prueba técnica SQL superada; entrevista panel la próxima semana."
+      },
+      {
+        "id": "demo-2",
+        "company": "Clearwave Cloud",
+        "role": "Analista de Producto",
+        "status": "applied",
+        "location": "Remoto (UE)",
+        "salary": "EUR 60k-70k",
+        "appliedOffset": -5,
+        "followUpOffset": 2,
+        "url": "",
+        "notes": "PDF revisado en simulador ATS (96/100)."
+      },
+      {
+        "id": "demo-3",
+        "company": "Harbor Health",
+        "role": "Especialista BI",
+        "status": "screening",
+        "location": "Londres / Remoto",
+        "salary": "GBP 52k",
+        "appliedOffset": -12,
+        "followUpOffset": -1,
+        "url": "",
+        "notes": "Llamada agendada. Preparar enlace del portafolio Power BI."
+      },
+      {
+        "id": "demo-4",
+        "company": "Apex Fintech",
+        "role": "Analytics Engineer",
+        "status": "saved",
+        "location": "Toronto / Híbrido",
+        "salary": "CAD 95k-110k",
+        "appliedOffset": null,
+        "followUpOffset": null,
+        "url": "",
+        "notes": "Adaptar logros de dbt y BigQuery antes de postular."
+      }
+    ]
+  },
+  "guide": {
+    "whyHeading": "Por qué un seguimiento local supera a las hojas en la nube",
+    "whyBody": "Tu búsqueda de empleo es privada — no conviene que terceros analicen con qué empresas te entrevistas o qué salario buscas. Guardar las tarjetas en localStorage mantiene tu proceso seguro, rápido y gratuito. Descarga un respaldo JSON cada semana o exporta a CSV para Excel.",
+    "cadenceHeading": "Ritmo práctico de seguimiento",
+    "cadence": [
+      {
+        "lead": "Tras postular:",
+        "body": "Programa un recordatorio de 7 a 10 días si tienes contacto directo con selección."
+      },
+      {
+        "lead": "Tras una entrevista:",
+        "body": "Envía una nota breve de agradecimiento en 24 horas citando un punto concreto comentado."
+      },
+      {
+        "lead": "Anota la versión de CV:",
+        "body": "Registra el nombre del PDF enviado para entrar a la llamada sabiendo qué cifras ve el entrevistador."
+      }
+    ]
+  }
+}
