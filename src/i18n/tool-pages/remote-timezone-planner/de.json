@@ -1,0 +1,107 @@
+{
+  "code": "de",
+  "slug": "remote-timezone-planner",
+  "meta": {
+    "title": "Zeitzonen-Planer für Remote-Interviews (DST-genau)",
+    "description": "Finde faire Überschneidungen für bis zu 3 globale Zeitzonen inklusive automatischer Sommerzeit. Bis zu 3 Termine wählen und Antwort kopieren.",
+    "heading": "Zeitzonen-Planer für Remote-Interviews",
+    "summary": "Internationale Terminabstimmungen führen bei Zeitumstellungen schnell zu Fehlern. Wähle Datum, Arbeitszeit und Zeitzonen für bis zu 3 faire Gesprächszeiten.",
+    "breadcrumbLabel": "Zeitzonen-Planer",
+    "privacyNote": "100% lokale Intl-Zeitzonenberechnung - Sommerzeit automatisch berücksichtigt",
+    "nextStepHeading": "Empfohlener nächster Schritt",
+    "schemaName": "Zeitzonen-Planer für Remote-Interviews",
+    "schemaDescription": "DST-genauer Terminfinder für 2 oder 3 globale IANA-Zeitzonen mit kopierfertiger Terminantwort."
+  },
+  "nextSteps": [
+    {
+      "key": "star-interview-builder",
+      "title": "STAR-Builder & Sprech-Timer",
+      "desc": "Probe deine wichtigsten Verhaltensstorys, sobald der Termin steht."
+    },
+    {
+      "key": "interview-cheat-sheet",
+      "title": "1-Seiten-Interview-Spickzettel",
+      "desc": "Halte zentrale Kennzahlen auf einer druckbaren Seite neben dem Bildschirm."
+    },
+    {
+      "key": "email-signature-vcard",
+      "title": "E-Mail-Signatur & QR-vCard",
+      "desc": "Ergänze deine Terminantwort mit einer sauberen Gmail- oder Outlook-Signatur."
+    }
+  ],
+  "workspace": {
+    "meLabel": "Deine Zeitzone",
+    "themLabel": "Interviewer / Unternehmen",
+    "thirdLabel": "3. Person (optional)",
+    "noneOption": "Keine (nur 2 Zeitzonen)",
+    "localSuffixTemplate": "{tz} (Lokal)",
+    "dateLabel": "Gewünschtes Interviewdatum",
+    "durLabel": "Dauer",
+    "durationOptionTemplate": "{min} Minuten",
+    "startLabel": "Arbeitsbeginn",
+    "endLabel": "Arbeitsende",
+    "statFullLabel": "Volle Überschneidung",
+    "statFullSub": "Für alle innerhalb der Arbeitszeit",
+    "statStretchLabel": "Randzeiten (1 Std. Puffer)",
+    "statStretchSub": "Für eine Seite etwas früh/spät",
+    "statPickedLabel": "Ausgewählte Vorschläge",
+    "statPickedSub": "Zeilen unten zum Auswählen anklicken",
+    "thSelect": "Wahl",
+    "thMeDefault": "Du",
+    "thMeTemplate": "Du ({city})",
+    "thThemDefault": "Interviewer",
+    "thThirdDefault": "Person 3",
+    "thFit": "Passung",
+    "fitFull": "Ideal",
+    "fitStretch": "Knapp",
+    "fitOff": "Randzeit",
+    "nextDayTag": " (+1T)",
+    "prevDayTag": " (-1T)",
+    "replyHeading": "Fertige Antwort",
+    "clearBtn": "Leeren",
+    "copyBtn": "Kopieren",
+    "copiedBtn": "Kopiert!",
+    "replyEmpty": "Wähle bis zu 3 passende Zeitfenster in der Tabelle, um eine kopierfertige Terminantwort zu erstellen.",
+    "replyIntroTemplate": "Vielen Dank für Ihre Nachricht! Passt eines der folgenden {dur}-Minuten-Zeitfenster für unser Gespräch?",
+    "replyFooter": "Wenn ein Termin passt, senden Sie mir gerne eine Kalendereinladung. Bei Bedarf schlage ich auch gerne einen anderen Tag vor.",
+    "replyTip": "Gib immer Zeitzonen-Kürzel (EST, CET, GMT+5) an, damit Einladungen fehlerfrei konvertiert werden.",
+    "zones": {
+      "UTC": "UTC (Koordinierte Weltzeit)",
+      "America/New_York": "New York / Toronto (ET)",
+      "America/Chicago": "Chicago / Austin (CT)",
+      "America/Denver": "Denver (MT)",
+      "America/Los_Angeles": "San Francisco / Seattle (PT)",
+      "America/Sao_Paulo": "São Paulo (BRT)",
+      "Europe/London": "London / Dublin (GMT/BST)",
+      "Europe/Berlin": "Berlin / Amsterdam / Paris / Zürich (MEZ/MESZ)",
+      "Europe/Helsinki": "Helsinki / Athen / Kiew (OEZ/OESZ)",
+      "Europe/Istanbul": "Istanbul (TRT, UTC+3)",
+      "Asia/Dubai": "Dubai / Abu Dhabi (GST, UTC+4)",
+      "Asia/Tashkent": "Taschkent (UZT, UTC+5)",
+      "Asia/Kolkata": "Indien / Bengaluru (IST, UTC+5:30)",
+      "Asia/Singapore": "Singapur / Kuala Lumpur (SGT, UTC+8)",
+      "Asia/Tokyo": "Tokio / Seoul (JST/KST, UTC+9)",
+      "Australia/Sydney": "Sydney / Melbourne (AEST/AEDT)",
+      "Pacific/Auckland": "Auckland (NZST/NZDT)"
+    }
+  },
+  "guide": {
+    "dstHeading": "Warum Kopfrechnen bei Zeitumstellungen schiefgeht",
+    "dstBody": "Regionen wechseln an unterschiedlichen Sonntagen auf Sommer- oder Winterzeit: USA und Kanada Anfang März/November, Europa Ende März/Oktober, während Länder wie Japan, Indien, Singapur, Usbekistan und die VAE ganzjährig fix bleiben. Der Planer nutzt die native IANA-Intl-Datenbank deines Browsers für das exakt gewählte Datum.",
+    "etiquetteHeading": "Etikette für Remote-Terminabsprachen",
+    "etiquette": [
+      {
+        "lead": "3 konkrete Termine anbieten:",
+        "body": "Drei Vorschläge zu unterschiedlichen Zeiten reduzieren Rückfragen meist auf eine einzige Antwort."
+      },
+      {
+        "lead": "Wochentag prüfen:",
+        "body": "Ein später Termin in Asien-Pazifik kann in Europa morgens am selben Tag oder in Nordamerika nachmittags am Vortag liegen."
+      },
+      {
+        "lead": "Kalendereinladung anfragen:",
+        "body": "Bitte um eine Einladung via Google Calendar, Teams oder Zoom, damit beide Seiten automatisch umgerechnete Zeiten sehen."
+      }
+    ]
+  }
+}

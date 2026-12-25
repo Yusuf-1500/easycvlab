@@ -1,0 +1,107 @@
+{
+  "code": "pt",
+  "slug": "remote-timezone-planner",
+  "meta": {
+    "title": "Planejador de Fusos Horários para Entrevistas Remotas",
+    "description": "Encontre horários compatíveis em até 3 fusos horários globais com ajuste automático de horário de verão. Escolha 3 opções e copie a resposta.",
+    "heading": "Planejador de Fusos Horários para Entrevistas",
+    "summary": "Agendar entre continentes gera enganos durante mudanças de horário de verão. Escolha a data, sua janela de trabalho e os fusos para marcar até 3 horários justos.",
+    "breadcrumbLabel": "Fusos Horários",
+    "privacyNote": "Cálculo local Intl 100% preciso - considera horário de verão automaticamente",
+    "nextStepHeading": "Próximo passo sugerido",
+    "schemaName": "Planejador de Fusos Horários para Entrevistas Remotas",
+    "schemaDescription": "Localiza janelas de entrevista em 2 ou 3 fusos IANA com precisão de horário de verão e mensagem pronta para copiar."
+  },
+  "nextSteps": [
+    {
+      "key": "star-interview-builder",
+      "title": "Construtor STAR e cronômetro",
+      "desc": "Ensaie suas histórias principais assim que a chamada for confirmada."
+    },
+    {
+      "key": "interview-cheat-sheet",
+      "title": "Folha de Entrevista (Imprimir)",
+      "desc": "Organize seu resumo de 1 página para deixar ao lado da tela."
+    },
+    {
+      "key": "email-signature-vcard",
+      "title": "Assinatura de e-mail e vCard QR",
+      "desc": "Finalize sua resposta com uma assinatura limpa no Gmail ou Outlook."
+    }
+  ],
+  "workspace": {
+    "meLabel": "Seu fuso horário",
+    "themLabel": "Entrevistador / Empresa",
+    "thirdLabel": "3º participante (opcional)",
+    "noneOption": "Nenhum (apenas 2 fusos)",
+    "localSuffixTemplate": "{tz} (Local)",
+    "dateLabel": "Data prevista da entrevista",
+    "durLabel": "Duração",
+    "durationOptionTemplate": "{min} minutos",
+    "startLabel": "Início expediente",
+    "endLabel": "Fim expediente",
+    "statFullLabel": "Horários com encaixe total",
+    "statFullSub": "Dentro do expediente de todos",
+    "statStretchLabel": "Horários flexíveis (1 h)",
+    "statStretchSub": "Um pouco cedo/tarde para um lado",
+    "statPickedLabel": "Opções selecionadas",
+    "statPickedSub": "Clique nas linhas abaixo para escolher",
+    "thSelect": "Escolher",
+    "thMeDefault": "Você",
+    "thMeTemplate": "Você ({city})",
+    "thThemDefault": "Entrevistador",
+    "thThirdDefault": "Participante 3",
+    "thFit": "Encaixe",
+    "fitFull": "Ótimo",
+    "fitStretch": "Flexível",
+    "fitOff": "Fora do horário",
+    "nextDayTag": " (+1d)",
+    "prevDayTag": " (-1d)",
+    "replyHeading": "Resposta pronta para enviar",
+    "clearBtn": "Limpar",
+    "copyBtn": "Copiar",
+    "copiedBtn": "Copiado!",
+    "replyEmpty": "Clique em até 3 horários compatíveis na tabela para montar sua resposta pronta para copiar.",
+    "replyIntroTemplate": "Obrigado pelo contato! Alguma dessas janelas de {dur} minutos funciona para a nossa entrevista?",
+    "replyFooter": "Se alguma for conveniente para a equipe, fique à vontade para enviar o convite no calendário. Também posso sugerir outro dia.",
+    "replyTip": "Inclua sempre a sigla do fuso (BRT, EST, CET, GMT+5) para alinhar os convites sem erro manual.",
+    "zones": {
+      "UTC": "UTC (Tempo Universal Coordenado)",
+      "America/New_York": "Nova York / Toronto (ET)",
+      "America/Chicago": "Chicago / Austin (CT)",
+      "America/Denver": "Denver (MT)",
+      "America/Los_Angeles": "San Francisco / Seattle (PT)",
+      "America/Sao_Paulo": "São Paulo (BRT)",
+      "Europe/London": "Londres / Dublin (GMT/BST)",
+      "Europe/Berlin": "Berlim / Amsterdã / Paris / Zurique (CET)",
+      "Europe/Helsinki": "Helsinque / Atenas / Kiev (EET)",
+      "Europe/Istanbul": "Istambul (TRT, UTC+3)",
+      "Asia/Dubai": "Dubai / Abu Dhabi (GST, UTC+4)",
+      "Asia/Tashkent": "Tashkent (UZT, UTC+5)",
+      "Asia/Kolkata": "Índia / Bengaluru (IST, UTC+5:30)",
+      "Asia/Singapore": "Singapura / Kuala Lumpur (SGT, UTC+8)",
+      "Asia/Tokyo": "Tóquio / Seul (JST/KST, UTC+9)",
+      "Australia/Sydney": "Sydney / Melbourne (AEST/AEDT)",
+      "Pacific/Auckland": "Auckland (NZST/NZDT)"
+    }
+  },
+  "guide": {
+    "dstHeading": "Por que fazer a conta manual gera horários errados",
+    "dstBody": "Países mudam o horário de verão em datas distintas: EUA e Canadá em março e novembro, Europa no fim de março e outubro, enquanto Brasil, Japão, Índia, Singapura, Uzbequistão e EAU não mudam o relógio. Este planejador usa a base IANA Intl nativa do navegador para a data exata.",
+    "etiquetteHeading": "Boas práticas ao agendar entrevistas remotas",
+    "etiquette": [
+      {
+        "lead": "Ofereça 3 horários concretos:",
+        "body": "Dar três opções em faixas distintas resolve a agenda em uma única resposta."
+      },
+      {
+        "lead": "Confirme o dia da semana:",
+        "body": "Uma chamada à noite na Ásia pode cair na manhã da Europa ou na tarde do dia anterior nas Américas."
+      },
+      {
+        "lead": "Peça um convite de calendário:",
+        "body": "Peça o envio via Google Calendar, Teams ou Zoom para que ambos os lados vejam a conversão automática."
+      }
+    ]
+  }
+}

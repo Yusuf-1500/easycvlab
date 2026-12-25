@@ -1,0 +1,107 @@
+{
+  "code": "en",
+  "slug": "remote-timezone-planner",
+  "meta": {
+    "title": "Remote Interview Timezone Overlap Planner (DST-Accurate)",
+    "description": "Find fair overlapping interview slots across up to 3 global timezones (auto-handles Daylight Saving Time). Click up to 3 times to copy a polite scheduling email.",
+    "heading": "Remote Interview Timezone Overlap Planner",
+    "summary": "Scheduling across continents causes accidental 3 AM mistakes during Daylight Saving switches. Select your date, work-hour window, and timezones to click-pick up to 3 fair call slots.",
+    "breadcrumbLabel": "Remote Timezone Planner",
+    "privacyNote": "100% local Intl timezone math - handles Daylight Saving shifts automatically",
+    "nextStepHeading": "Suggested Next Step",
+    "schemaName": "Remote Interview Timezone Overlap Planner",
+    "schemaDescription": "DST-accurate interview time-slot overlap finder across 2 or 3 global IANA timezones with one-click copyable scheduling proposal messages."
+  },
+  "nextSteps": [
+    {
+      "key": "star-interview-builder",
+      "title": "STAR Builder & Pace Timer",
+      "desc": "Rehearse your key behavioral stories once the call is on the calendar."
+    },
+    {
+      "key": "interview-cheat-sheet",
+      "title": "Interview Cheat Sheet (Print)",
+      "desc": "Draft your 1-page reference sheet so key metrics stay right beside your screen."
+    },
+    {
+      "key": "email-signature-vcard",
+      "title": "Email Signature & QR vCard",
+      "desc": "Pair your scheduling reply with a clean Gmail or Outlook signature."
+    }
+  ],
+  "workspace": {
+    "meLabel": "Your Timezone",
+    "themLabel": "Interviewer / Company",
+    "thirdLabel": "3rd Panelist (Optional)",
+    "noneOption": "None (2 timezones only)",
+    "localSuffixTemplate": "{tz} (Local)",
+    "dateLabel": "Target Interview Date",
+    "durLabel": "Call Duration",
+    "durationOptionTemplate": "{min} minutes",
+    "startLabel": "Work Start",
+    "endLabel": "Work End",
+    "statFullLabel": "Full Overlap Slots",
+    "statFullSub": "Inside work hours for everyone",
+    "statStretchLabel": "Stretch Slots (1h buffer)",
+    "statStretchSub": "Slightly early/late for one side",
+    "statPickedLabel": "Selected Proposal Slots",
+    "statPickedSub": "Click any rows below to select",
+    "thSelect": "Select",
+    "thMeDefault": "You",
+    "thMeTemplate": "You ({city})",
+    "thThemDefault": "Interviewer",
+    "thThirdDefault": "Panelist 3",
+    "thFit": "Fit",
+    "fitFull": "Great",
+    "fitStretch": "Stretch",
+    "fitOff": "Off Hours",
+    "nextDayTag": " (+1d)",
+    "prevDayTag": " (-1d)",
+    "replyHeading": "Ready-to-Send Reply",
+    "clearBtn": "Clear",
+    "copyBtn": "Copy",
+    "copiedBtn": "Copied!",
+    "replyEmpty": "Click up to 3 overlapping time slots in the table to build a copy-ready interview scheduling reply.",
+    "replyIntroTemplate": "Thank you for reaching out! Would any of these {dur}-minute windows work for our interview?",
+    "replyFooter": "If one suits your team, please feel free to send a calendar invite. I am also happy to suggest another day if needed.",
+    "replyTip": "Always include timezone abbreviations (EST, CET, GMT+5) so calendar invites align without manual math.",
+    "zones": {
+      "UTC": "UTC (Coordinated Universal)",
+      "America/New_York": "New York / Toronto (ET)",
+      "America/Chicago": "Chicago / Austin (CT)",
+      "America/Denver": "Denver (MT)",
+      "America/Los_Angeles": "San Francisco / Seattle (PT)",
+      "America/Sao_Paulo": "Sao Paulo (BRT)",
+      "Europe/London": "London / Dublin (GMT/BST)",
+      "Europe/Berlin": "Berlin / Amsterdam / Paris / Zurich (CET)",
+      "Europe/Helsinki": "Helsinki / Athens / Kyiv (EET)",
+      "Europe/Istanbul": "Istanbul (TRT, UTC+3)",
+      "Asia/Dubai": "Dubai / Abu Dhabi (GST, UTC+4)",
+      "Asia/Tashkent": "Tashkent (UZT, UTC+5)",
+      "Asia/Kolkata": "India / Bengaluru (IST, UTC+5:30)",
+      "Asia/Singapore": "Singapore / KL (SGT, UTC+8)",
+      "Asia/Tokyo": "Tokyo / Seoul (JST/KST, UTC+9)",
+      "Australia/Sydney": "Sydney / Melbourne (AEST/AEDT)",
+      "Pacific/Auckland": "Auckland (NZST/NZDT)"
+    }
+  },
+  "guide": {
+    "dstHeading": "Why Manual \"Hour Offset\" Math Causes Missed Calls",
+    "dstBody": "Regions shift Daylight Saving Time on different Sundays: the United States and Canada change in early March and early November, Europe shifts in late March and late October, while countries like Uzbekistan, Japan, India, Singapore, and the UAE stay fixed year-round. This planner uses your browser's native IANA Intl timezone database for the exact date picked, automatically catching those 1-hour shifts.",
+    "etiquetteHeading": "Remote Interview Scheduling Etiquette",
+    "etiquette": [
+      {
+        "lead": "Offer 3 concrete slots:",
+        "body": "Giving 3 options spanning two different hours cuts back-and-forth emails down to one reply."
+      },
+      {
+        "lead": "Confirm the day of week:",
+        "body": "Late-evening APAC calls can be the morning of the same date in Europe or the afternoon of the previous day in North America."
+      },
+      {
+        "lead": "Include a direct confirmation check:",
+        "body": "Always invite the recruiter to send a calendar invite (Google Calendar / Teams / Zoom) so both sides see auto-converted times."
+      }
+    ]
+  }
+}

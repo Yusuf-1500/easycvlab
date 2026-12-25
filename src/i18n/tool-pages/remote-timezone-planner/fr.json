@@ -1,0 +1,107 @@
+{
+  "code": "fr",
+  "slug": "remote-timezone-planner",
+  "meta": {
+    "title": "Planificateur de Fuseaux Horaires pour Entretiens à Distance",
+    "description": "Trouvez des créneaux communs sur 2 ou 3 fuseaux horaires mondiaux avec gestion automatique de l'heure d'été. Choisissez 3 horaires et copiez la réponse.",
+    "heading": "Planificateur de Fuseaux Horaires (Entretiens)",
+    "summary": "Les changements d'heure créent vite des erreurs de rendez-vous entre continents. Choisissez la date, vos horaires et les fuseaux pour sélectionner 3 créneaux équitables.",
+    "breadcrumbLabel": "Fuseaux Horaires",
+    "privacyNote": "Calcul local Intl 100% fiable - gère l'heure d'été automatiquement",
+    "nextStepHeading": "Étape suivante recommandée",
+    "schemaName": "Planificateur de Fuseaux Horaires pour Entretiens",
+    "schemaDescription": "Trouve des créneaux d'entretien sur 2 ou 3 fuseaux IANA avec gestion de l'heure d'été et message prêt à copier."
+  },
+  "nextSteps": [
+    {
+      "key": "star-interview-builder",
+      "title": "Constructeur STAR & chrono",
+      "desc": "Répétez vos récits comportementaux une fois le créneau confirmé."
+    },
+    {
+      "key": "interview-cheat-sheet",
+      "title": "Fiche Mémo Entretien (PDF)",
+      "desc": "Préparez votre page de synthèse à garder près de l'écran."
+    },
+    {
+      "key": "email-signature-vcard",
+      "title": "Signature e-mail & vCard QR",
+      "desc": "Accompagnez votre réponse d'une signature propre pour Gmail ou Outlook."
+    }
+  ],
+  "workspace": {
+    "meLabel": "Votre fuseau horaire",
+    "themLabel": "Recruteur / Entreprise",
+    "thirdLabel": "3e participant (optionnel)",
+    "noneOption": "Aucun (2 fuseaux seulement)",
+    "localSuffixTemplate": "{tz} (Local)",
+    "dateLabel": "Date souhaitée de l'entretien",
+    "durLabel": "Durée",
+    "durationOptionTemplate": "{min} minutes",
+    "startLabel": "Début journée",
+    "endLabel": "Fin journée",
+    "statFullLabel": "Créneaux compatibles",
+    "statFullSub": "Dans les horaires de travail de tous",
+    "statStretchLabel": "Créneaux étendus (1 h)",
+    "statStretchSub": "Un peu tôt ou tard pour un côté",
+    "statPickedLabel": "Créneaux sélectionnés",
+    "statPickedSub": "Cliquez sur les lignes pour choisir",
+    "thSelect": "Choix",
+    "thMeDefault": "Vous",
+    "thMeTemplate": "Vous ({city})",
+    "thThemDefault": "Recruteur",
+    "thThirdDefault": "Participant 3",
+    "thFit": "Compatibilité",
+    "fitFull": "Idéal",
+    "fitStretch": "Étendu",
+    "fitOff": "Hors horaires",
+    "nextDayTag": " (+1j)",
+    "prevDayTag": " (-1j)",
+    "replyHeading": "Réponse prête à envoyer",
+    "clearBtn": "Effacer",
+    "copyBtn": "Copier",
+    "copiedBtn": "Copié !",
+    "replyEmpty": "Cliquez sur jusqu'à 3 créneaux dans le tableau pour générer votre réponse prête à copier.",
+    "replyIntroTemplate": "Merci pour votre message ! L'un de ces créneaux de {dur} minutes vous conviendrait-il pour notre entretien ?",
+    "replyFooter": "Si l'un vous convient, n'hésitez pas à envoyer une invitation calendrier. Je peux aussi proposer un autre jour au besoin.",
+    "replyTip": "Précisez toujours l'abréviation du fuseau (EST, CET, GMT+5) afin d'éviter toute ambiguïté.",
+    "zones": {
+      "UTC": "UTC (Temps universel coordonné)",
+      "America/New_York": "New York / Toronto (ET)",
+      "America/Chicago": "Chicago / Austin (CT)",
+      "America/Denver": "Denver (MT)",
+      "America/Los_Angeles": "San Francisco / Seattle (PT)",
+      "America/Sao_Paulo": "São Paulo (BRT)",
+      "Europe/London": "Londres / Dublin (GMT/BST)",
+      "Europe/Berlin": "Berlin / Amsterdam / Paris / Zurich (CET)",
+      "Europe/Helsinki": "Helsinki / Athènes / Kiev (EET)",
+      "Europe/Istanbul": "Istanbul (TRT, UTC+3)",
+      "Asia/Dubai": "Dubaï / Abou Dabi (GST, UTC+4)",
+      "Asia/Tashkent": "Tachkent (UZT, UTC+5)",
+      "Asia/Kolkata": "Inde / Bengaluru (IST, UTC+5:30)",
+      "Asia/Singapore": "Singapour / Kuala Lumpur (SGT, UTC+8)",
+      "Asia/Tokyo": "Tokyo / Séoul (JST/KST, UTC+9)",
+      "Australia/Sydney": "Sydney / Melbourne (AEST/AEDT)",
+      "Pacific/Auckland": "Auckland (NZST/NZDT)"
+    }
+  },
+  "guide": {
+    "dstHeading": "Pourquoi le calcul mental échoue lors des changements d'heure",
+    "dstBody": "Les régions changent d'heure à des dates différentes : les États-Unis et le Canada début mars/novembre, l'Europe fin mars/octobre, tandis que le Japon, l'Inde, Singapour, l'Ouzbékistan et les Émirats restent fixes toute l'année. L'outil interroge la base IANA Intl de votre navigateur pour la date exacte.",
+    "etiquetteHeading": "Bonnes pratiques pour planifier un entretien à distance",
+    "etiquette": [
+      {
+        "lead": "Proposez 3 créneaux concrets :",
+        "body": "Offrir 3 options sur des heures variées limite les aller-retours à une seule réponse."
+      },
+      {
+        "lead": "Vérifiez le jour de la semaine :",
+        "body": "Un appel en soirée en Asie peut correspondre au matin en Europe ou à la veille en Amérique du Nord."
+      },
+      {
+        "lead": "Demandez une invitation calendrier :",
+        "body": "Invitez le recruteur à envoyer un lien Google Calendar, Teams ou Zoom pour garantir la conversion automatique."
+      }
+    ]
+  }
+}

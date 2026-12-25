@@ -1,0 +1,107 @@
+{
+  "code": "ja",
+  "slug": "remote-timezone-planner",
+  "meta": {
+    "title": "リモート面接 時差調整プランナー（サマータイム対応）",
+    "description": "最大3つのタイムゾーン間で公平な面接候補時間を自動検出（サマータイム自動反映）。最大3枠を選ぶだけで丁寧な日程調整メールをコピーできます。",
+    "heading": "リモート面接 タイムゾーン重複プランナー",
+    "summary": "大陸をまたぐ日程調整ではサマータイム切替時の計算ミスが起きがちです。日付・稼働時間・タイムゾーンを選んで最大3枠をワンクリック選択しましょう。",
+    "breadcrumbLabel": "時差調整プランナー",
+    "privacyNote": "100%ローカルのIntl時差計算 — サマータイム切替に自動対応",
+    "nextStepHeading": "次におすすめのステップ",
+    "schemaName": "リモート面接 タイムゾーン重複プランナー",
+    "schemaDescription": "2〜3つのIANAタイムゾーン間でサマータイム対応の面接重複枠を探し、日程提案メールを即コピーできる無料ツール。"
+  },
+  "nextSteps": [
+    {
+      "key": "star-interview-builder",
+      "title": "STAR回答ビルダー＆タイマー",
+      "desc": "日程が決まったら主要エピソードを60〜120秒に整えて練習します。"
+    },
+    {
+      "key": "interview-cheat-sheet",
+      "title": "印刷用1枚面接カンペシート",
+      "desc": "重要な数値や逆質問を1枚にまとめて画面の横に置きましょう。"
+    },
+    {
+      "key": "email-signature-vcard",
+      "title": "メール署名＆QR vCard作成",
+      "desc": "日程調整の返信にGmail・Outlook対応の洗練された署名を添えます。"
+    }
+  ],
+  "workspace": {
+    "meLabel": "あなたのタイムゾーン",
+    "themLabel": "面接官 / 企業",
+    "thirdLabel": "3人目の参加者（任意）",
+    "noneOption": "なし（2つのタイムゾーンのみ）",
+    "localSuffixTemplate": "{tz}（現地）",
+    "dateLabel": "面接希望日",
+    "durLabel": "所要時間",
+    "durationOptionTemplate": "{min}分",
+    "startLabel": "開始時間",
+    "endLabel": "終了時間",
+    "statFullLabel": "完全一致スロット",
+    "statFullSub": "全員の営業時間内に収まる枠",
+    "statStretchLabel": "調整可能スロット（±1時間）",
+    "statStretchSub": "どちらかに少し早め・遅めの枠",
+    "statPickedLabel": "選択中の候補枠",
+    "statPickedSub": "下の表から行をクリックして選択",
+    "thSelect": "選択",
+    "thMeDefault": "あなた",
+    "thMeTemplate": "あなた（{city}）",
+    "thThemDefault": "面接官",
+    "thThirdDefault": "参加者3",
+    "thFit": "適合度",
+    "fitFull": "最適",
+    "fitStretch": "調整可",
+    "fitOff": "時間外",
+    "nextDayTag": " (+1日)",
+    "prevDayTag": " (-1日)",
+    "replyHeading": "そのまま送れる返信文",
+    "clearBtn": "クリア",
+    "copyBtn": "コピー",
+    "copiedBtn": "コピー完了！",
+    "replyEmpty": "表から最大3つの重複時間枠をクリックすると、コピー可能な日程調整メールが自動作成されます。",
+    "replyIntroTemplate": "ご連絡ありがとうございます。面接につきまして、以下{dur}分のいずれかでご都合はいかがでしょうか？",
+    "replyFooter": "ご都合の良い枠がございましたら、カレンダー招待をお送りいただけますと幸いです。別日のご提案も可能です。",
+    "replyTip": "手計算のズレを防ぐため、EST・CET・JSTなどのタイムゾーン略称を必ず添えましょう。",
+    "zones": {
+      "UTC": "UTC（協定世界時）",
+      "America/New_York": "ニューヨーク / トロント (ET)",
+      "America/Chicago": "シカゴ / オースティン (CT)",
+      "America/Denver": "デンバー (MT)",
+      "America/Los_Angeles": "サンフランシスコ / シアトル (PT)",
+      "America/Sao_Paulo": "サンパウロ (BRT)",
+      "Europe/London": "ロンドン / ダブリン (GMT/BST)",
+      "Europe/Berlin": "ベルリン / アムステルダム / パリ / チューリッヒ (CET)",
+      "Europe/Helsinki": "ヘルシンキ / アテネ / キーウ (EET)",
+      "Europe/Istanbul": "イスタンブール (TRT, UTC+3)",
+      "Asia/Dubai": "ドバイ / アブダビ (GST, UTC+4)",
+      "Asia/Tashkent": "タシケント (UZT, UTC+5)",
+      "Asia/Kolkata": "インド / ベンガルール (IST, UTC+5:30)",
+      "Asia/Singapore": "シンガポール / クアラルンプール (SGT, UTC+8)",
+      "Asia/Tokyo": "東京 / ソウル (JST/KST, UTC+9)",
+      "Australia/Sydney": "シドニー / メルボルン (AEST/AEDT)",
+      "Pacific/Auckland": "オークランド (NZST/NZDT)"
+    }
+  },
+  "guide": {
+    "dstHeading": "手計算の時差オフセットで面接ミスが起きる理由",
+    "dstBody": "サマータイムの切り替え日は地域によって異なります。米国・カナダは3月初旬と11月初旬、欧州は3月下旬と10月下旬に切り替わる一方、日本・ウズベキスタン・インド・シンガポール・UAEは通年固定です。このツールはブラウザ標準のIANA Intlデータベースを参照し、指定日の1時間のズレを自動で反映します。",
+    "etiquetteHeading": "海外リモート面接の日程調整マナー",
+    "etiquette": [
+      {
+        "lead": "具体的な候補を3枠提示する：",
+        "body": "異なる時間帯に分散した3枠を提案すると、メールの往復が1回で済みます。"
+      },
+      {
+        "lead": "曜日と日付のまたぎを確認する：",
+        "body": "アジア圏の夜遅い時間は欧州では同日の朝、北米では前日の午後になることがあります。"
+      },
+      {
+        "lead": "カレンダー招待を依頼する：",
+        "body": "双方で自動変換された時刻を確認できるよう、Googleカレンダー・Teams・Zoomでの招待送付を添えてお願いしましょう。"
+      }
+    ]
+  }
+}

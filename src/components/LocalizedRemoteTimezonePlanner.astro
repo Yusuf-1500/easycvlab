@@ -1,0 +1,553 @@
+---
+import ToolLayout from '../layouts/ToolLayout.astro';
+import { SITE } from '../data/site';
+import { getToolPageHref, getToolPageMessages } from '../i18n/toolPages';
+import type { Locale } from '../i18n/config';
+import type { RemoteTimezoneMessages } from '../i18n/toolPagesTypes';
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const m = getToolPageMessages<RemoteTimezoneMessages>('remote-timezone-planner', locale);
+const isDefault = locale === 'en';
+const pageUrl = isDefault
+  ? `${SITE.url}/tools/remote-timezone-planner/`
+  : `${SITE.url}/${locale}/tools/remote-timezone-planner/`;
+
+const schema = {
+  '@context': 'https://schema.org',
+  '@type': 'SoftwareApplication',
+  name: m.meta.schemaName,
+  applicationCategory: 'ProductivityApplication',
+  operatingSystem: 'Any (Web Browser)',
+  inLanguage: locale,
+  offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
+  url: pageUrl,
+  description: m.meta.schemaDescription,
+};
+
+const nextSteps = m.nextSteps.map((s) => ({
+  title: s.title,
+  desc: s.desc,
+  href: getToolPageHref(s.key, locale),
+}));
+
+const durLabel = (min: number) => m.workspace.durationOptionTemplate.replaceAll('{min}', String(min));
+
+const clientI18n = {
+  locale,
+  noneOption: m.workspace.noneOption,
+  localSuffixTemplate: m.workspace.localSuffixTemplate,
+  thMeTemplate: m.workspace.thMeTemplate,
+  fitFull: m.workspace.fitFull,
+  fitStretch: m.workspace.fitStretch,
+  fitOff: m.workspace.fitOff,
+  nextDayTag: m.workspace.nextDayTag,
+  prevDayTag: m.workspace.prevDayTag,
+  copyBtn: m.workspace.copyBtn,
+  copiedBtn: m.workspace.copiedBtn,
+  replyEmpty: m.workspace.replyEmpty,
+  replyIntroTemplate: m.workspace.replyIntroTemplate,
+  replyFooter: m.workspace.replyFooter,
+  zones: m.workspace.zones,
+};
+---
+
+<ToolLayout
+  lang={locale}
+  title={m.meta.title}
+  description={m.meta.description}
+  heading={m.meta.heading}
+  summary={m.meta.summary}
+  breadcrumbLabel={m.meta.breadcrumbLabel}
+  privacyNote={m.meta.privacyNote}
+  nextStepHeading={m.meta.nextStepHeading}
+  nextSteps={nextSteps}
+  schema={schema}
+>
+  <div slot="workspace" class="space-y-6">
+    <div class="grid gap-4 rounded-2xl border border-slate-200 bg-white p-6 shadow-xs md:grid-cols-2 lg:grid-cols-3">
+      <div>
+        <label for="tz-me" class="block text-xs font-bold uppercase tracking-wider text-blue-700">{m.workspace.meLabel}</label>
+        <select id="tz-me" class="mt-1.5 w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm font-semibold"></select>
+      </div>
+      <div>
+        <label for="tz-them" class="block text-xs font-bold uppercase tracking-wider text-emerald-700">{m.workspace.themLabel}</label>
+        <select id="tz-them" class="mt-1.5 w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm font-semibold"></select>
+      </div>
+      <div>
+        <label for="tz-third" class="block text-xs font-bold uppercase tracking-wider text-slate-600">{m.workspace.thirdLabel}</label>
+        <select id="tz-third" class="mt-1.5 w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm"></select>
+      </div>
+
+      <div>
+        <label for="tz-date" class="block text-xs font-bold text-slate-700">{m.workspace.dateLabel}</label>
+        <input id="tz-date" type="date" dir="ltr" class="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2 text-sm" />
+      </div>
+      <div>
+        <label for="tz-dur" class="block text-xs font-bold text-slate-700">{m.workspace.durLabel}</label>
+        <select id="tz-dur" class="mt-1 w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm">
+          <option value="30">{durLabel(30)}</option>
+          <option value="45" selected>{durLabel(45)}</option>
+          <option value="60">{durLabel(60)}</option>
+          <option value="90">{durLabel(90)}</option>
+        </select>
+      </div>
+      <div class="grid grid-cols-2 gap-3">
+        <div>
+          <label for="tz-start" class="block text-xs font-bold text-slate-700">{m.workspace.startLabel}</label>
+          <select id="tz-start" dir="ltr" class="mt-1 w-full rounded-lg border border-slate-300 bg-white px-2.5 py-2 text-sm">
+            <option value="7">07:00</option>
+            <option value="8">08:00</option>
+            <option value="9" selected>09:00</option>
+            <option value="10">10:00</option>
+          </select>
+        </div>
+        <div>
+          <label for="tz-end" class="block text-xs font-bold text-slate-700">{m.workspace.endLabel}</label>
+          <select id="tz-end" dir="ltr" class="mt-1 w-full rounded-lg border border-slate-300 bg-white px-2.5 py-2 text-sm">
+            <option value="17">17:00</option>
+            <option value="18" selected>18:00</option>
+            <option value="19">19:00</option>
+            <option value="20">20:00</option>
+            <option value="21">21:00</option>
+          </select>
+        </div>
+      </div>
+    </div>
+
+    <div class="grid gap-4 sm:grid-cols-3">
+      <div class="rounded-xl border border-emerald-200 bg-emerald-50/60 p-4 shadow-xs">
+        <p class="text-[11px] font-bold uppercase tracking-wider text-emerald-700">{m.workspace.statFullLabel}</p>
+        <p id="tz-stat-full" dir="ltr" class="mt-1 inline-block text-2xl font-extrabold text-emerald-900">0</p>
+        <p class="text-xs text-slate-600">{m.workspace.statFullSub}</p>
+      </div>
+      <div class="rounded-xl border border-amber-200 bg-amber-50/60 p-4 shadow-xs">
+        <p class="text-[11px] font-bold uppercase tracking-wider text-amber-700">{m.workspace.statStretchLabel}</p>
+        <p id="tz-stat-stretch" dir="ltr" class="mt-1 inline-block text-2xl font-extrabold text-amber-900">0</p>
+        <p class="text-xs text-slate-600">{m.workspace.statStretchSub}</p>
+      </div>
+      <div class="rounded-xl border border-slate-200 bg-white p-4 shadow-xs">
+        <p class="text-[11px] font-bold uppercase tracking-wider text-slate-500">{m.workspace.statPickedLabel}</p>
+        <p id="tz-stat-picked" dir="ltr" class="mt-1 inline-block text-2xl font-extrabold text-blue-700">0 / 3</p>
+        <p class="text-xs text-slate-500">{m.workspace.statPickedSub}</p>
+      </div>
+    </div>
+
+    <div class="grid gap-6 lg:grid-cols-12">
+      <div class="overflow-x-auto rounded-2xl border border-slate-200 bg-white shadow-xs lg:col-span-8">
+        <table class="w-full min-w-[560px] text-start text-xs">
+          <thead class="border-b border-slate-200 bg-slate-50 uppercase tracking-wider text-slate-600">
+            <tr>
+              <th class="px-4 py-3 text-start font-bold">{m.workspace.thSelect}</th>
+              <th id="tz-th-me" class="px-4 py-3 text-start font-bold text-blue-700">{m.workspace.thMeDefault}</th>
+              <th id="tz-th-them" class="px-4 py-3 text-start font-bold text-emerald-700">{m.workspace.thThemDefault}</th>
+              <th id="tz-th-third" class="hidden px-4 py-3 text-start font-bold text-slate-600">{m.workspace.thThirdDefault}</th>
+              <th class="px-4 py-3 text-start font-bold">{m.workspace.thFit}</th>
+            </tr>
+          </thead>
+          <tbody id="tz-rows" class="divide-y divide-slate-100"></tbody>
+        </table>
+      </div>
+
+      <div class="flex flex-col rounded-2xl border border-slate-200 bg-white p-5 shadow-xs lg:col-span-4">
+        <div class="flex items-center justify-between gap-2 border-b border-slate-100 pb-3">
+          <h2 class="text-sm font-bold text-slate-900">{m.workspace.replyHeading}</h2>
+          <div class="flex gap-2">
+            <button id="tz-clear-picks" type="button" class="cursor-pointer rounded border border-slate-200 px-2 py-1 text-[11px] font-semibold text-slate-600 hover:bg-slate-50">
+              {m.workspace.clearBtn}
+            </button>
+            <button id="tz-copy-btn" type="button" class="cursor-pointer rounded-lg bg-blue-600 px-3 py-1.5 text-xs font-bold text-white hover:bg-blue-700 transition">
+              {m.workspace.copyBtn}
+            </button>
+          </div>
+        </div>
+        <pre id="tz-proposal" dir="auto" class="mt-4 flex-1 whitespace-pre-wrap rounded-xl border border-slate-200 bg-slate-50 p-3.5 text-start font-sans text-xs leading-relaxed text-slate-800"></pre>
+        <p class="mt-3 text-[11px] text-slate-500">{m.workspace.replyTip}</p>
+      </div>
+    </div>
+  </div>
+
+  <div slot="guide" class="space-y-8">
+    <section>
+      <h2 class="text-2xl font-bold text-slate-900">{m.guide.dstHeading}</h2>
+      <p class="mt-2">{m.guide.dstBody}</p>
+    </section>
+
+    <section>
+      <h2 class="text-2xl font-bold text-slate-900">{m.guide.etiquetteHeading}</h2>
+      <ul class="mt-3 list-disc space-y-2 ps-5">
+        {m.guide.etiquette.map((item) => (
+          <li><strong>{item.lead}</strong> {item.body}</li>
+        ))}
+      </ul>
+    </section>
+  </div>
+
+  <script type="application/json" id="tz-i18n" set:html={JSON.stringify(clientI18n).replaceAll('<', '\\u003c')} />
+
+  <script>
+    interface TzI18n {
+      locale: string;
+      noneOption: string;
+      localSuffixTemplate: string;
+      thMeTemplate: string;
+      fitFull: string;
+      fitStretch: string;
+      fitOff: string;
+      nextDayTag: string;
+      prevDayTag: string;
+      copyBtn: string;
+      copiedBtn: string;
+      replyEmpty: string;
+      replyIntroTemplate: string;
+      replyFooter: string;
+      zones: Record<string, string>;
+    }
+
+    const i18n = JSON.parse(document.getElementById('tz-i18n')?.textContent || '{}') as TzI18n;
+    const rawLocale = i18n.locale || 'en';
+    const intlLocale = rawLocale === 'ar' ? 'ar-u-nu-latn' : rawLocale;
+
+    const ZONE_IDS = [
+      'UTC',
+      'America/New_York',
+      'America/Chicago',
+      'America/Denver',
+      'America/Los_Angeles',
+      'America/Sao_Paulo',
+      'Europe/London',
+      'Europe/Berlin',
+      'Europe/Helsinki',
+      'Europe/Istanbul',
+      'Asia/Dubai',
+      'Asia/Tashkent',
+      'Asia/Kolkata',
+      'Asia/Singapore',
+      'Asia/Tokyo',
+      'Australia/Sydney',
+      'Pacific/Auckland',
+    ];
+
+    const ZONES = ZONE_IDS.map((id) => ({
+      id,
+      label: i18n.zones?.[id] ?? id,
+    }));
+
+    let detectedTz = 'UTC';
+    try {
+      detectedTz = Intl.DateTimeFormat().resolvedOptions().timeZone || 'UTC';
+    } catch {
+      detectedTz = 'UTC';
+    }
+
+    const allZones = ZONES.some((z) => z.id === detectedTz)
+      ? ZONES
+      : [{ id: detectedTz, label: i18n.localSuffixTemplate.replaceAll('{tz}', detectedTz) }, ...ZONES];
+
+    const meEl = document.getElementById('tz-me') as HTMLSelectElement;
+    const themEl = document.getElementById('tz-them') as HTMLSelectElement;
+    const thirdEl = document.getElementById('tz-third') as HTMLSelectElement;
+    const dateEl = document.getElementById('tz-date') as HTMLInputElement;
+    const durEl = document.getElementById('tz-dur') as HTMLSelectElement;
+    const startEl = document.getElementById('tz-start') as HTMLSelectElement;
+    const endEl = document.getElementById('tz-end') as HTMLSelectElement;
+
+    const thMe = document.getElementById('tz-th-me') as HTMLTableCellElement;
+    const thThem = document.getElementById('tz-th-them') as HTMLTableCellElement;
+    const thThird = document.getElementById('tz-th-third') as HTMLTableCellElement;
+    const rowsEl = document.getElementById('tz-rows') as HTMLTableSectionElement;
+
+    const statFull = document.getElementById('tz-stat-full') as HTMLParagraphElement;
+    const statStretch = document.getElementById('tz-stat-stretch') as HTMLParagraphElement;
+    const statPicked = document.getElementById('tz-stat-picked') as HTMLParagraphElement;
+    const proposalEl = document.getElementById('tz-proposal') as HTMLPreElement;
+    const clearPicksBtn = document.getElementById('tz-clear-picks') as HTMLButtonElement;
+    const copyBtn = document.getElementById('tz-copy-btn') as HTMLButtonElement;
+
+    const populateSelect = (sel: HTMLSelectElement, allowNone: boolean, defaultVal: string) => {
+      sel.replaceChildren();
+      if (allowNone) {
+        const none = document.createElement('option');
+        none.value = '';
+        none.textContent = i18n.noneOption;
+        sel.appendChild(none);
+      }
+      allZones.forEach((z) => {
+        const opt = document.createElement('option');
+        opt.value = z.id;
+        opt.textContent = z.label;
+        sel.appendChild(opt);
+      });
+      sel.value = defaultVal;
+    };
+
+    populateSelect(meEl, false, detectedTz);
+    populateSelect(themEl, false, detectedTz === 'Europe/Berlin' ? 'America/New_York' : 'Europe/Berlin');
+    populateSelect(thirdEl, true, '');
+
+    const pad = (n: number) => String(n).padStart(2, '0');
+    const nextBiz = new Date();
+    nextBiz.setDate(nextBiz.getDate() + 2);
+    while (nextBiz.getDay() === 0 || nextBiz.getDay() === 6) {
+      nextBiz.setDate(nextBiz.getDate() + 1);
+    }
+    dateEl.value = `${nextBiz.getFullYear()}-${pad(nextBiz.getMonth() + 1)}-${pad(nextBiz.getDate())}`;
+
+    const shortCity = (tz: string) => {
+      const part = tz.split('/').pop() ?? tz;
+      return part.replace(/_/g, ' ');
+    };
+
+    const getParts = (ts: number, tz: string) => {
+      const parts = new Intl.DateTimeFormat('en-CA', {
+        timeZone: tz,
+        year: 'numeric',
+        month: '2-digit',
+        day: '2-digit',
+        hour: '2-digit',
+        minute: '2-digit',
+        hourCycle: 'h23',
+      }).formatToParts(new Date(ts));
+      const map: Record<string, string> = {};
+      parts.forEach((p) => { map[p.type] = p.value; });
+      const hour = Number(map.hour) === 24 ? 0 : Number(map.hour);
+      const minute = Number(map.minute);
+      return {
+        dateStr: `${map.year}-${map.month}-${map.day}`,
+        hour,
+        minute,
+        hourDec: hour + minute / 60,
+      };
+    };
+
+    const fmtCell = (ts: number, tz: string, refDate: string) => {
+      const p = getParts(ts, tz);
+      let timeStr = '';
+      try {
+        timeStr = new Intl.DateTimeFormat(intlLocale, {
+          timeZone: tz,
+          hour: '2-digit',
+          minute: '2-digit',
+          hourCycle: 'h23',
+          numberingSystem: 'latn',
+        }).format(new Date(ts));
+      } catch {
+        timeStr = new Intl.DateTimeFormat('en-US', {
+          timeZone: tz,
+          hour: '2-digit',
+          minute: '2-digit',
+          hourCycle: 'h23',
+        }).format(new Date(ts));
+      }
+      const tag = p.dateStr > refDate ? i18n.nextDayTag : p.dateStr < refDate ? i18n.prevDayTag : '';
+      return `${timeStr}${tag}`;
+    };
+
+    const fmtFullSlot = (ts: number, tz: string) => {
+      try {
+        return new Intl.DateTimeFormat(intlLocale, {
+          timeZone: tz,
+          weekday: 'short',
+          month: 'short',
+          day: 'numeric',
+          hour: '2-digit',
+          minute: '2-digit',
+          hourCycle: 'h23',
+          timeZoneName: 'short',
+          numberingSystem: 'latn',
+        }).format(new Date(ts));
+      } catch {
+        return new Intl.DateTimeFormat('en-US', {
+          timeZone: tz,
+          weekday: 'short',
+          month: 'short',
+          day: 'numeric',
+          hour: 'numeric',
+          minute: '2-digit',
+          timeZoneName: 'short',
+        }).format(new Date(ts));
+      }
+    };
+
+    let pickedTimestamps: number[] = [];
+
+    const classify = (hDec: number, durHrs: number, ws: number, we: number): 'full' | 'stretch' | 'off' => {
+      if (hDec >= ws && hDec + durHrs <= we) return 'full';
+      if (hDec >= ws - 1 && hDec + durHrs <= we + 1) return 'stretch';
+      return 'off';
+    };
+
+    const renderProposal = () => {
+      const meTz = meEl.value;
+      const themTz = themEl.value;
+      const thirdTz = thirdEl.value;
+      const dur = Number(durEl.value) || 45;
+
+      statPicked.textContent = `${pickedTimestamps.length} / 3`;
+
+      if (pickedTimestamps.length === 0) {
+        proposalEl.textContent = i18n.replyEmpty;
+        return;
+      }
+
+      const sorted = [...pickedTimestamps].sort((a, b) => a - b);
+      const lines = sorted.map((ts, idx) => {
+        const parts = [`${shortCity(meTz)}: ${fmtFullSlot(ts, meTz)}`, `${shortCity(themTz)}: ${fmtFullSlot(ts, themTz)}`];
+        if (thirdTz) parts.push(`${shortCity(thirdTz)}: ${fmtFullSlot(ts, thirdTz)}`);
+        return `${idx + 1}. ${parts.join('  |  ')}`;
+      });
+
+      proposalEl.textContent = [
+        i18n.replyIntroTemplate.replaceAll('{dur}', String(dur)),
+        '',
+        ...lines,
+        '',
+        i18n.replyFooter,
+      ].join('\n');
+    };
+
+    const render = () => {
+      if (!dateEl.value) return;
+      const [y, m, d] = dateEl.value.split('-').map(Number);
+      const meTz = meEl.value;
+      const themTz = themEl.value;
+      const thirdTz = thirdEl.value;
+      const durHrs = (Number(durEl.value) || 45) / 60;
+      const ws = Number(startEl.value) || 9;
+      const we = Math.max(ws + 2, Number(endEl.value) || 18);
+
+      thMe.textContent = i18n.thMeTemplate.replaceAll('{city}', shortCity(meTz));
+      thThem.textContent = shortCity(themTz);
+      thThird.classList.toggle('hidden', !thirdTz);
+      if (thirdTz) thThird.textContent = shortCity(thirdTz);
+
+      const anchor = Date.UTC(y, (m || 1) - 1, d || 1, 0, 0, 0) - 14 * 3600000;
+      const slots: number[] = [];
+      for (let i = 0; i <= 108; i++) {
+        const ts = anchor + i * 1800000;
+        const p = getParts(ts, meTz);
+        if (p.dateStr === dateEl.value && p.minute === 0) {
+          slots.push(ts);
+        }
+      }
+
+      const validSet = new Set(slots);
+      pickedTimestamps = pickedTimestamps.filter((t) => validSet.has(t));
+
+      let fullCount = 0;
+      let stretchCount = 0;
+      rowsEl.replaceChildren();
+
+      slots.forEach((ts) => {
+        const pMe = getParts(ts, meTz);
+        const pThem = getParts(ts, themTz);
+        const sMe = classify(pMe.hourDec, durHrs, ws, we);
+        const sThem = classify(pThem.hourDec, durHrs, ws, we);
+        const sThird = thirdTz ? classify(getParts(ts, thirdTz).hourDec, durHrs, ws, we) : 'full';
+
+        let overall: 'full' | 'stretch' | 'off' = 'full';
+        if (sMe === 'off' || sThem === 'off' || sThird === 'off') overall = 'off';
+        else if (sMe === 'stretch' || sThem === 'stretch' || sThird === 'stretch') overall = 'stretch';
+
+        if (overall === 'full') fullCount++;
+        else if (overall === 'stretch') stretchCount++;
+
+        const isPicked = pickedTimestamps.includes(ts);
+        const tr = document.createElement('tr');
+        tr.className = `cursor-pointer transition ${
+          isPicked
+            ? 'bg-blue-50 ring-1 ring-inset ring-blue-300'
+            : overall === 'full'
+            ? 'bg-emerald-50/40 hover:bg-emerald-50'
+            : overall === 'stretch'
+            ? 'bg-amber-50/30 hover:bg-amber-50/70'
+            : 'hover:bg-slate-50 opacity-70'
+        }`;
+
+        tr.addEventListener('click', () => {
+          if (pickedTimestamps.includes(ts)) {
+            pickedTimestamps = pickedTimestamps.filter((t) => t !== ts);
+          } else if (pickedTimestamps.length < 3) {
+            pickedTimestamps.push(ts);
+          } else {
+            pickedTimestamps.shift();
+            pickedTimestamps.push(ts);
+          }
+          render();
+        });
+
+        const tdPick = document.createElement('td');
+        tdPick.className = 'px-4 py-2.5 text-start';
+        const cb = document.createElement('input');
+        cb.type = 'checkbox';
+        cb.checked = isPicked;
+        cb.tabIndex = -1;
+        cb.className = 'pointer-events-none h-4 w-4 rounded border-slate-300 text-blue-600';
+        tdPick.appendChild(cb);
+
+        const tdMe = document.createElement('td');
+        tdMe.dir = 'ltr';
+        tdMe.className = 'px-4 py-2.5 text-start font-bold text-slate-900';
+        tdMe.textContent = fmtCell(ts, meTz, dateEl.value);
+
+        const tdThem = document.createElement('td');
+        tdThem.dir = 'ltr';
+        tdThem.className = 'px-4 py-2.5 text-start font-semibold text-slate-800';
+        tdThem.textContent = fmtCell(ts, themTz, dateEl.value);
+
+        tr.appendChild(tdPick);
+        tr.appendChild(tdMe);
+        tr.appendChild(tdThem);
+
+        if (thirdTz) {
+          const tdThird = document.createElement('td');
+          tdThird.dir = 'ltr';
+          tdThird.className = 'px-4 py-2.5 text-start font-medium text-slate-700';
+          tdThird.textContent = fmtCell(ts, thirdTz, dateEl.value);
+          tr.appendChild(tdThird);
+        }
+
+        const tdFit = document.createElement('td');
+        tdFit.className = 'px-4 py-2.5 text-start';
+        const badge = document.createElement('span');
+        badge.className = `rounded px-2 py-0.5 text-[10px] font-bold ${
+          overall === 'full'
+            ? 'bg-emerald-100 text-emerald-800'
+            : overall === 'stretch'
+            ? 'bg-amber-100 text-amber-800'
+            : 'bg-slate-100 text-slate-500'
+        }`;
+        badge.textContent = overall === 'full' ? i18n.fitFull : overall === 'stretch' ? i18n.fitStretch : i18n.fitOff;
+        tdFit.appendChild(badge);
+        tr.appendChild(tdFit);
+
+        rowsEl.appendChild(tr);
+      });
+
+      statFull.textContent = String(fullCount);
+      statStretch.textContent = String(stretchCount);
+      renderProposal();
+    };
+
+    [meEl, themEl, thirdEl, dateEl, durEl, startEl, endEl].forEach((el) => {
+      el.addEventListener('change', render);
+      el.addEventListener('input', render);
+    });
+
+    clearPicksBtn.addEventListener('click', () => {
+      pickedTimestamps = [];
+      render();
+    });
+
+    copyBtn.addEventListener('click', () => {
+      navigator.clipboard?.writeText(proposalEl.textContent ?? '');
+      copyBtn.textContent = i18n.copiedBtn;
+      setTimeout(() => { copyBtn.textContent = i18n.copyBtn; }, 1200);
+    });
+
+    render();
+  </script>
+</ToolLayout>

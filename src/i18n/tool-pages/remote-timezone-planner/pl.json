@@ -1,0 +1,107 @@
+{
+  "code": "pl",
+  "slug": "remote-timezone-planner",
+  "meta": {
+    "title": "Planer Stref Czasowych dla Rozmów Zdalnych (DST)",
+    "description": "Znajdź dogodne terminy rozmów dla maksymalnie 3 stref czasowych na świecie z automatycznym uwzględnieniem zmiany czasu. Wybierz 3 sloty i skopiuj odpowiedź.",
+    "heading": "Planer Stref Czasowych dla Rozmów",
+    "summary": "Umawianie spotkań między kontynentami prowadzi do pomyłek przy zmianie czasu. Wybierz datę, godziny pracy i strefy, aby zaznaczyć do 3 uczciwych terminów.",
+    "breadcrumbLabel": "Strefy Czasowe",
+    "privacyNote": "Lokalne obliczenia Intl 100% - automatyczna obsługa zmiany czasu",
+    "nextStepHeading": "Sugerowany kolejny krok",
+    "schemaName": "Planer Stref Czasowych dla Rozmów Zdalnych",
+    "schemaDescription": "Wyszukiwarka wspólnych godzin rozmów w 2 lub 3 globalnych strefach IANA z obsługą DST i gotową odpowiedzią do skopiowania."
+  },
+  "nextSteps": [
+    {
+      "key": "star-interview-builder",
+      "title": "Kreator STAR i stoper",
+      "desc": "Przećwicz kluczowe historie behawioralne, gdy rozmowa trafi do kalendarza."
+    },
+    {
+      "key": "interview-cheat-sheet",
+      "title": "Karta na Rozmowę (Do Druku)",
+      "desc": "Przygotuj 1-stronicową kartę, aby najważniejsze liczby mieć przy ekranie."
+    },
+    {
+      "key": "email-signature-vcard",
+      "title": "Stopka e-mail i QR vCard",
+      "desc": "Dołącz czystą stopkę Gmail lub Outlook do swojej odpowiedzi."
+    }
+  ],
+  "workspace": {
+    "meLabel": "Twoja strefa czasowa",
+    "themLabel": "Rekruter / Firma",
+    "thirdLabel": "3. uczestnik (opcjonalnie)",
+    "noneOption": "Brak (tylko 2 strefy czasowe)",
+    "localSuffixTemplate": "{tz} (Lokalna)",
+    "dateLabel": "Planowana data rozmowy",
+    "durLabel": "Czas trwania",
+    "durationOptionTemplate": "{min} minut",
+    "startLabel": "Start pracy",
+    "endLabel": "Koniec pracy",
+    "statFullLabel": "Pełne pokrycie",
+    "statFullSub": "W godzinach pracy wszystkich osób",
+    "statStretchLabel": "Terminy elastyczne (+1 godz.)",
+    "statStretchSub": "Nieco wcześniej lub później dla jednej strony",
+    "statPickedLabel": "Wybrane propozycje",
+    "statPickedSub": "Kliknij wiersze poniżej, aby wybrać",
+    "thSelect": "Wybór",
+    "thMeDefault": "Ty",
+    "thMeTemplate": "Ty ({city})",
+    "thThemDefault": "Rekruter",
+    "thThirdDefault": "Uczestnik 3",
+    "thFit": "Dopasowanie",
+    "fitFull": "Idealnie",
+    "fitStretch": "Elastycznie",
+    "fitOff": "Poza pracą",
+    "nextDayTag": " (+1d)",
+    "prevDayTag": " (-1d)",
+    "replyHeading": "Gotowa odpowiedź",
+    "clearBtn": "Wyczyść",
+    "copyBtn": "Kopiuj",
+    "copiedBtn": "Skopiowano!",
+    "replyEmpty": "Kliknij do 3 pasujących terminów w tabeli, aby utworzyć odpowiedź gotową do skopiowania.",
+    "replyIntroTemplate": "Dziękuję za wiadomość! Czy któreś z poniższych {dur}-minutowych okien pasuje na naszą rozmowę?",
+    "replyFooter": "Jeśli któryś termin odpowiada zespołowi, proszę śmiało wysłać zaproszenie do kalendarza. Chętnie zaproponuję też inny dzień.",
+    "replyTip": "Zawsze podawaj skróty stref czasowych (EST, CET, GMT+5), aby uniknąć błędów w zaproszeniach.",
+    "zones": {
+      "UTC": "UTC (uniwersalny czas koordynowany)",
+      "America/New_York": "Nowy Jork / Toronto (ET)",
+      "America/Chicago": "Chicago / Austin (CT)",
+      "America/Denver": "Denver (MT)",
+      "America/Los_Angeles": "San Francisco / Seattle (PT)",
+      "America/Sao_Paulo": "São Paulo (BRT)",
+      "Europe/London": "Londyn / Dublin (GMT/BST)",
+      "Europe/Berlin": "Berlin / Amsterdam / Paryż / Zurych (CET)",
+      "Europe/Helsinki": "Helsinki / Ateny / Kijów (EET)",
+      "Europe/Istanbul": "Stambuł (TRT, UTC+3)",
+      "Asia/Dubai": "Dubaj / Abu Zabi (GST, UTC+4)",
+      "Asia/Tashkent": "Taszkent (UZT, UTC+5)",
+      "Asia/Kolkata": "Indie / Bengaluru (IST, UTC+5:30)",
+      "Asia/Singapore": "Singapur / Kuala Lumpur (SGT, UTC+8)",
+      "Asia/Tokyo": "Tokio / Seul (JST/KST, UTC+9)",
+      "Australia/Sydney": "Sydney / Melbourne (AEST/AEDT)",
+      "Pacific/Auckland": "Auckland (NZST/NZDT)"
+    }
+  },
+  "guide": {
+    "dstHeading": "Dlaczego ręczne liczenie różnic czasu kończy się pomyłkami",
+    "dstBody": "Regiony zmieniają czas letni w różne niedziele: USA i Kanada na początku marca i listopada, Europa pod koniec marca i października, a Japonia, Indie, Singapur, Uzbekistan i ZEA utrzymują stały czas przez cały rok. Planer korzysta z bazy IANA Intl przeglądarki dla wybranej daty.",
+    "etiquetteHeading": "Etykieta umawiania rozmów zdalnych",
+    "etiquette": [
+      {
+        "lead": "Zaproponuj 3 konkretne sloty:",
+        "body": "Podanie 3 terminów o różnych godzinach skraca wymianę maili do jednej odpowiedzi."
+      },
+      {
+        "lead": "Sprawdź dzień tygodnia:",
+        "body": "Późny wieczór w Azji-Pacyfiku może być rankiem tego samego dnia w Europie lub popołudniem poprzedniego dnia w Ameryce."
+      },
+      {
+        "lead": "Poproś o zaproszenie do kalendarza:",
+        "body": "Zaproś rekrutera do wysłania Google Calendar, Teams lub Zoom, aby obie strony widziały automatycznie przeliczone godziny."
+      }
+    ]
+  }
+}

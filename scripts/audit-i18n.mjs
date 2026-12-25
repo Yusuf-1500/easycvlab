@@ -28,6 +28,7 @@ const LOCALIZED_TOOL_SLUGS = [
   'interview-cheat-sheet',
   'star-interview-builder',
   'cash-runway-planner',
+  'remote-timezone-planner',
 ];
 const ORIGIN = 'https://www.easycvlab.com';
 
@@ -538,6 +539,24 @@ for (const slug of LOCALIZED_TOOL_SLUGS) {
       }
       if (!w.rowLabelTemplate?.includes('{m}') || !w.rowLabelTemplate?.includes('{month}')) {
         errors.push(`[PLACEHOLDER] tool-pages/${slug}/${f} rowLabelTemplate icinde {m}/{month} olmali`);
+      }
+    }
+    if (slug === 'remote-timezone-planner') {
+      const w = parsed.workspace ?? {};
+      if (!w.localSuffixTemplate?.includes('{tz}')) {
+        errors.push(`[PLACEHOLDER] tool-pages/${slug}/${f} localSuffixTemplate icinde {tz} olmali`);
+      }
+      if (!w.durationOptionTemplate?.includes('{min}')) {
+        errors.push(`[PLACEHOLDER] tool-pages/${slug}/${f} durationOptionTemplate icinde {min} olmali`);
+      }
+      if (!w.thMeTemplate?.includes('{city}')) {
+        errors.push(`[PLACEHOLDER] tool-pages/${slug}/${f} thMeTemplate icinde {city} olmali`);
+      }
+      if (!w.replyIntroTemplate?.includes('{dur}')) {
+        errors.push(`[PLACEHOLDER] tool-pages/${slug}/${f} replyIntroTemplate icinde {dur} olmali`);
+      }
+      if (Object.keys(w.zones ?? {}).length !== 17) {
+        errors.push(`[ZONE SAYI] tool-pages/${slug}/${f} zones icinde 17 saat dilimi olmali`);
       }
     }
   });

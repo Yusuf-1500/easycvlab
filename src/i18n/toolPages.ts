@@ -20,6 +20,7 @@ export const LOCALIZED_TOOL_SLUGS: LocalizedToolSlug[] = [
   'interview-cheat-sheet',
   'star-interview-builder',
   'cash-runway-planner',
+  'remote-timezone-planner',
 ];
 
 const toolPageModules = import.meta.glob<{ default?: unknown }>(

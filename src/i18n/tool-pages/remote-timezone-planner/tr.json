@@ -1,0 +1,107 @@
+{
+  "code": "tr",
+  "slug": "remote-timezone-planner",
+  "meta": {
+    "title": "Uzaktan Mülakat Saat Dilimi Planlayıcı (Yaz Saati Uyumlu)",
+    "description": "En fazla 3 küresel saat dilimi arasında uygun mülakat saatlerini bulun (yaz saati otomatik hesaplanır). 3 saat seçip hazır yanıt e-postasını kopyalayın.",
+    "heading": "Uzaktan Mülakat Saat Dilimi Çakışma Planlayıcı",
+    "summary": "Kıtalar arası planlamada yaz saati geçişleri yanlış saat hatalarına yol açar. Tarihinizi, çalışma pencerenizi ve saat dilimlerini seçip 3 adil görüşme saati oluşturun.",
+    "breadcrumbLabel": "Saat Dilimi Planlayıcı",
+    "privacyNote": "%100 yerel Intl saat dilimi hesabı - yaz saati değişiklikleri otomatik",
+    "nextStepHeading": "Önerilen Sonraki Adım",
+    "schemaName": "Uzaktan Mülakat Saat Dilimi Planlayıcı",
+    "schemaDescription": "2 veya 3 küresel IANA saat dilimi arasında yaz saati uyumlu ortak mülakat saatlerini bulur ve tek tıkla kopyalanabilir e-posta yanıtı üretir."
+  },
+  "nextSteps": [
+    {
+      "key": "star-interview-builder",
+      "title": "STAR Hikâye ve Süre Aracı",
+      "desc": "Görüşme takvime girince temel davranışsal yanıtlarınızı prova edin."
+    },
+    {
+      "key": "interview-cheat-sheet",
+      "title": "1 Sayfalık Mülakat Özeti",
+      "desc": "Önemli metrikler ekranınızın yanında dursun diye tek sayfa özet hazırlayın."
+    },
+    {
+      "key": "email-signature-vcard",
+      "title": "E-posta İmzası ve QR vCard",
+      "desc": "Planlama yanıtınıza temiz bir Gmail veya Outlook imzası ekleyin."
+    }
+  ],
+  "workspace": {
+    "meLabel": "Sizin Saat Diliminiz",
+    "themLabel": "Görüşmeci / Şirket",
+    "thirdLabel": "3. Katılımcı (İsteğe Bağlı)",
+    "noneOption": "Yok (yalnızca 2 saat dilimi)",
+    "localSuffixTemplate": "{tz} (Yerel)",
+    "dateLabel": "Hedef Mülakat Tarihi",
+    "durLabel": "Görüşme Süresi",
+    "durationOptionTemplate": "{min} dakika",
+    "startLabel": "Mesai Başlangıç",
+    "endLabel": "Mesai Bitiş",
+    "statFullLabel": "Tam Uyumlu Saatler",
+    "statFullSub": "Herkes için mesai içinde",
+    "statStretchLabel": "Esnek Saatler (1 sa tampon)",
+    "statStretchSub": "Bir taraf için biraz erken/geç",
+    "statPickedLabel": "Seçili Öneri Saatleri",
+    "statPickedSub": "Aşağıdaki satırlara tıklayarak seçin",
+    "thSelect": "Seç",
+    "thMeDefault": "Siz",
+    "thMeTemplate": "Siz ({city})",
+    "thThemDefault": "Görüşmeci",
+    "thThirdDefault": "3. Katılımcı",
+    "thFit": "Uyum",
+    "fitFull": "İdeal",
+    "fitStretch": "Esnek",
+    "fitOff": "Mesai Dışı",
+    "nextDayTag": " (+1g)",
+    "prevDayTag": " (-1g)",
+    "replyHeading": "Gönderime Hazır Yanıt",
+    "clearBtn": "Temizle",
+    "copyBtn": "Kopyala",
+    "copiedBtn": "Kopyalandı!",
+    "replyEmpty": "Kopyalamaya hazır bir mülakat planlama yanıtı oluşturmak için tablodan en fazla 3 uygun saat seçin.",
+    "replyIntroTemplate": "Ulaştığınız için teşekkürler! Aşağıdaki {dur} dakikalık aralıklardan herhangi biri görüşmemiz için uygun olur mu?",
+    "replyFooter": "Ekibinize uyan biri varsa takvim daveti gönderebilirsiniz. Gerekirse başka bir gün de önermekten memnuniyet duyarım.",
+    "replyTip": "Takvim davetlerinin hatasız eşleşmesi için saat dilimi kısaltmalarını (EST, CET, TRT, GMT+5) daima ekleyin.",
+    "zones": {
+      "UTC": "UTC (Eşgüdümlü Evrensel)",
+      "America/New_York": "New York / Toronto (ET)",
+      "America/Chicago": "Chicago / Austin (CT)",
+      "America/Denver": "Denver (MT)",
+      "America/Los_Angeles": "San Francisco / Seattle (PT)",
+      "America/Sao_Paulo": "Sao Paulo (BRT)",
+      "Europe/London": "Londra / Dublin (GMT/BST)",
+      "Europe/Berlin": "Berlin / Amsterdam / Paris / Zürih (CET)",
+      "Europe/Helsinki": "Helsinki / Atina / Kiev (EET)",
+      "Europe/Istanbul": "İstanbul (TRT, UTC+3)",
+      "Asia/Dubai": "Dubai / Abu Dabi (GST, UTC+4)",
+      "Asia/Tashkent": "Taşkent (UZT, UTC+5)",
+      "Asia/Kolkata": "Hindistan / Bengaluru (IST, UTC+5:30)",
+      "Asia/Singapore": "Singapur / Kuala Lumpur (SGT, UTC+8)",
+      "Asia/Tokyo": "Tokyo / Seul (JST/KST, UTC+9)",
+      "Australia/Sydney": "Sidney / Melbourne (AEST/AEDT)",
+      "Pacific/Auckland": "Auckland (NZST/NZDT)"
+    }
+  },
+  "guide": {
+    "dstHeading": "Elle Saat Farkı Hesabı Neden Kaçırılan Görüşmelere Yol Açar?",
+    "dstBody": "Ülkeler yaz saati uygulamasına farklı pazar günlerinde geçer: ABD ve Kanada Mart başı ve Kasım başında, Avrupa Mart sonu ve Ekim sonunda saat değiştirirken; Türkiye, Özbekistan, Japonya, Hindistan, Singapur ve BAE yıl boyunca sabit kalır. Bu araç tarayıcının yerleşik IANA Intl veritabanıyla seçilen tarihi birebir kontrol edip 1 saatlik kaymaları otomatik yakalar.",
+    "etiquetteHeading": "Uzaktan Mülakat Planlama Kuralları",
+    "etiquette": [
+      {
+        "lead": "3 somut seçenek sunun:",
+        "body": "İki farklı saate yayılan 3 seçenek vermek e-posta trafiğini tek yanıta indirir."
+      },
+      {
+        "lead": "Haftanın gününü teyit edin:",
+        "body": "Asya-Pasifik'teki geç akşam saatleri Avrupa'da aynı gün sabah, Kuzey Amerika'da bir önceki gün öğleden sonra olabilir."
+      },
+      {
+        "lead": "Takvim daveti isteyin:",
+        "body": "İşe alım uzmanını Google Calendar, Teams veya Zoom daveti göndermeye davet edin ki her iki taraf otomatik dönüştürülmüş saati görsün."
+      }
+    ]
+  }
+}

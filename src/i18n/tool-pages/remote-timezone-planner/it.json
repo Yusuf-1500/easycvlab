@@ -1,0 +1,107 @@
+{
+  "code": "it",
+  "slug": "remote-timezone-planner",
+  "meta": {
+    "title": "Pianificatore Fusi Orari per Colloqui Remoti (Ora Legale)",
+    "description": "Trova fasce orarie sovrapposte fino a 3 fusi orari globali con gestione automatica dell'ora legale. Scegli fino a 3 opzioni e copia la risposta.",
+    "heading": "Pianificatore di Fusi Orari per Interviste",
+    "summary": "Pianificare tra continenti porta facilmente a errori durante il cambio dell'ora. Seleziona data, orario lavorativo e fusi orari per scegliere fino a 3 slot equi.",
+    "breadcrumbLabel": "Fusi Orari",
+    "privacyNote": "Calcolo locale Intl 100% preciso - gestisce l'ora legale in automatico",
+    "nextStepHeading": "Prossimo passo consigliato",
+    "schemaName": "Pianificatore Fusi Orari per Colloqui Remoti",
+    "schemaDescription": "Trova fasce orarie compatibili su 2 o 3 fusi IANA globali con ora legale accurata e risposta pronta da copiare."
+  },
+  "nextSteps": [
+    {
+      "key": "star-interview-builder",
+      "title": "Costruttore STAR e timer",
+      "desc": "Esercitati con le tue storie comportamentali non appena fissi la chiamata."
+    },
+    {
+      "key": "interview-cheat-sheet",
+      "title": "Scheda Colloquio (Stampa)",
+      "desc": "Prepara il riassunto di 1 pagina per tenere i dati chiave accanto allo schermo."
+    },
+    {
+      "key": "email-signature-vcard",
+      "title": "Firma email e vCard QR",
+      "desc": "Abbina la risposta di pianificazione a una firma pulita per Gmail o Outlook."
+    }
+  ],
+  "workspace": {
+    "meLabel": "Il tuo fuso orario",
+    "themLabel": "Intervistatore / Azienda",
+    "thirdLabel": "3° partecipante (opzionale)",
+    "noneOption": "Nessuno (solo 2 fusi orari)",
+    "localSuffixTemplate": "{tz} (Locale)",
+    "dateLabel": "Data prevista del colloquio",
+    "durLabel": "Durata",
+    "durationOptionTemplate": "{min} minuti",
+    "startLabel": "Inizio lavoro",
+    "endLabel": "Fine lavoro",
+    "statFullLabel": "Slot con copertura totale",
+    "statFullSub": "In orario lavorativo per tutti",
+    "statStretchLabel": "Slot flessibili (+1 ora)",
+    "statStretchSub": "Leggermente presto/tardi per un lato",
+    "statPickedLabel": "Slot selezionati",
+    "statPickedSub": "Clicca sulle righe qui sotto per scegliere",
+    "thSelect": "Scegli",
+    "thMeDefault": "Tu",
+    "thMeTemplate": "Tu ({city})",
+    "thThemDefault": "Intervistatore",
+    "thThirdDefault": "Partecipante 3",
+    "thFit": "Idoneità",
+    "fitFull": "Ideale",
+    "fitStretch": "Flessibile",
+    "fitOff": "Fuori orario",
+    "nextDayTag": " (+1g)",
+    "prevDayTag": " (-1g)",
+    "replyHeading": "Risposta pronta all'invio",
+    "clearBtn": "Pulisci",
+    "copyBtn": "Copia",
+    "copiedBtn": "Copiato!",
+    "replyEmpty": "Clicca fino a 3 fasce orarie sovrapposte nella tabella per creare una risposta di pianificazione pronta da copiare.",
+    "replyIntroTemplate": "Grazie per il contatto! Una di queste finestre da {dur} minuti potrebbe andare bene per il nostro colloquio?",
+    "replyFooter": "Se una corrisponde alla disponibilità del team, inviate pure un invito a calendario. Sono lieto/a di proporre anche un altro giorno se necessario.",
+    "replyTip": "Includi sempre le sigle dei fusi orari (EST, CET, GMT+5) così gli inviti si allineano senza errori manuali.",
+    "zones": {
+      "UTC": "UTC (Tempo Universale Coordinato)",
+      "America/New_York": "New York / Toronto (ET)",
+      "America/Chicago": "Chicago / Austin (CT)",
+      "America/Denver": "Denver (MT)",
+      "America/Los_Angeles": "San Francisco / Seattle (PT)",
+      "America/Sao_Paulo": "San Paolo (BRT)",
+      "Europe/London": "Londra / Dublino (GMT/BST)",
+      "Europe/Berlin": "Berlino / Amsterdam / Parigi / Zurigo (CET)",
+      "Europe/Helsinki": "Helsinki / Atene / Kiev (EET)",
+      "Europe/Istanbul": "Istanbul (TRT, UTC+3)",
+      "Asia/Dubai": "Dubai / Abu Dhabi (GST, UTC+4)",
+      "Asia/Tashkent": "Tashkent (UZT, UTC+5)",
+      "Asia/Kolkata": "India / Bengaluru (IST, UTC+5:30)",
+      "Asia/Singapore": "Singapore / Kuala Lumpur (SGT, UTC+8)",
+      "Asia/Tokyo": "Tokyo / Seul (JST/KST, UTC+9)",
+      "Australia/Sydney": "Sydney / Melbourne (AEST/AEDT)",
+      "Pacific/Auckland": "Auckland (NZST/NZDT)"
+    }
+  },
+  "guide": {
+    "dstHeading": "Perché il calcolo manuale dei fusi genera errori",
+    "dstBody": "Le regioni cambiano l'ora legale in domeniche diverse: Stati Uniti e Canada a inizio marzo e novembre, l'Europa a fine marzo e ottobre, mentre Giappone, India, Singapore, Uzbekistan ed Emirati restano fissi tutto l'anno. Questo strumento usa il database nativo IANA Intl del browser per la data scelta, rilevando automaticamente gli scarti di 1 ora.",
+    "etiquetteHeading": "Galateo per fissare colloqui remoti",
+    "etiquette": [
+      {
+        "lead": "Proponi 3 slot concreti:",
+        "body": "Offrire 3 opzioni distribuite su ore diverse riduce lo scambio di email a una sola conferma."
+      },
+      {
+        "lead": "Conferma il giorno della settimana:",
+        "body": "Una chiamata serale in Asia-Pacifico può cadere al mattino dello stesso giorno in Europa o nel pomeriggio precedente in Nord America."
+      },
+      {
+        "lead": "Chiedi un invito a calendario:",
+        "body": "Invita sempre il recruiter a inviare un invito Google Calendar, Teams o Zoom affinché entrambi vedano gli orari convertiti automaticamente."
+      }
+    ]
+  }
+}

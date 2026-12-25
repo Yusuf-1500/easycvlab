@@ -1382,3 +1382,71 @@ export interface CashRunwayMessages {
     }[];
   };
 }
+
+export interface RemoteTimezoneMessages {
+  code: string;
+  slug: 'remote-timezone-planner';
+  meta: {
+    title: string;
+    description: string;
+    heading: string;
+    summary: string;
+    breadcrumbLabel: string;
+    privacyNote: string;
+    nextStepHeading: string;
+    schemaName: string;
+    schemaDescription: string;
+  };
+  nextSteps: {
+    key: 'star-interview-builder' | 'interview-cheat-sheet' | 'email-signature-vcard';
+    title: string;
+    desc: string;
+  }[];
+  workspace: {
+    meLabel: string;
+    themLabel: string;
+    thirdLabel: string;
+    noneOption: string;
+    localSuffixTemplate: string;
+    dateLabel: string;
+    durLabel: string;
+    durationOptionTemplate: string;
+    startLabel: string;
+    endLabel: string;
+    statFullLabel: string;
+    statFullSub: string;
+    statStretchLabel: string;
+    statStretchSub: string;
+    statPickedLabel: string;
+    statPickedSub: string;
+    thSelect: string;
+    thMeDefault: string;
+    thMeTemplate: string;
+    thThemDefault: string;
+    thThirdDefault: string;
+    thFit: string;
+    fitFull: string;
+    fitStretch: string;
+    fitOff: string;
+    nextDayTag: string;
+    prevDayTag: string;
+    replyHeading: string;
+    clearBtn: string;
+    copyBtn: string;
+    copiedBtn: string;
+    replyEmpty: string;
+    replyIntroTemplate: string;
+    replyFooter: string;
+    replyTip: string;
+    zones: Record<string, string>;
+  };
+  guide: {
+    dstHeading: string;
+    dstBody: string;
+    etiquetteHeading: string;
+    etiquette: {
+      lead: string;
+      body: string;
+    }[];
+  };
+}
