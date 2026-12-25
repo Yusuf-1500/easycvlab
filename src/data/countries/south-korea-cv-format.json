@@ -1,0 +1,51 @@
+{
+  "country": "South Korea",
+  "region": "Asia-Pacific",
+  "title": "South Korea CV Guide: Iryeokseo, Blind Hiring & Work24",
+  "description": "Understand South Korea's dual CV system: traditional Iryeokseo + Jagi Sogaeseo vs. modern blind recruitment & English tech resumes, plus Work24 portal tips.",
+  "preferredTerm": "Iryeokseo (CV / Resume)",
+  "standardLength": "1-2 pages (+ Self-Intro)",
+  "photoRule": "Optional (Varies by Firm)",
+  "personalDetails": "Follow track: photo/DOB on traditional Iryeokseo; NONE on blind hiring",
+  "paperSize": "A4 (210 x 297 mm)",
+  "dateFormat": "YYYY.MM",
+  "lastUpdated": "December 2026",
+  "overview": "South Korea has two very different hiring tracks. Public institutions and many large conglomerates now run Blind Recruitment—strictly prohibiting photos, age, university names, and family details. Traditional domestic SMEs may still ask for a classic Iryeokseo (structured profile with portrait) plus a Jagi Sogaeseo (self-introduction essay). Meanwhile, Seoul startups and global tech firms typically prefer a standard 1-to-2 page English resume.",
+  "quickRules": [
+    { "label": "Follow Blind vs. Traditional Rules", "status": "Required", "note": "Check the posting carefully: never add photo, age, or university name to a Blind Hiring portal, as it can trigger automatic disqualification." },
+    { "label": "Professional ID Portrait", "status": "Optional", "note": "Traditional domestic Iryeokseo templates expect a 3.5 x 4.5 cm formal headshot; skip completely for Blind Hiring and global English resumes." },
+    { "label": "Self-Introduction (Jagi Sogaeseo)", "status": "Optional", "note": "Domestic corporate portals frequently ask essay responses on strengths, teamwork, and motivation for applying." },
+    { "label": "Language Scores (TOPIK / TOEIC)", "status": "Required", "note": "Clearly list verified Korean (TOPIK) and English scores/fluency with test dates where applicable." },
+    { "label": "Visa / Residency Status", "status": "Optional", "note": "International candidates should state current visa type (e.g., E-7 eligible, F-2, F-5, F-6) clearly for English tech postings." },
+    { "label": "Resident Registration Number (RRN)", "status": "Avoid", "note": "Never print your full 13-digit Korean Resident Registration Number or Alien Registration Number on an open CV." }
+  ],
+  "sectionOrder": [
+    { "step": "Header / Personal Track", "detail": "Name, phone (+82), email, city, LinkedIn/GitHub (add portrait/visa only if traditional/international track calls for it)." },
+    { "step": "Summary / Core Strengths", "detail": "2 to 3 crisp lines framing technical domain, language ability, and measurable impact." },
+    { "step": "Work Experience (Reverse-Chronological)", "detail": "YYYY.MM dates, company, title, and concise outcome-led bullet achievements." },
+    { "step": "Education & Certifications", "detail": "Degrees (omit school name strictly if Blind Hiring), plus licenses and IT/engineering credentials." },
+    { "step": "Languages & Self-Intro Essay", "detail": "TOPIK/TOEIC tiers and separate Jagi Sogaeseo document when requested." }
+  ],
+  "culturalTips": [
+    "Note that Worknet merged into Work24 (work24.go.kr) in September 2024—the interface is in Korean, and its foreign-language filter selects job skill requirements rather than translating the site.",
+    "Tailor English resumes for global/Pangyo/Seoul tech firms with single-column ATS structure and quantified engineering metrics.",
+    "Include verifiable certifications and portfolio links (GitHub, Notion, Behance) prominently.",
+    "Double-check YYYY.MM dates and company names for precision."
+  ],
+  "commonMistakes": [
+    "Uploading a traditional headshot/age CV to a Blind Recruitment application.",
+    "Printing a full Resident/Alien Registration Number or bank details.",
+    "Sending an overly casual portrait on a formal domestic Iryeokseo.",
+    "Misreading the foreign-language checkbox on Work24 as an English UI toggle."
+  ],
+  "jobBoards": [
+    { "name": "Work24 (work24.go.kr)", "focus": "Official Ministry of Employment and Labor portal (replaced Worknet in Sept 2024; Korean-language interface)." },
+    { "name": "Saramin & JobKorea", "focus": "Korea's two largest private-sector domestic recruitment platforms." },
+    { "name": "LinkedIn Korea & Wanted", "focus": "Strongest channels for Seoul/Pangyo startups, multinationals, and English-speaking tech roles." }
+  ],
+  "faqs": [
+    { "q": "What happened to Worknet in South Korea?", "a": "Worknet officially integrated into Work24 (work24.go.kr), launched on September 23, 2024, run jointly by MOEL and KEIS. Old work.go.kr links redirect there." },
+    { "q": "Do foreign software engineers in Seoul need a Korean Iryeokseo?", "a": "Usually no—international tech firms and startups hiring in English prefer a crisp 1-2 page ATS resume plus GitHub/portfolio links." },
+    { "q": "Is a photo mandatory in South Korea?", "a": "No. Blind hiring rules strictly ban photos at public institutions and many large firms, while traditional SMEs still accept formal portraits." }
+  ]
+}

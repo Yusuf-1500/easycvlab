@@ -121,7 +121,14 @@ export const TOOL_CATALOG: ToolCatalogItem[] = [
     href: '/tools/country-cv-checklist',
     cat: 'Global & Academic',
     title: 'Country CV Checklist',
-    shortDesc: 'Interactive pre-send checker across 15 global markets (photo, length, paper, IDs).',
+    shortDesc: 'Interactive pre-send checker across 30 global markets (photo, length, paper, IDs).',
+  },
+  {
+    href: '/tools/country-cv-comparator',
+    cat: 'Global & Academic',
+    title: 'Country CV Comparator',
+    shortDesc: 'Compare any 2 of 30 countries side by side on photo, length, paper, and privacy.',
+    badge: 'New',
   },
   {
     href: '/tools/global-gpa-converter',

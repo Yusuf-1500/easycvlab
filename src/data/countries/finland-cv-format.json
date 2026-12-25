@@ -1,0 +1,51 @@
+{
+  "country": "Finland",
+  "region": "Europe",
+  "title": "Finland CV Format Guide: Tyomarkkinatori, Tone & Rules",
+  "description": "Learn Finnish CV norms: concise 1-2 A4 pages, direct factual style, optional photo etiquette, omitting henkilotunnus, and Job Market Finland tips.",
+  "preferredTerm": "CV (Ansioluettelo)",
+  "standardLength": "1-2 pages",
+  "photoRule": "Optional (Not Required)",
+  "personalDetails": "Name, City, Phone (+358), Email, LinkedIn; never henkilotunnus",
+  "paperSize": "A4 (210 x 297 mm)",
+  "dateFormat": "MM/YYYY (or DD.MM.YYYY)",
+  "lastUpdated": "December 2026",
+  "overview": "Finnish workplace culture prizes honesty, directness, and practical competence over flashy sales slogans. Submit a crisp 1-to-2 page A4 CV (Ansioluettelo) with reverse-chronological dates, measurable outcomes, and explicit language levels—and leave sensitive personal ID numbers (henkilotunnus) off completely.",
+  "quickRules": [
+    { "label": "Personal Identity Code (Henkilotunnus)", "status": "Avoid", "note": "Never print your Finnish personal ID code, bank info, or marital status on a CV." },
+    { "label": "Headshot / Photo", "status": "Optional", "note": "Strictly optional; anonymous/blind hiring is increasingly common in Finnish public and corporate sectors." },
+    { "label": "Factual, Modest Tone", "status": "Required", "note": "State verified achievements plainly without exaggerated adjectives or buzzword stacks." },
+    { "label": "Language Proficiency Levels", "status": "Required", "note": "Clearly specify Finnish, Swedish, and English tiers (e.g., Finnish A2, English C1)." },
+    { "label": "Clean Reverse Chronology", "status": "Required", "note": "List latest role and degree first with consistent MM/YYYY date spans." },
+    { "label": "Referees Upon Request", "status": "Optional", "note": "Provide referee phone numbers only when asked after shortlisting (always confirm permission first)." }
+  ],
+  "sectionOrder": [
+    { "step": "Contact Header", "detail": "Full name, city, phone (+358), email, LinkedIn/GitHub, and optional short work-permit line." },
+    { "step": "Short Profile (3 lines)", "detail": "Clear snapshot of domain, core skills, and the type of value you deliver." },
+    { "step": "Work Experience", "detail": "MM/YYYY dates, role, employer, city, and brief quantified bullets." },
+    { "step": "Education & Certifications", "detail": "Degrees, university/UAS institutions, and relevant professional certificates." },
+    { "step": "Skills & Languages", "detail": "Technical tools, software stacks, and exact CEFR language proficiency." }
+  ],
+  "culturalTips": [
+    "Respect Finnish directness: short, concrete sentences outperform dense marketing fluff.",
+    "Match the posting language—many Helsinki/Espoo tech firms hire fully in English, while local services expect Finnish.",
+    "If applying to a public-sector anonymous recruitment call, strip your name, photo, age, and gendered markers from all text fields.",
+    "Mention voluntary projects, open-source work, or thesis topics if early-career."
+  ],
+  "commonMistakes": [
+    "Listing your henkilotunnus or full residential address.",
+    "Exaggerating claims or writing vague buzzwords without numbers.",
+    "Exceeding 2 A4 pages outside academic or research positions.",
+    "Skipping a short tailored cover letter (Hakemus) when requested."
+  ],
+  "jobBoards": [
+    { "name": "Job Market Finland (Tyomarkkinatori)", "focus": "Finland's official national public employment portal (tyomarkkinatori.fi) for vacancies and career services." },
+    { "name": "LinkedIn Finland", "focus": "Top hub for Helsinki, Espoo, Tampere, and Oulu tech, gaming, and international roles." },
+    { "name": "Duunitori", "focus": "Widely used Finnish private-sector job search board across industries." }
+  ],
+  "faqs": [
+    { "q": "Is a photo required on a Finnish CV?", "a": "No. Photos are optional, and omitting them is preferred whenever an employer uses anonymous or blind screening." },
+    { "q": "Where do official public vacancies appear in Finland?", "a": "On Job Market Finland / Tyomarkkinatori (tyomarkkinatori.fi), available in Finnish, Swedish, and English." },
+    { "q": "How long should a Finnish CV be?", "a": "One to two clean A4 pages for nearly all corporate, engineering, and service roles." }
+  ]
+}

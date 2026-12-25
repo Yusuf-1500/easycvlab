@@ -1,0 +1,51 @@
+{
+  "country": "New Zealand",
+  "region": "Asia-Pacific",
+  "title": "New Zealand CV Format Guide: Kiwi 2-3 Page Norm & Tips",
+  "description": "Learn New Zealand CV conventions: 2-3 page A4 norm, grounded Kiwi tone, strict no-photo privacy rules, omitting IRD numbers, referees, and MyMSD/Seek tips.",
+  "preferredTerm": "CV",
+  "standardLength": "2-3 pages",
+  "photoRule": "Avoid (Strict Norm)",
+  "personalDetails": "Name, City/Region, Mobile (+64), Email, LinkedIn, Visa/Work rights",
+  "paperSize": "A4 (210 x 297 mm)",
+  "dateFormat": "MM/YYYY (or DD/MM/YYYY)",
+  "lastUpdated": "December 2026",
+  "overview": "New Zealand favors a distinctly practical, down-to-earth, 2-to-3 page A4 CV written in New Zealand/British English. Unlike the US 1-page rule, Kiwi hiring managers appreciate enough space to outline transferable skills, key achievements, and workplace fit clearly—while strictly leaving off photos, age, marital status, and IRD tax numbers.",
+  "quickRules": [
+    { "label": "Headshot / Photo", "status": "Avoid", "note": "Omit photos to align with New Zealand equal-opportunity and anti-bias hiring practices." },
+    { "label": "DOB, Marital Status & IRD Number", "status": "Avoid", "note": "Never print age, ethnicity, family status, or your IRD tax number on a CV." },
+    { "label": "Work Rights / Visa Clarity", "status": "Optional", "note": "Very helpful for international candidates (e.g., Citizen, Resident Visa, or valid work visa type)." },
+    { "label": "NZ / British English Spelling", "status": "Required", "note": "Use local spellings (organised, programme, centre, colour) consistently." },
+    { "label": "Skills + Achievements Summary", "status": "Required", "note": "Combine a grounded personal statement with clear bullet achievements highlighting teamwork and reliability." },
+    { "label": "Referees Section", "status": "Optional", "note": "Listing Referees available on request is standard on the first submission; have 2 work referees ready before interviews." }
+  ],
+  "sectionOrder": [
+    { "step": "Header & Work Rights", "detail": "Full name, city/suburb, NZ/international mobile, email, LinkedIn, and brief visa/work-rights line if relocating." },
+    { "step": "Personal Statement (3-4 lines)", "detail": "Honest, practical snapshot of your experience, strengths, and the role you are targeting." },
+    { "step": "Key Skills & Strengths", "detail": "6 to 10 concise bullets combining technical tools and practical soft skills mirrored to the advert." },
+    { "step": "Work History (Reverse-Chronological)", "detail": "Title, employer, location, MM/YYYY dates, short scope, and 3-5 measurable outcome bullets." },
+    { "step": "Education, Licences & Referees", "detail": "Qualifications, industry tickets/driver licence if relevant, and referees-on-request line." }
+  ],
+  "culturalTips": [
+    "Keep tone humble, authentic, and approachable—overly aggressive bragging clashes with Kiwi workplace culture.",
+    "Include community involvement, sports clubs, or volunteer roles briefly if they show leadership or teamwork.",
+    "Pair every application with a tailored 1-page cover letter.",
+    "Mention clean full driver licence or industry certifications when applying to trades, healthcare, or regional roles."
+  ],
+  "commonMistakes": [
+    "Adding a headshot photo, birth date, or full residential street address.",
+    "Sending a US Letter file instead of standard A4 paper sizing.",
+    "Using boastful sales slogans instead of grounded achievements.",
+    "Forgetting to clarify NZ work rights when applying from overseas."
+  ],
+  "jobBoards": [
+    { "name": "MyMSD Jobs / Careers.govt.nz", "focus": "Official New Zealand Work and Income job matching (new.my.msd.govt.nz) and national career guidance." },
+    { "name": "Seek NZ (nz.seek.com)", "focus": "New Zealand's largest private-sector job marketplace across all industries." },
+    { "name": "Trade Me Jobs (trademe.co.nz/a/jobs)", "focus": "Major Kiwi job board strong across regional, trades, office, and hospitality hiring." }
+  ],
+  "faqs": [
+    { "q": "Is a 3-page CV okay in New Zealand?", "a": "Yes. Two pages suits most early-to-mid career roles, and 3 neat A4 pages is widely accepted for senior or multi-decade careers without fluff." },
+    { "q": "Should I include referee phone numbers right on my CV?", "a": "Prefer writing Referees available on request to protect their privacy until employers reach the reference-check stage." },
+    { "q": "Do New Zealand employers accept Australian-style resumes?", "a": "Yes—Australian and New Zealand CV norms are very similar: A4 layout, no photo, modest achievement focus, and clear work rights." }
+  ]
+}

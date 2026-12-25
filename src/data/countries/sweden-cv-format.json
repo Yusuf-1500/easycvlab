@@ -1,0 +1,51 @@
+{
+  "country": "Sweden",
+  "region": "Europe",
+  "title": "Sweden CV Format Guide: Norms, Personligt Brev & Privacy",
+  "description": "Complete guide to Swedish CV standards: 1-2 page A4 layout, omitting personnummer, optional photo norms, collaborative tone, and Arbetsformedlingen tips.",
+  "preferredTerm": "CV (Meritforteckning)",
+  "standardLength": "1-2 pages",
+  "photoRule": "Optional (Common Locally)",
+  "personalDetails": "Name, City, Phone (+46), Email, LinkedIn; never personnummer",
+  "paperSize": "A4 (210 x 297 mm)",
+  "dateFormat": "YYYY-MM",
+  "lastUpdated": "December 2026",
+  "overview": "Swedish hiring emphasizes flat hierarchy, teamwork, and clear facts without self-aggrandizing hype. Most employers expect a crisp 1-to-2 page A4 CV paired with a tailored 1-page cover letter (Personligt brev). Never print your Swedish personal identity number (personnummer) on a job application.",
+  "quickRules": [
+    { "label": "Personal Identity Number (Personnummer)", "status": "Avoid", "note": "Never list your personnummer, marital status, or children on a CV due to strict privacy and equality norms." },
+    { "label": "Headshot / Photo", "status": "Optional", "note": "Fairly common at Swedish companies (warm, natural business portrait), yet fully optional at international tech employers." },
+    { "label": "Tailored Cover Letter (Personligt Brev)", "status": "Required", "note": "Swedish recruiters frequently read the cover letter closely to assess motivation, communication style, and team fit." },
+    { "label": "Language Proficiency Levels", "status": "Required", "note": "State Swedish and English fluency clearly (e.g., Swedish B2, English C1/Fluent) since many corporate roles require bilingual readiness." },
+    { "label": "Concise Bullet Outcomes", "status": "Required", "note": "Pair teamwork context with measurable impact rather than exaggerated individual boasting." },
+    { "label": "References on CV", "status": "Avoid", "note": "Leave referee names off the initial CV; Swedish employers request 2 references later in the interview cycle." }
+  ],
+  "sectionOrder": [
+    { "step": "Contact Header", "detail": "Full name, target role headline, city, phone (+46), email, LinkedIn/portfolio, and optional portrait." },
+    { "step": "Short Profile Summary", "detail": "2 to 3 balanced sentences explaining background, strengths, and the role you seek." },
+    { "step": "Work Experience (Reverse-Chronological)", "detail": "Role, employer, city, YYYY-MM dates, and concise outcome-oriented bullets." },
+    { "step": "Education & Training", "detail": "Degrees, institutions, graduation years, and relevant vocational courses or certifications." },
+    { "step": "Skills & Languages", "detail": "Technical tools, software, driving license (if relevant), and exact Swedish/English levels." }
+  ],
+  "culturalTips": [
+    "Avoid overly aggressive sales language; Swedish hiring values humble confidence, honesty, and collaboration.",
+    "Match the language of the posting: apply in Swedish when the ad is in Swedish, and English for international tech postings.",
+    "Note relocation timeline or EU/work-permit status briefly if applying from outside Sweden.",
+    "Use clean ISO-style dates (2024-03 - Present) for tidy visual alignment."
+  ],
+  "commonMistakes": [
+    "Printing your personnummer or full street address on public job-board uploads.",
+    "Sending a generic copy-pasted Personligt brev unrelated to the company.",
+    "Exceeding 2 A4 pages for standard corporate or engineering roles.",
+    "Omitting English or Swedish proficiency levels."
+  ],
+  "jobBoards": [
+    { "name": "Arbetsformedlingen (Platsbanken)", "focus": "Sweden's official public employment service portal covering private and public vacancies." },
+    { "name": "LinkedIn Sweden", "focus": "Dominant channel for Stockholm, Gothenburg, Malmo, and English-speaking tech roles." },
+    { "name": "Indeed Sweden", "focus": "Broad coverage across retail, logistics, healthcare, and office roles." }
+  ],
+  "faqs": [
+    { "q": "Is a photo required on a Swedish CV?", "a": "No. Photos are optional. A neat, friendly headshot is welcomed by many domestic employers, while global tech firms accept photo-free CVs equally." },
+    { "q": "Should I include references right on my CV?", "a": "No. Only write References available upon request if desired, or omit the line entirely until recruiters ask after screening." },
+    { "q": "Is 1 page or 2 pages better in Sweden?", "a": "Two clean A4 pages is the standard maximum for experienced professionals; one tight page works well for graduates and students." }
+  ]
+}

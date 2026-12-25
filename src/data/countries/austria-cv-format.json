@@ -1,0 +1,51 @@
+{
+  "country": "Austria",
+  "region": "Europe",
+  "title": "Austria CV Format Guide: Lebenslauf, Photo & AMS Tips",
+  "description": "Learn Austrian CV standards: structured tabellarischer Lebenslauf, Bewerbungsfoto norms, CEFR language levels, Arbeitszeugnisse, and AMS job portal tips.",
+  "preferredTerm": "Lebenslauf (CV)",
+  "standardLength": "1-2 pages",
+  "photoRule": "Optional (Traditionally Common)",
+  "personalDetails": "Name, City, Phone (+43), Email, LinkedIn; photo optional",
+  "paperSize": "A4 (210 x 297 mm)",
+  "dateFormat": "MM/YYYY",
+  "lastUpdated": "December 2026",
+  "overview": "Austrian CV standards closely mirror Germany: employers expect a neat, tabular, reverse-chronological Lebenslauf on 1 to 2 A4 pages, with zero unexplained timeline gaps and exact CEFR language proficiency levels. A clean studio portrait (Bewerbungsfoto) remains traditional in domestic firms, though international companies accept photo-free ATS resumes.",
+  "quickRules": [
+    { "label": "Professional Photo (Bewerbungsfoto)", "status": "Optional", "note": "Legally optional yet still common in traditional Austrian corporate, banking, and SME roles. Use a plain neutral business portrait if included." },
+    { "label": "Uninterrupted Chronology", "status": "Required", "note": "Label gaps clearly (study, parental leave, language training, travel) using consistent MM/YYYY dates." },
+    { "label": "CEFR Language Levels", "status": "Required", "note": "State German and English proficiency precisely (A1-C2 or Native)." },
+    { "label": "Academic Titles & Degrees", "status": "Optional", "note": "Austria values formal education titles (e.g., Mag., Dipl.-Ing., BSc, MSc) when officially earned." },
+    { "label": "Cover Letter (Bewerbungsschreiben)", "status": "Optional", "note": "Usually expected at traditional Austrian employers; keep it crisp and under 1 page." },
+    { "label": "Reference Letters (Dienstzeugnisse)", "status": "Optional", "note": "Keep employer certificates and diplomas ready to merge into one PDF when a portal asks for full documents." }
+  ],
+  "sectionOrder": [
+    { "step": "Personal Details & Optional Portrait", "detail": "Full name (plus academic title if earned), city, phone (+43), email, LinkedIn, work-permit note if non-EU, and optional studio portrait." },
+    { "step": "Work Experience (Berufserfahrung)", "detail": "Reverse-chronological table format: MM/YYYY left, job title, company, city, and quantified bullet achievements right." },
+    { "step": "Education (Ausbildung)", "detail": "University degrees, HTL/HAK diplomas, or apprenticeships with graduation dates and key focus." },
+    { "step": "Skills & Languages (Kenntnisse & Sprachen)", "detail": "IT/software skills, certifications, driving license class if relevant, and CEFR language tiers." },
+    { "step": "Optional Date & Signature", "detail": "Simple formal footer (e.g., Vienna, December 2026) for traditional domestic applications." }
+  ],
+  "culturalTips": [
+    "Apply in German for German-language ads and English for international Vienna/Graz tech postings.",
+    "Include valid Austrian/EU work authorization (e.g., Red-White-Red Card eligibility or EU citizenship) clearly if relocating.",
+    "Use neat alignment and consistent date formatting; visual sloppiness stands out negatively in Austrian HR reviews.",
+    "Avoid overly flashy graphics that confuse corporate ATS parsers."
+  ],
+  "commonMistakes": [
+    "Leaving 6+ month career gaps unlabeled.",
+    "Using casual selfies instead of a crisp Bewerbungsfoto.",
+    "Omitting German CEFR level when applying locally.",
+    "Printing your Austrian social security number (SVNR) in the header."
+  ],
+  "jobBoards": [
+    { "name": "AMS eJob-Room (ams.at)", "focus": "Austria's official Public Employment Service job portal spanning all sectors." },
+    { "name": "karriere.at", "focus": "Austria's largest private-sector corporate, IT, and specialist job board." },
+    { "name": "LinkedIn Austria", "focus": "Primary hub for Vienna multinational headquarters, SaaS, and engineering roles." }
+  ],
+  "faqs": [
+    { "q": "Is a photo mandatory on an Austrian Lebenslauf?", "a": "No. Including a photo is optional, though traditional Austrian firms still appreciate a sharp business headshot." },
+    { "q": "Should I include academic degrees in front of my name?", "a": "Only officially recognized titles earned from accredited universities—it is a respected Austrian formality, though optional for international tech roles." },
+    { "q": "How big should a combined Austrian application PDF be?", "a": "Aim to keep merged CV + cover letter + certificates under 5 MB so ATS portals accept it smoothly." }
+  ]
+}

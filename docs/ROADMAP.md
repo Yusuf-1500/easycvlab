@@ -54,9 +54,9 @@
 - [x] Remote Interview Timezone Overlap Planner + copyable meeting proposal text
 - [x] Printable 1-Page Interview Cheat Sheet (@media print)
 
-### Phase 7: High-Volume SEO Content Silos (Tracks 8-10) (NEXT)
-- [ ] Expand Countries from 5 to 30+ (batch 1: +10 markets; batch 2: +15 markets)
-- [ ] Interactive Country CV Compliance Checklist + Side-by-Side Country Comparator
+### Phase 7: High-Volume SEO Content Silos (Tracks 8-10) (7A DONE)
+- [x] Expand Countries from 5 to 30+ (batch 1: +10 markets; batch 2: +15 markets)
+- [x] Interactive Country CV Compliance Checklist + Side-by-Side Country Comparator
 - [ ] Expand Resume Examples from 5 to 30+ professions
 - [ ] Launch /cover-letters, /email-scripts, and /interview-questions Content Collections silos
 - [ ] Target milestone: 120+ unique, cross-linked static pages

@@ -1,0 +1,51 @@
+{
+  "country": "South Africa",
+  "region": "Africa",
+  "title": "South Africa CV Format Guide: POPIA, NQF & Best Practice",
+  "description": "Learn South African CV standards: 2-3 A4 page norm, POPIA privacy rules (omit ID numbers & photos), NQF qualification context, driver licence, and ESSA tips.",
+  "preferredTerm": "CV",
+  "standardLength": "2-3 pages",
+  "photoRule": "Avoid (POPIA & Equity Norm)",
+  "personalDetails": "Name, City/Province, Mobile (+27), Email, LinkedIn; never SA ID number",
+  "paperSize": "A4 (210 x 297 mm)",
+  "dateFormat": "MM/YYYY (or DD/MM/YYYY)",
+  "lastUpdated": "December 2026",
+  "overview": "South African corporate employers expect a thorough yet scannable 2-to-3 page A4 CV written in South African/British English. Under the Protection of Personal Information Act (POPIA) and Employment Equity best practices, leave off your 13-digit SA ID number, headshot photo, race, marital status, and full street address.",
+  "quickRules": [
+    { "label": "SA ID Number & Full Address", "status": "Avoid", "note": "Protect yourself against identity fraud and respect POPIA: never print your 13-digit SA ID number, bank info, or home street address on a CV." },
+    { "label": "Headshot / Photo", "status": "Avoid", "note": "Corporate recruiters and equity-compliant portals discourage photos, birth dates, and marital status." },
+    { "label": "2-3 Page Clear Structure", "status": "Required", "note": "Unlike the US 1-page norm, South Africa accepts 2 crisp A4 pages (up to 3 for senior leaders with substantial scope)." },
+    { "label": "Driver Licence Code (if relevant)", "status": "Optional", "note": "Helpful to mention e.g. Code B / Code EB licence and own reliable transport when applying to sales, logistics, field, or regional roles." },
+    { "label": "NQF Qualification Level", "status": "Optional", "note": "Adding South African NQF levels (e.g., Bachelor = NQF Level 7, Honours = NQF Level 8) helps HR verify credential equivalency rapidly." },
+    { "label": "References Upon Request", "status": "Optional", "note": "Either write available on request or include 2 consenting contactable references only when explicitly requested by the ad." }
+  ],
+  "sectionOrder": [
+    { "step": "Contact Header", "detail": "Full name, target role, city/province (e.g., Cape Town, Western Cape), mobile (+27), email, and LinkedIn." },
+    { "step": "Executive / Personal Summary", "detail": "3 to 4 grounded lines covering profession, sector scope, and top measurable achievements." },
+    { "step": "Core Competencies / Skills", "detail": "Scannable list of technical tools, systems, and regulatory standards matched to the posting." },
+    { "step": "Employment History (Reverse-Chronological)", "detail": "Role, company, location, MM/YYYY dates, brief mandate, and quantified result bullets." },
+    { "step": "Education, Registrations & Languages", "detail": "Degrees (with optional NQF level), professional bodies (e.g., SAICA, ECSA, SANC, HPCSA), and spoken South African/global languages." }
+  ],
+  "culturalTips": [
+    "Include active statutory/professional council registrations prominently if required (e.g., SAICA for accountants, ECSA for engineers, SANC for nurses).",
+    "Use South African / British English spellings (analyse, programme, organisation, centre) consistently.",
+    "State all fluently spoken languages—multilingual communication across South Africa's diverse workforce is a real asset.",
+    "Export clean selectable-text A4 PDFs so agency and corporate ATS platforms parse accurately."
+  ],
+  "commonMistakes": [
+    "Printing your 13-digit SA ID number, full address, religion, or dependents in the header.",
+    "Adding a headshot photo when none was requested.",
+    "Submitting a bloated 6-page life story padded with high school subjects from 15 years ago.",
+    "Sharing referee phone numbers publicly on open job boards without checking POPIA consent."
+  ],
+  "jobBoards": [
+    { "name": "ESSA (essa.labour.gov.za)", "focus": "Official Department of Employment and Labour public employment portal for registered South African work seekers." },
+    { "name": "PNet & Careers24", "focus": "Two major South African private-sector job portals covering corporate, finance, engineering, and retail." },
+    { "name": "LinkedIn South Africa", "focus": "Leading hub for Johannesburg, Cape Town, Durban, and remote global tech/consulting careers." }
+  ],
+  "faqs": [
+    { "q": "Why should I remove my SA ID number from my CV?", "a": "To protect against identity theft and comply with POPIA data-minimization principles. Employers only need ID numbers during formal offer checks or onboarding." },
+    { "q": "Should I include Matric on my CV?", "a": "Include Matric (with year/school) only if you are early-career or do not yet hold a completed tertiary degree. Experienced degree holders can omit Matric subjects." },
+    { "q": "Is a 3-page CV acceptable in South Africa?", "a": "Yes for experienced managers and specialists. Graduates and early-career candidates should keep theirs to 1-2 clean pages." }
+  ]
+}

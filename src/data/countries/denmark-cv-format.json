@@ -1,0 +1,51 @@
+{
+  "country": "Denmark",
+  "region": "Europe",
+  "title": "Denmark CV Format Guide: Competency Style & Ansogning",
+  "description": "Navigate Danish CV conventions: skills-focused profile, 1-2 A4 pages, optional portrait norms, omitting CPR numbers, and Jobnet.dk application tips.",
+  "preferredTerm": "CV",
+  "standardLength": "1-2 pages",
+  "photoRule": "Optional (Fairly Common)",
+  "personalDetails": "Name, City, Phone (+45), Email, LinkedIn; never CPR number",
+  "paperSize": "A4 (210 x 297 mm)",
+  "dateFormat": "MM/YYYY",
+  "lastUpdated": "December 2026",
+  "overview": "Danish recruiters read applications quickly and look immediately for practical fit: what concrete problems you solve, which tools you use, and how you collaborate inside a flat team structure. Pair a 1-to-2 page A4 CV with a focused 1-page cover letter (Ansogning) while keeping your Danish CPR number strictly off the document.",
+  "quickRules": [
+    { "label": "CPR Number (ID)", "status": "Avoid", "note": "Never print your Danish CPR number, marital status, or religion on a job application." },
+    { "label": "Competency-Led Profile", "status": "Required", "note": "Open with a 3-4 line summary spotlighting exact competencies matched to the advert." },
+    { "label": "Headshot / Photo", "status": "Optional", "note": "Traditionally seen on Danish CVs (approachable business portrait), yet fully optional under anti-bias norms." },
+    { "label": "Tailored Cover Letter (Ansogning)", "status": "Required", "note": "Danish employers weigh the motivation letter heavily to judge culture fit and communication clarity." },
+    { "label": "Language Proficiency", "status": "Required", "note": "Clearly separate Danish and English levels (e.g., Danish B1 in progress, English C1/Fluent)." },
+    { "label": "Quantified Team Results", "status": "Required", "note": "Combine concrete numbers with honest recognition of team collaboration." }
+  ],
+  "sectionOrder": [
+    { "step": "Header & Headline", "detail": "Full name, target role title, city, phone (+45), email, LinkedIn, and optional clean headshot." },
+    { "step": "Professional Profile", "detail": "3 to 4 crisp lines connecting experience and top competencies to the posting." },
+    { "step": "Core Competencies", "detail": "Short scannable bullets grouping technical and functional skills." },
+    { "step": "Work Experience (Reverse-Chronological)", "detail": "Month/year dates, job title, company, city, and results-driven bullets." },
+    { "step": "Education, Courses & Languages", "detail": "Relevant degrees, certifications, and CEFR-rated language skills." }
+  ],
+  "culturalTips": [
+    "In Denmark it is completely normal to call the listed contact person before applying if you have one thoughtful question about the role.",
+    "Match the job posting language (English ads welcome English CVs; Danish ads usually expect Danish).",
+    "Keep formatting understated, clean, and single-column on A4.",
+    "Briefly include work-permit/EU status when relocating to Denmark."
+  ],
+  "commonMistakes": [
+    "Printing a CPR number, age, or family status in the header.",
+    "Submitting a bloated 4-page CV instead of editing down to 2 focused pages.",
+    "Sending an identical cover letter to multiple employers.",
+    "Overstating proficiency in Danish when working-level comfort is still developing."
+  ],
+  "jobBoards": [
+    { "name": "Jobnet (jobnet.dk)", "focus": "Denmark's official public employment service portal connecting job seekers with employers." },
+    { "name": "Jobindex", "focus": "Major Danish private job aggregator spanning tech, engineering, pharma, and corporate roles." },
+    { "name": "LinkedIn Denmark", "focus": "Leading hub for Copenhagen/Aarhus international and English-speaking careers." }
+  ],
+  "faqs": [
+    { "q": "Is a photo expected on a Danish CV?", "a": "Many Danish applicants include a warm, natural portrait, though it is entirely optional and international firms frequently prefer photo-free CVs." },
+    { "q": "Can I keep a Danish CV to 2 pages?", "a": "Yes—2 clean A4 pages is the standard maximum for experienced candidates, and 1 page works for students and recent graduates." },
+    { "q": "Should I call the recruiter listed in the ad?", "a": "Only if you have a genuine, specific question not already answered in the posting. Keep calls brief and respectful." }
+  ]
+}

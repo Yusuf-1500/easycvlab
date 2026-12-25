@@ -1,0 +1,51 @@
+{
+  "country": "Brazil",
+  "region": "Latin America",
+  "title": "Brazil CV Format Guide (Curriculo): LGPD, Photo & Tips",
+  "description": "Learn Brazilian curriculo standards: concise 1-2 A4 pages, omitting CPF/RG ID numbers under LGPD, no-photo corporate norms, Objetivo line, and Emprega Brasil.",
+  "preferredTerm": "Curriculo (CV)",
+  "standardLength": "1-2 pages",
+  "photoRule": "Avoid (Modern Corporate Norm)",
+  "personalDetails": "Name, City/State, Neighborhood optional, Phone (+55), Email, LinkedIn",
+  "paperSize": "A4 (210 x 297 mm)",
+  "dateFormat": "MM/YYYY",
+  "lastUpdated": "December 2026",
+  "overview": "Brazilian corporate hiring has moved firmly toward concise, metrics-focused 1-to-2 page A4 curriculos optimized for ATS systems (such as Gupy and Greenhouse). Under Brazil's LGPD data-privacy law and anti-bias norms, skip CPF/RG ID numbers, marital status, full street addresses, and headshot photos.",
+  "quickRules": [
+    { "label": "CPF, RG & Full Address", "status": "Avoid", "note": "Never print your CPF, RG, voter ID, or full home address on a curriculo (city, neighborhood, and state suffice)." },
+    { "label": "Headshot / Photo", "status": "Avoid", "note": "Skip photos for corporate, finance, and tech applications unless explicitly requested (e.g., modeling, retail display, aviation)." },
+    { "label": "Target Role Line (Objetivo)", "status": "Required", "note": "Include a sharp target title or 2-3 line summary right below your name so recruiters immediately see your role fit." },
+    { "label": "Quantified ATS Bullets", "status": "Required", "note": "Mirror exact hard skills and keywords from the job posting because major Brazilian ATS portals rank resumes heavily on keyword relevance." },
+    { "label": "Language Proficiency", "status": "Required", "note": "Specify Portuguese and English levels clearly (e.g., English Intermediate/Fluent/C1) plus Spanish if applicable." },
+    { "label": "WhatsApp / Direct Contact", "status": "Optional", "note": "Providing a mobile number active on WhatsApp helps faster recruiter contact locally." }
+  ],
+  "sectionOrder": [
+    { "step": "Contact Header", "detail": "Full name, city/state (e.g., Sao Paulo, SP), mobile (+55), email, LinkedIn, and GitHub/portfolio if relevant." },
+    { "step": "Objetivo / Resumo Profissional", "detail": "Target role title followed by 2-3 factual lines summarizing experience, tools, and top result." },
+    { "step": "Experiencia Profissional (Reverse-Chronological)", "detail": "Role, company, city/state, MM/YYYY dates, and 3-5 outcome-focused bullets." },
+    { "step": "Formacao Academica", "detail": "Degrees (Bacharelado, Tecnologo, Pos-graduacao), institution, and graduation month/year." },
+    { "step": "Skills, Certifications & Idiomas", "detail": "Grouped tools, software, active certifications, and honest language fluency levels." }
+  ],
+  "culturalTips": [
+    "Match the language of the posting: Portuguese for domestic companies, English for remote international tech roles.",
+    "Include graduation status honestly (e.g., In progress - expected 12/2027) if still studying.",
+    "Keep formatting single-column without graphics or colored text boxes so platforms like Gupy parse sections accurately.",
+    "Skip writing Curriculo Vitae as a big title at the top—lead directly with your full name."
+  ],
+  "commonMistakes": [
+    "Printing CPF, RG, full address, age, or children count.",
+    "Attaching a casual headshot photo to a corporate application.",
+    "Listing salary expectations directly inside the PDF.",
+    "Using heavy graphical templates that break Brazilian ATS parsing."
+  ],
+  "jobBoards": [
+    { "name": "Portal Emprega Brasil", "focus": "Brazil's official Ministry of Labour portal (empregabrasil.trabalho.gov.br) linked with Carteira de Trabalho Digital." },
+    { "name": "LinkedIn Brazil", "focus": "Primary hub for Sao Paulo, Campinas, Florianopolis, and remote international tech/corporate roles." },
+    { "name": "Indeed Brazil & InfoJobs", "focus": "High volume across retail, services, logistics, sales, and administrative jobs." }
+  ],
+  "faqs": [
+    { "q": "Should I put my photo or CPF on a Brazilian CV?", "a": "No. Leave off your photo, CPF, RG, marital status, and birth date to protect your privacy under LGPD and align with modern recruiting norms." },
+    { "q": "Should I include Curriculo as the page heading?", "a": "No—open directly with your name, target role, and contact info to save space and look modern." },
+    { "q": "Is 1 page or 2 pages better in Brazil?", "a": "One page for junior/early-career candidates and two clean A4 pages maximum for experienced professionals." }
+  ]
+}

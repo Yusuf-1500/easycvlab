@@ -1,0 +1,51 @@
+{
+  "country": "Poland",
+  "region": "Europe",
+  "title": "Poland CV Format Guide: RODO Clause, Photo & Tech Norms",
+  "description": "Essential Poland CV rules: mandatory-style GDPR/RODO consent clause footer, omitting PESEL numbers, 1-2 A4 pages, optional photos, and praca.gov.pl tips.",
+  "preferredTerm": "CV",
+  "standardLength": "1-2 pages",
+  "photoRule": "Optional (Common Locally)",
+  "personalDetails": "Name, City, Phone (+48), Email, LinkedIn + RODO footer; never PESEL",
+  "paperSize": "A4 (210 x 297 mm)",
+  "dateFormat": "MM/YYYY",
+  "lastUpdated": "December 2026",
+  "overview": "One critical detail separates Poland from most global job markets: domestic recruiters routinely expect a short GDPR data-processing consent clause (klauzula RODO) in the CV footer authorizing review of your application. Outside that clause, modern Polish employers—especially in Warsaw, Krakow, and Wroclaw tech hubs—favor crisp 1-to-2 page reverse-chronological ATS resumes.",
+  "quickRules": [
+    { "label": "RODO / GDPR Consent Clause", "status": "Required", "note": "Local Polish HR expects a concise footer clause agreeing to personal data processing for recruitment purposes (unless the portal provides an explicit checkbox)." },
+    { "label": "PESEL & ID Numbers", "status": "Avoid", "note": "Never list your Polish PESEL number, ID card serial, marital status, or full street address on a CV." },
+    { "label": "Headshot / Photo", "status": "Optional", "note": "Fairly common on local Polish CVs (clean neutral portrait), yet optional and often omitted in software/engineering applications." },
+    { "label": "Language Tiers (CEFR)", "status": "Required", "note": "Explicitly specify Polish and English levels (e.g., English C1, Polish Native or B1)." },
+    { "label": "1-2 Page A4 Length", "status": "Required", "note": "Keep early-career CVs to 1 page and senior roles to 2 crisp pages." },
+    { "label": "Plain Metrics & Tech Stack", "status": "Required", "note": "List exact programming languages, ERP tools, or B2B/accounting certifications clearly for ATS filters." }
+  ],
+  "sectionOrder": [
+    { "step": "Contact Header", "detail": "Full name, target role, city, phone (+48), email, LinkedIn/GitHub, and optional portrait." },
+    { "step": "Professional Summary", "detail": "2 to 3 lines highlighting specialization, years of experience, and standout metrics." },
+    { "step": "Work Experience (Reverse-Chronological)", "detail": "Role, company, city, MM/YYYY dates, and quantified outcome bullets." },
+    { "step": "Education & Certifications", "detail": "University degrees, graduation years, and relevant technical or finance credentials." },
+    { "step": "Skills, Languages & RODO Clause", "detail": "Grouped hard skills, CEFR languages, and compact RODO consent sentence in small footer text." }
+  ],
+  "culturalTips": [
+    "Always read the exact RODO clause requested inside the job posting—if the company provides custom wording with its legal entity name, copy that line into your footer.",
+    "Tech and multinational roles in Poland frequently run entirely in English, so an English ATS resume is standard.",
+    "Avoid decorative two-column Canva exports with icon bars; keep text cleanly selectable.",
+    "Note B2B vs. UoP (employment contract) openness in recruiter chats rather than cluttering your CV."
+  ],
+  "commonMistakes": [
+    "Forgetting the RODO consent footer when emailing a CV directly to a Polish employer.",
+    "Printing your PESEL number, birth date, or full street address.",
+    "Using outdated boilerplate references to the pre-2018 Polish Data Protection Act instead of GDPR/RODO.",
+    "Padding a junior CV onto 3 pages."
+  ],
+  "jobBoards": [
+    { "name": "Public Employment Services (psz.praca.gov.pl)", "focus": "Official Polish district labour office portal listing domestic vacancies and public programs." },
+    { "name": "Pracuj.pl", "focus": "Poland's largest private job board spanning corporate, finance, sales, logistics, and engineering." },
+    { "name": "LinkedIn Poland", "focus": "Primary hub for global shared-service centres, IT hubs, and English-speaking multinational roles." }
+  ],
+  "faqs": [
+    { "q": "Why might a Polish recruiter ignore a CV without a RODO clause?", "a": "Under strict Polish GDPR interpretation, HR teams sometimes delete emailed CVs lacking explicit recruitment consent unless the posting collects consent via web checkbox." },
+    { "q": "What should a basic English RODO clause say?", "a": "A standard short version is: I agree to the processing of personal data provided in this document for realising the recruitment process pursuant to Regulation (EU) 2016/679 (GDPR)." },
+    { "q": "Is a photo required on a Polish CV?", "a": "No. Photos are optional, though clean neutral headshots remain common in traditional non-tech roles." }
+  ]
+}

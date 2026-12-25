@@ -1,0 +1,51 @@
+{
+  "country": "Portugal",
+  "region": "Europe",
+  "title": "Portugal CV Format Guide: Length, Photo & IEFP Tips",
+  "description": "Learn Portuguese CV conventions: 1-2 page modern format vs Europass, omitting NIF numbers, optional photo norms, language tiers, and IEFP portal guidance.",
+  "preferredTerm": "CV (Curriculum Vitae)",
+  "standardLength": "1-2 pages",
+  "photoRule": "Optional (Common Locally)",
+  "personalDetails": "Name, City, Phone (+351), Email, LinkedIn; never NIF or CC ID",
+  "paperSize": "A4 (210 x 297 mm)",
+  "dateFormat": "MM/YYYY",
+  "lastUpdated": "December 2026",
+  "overview": "Portugal's job market spans traditional domestic employers, EU/academic institutions, and fast-growing international tech hubs in Lisbon and Porto. Keep modern corporate and startup CVs to 1-to-2 crisp A4 pages, reserve Europass for public-sector or academic calls requesting it, and never print tax (NIF) or citizen-card numbers on applications.",
+  "quickRules": [
+    { "label": "NIF / Citizen Card Numbers", "status": "Avoid", "note": "Keep privacy tight: never list your Portuguese tax ID (NIF), NISS, or passport number on a CV." },
+    { "label": "Headshot / Photo", "status": "Optional", "note": "Fairly common at traditional domestic firms (clean business portrait), yet optional and often omitted at international tech teams." },
+    { "label": "Europass vs. Modern CV", "status": "Optional", "note": "Public administration and EU-funded roles often accept Europass; startups and multinationals prefer a concise custom single-column CV." },
+    { "label": "Language Proficiency (CEFR)", "status": "Required", "note": "Clearly specify Portuguese, English, and any Spanish/French levels (A1-C2 or Native)." },
+    { "label": "Concise Bullet Metrics", "status": "Required", "note": "Quantify projects, revenue, efficiency, or customer satisfaction rather than copying job descriptions." },
+    { "label": "Work Rights / Visa Note", "status": "Optional", "note": "If relocating from outside the EU, briefly clarify current residency or work authorization status." }
+  ],
+  "sectionOrder": [
+    { "step": "Contact Header", "detail": "Full name, target title, city, phone (+351), email, LinkedIn/portfolio, and optional headshot." },
+    { "step": "Short Profile Summary", "detail": "2 to 3 lines framing your specialization, years of experience, and value delivered." },
+    { "step": "Work Experience", "detail": "Reverse-chronological list with MM/YYYY dates, employer, city, and outcome-led bullets." },
+    { "step": "Education & Training", "detail": "Higher education degrees (Licenciatura / Mestrado), thesis/honors if recent, and key certifications." },
+    { "step": "Skills & Languages", "detail": "Software/technical tools and CEFR-rated language fluency." }
+  ],
+  "culturalTips": [
+    "Match the language of the posting: Portuguese for domestic companies, English for remote/international hubs in Lisbon and Porto.",
+    "Maintain polite, grounded phrasing—overly boastful self-praise reads less naturally locally.",
+    "Mention remote/international collaboration experience prominently when targeting global SaaS employers.",
+    "Keep PDF text selectable and file sizes well under 2-5 MB."
+  ],
+  "commonMistakes": [
+    "Sending a long 4-page Europass export to a private tech company.",
+    "Printing your NIF, full residential street address, or marital status.",
+    "Leaving English proficiency vague instead of listing B2/C1.",
+    "Using blurry or casual photos."
+  ],
+  "jobBoards": [
+    { "name": "IEFP Online (iefp.pt)", "focus": "Portugal's official public employment and vocational training institute portal (iefponline) covering domestic and EU listings." },
+    { "name": "LinkedIn Portugal", "focus": "Top hub for Lisbon, Porto, Braga, and remote international tech/corporate careers." },
+    { "name": "Indeed Portugal & Sapo Emprego", "focus": "Broad coverage across retail, tourism, services, engineering, and office positions." }
+  ],
+  "faqs": [
+    { "q": "Should I use Europass in Portugal?", "a": "Use Europass only when a public institution, university, or EU program explicitly asks for it. Private companies prefer a tailored 1-2 page modern CV." },
+    { "q": "Is a photo mandatory on a Portuguese CV?", "a": "No. Photos are optional, though clean neutral portraits remain common in traditional local roles." },
+    { "q": "How long should a Portuguese CV be?", "a": "One page for students and graduates; two focused A4 pages maximum for experienced professionals." }
+  ]
+}

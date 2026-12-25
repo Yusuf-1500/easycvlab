@@ -1,0 +1,51 @@
+{
+  "country": "Mexico",
+  "region": "Latin America",
+  "title": "Mexico CV Format Guide: Length, Photo & Privacy Rules",
+  "description": "Learn Mexican CV expectations: 1-2 pages, omitting CURP/RFC numbers, optional photo conventions vs multinationals, Cedula Profesional, and Portal del Empleo tips.",
+  "preferredTerm": "CV (Curriculum Vitae)",
+  "standardLength": "1-2 pages",
+  "photoRule": "Optional (Shifting Photo-Free)",
+  "personalDetails": "Name, City/State, Phone (+52), Email, LinkedIn; never CURP/RFC",
+  "paperSize": "US Letter (8.5 x 11 in)",
+  "dateFormat": "MM/YYYY",
+  "lastUpdated": "December 2026",
+  "overview": "Mexico bridges North American multinational recruiting and traditional domestic hiring. US-headquartered firms, nearshore tech companies, and modern corporates in CDMX, Monterrey, and Guadalajara prefer clean, photo-free 1-to-2 page US Letter resumes focused on metrics. Traditional local SMEs still sometimes accept a neutral headshot, though privacy rules strongly favor omitting CURP, RFC, and NSS ID numbers.",
+  "quickRules": [
+    { "label": "CURP, RFC & NSS Numbers", "status": "Avoid", "note": "Never print sensitive Mexican tax, population, or social security numbers on a public CV." },
+    { "label": "Headshot / Photo", "status": "Optional", "note": "Increasingly omitted at multinationals and tech hubs; still occasionally seen in traditional domestic client-facing roles." },
+    { "label": "English Proficiency Level", "status": "Required", "note": "Specify exact Spanish/English level (e.g., English C1/Advanced or percentage/CEFR) as bilingual pay differentials are major." },
+    { "label": "Degree Status / Cedula Profesional", "status": "Optional", "note": "Clarify Titulado (degree conferred), Pasante (coursework complete), or Cedula Profesional for licensed professions (law, accounting, medicine, engineering)." },
+    { "label": "Quantified Outcomes", "status": "Required", "note": "Focus bullet points on measurable impact, budgets, SLA compliance, or cost savings." },
+    { "label": "Full Street Address & DOB", "status": "Avoid", "note": "Listing city and state (e.g., Monterrey, NL) is enough for location matching." }
+  ],
+  "sectionOrder": [
+    { "step": "Contact Header", "detail": "Full name, city/state, mobile (+52), email, LinkedIn, and portfolio/GitHub if relevant." },
+    { "step": "Perfil / Resumen Profesional", "detail": "2 to 3 lines naming role focus, years of experience, core tools, and key result." },
+    { "step": "Experiencia Profesional (Reverse-Chronological)", "detail": "MM/YYYY dates, role, company, city, and outcome-oriented bullets." },
+    { "step": "Educacion & Certificaciones", "detail": "University, degree status (Titulado/Pasante), graduation year, and key credentials." },
+    { "step": "Habilidades e Idiomas", "detail": "Grouped software/hard skills and clear Spanish/English CEFR levels." }
+  ],
+  "culturalTips": [
+    "Format on US Letter paper size (standard across Mexico and North America).",
+    "Submit a Spanish CV for Spanish postings and an English resume for US-nearshore/multinational English roles.",
+    "Include relevant cross-border or US/global client experience prominently.",
+    "Keep layout single-column and clean so global ATS tools (Workday, Greenhouse, BambooHR) parse accurately."
+  ],
+  "commonMistakes": [
+    "Printing your CURP, RFC, NSS, marital status, or full street address.",
+    "Uploading a casual selfie on traditional applications.",
+    "Leaving English ability vague instead of specifying B2/C1 or business fluency.",
+    "Sending a 4-page chronological history padded with outdated school certificates."
+  ],
+  "jobBoards": [
+    { "name": "Portal del Empleo (empleo.gob.mx)", "focus": "Mexico's official Servicio Nacional de Empleo (SNE) portal featuring free domestic and overseas job listings." },
+    { "name": "OCCMundial & Computrabajo", "focus": "Major private Mexican job platforms across corporate, industrial, sales, and service sectors." },
+    { "name": "LinkedIn Mexico", "focus": "Strongest channel for CDMX/Monterrey/Guadalajara multinationals, nearshore tech, and bilingual careers." }
+  ],
+  "faqs": [
+    { "q": "Should I put my photo on a Mexican CV?", "a": "Skip it for multinational, tech, and US-nearshore roles. Only include a clean neutral portrait if a traditional local employer explicitly asks." },
+    { "q": "What does Titulado vs. Pasante mean on a Mexican resume?", "a": "Pasante means you finished coursework, while Titulado confirms you officially earned your degree/thesis (and Cedula Profesional when licensed). Always state status accurately." },
+    { "q": "Should I use A4 or US Letter in Mexico?", "a": "US Letter (8.5 x 11 in) is the national printing standard across Mexico." }
+  ]
+}

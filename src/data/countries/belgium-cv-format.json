@@ -1,0 +1,51 @@
+{
+  "country": "Belgium",
+  "region": "Europe",
+  "title": "Belgium CV Format Guide: Languages, Regions & Hiring Tips",
+  "description": "Understand Belgian CV standards across Flanders, Wallonia, and Brussels: language matching (Dutch/French/English), 1-2 A4 pages, optional photos, and VDAB/Forem/Actiris.",
+  "preferredTerm": "CV (Curriculum Vitae)",
+  "standardLength": "1-2 pages",
+  "photoRule": "Optional (Declining Norm)",
+  "personalDetails": "Name, City, Phone (+32), Email, LinkedIn; never national ID",
+  "paperSize": "A4 (210 x 297 mm)",
+  "dateFormat": "MM/YYYY",
+  "lastUpdated": "December 2026",
+  "overview": "Belgium operates across three official language communities—Dutch (Flanders), French (Wallonia), and German—plus bilingual Brussels and a huge EU/international corporate hub. Recruiters expect a clean 1-to-2 page A4 CV written strictly in the job ad language, with clear CEFR language tiers and zero national registry numbers.",
+  "quickRules": [
+    { "label": "Language Matching by Region", "status": "Required", "note": "Match Dutch in Flanders, French in Wallonia, German in the east, or English for EU/international roles in Brussels." },
+    { "label": "National Registry Number", "status": "Avoid", "note": "Never print your Belgian national ID number (Rijksregisternummer / Numero national) on a CV." },
+    { "label": "Headshot / Photo", "status": "Optional", "note": "Optional and increasingly omitted across corporate and EU institutional hiring." },
+    { "label": "CEFR Language Matrix", "status": "Required", "note": "Clearly list Dutch, French, English, and German fluency (A1-C2)—multilingual ability is a standout Belgian differentiator." },
+    { "label": "Concise 1-2 Page Format", "status": "Required", "note": "One page for junior applicants; two clean A4 pages maximum for experienced specialists." },
+    { "label": "Europass Option", "status": "Optional", "note": "Common for EU institution/public-sector calls; use a clean custom ATS CV for private companies." }
+  ],
+  "sectionOrder": [
+    { "step": "Contact Header", "detail": "Full name, target title, city, phone (+32), email, LinkedIn, and EU/work-permit status if relocating." },
+    { "step": "Brief Profile Summary", "detail": "2 to 3 concise lines covering domain expertise, multilingual strengths, and core impact." },
+    { "step": "Work Experience (Reverse-Chronological)", "detail": "Role, organization, city, MM/YYYY dates, and concrete outcome bullets." },
+    { "step": "Education & Certifications", "detail": "Degrees, university/hogeschool/haute ecole names, and professional certifications." },
+    { "step": "Languages & Technical Skills", "detail": "Highlight CEFR language matrix prominently alongside core tools and software." }
+  ],
+  "culturalTips": [
+    "Keep tone polite, pragmatic, and grounded—avoid loud marketing superlatives.",
+    "Always list even basic conversational Dutch or French if applying in Brussels; effort in the second language is valued.",
+    "For European Commission and EU agency roles, follow the exact portal competency checklist.",
+    "Export a clean, selectable-text A4 PDF."
+  ],
+  "commonMistakes": [
+    "Sending a French CV for a Dutch-language Flanders posting (or vice versa).",
+    "Printing your national registry number or family details.",
+    "Omitting language proficiency ratings in a multilingual market.",
+    "Sending a 4-page Europass file to a private-sector startup."
+  ],
+  "jobBoards": [
+    { "name": "VDAB / Actiris / Le Forem / ADG", "focus": "Belgium's official regional public employment portals: VDAB (Flanders), Actiris (Brussels), Le Forem (Wallonia), ADG (German-speaking)." },
+    { "name": "LinkedIn Belgium", "focus": "Leading board for Brussels EU affairs, pharma, finance, consulting, and tech." },
+    { "name": "StepStone Belgium", "focus": "Strong multi-sector corporate job board across Flanders, Wallonia, and Brussels." }
+  ],
+  "faqs": [
+    { "q": "Which public job portal covers my region in Belgium?", "a": "Belgium splits public services regionally: VDAB (vdab.be) for Flanders, Actiris (actiris.brussels) for Brussels, Le Forem (leforem.be) for Wallonia, and ADG (adg.be) for the German-speaking Community." },
+    { "q": "Do I need a photo on a Belgian CV?", "a": "No. Photos are optional and declining, particularly at international firms in Brussels and Antwerp." },
+    { "q": "Should I use Europass in Belgium?", "a": "Only for EU public-sector, grant, or academic applications when requested; private companies prefer a crisp modern 1-2 page CV." }
+  ]
+}

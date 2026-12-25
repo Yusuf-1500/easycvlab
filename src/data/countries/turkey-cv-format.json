@@ -1,0 +1,51 @@
+{
+  "country": "Turkey",
+  "region": "Europe",
+  "title": "Turkey CV Format Guide: Modern Layout, Photo & ISKUR",
+  "description": "Navigate Turkish CV standards: 1-2 page A4 layout, omitting T.C. Kimlik No, optional photo norms, military/language lines, and ISKUR/Kariyer.net tips.",
+  "preferredTerm": "CV (Ozgecmis)",
+  "standardLength": "1-2 pages",
+  "photoRule": "Optional (Common Locally)",
+  "personalDetails": "Name, City/District, Phone (+90), Email, LinkedIn; never T.C. Kimlik No",
+  "paperSize": "A4 (210 x 297 mm)",
+  "dateFormat": "MM/YYYY",
+  "lastUpdated": "December 2026",
+  "overview": "Turkey's hiring market pairs traditional domestic corporates with a rapidly growing global software, engineering, and export-oriented business sector centered in Istanbul, Ankara, and Izmir. Clean 1-to-2 page A4 CVs work best across both tracks: neutral professional portraits remain common locally (optional in tech/global roles), while sensitive national ID numbers (T.C. Kimlik No) must always stay off public CVs.",
+  "quickRules": [
+    { "label": "T.C. Kimlik No & Full Address", "status": "Avoid", "note": "Never print your Turkish national ID number, blood type, marital status, or full residential address on a CV (city/district suffices)." },
+    { "label": "Professional Photo", "status": "Optional", "note": "Widely expected by traditional Turkish firms and local portals (plain neutral business headshot). Optional or omitted at international and tech companies." },
+    { "label": "Language Proficiency (CEFR / Scores)", "status": "Required", "note": "Specify English and other languages clearly (e.g., English C1, IELTS/YDS scores if relevant)." },
+    { "label": "Military Service Status (if applicable)", "status": "Optional", "note": "For Turkish male citizens applying to traditional domestic firms, a brief note (Completed / Exempt / Deferred year) is sometimes expected; skip for global/remote roles." },
+    { "label": "Concise 1-2 Page A4 Format", "status": "Required", "note": "One page for fresh graduates and junior staff; two clean pages maximum for experienced professionals." },
+    { "label": "Quantified Outcomes", "status": "Required", "note": "Highlight metrics, export markets, revenue, SLA improvements, or tech stack depth instead of vague duties." }
+  ],
+  "sectionOrder": [
+    { "step": "Contact Header", "detail": "Full name, target role, city/district, mobile (+90), email, LinkedIn/GitHub, and optional portrait." },
+    { "step": "Professional Summary (2-3 lines)", "detail": "Concise pitch covering domain, years of experience, core tools, and measurable achievements." },
+    { "step": "Work Experience (Reverse-Chronological)", "detail": "Role, company, city, MM/YYYY dates, and outcome-led bullet points." },
+    { "step": "Education & Certifications", "detail": "University degrees, GPA (if recent/strong), and relevant industry certificates." },
+    { "step": "Skills & Languages", "detail": "Technical tools, software, CEFR language levels, and optional driver license if job-relevant." }
+  ],
+  "culturalTips": [
+    "Match the language of the job ad: Turkish for domestic postings, English for multinational/remote roles.",
+    "Export clean selectable-text A4 PDFs instead of heavily decorated multi-column images.",
+    "If relocating or applying remotely to Europe/US, switch immediately to photo-free US/UK/EU conventions for those applications.",
+    "Remove outdated school details (elementary/high school) once you hold a university degree and 2+ years of work history."
+  ],
+  "commonMistakes": [
+    "Listing T.C. Kimlik No, full home address, blood type, or parents' occupations.",
+    "Using informal snapshots or wedding photos as a CV portrait.",
+    "Writing vague duties without numbers or concrete tool names.",
+    "Sending a 4-page CV for an early- or mid-career position."
+  ],
+  "jobBoards": [
+    { "name": "ISKUR (iskur.gov.tr)", "focus": "Official Turkish Employment Agency portal listing domestic private, public, and overseas vacancies." },
+    { "name": "Kariyer.net", "focus": "Turkey's largest domestic private-sector recruitment platform across corporate and SME roles." },
+    { "name": "LinkedIn Turkey", "focus": "Primary hub for Istanbul/Ankara multinationals, startups, finance, and remote global tech." }
+  ],
+  "faqs": [
+    { "q": "Should I include my photo on a Turkish CV?", "a": "Local domestic companies commonly expect a crisp neutral headshot; global companies, software startups, and remote employers happily accept photo-free CVs." },
+    { "q": "Do I need to list military service status?", "a": "Only optionally on domestic Turkish corporate applications if relevant to start-date eligibility; leave it off international and remote applications." },
+    { "q": "Should I apply in Turkish or English?", "a": "Always mirror the language used in the job description." }
+  ]
+}

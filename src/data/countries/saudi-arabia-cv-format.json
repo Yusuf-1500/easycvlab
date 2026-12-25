@@ -1,0 +1,51 @@
+{
+  "country": "Saudi Arabia",
+  "region": "Middle East",
+  "title": "Saudi Arabia CV Format Guide: Jadarat, Iqama & Norms",
+  "description": "Complete guide to Saudi Arabia CV standards: private expat vs. Vision 2030/Jadarat government applications, nationality/Iqama lines, optional photo, and certifications.",
+  "preferredTerm": "CV",
+  "standardLength": "1-2 pages (3 max senior)",
+  "photoRule": "Optional (Common Locally)",
+  "personalDetails": "Name, City, Phone (+966), Email, Nationality, Iqama/Visa status, Availability",
+  "paperSize": "A4 (210 x 297 mm)",
+  "dateFormat": "DD/MM/YYYY or MM/YYYY",
+  "lastUpdated": "December 2026",
+  "overview": "Saudi Arabia's hiring landscape combines rapid private-sector and giga-project growth in Riyadh, Jeddah, and Eastern Province with structured public-sector hiring via Jadarat (the national platform replacing Taqat). For private and expat roles, a clean 1-to-2 page A4 CV listing nationality, current visa/transferable Iqama status, notice period, and relevant professional licenses speeds up shortlisting.",
+  "quickRules": [
+    { "label": "Nationality & Iqama / Visa Status", "status": "Required", "note": "Briefly state nationality and residency status (e.g., Transferable Iqama, Saudi National, or Applying from abroad) so HR aligns with quota rules." },
+    { "label": "Notice Period / Mobilization", "status": "Required", "note": "List availability clearly (Immediate, 30 days, or 60 days notice)." },
+    { "label": "Professional Photo", "status": "Optional", "note": "Widely accepted on regional private-sector CVs (formal head-and-shoulders photo). Optional or omitted at Western multinationals." },
+    { "label": "Accredited Certifications", "status": "Required", "note": "Include relevant Saudi or international bodies prominently (e.g., SCFHS for healthcare, SOCPA/CPA, PMP, SCE engineering accreditation)." },
+    { "label": "Passport / Iqama ID Numbers", "status": "Avoid", "note": "Never print raw passport, national ID, or Iqama card numbers inside an emailed CV PDF." },
+    { "label": "Languages (English / Arabic)", "status": "Required", "note": "State Arabic and English fluency explicitly alongside any additional languages." }
+  ],
+  "sectionOrder": [
+    { "step": "Header & Residency Snapshot", "detail": "Legal passport name, city, phone (+966), email, LinkedIn, plus short lines for Nationality, Visa/Iqama status, and Notice Period." },
+    { "step": "Professional Summary (2-4 lines)", "detail": "Concise overview of domain expertise, GCC/project scale, and core credentials." },
+    { "step": "Core Skills & Industry Tools", "detail": "Hard technical skills, ERP/engineering platforms, and regulatory frameworks." },
+    { "step": "Work Experience (Reverse-Chronological)", "detail": "Role, company, country, MM/YYYY dates, and quantified project/budget bullets." },
+    { "step": "Education, Accreditations & Languages", "detail": "Degrees with exact major name matching official certificates, active licenses, and languages." }
+  ],
+  "culturalTips": [
+    "For public-sector roles via Jadarat (jadarat.sa), ensure your major title, graduation year, GPA, and Qiyas/certification records match official documents exactly—ranking is point-based.",
+    "Match semi-government employers (e.g., energy, telecom, mega-projects) with a concise, metrics-focused ATS resume naming exact project scopes.",
+    "Avoid stating salary expectations directly inside the CV PDF.",
+    "Export clean single-column A4 PDFs with selectable text."
+  ],
+  "commonMistakes": [
+    "Printing raw Iqama, National ID, or passport numbers on public uploads.",
+    "Omitting visa/transferable status when already inside the Kingdom.",
+    "Listing mismatched degree wording on Jadarat vs. uploaded certificates.",
+    "Submitting bloated 5-page CVs padded with outdated junior tasks."
+  ],
+  "jobBoards": [
+    { "name": "Jadarat (jadarat.sa)", "focus": "Saudi Arabia's official national employment platform (HRDF/MHRSD, replaced Taqat) for public and private competency matching." },
+    { "name": "LinkedIn Saudi Arabia", "focus": "Dominant channel for Riyadh/Jeddah multinational, giga-project, consulting, and tech hiring." },
+    { "name": "Bayt.com", "focus": "Widely used regional Gulf job board spanning engineering, healthcare, finance, and hospitality." }
+  ],
+  "faqs": [
+    { "q": "Did Jadarat replace Taqat in Saudi Arabia?", "a": "Yes. Jadarat (jadarat.sa), operated under HRDF / MHRSD, is the unified national employment platform replacing the older Taqat system." },
+    { "q": "Is a photo required on a Saudi CV?", "a": "No—it is optional. Regional firms commonly accept a formal headshot, while global corporations routinely accept photo-free ATS resumes." },
+    { "q": "Can foreigners register on Jadarat?", "a": "Jadarat is built primarily for Saudi nationals linked via Absher single sign-on. International candidates should apply through LinkedIn, Bayt, or employer career portals." }
+  ]
+}

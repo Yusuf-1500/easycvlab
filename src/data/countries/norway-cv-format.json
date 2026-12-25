@@ -1,0 +1,51 @@
+{
+  "country": "Norway",
+  "region": "Europe",
+  "title": "Norway CV Format Guide: NAV Standards, Soknad & Tips",
+  "description": "Learn Norwegian CV rules: concise 1-2 A4 pages, tailored cover letter (Soknad), optional photo norms, Arbeidsplassen.no English-role filter, and privacy rules.",
+  "preferredTerm": "CV",
+  "standardLength": "1-2 pages",
+  "photoRule": "Optional (Not Required)",
+  "personalDetails": "Name, City, Phone (+47), Email, LinkedIn; omit national ID",
+  "paperSize": "A4 (210 x 297 mm)",
+  "dateFormat": "MM/YYYY (or YYYY-MM)",
+  "lastUpdated": "December 2026",
+  "overview": "Norwegian employers favor clear, honest, easy-to-scan CVs paired with a tailored cover letter (Soknad). Because workplace culture is egalitarian and evidence-based, keep tone factual, verify no unexplained career gaps exist, and avoid putting sensitive national ID numbers (fodselsnummer) on applications.",
+  "quickRules": [
+    { "label": "National ID (Fodselsnummer)", "status": "Avoid", "note": "Never list your Norwegian 11-digit national ID, passport number, or marital status on a CV." },
+    { "label": "Headshot / Photo", "status": "Optional", "note": "Optional in Norway; clean business portraits are fine, and photo-free CVs are fully accepted." },
+    { "label": "Tailored Cover Letter (Soknad)", "status": "Required", "note": "Per official NAV guidance, pairing your CV with a focused cover letter linking your background directly to the role is standard practice." },
+    { "label": "Continuous Timeline", "status": "Required", "note": "Account briefly for study, travel, parental leave, or language courses between jobs." },
+    { "label": "Language Proficiency", "status": "Required", "note": "Specify Norwegian and English levels clearly; mention if taking Norwegian language courses." },
+    { "label": "Foreign Degree Recognition", "status": "Optional", "note": "Helpful to mention official recognition via the Norwegian Directorate for Higher Education and Skills (HK-dir) for regulated professions." }
+  ],
+  "sectionOrder": [
+    { "step": "Contact Header", "detail": "Full name, target role, city, phone (+47), email, LinkedIn, and short work-permit line if applicable." },
+    { "step": "Key Qualifications / Profile", "detail": "3 concise lines summarizing core skills, sector background, and measurable results." },
+    { "step": "Work Experience (Reverse-Chronological)", "detail": "Month/year dates, job title, company, city, and focused achievement bullets." },
+    { "step": "Education & Authorizations", "detail": "Higher or vocational education plus professional authorizations for regulated fields (healthcare, engineering, education)." },
+    { "step": "Languages, Skills & References", "detail": "IT tools, CEFR language tiers, and optional line stating references are ready upon request." }
+  ],
+  "culturalTips": [
+    "Filter jobs on arbeidsplassen.nav.no by working language (Arbeidssprak: Engelsk) if you do not yet speak Norwegian.",
+    "Some Norwegian ads use a short online fast-apply form (superrask soknad) where you tick skills directly instead of writing a long essay.",
+    "State honest, verifiable achievements—Norwegian recruiters prize trustworthiness over buzzwords.",
+    "Keep formatting single-column on A4 with selectable PDF text."
+  ],
+  "commonMistakes": [
+    "Sending an overly boastful US-style sales pitch full of superlatives.",
+    "Attaching diploma scans or reference PDFs unsolicited when a portal only requests CV + Soknad.",
+    "Leaving 6+ month employment gaps unlabeled.",
+    "Ignoring Norwegian language expectations when applying to customer-facing or public-sector ads."
+  ],
+  "jobBoards": [
+    { "name": "Arbeidsplassen.no (NAV)", "focus": "Official Norwegian Labour and Welfare Administration job database, including an English-language filter." },
+    { "name": "FINN.no Jobb", "focus": "Norway's dominant private-sector job marketplace across all industries." },
+    { "name": "LinkedIn Norway", "focus": "Strong for energy, maritime, tech, consulting, and international roles in Oslo, Bergen, and Stavanger." }
+  ],
+  "faqs": [
+    { "q": "Do I need a cover letter (Soknad) in Norway?", "a": "Yes for most standard postings. Keep it short (under 1 page), matching requirements line by line with concrete examples." },
+    { "q": "Can I get hired in Norway speaking only English?", "a": "Yes in software engineering, research, oil/energy, and multinational headquarters—use the English working-language filter on arbeidsplassen.nav.no or LinkedIn." },
+    { "q": "Should I put a photo on a Norwegian CV?", "a": "It is strictly optional. A warm, simple headshot is acceptable, and omitting it is equally normal." }
+  ]
+}
