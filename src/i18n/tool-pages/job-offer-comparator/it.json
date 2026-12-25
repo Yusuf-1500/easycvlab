@@ -1,0 +1,109 @@
+{
+  "code": "it",
+  "slug": "job-offer-comparator",
+  "meta": {
+    "title": "Comparatore Offerte di Lavoro - Valore Reale Offerta A vs. B",
+    "description": "Confronta due offerte di lavoro oltre lo stipendio base: bonus annuo, azioni, contributi, benefit, ferie, risparmio remoto e ore di tragitto.",
+    "heading": "Comparatore Offerte di Lavoro (A vs. B)",
+    "summary": "Uno stipendio lordo più alto non garantisce sempre una paga oraria migliore. Inserisci due offerte fianco a fianco per confrontare retribuzione totale, costi di trasporto e valore orario reale.",
+    "breadcrumbLabel": "Comparatore Offerte",
+    "privacyNote": "Calcolo 100% locale - i tuoi dati retributivi restano nel browser",
+    "nextStepHeading": "Prossimo passo consigliato",
+    "schemaName": "Comparatore Offerte di Lavoro",
+    "schemaDescription": "Calcolatore comparativo Offerta A vs. B con stipendio base, bonus, azioni, contributi aziendali, benefit, ferie, trasporto e tariffa oraria effettiva."
+  },
+  "nextSteps": [
+    {
+      "key": "salary-to-hourly-converter",
+      "title": "Convertitore stipendio-paga oraria",
+      "desc": "Scomponi l'offerta vincente in importo mensile, bisettimanale, giornaliero e orario."
+    },
+    {
+      "key": "notice-period-calculator",
+      "title": "Calcolatore periodo di preavviso",
+      "desc": "Verifica il tuo ultimo giorno lavorativo prima di negoziare la data di ingresso."
+    },
+    {
+      "key": "freelance-rate-calculator",
+      "title": "Calcolatore tariffa freelance",
+      "desc": "Confronta un contratto fisso con la tariffa necessaria lavorando come autonomo."
+    }
+  ],
+  "workspace": {
+    "currencyLabel": "Valuta",
+    "sampleBtn": "Carica esempio",
+    "copyBtn": "Copia riepilogo",
+    "copiedBtn": "Copiato!",
+    "winnerHeading": "Risultato del confronto",
+    "kpiNetLabel": "Netto dopo tragitto (A vs B)",
+    "kpiHourlyLabel": "Orario reale (con tragitto)",
+    "kpiCommuteHrsLabel": "Ore di tragitto / anno",
+    "kpiCommuteCostLabel": "Costo tragitto / anno",
+    "hourlyUnit": "/ora",
+    "hoursUnit": "ore",
+    "shortHourUnit": "/h",
+    "defaultAName": "Offerta A (Ibrida)",
+    "defaultBName": "Offerta B (Remota)",
+    "sampleAName": "Offerta A (Sede / Ibrida)",
+    "sampleBName": "Offerta B (Remota)",
+    "fallbackOfferTemplate": "Offerta {letter}",
+    "ariaALabel": "Etichetta Offerta A",
+    "ariaBLabel": "Etichetta Offerta B",
+    "fields": {
+      "base": "Stipendio base annuo",
+      "bonus": "Bonus annuo in contanti",
+      "equity": "Azioni / Equity annuo",
+      "match": "Contributo azienda (% base)",
+      "benefits": "Benefit / indennità annue",
+      "pto": "Giorni retribuiti liberi / anno",
+      "hours": "Ore di lavoro / settimana",
+      "office": "Giorni in sede / settimana",
+      "commuteMin": "Tragitto (min A/R)",
+      "commuteCost": "Costo mensile trasporto"
+    },
+    "barsHeading": "Confronto visivo affiancato",
+    "barGross": "Retribuzione lorda totale (annua)",
+    "barNet": "Compenso al netto dei trasporti",
+    "barHourly": "Valore orario effettivo reale",
+    "barHours": "Ore totali impegnate / anno (meno = meglio)",
+    "disclaimer": "Avvertenza: Stima informativa lorda ante imposte. Non modella scaglioni fiscali progressivi, costo della vita, rischio vesting o franchigie sanitarie.",
+    "tiedHeadline": "Entrambe le offerte sono praticamente alla pari su compenso e valore orario.",
+    "tiedSub": "Valuta crescita, qualità del manager, stabilità e flessibilità per decidere.",
+    "clearWinnerHeadline": "{winner} vince sia sul valore totale (+{netDiff}/anno) sia sulla paga oraria reale (+{hrDiff}/ora).",
+    "clearWinnerSub": "Include bonus, azioni, contributi, benefit, ferie e peso degli spostamenti A/R.",
+    "tradeoffHeadline": "Compromesso: {netWinner} paga +{netDiff}/anno in più, ma {hrWinner} paga +{hrDiff}/ora in più.",
+    "tradeoffSub": "{hrWinner} offre una resa migliore per ora impegnata includendo ferie e spostamenti.",
+    "summaryHeaderTemplate": "Confronto offerte di lavoro ({currency})",
+    "summaryLineTemplate": "{label}: Netto {net}/anno | {hr}/ora | {comHrs} ore tragitto/anno"
+  },
+  "guide": {
+    "howHeading": "Come calcoliamo il valore orario reale",
+    "howBody": "La retribuzione totale va oltre il fisso. Sommiamo Base + Bonus + Azioni + Contributo previdenziale + Benefit e sottraiamo i costi annuali di spostamento. Sul tempo, togliamo i giorni liberi dalle 52 settimane e sommiamo le ore di viaggio A/R.",
+    "factorsHeading": "Fattori nascosti da verificare prima di accettare",
+    "factors": [
+      {
+        "lead": "Certezza di bonus e azioni:",
+        "body": "Considera opzioni non ancora maturate e bonus variabili con maggiore prudenza rispetto allo stipendio fisso."
+      },
+      {
+        "lead": "Franchigie assicurative:",
+        "body": "Polizze sanitarie con premi bassi ma scoperti elevati possono costare caro in caso di spese mediche."
+      },
+      {
+        "lead": "Crescita professionale:",
+        "body": "Una paga oraria leggermente inferiore in un team che sviluppa competenze richieste può ripagare ampiamente in 24-36 mesi."
+      }
+    ],
+    "faqHeading": "Domande frequenti",
+    "faqs": [
+      {
+        "q": "Perché includere il tempo di spostamento?",
+        "a": "90 minuti al giorno per 4 giorni su 47 settimane lavorative equivalgono a 282 ore non pagate l'anno — oltre 7 settimane lavorative intere."
+      },
+      {
+        "q": "Devo sommare ferie e festività nei giorni liberi?",
+        "a": "Sì — sommali allo stesso modo sia per Offerta A sia per Offerta B per mantenere un confronto omogeneo."
+      }
+    ]
+  }
+}

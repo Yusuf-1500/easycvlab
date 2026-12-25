@@ -1,0 +1,67 @@
+{
+  "code": "pl",
+  "slug": "notice-period-calculator",
+  "meta": {
+    "title": "Kalkulator Okresu Wypowiedzenia - Oblicz Ostatni Dzień Pracy",
+    "description": "Wpisz datę złożenia wypowiedzenia i długość okresu (2 tygodnie, 30 dni, 1-3 miesiące lub własna liczba dni), aby obliczyć dokładny ostatni dzień pracy.",
+    "heading": "Kalkulator Końca Okresu Wypowiedzenia",
+    "summary": "Zaplanuj spokojne przejście przed złożeniem wypowiedzenia. Wybierz datę i okres umowny, aby poznać ostatni dzień pracy oraz pozostałe dni robocze.",
+    "breadcrumbLabel": "Kalkulator wypowiedzenia",
+    "privacyNote": "Obliczenia dat w 100% lokalne - dane nie opuszczają przeglądarki",
+    "nextStepHeading": "Sugerowany kolejny krok",
+    "schemaName": "Kalkulator Końca Okresu Wypowiedzenia",
+    "schemaDescription": "Oblicza dokładny ostatni dzień pracy, pozostałe dni robocze i dni kalendarzowe dla 2 tygodni, 30 dni, 1-3 miesięcy lub własnego okresu wypowiedzenia."
+  },
+  "nextSteps": [
+    {
+      "key": "resignation-letter-generator",
+      "title": "Generator wypowiedzenia umowy",
+      "desc": "Przygotuj profesjonalne pismo z dokładną datą zakończenia pracy."
+    },
+    {
+      "key": "salary-to-hourly-converter",
+      "title": "Przelicznik pensji na godzinę",
+      "desc": "Przelicz nową roczną ofertę na stawkę miesięczną, dzienną i godzinową."
+    },
+    {
+      "key": "job-offer-comparator",
+      "title": "Porównywarka ofert pracy",
+      "desc": "Porównaj ofertę A i B z premią, urlopem, pracą zdalną i dojazdami."
+    }
+  ],
+  "workspace": {
+    "startDateLabel": "Data złożenia wypowiedzenia",
+    "presetLabel": "Długość okresu wypowiedzenia",
+    "presets": {
+      "d14": "2 tygodnie (14 dni kalendarzowych)",
+      "d30": "30 dni kalendarzowych",
+      "m1": "1 miesiąc kalendarzowy",
+      "d42": "6 tygodni (42 dni kalendarzowe)",
+      "m2": "2 miesiące kalendarzowe",
+      "m3": "3 miesiące kalendarzowe",
+      "custom": "Własna liczba dni kalendarzowych"
+    },
+    "customDaysLabel": "Własna liczba dni",
+    "adjustWeekendLabel": "Jeśli koniec przypada w sob./niedz., przesuń na piątek",
+    "finalDayHeading": "Szacowany ostatni dzień pracy",
+    "endNoteShiftedTemplate": "Pierwotna data ({rawDate}) przypadała w weekend; przesunięto na piątek.",
+    "endNoteDefault": "Weekendy wyłączone z dni roboczych; święta ustawowe nie są uwzględniane.",
+    "calDaysLabel": "Dni kalendarzowe",
+    "workDaysLabel": "Dni robocze (pon.-pt.)",
+    "nextStartLabel": "Sugerowany start nowej pracy",
+    "disclaimerTemplate": "Uwaga: W części jurysdykcji wypowiedzenie liczy się od końca miesiąca lub wyłącza święta. Zawsze sprawdź zapisy umowy przed podaniem daty i utwórz pismo w {tool}.",
+    "resignationToolText": "Generator wypowiedzenia umowy"
+  },
+  "guide": {
+    "sections": [
+      {
+        "heading": "Miesiące kalendarzowe vs. stała liczba dni",
+        "body": "Miesięczny okres złożony 10 marca kończy się zwykle 10 kwietnia, podczas gdy 30 dni zawsze obejmuje dokładnie 30 dni kalendarzowych. Sprawdź, czy Twoja umowa wskazuje tygodnie, dni czy pełne miesiące."
+      },
+      {
+        "heading": "Weekendy, święta i data rozpoczęcia",
+        "body": "Gdy ostatni dzień wypada w weekend, cofnięcie na piątek ułatwia przekazanie obowiązków. Przed ustaleniem daty startu u nowego pracodawcy ręcznie odejmij lokalne dni wolne od pracy."
+      }
+    ]
+  }
+}

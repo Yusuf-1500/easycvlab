@@ -1,0 +1,109 @@
+{
+  "code": "de",
+  "slug": "job-offer-comparator",
+  "meta": {
+    "title": "Jobangebots-Vergleich - Angebot A vs. B real berechnen",
+    "description": "Vergleiche zwei Jobangebote abseits des Grundgehalts: Bonus, Aktien, Arbeitgeberzuschuss, Benefits, Urlaubstage, Homeoffice-Ersparnis und Pendelzeit.",
+    "heading": "Jobangebots-Vergleich (Angebot A vs. B)",
+    "summary": "Ein höheres Bruttogehalt bedeutet nicht automatisch mehr Geld pro Arbeitsstunde. Vergleiche Gesamtvergütung, Pendelkosten und realen Stundenlohn direkt nebeneinander.",
+    "breadcrumbLabel": "Jobangebots-Vergleich",
+    "privacyNote": "100% lokale Berechnung - deine Gehaltsdaten bleiben im Browser",
+    "nextStepHeading": "Empfohlener nächster Schritt",
+    "schemaName": "Jobangebots-Vergleich",
+    "schemaDescription": "Direkter Vergleich zweier Jobangebote inklusive Grundgehalt, Bonus, Aktien, Zuschuss, Benefits, Urlaub, Pendelkosten und effektivem Stundenlohn."
+  },
+  "nextSteps": [
+    {
+      "key": "salary-to-hourly-converter",
+      "title": "Gehalt-in-Stundenlohn-Rechner",
+      "desc": "Teile das bessere Jahresangebot in Monats-, Tages- und Stundenlohn auf."
+    },
+    {
+      "key": "notice-period-calculator",
+      "title": "Kündigungsfrist-Rechner",
+      "desc": "Prüfe deinen letzten Arbeitstag vor der Verhandlung des neuen Startdatums."
+    },
+    {
+      "key": "freelance-rate-calculator",
+      "title": "Freelance-Stundensatzrechner",
+      "desc": "Vergleiche Festanstellung mit dem nötigen Tagessatz als Selbstständiger."
+    }
+  ],
+  "workspace": {
+    "currencyLabel": "Währung",
+    "sampleBtn": "Beispiel laden",
+    "copyBtn": "Zusammenfassung kopieren",
+    "copiedBtn": "Kopiert!",
+    "winnerHeading": "Vergleichsergebnis",
+    "kpiNetLabel": "Netto nach Pendeln (A vs B)",
+    "kpiHourlyLabel": "Realer Stundenlohn (inkl. Weg)",
+    "kpiCommuteHrsLabel": "Pendelstunden / Jahr",
+    "kpiCommuteCostLabel": "Pendelkosten / Jahr",
+    "hourlyUnit": "/Std.",
+    "hoursUnit": "Std.",
+    "shortHourUnit": "/Std.",
+    "defaultAName": "Angebot A (Hybrid)",
+    "defaultBName": "Angebot B (Remote)",
+    "sampleAName": "Angebot A (Büro / Hybrid)",
+    "sampleBName": "Angebot B (Remote)",
+    "fallbackOfferTemplate": "Angebot {letter}",
+    "ariaALabel": "Bezeichnung Angebot A",
+    "ariaBLabel": "Bezeichnung Angebot B",
+    "fields": {
+      "base": "Jahresgrundgehalt",
+      "bonus": "Jährlicher Barbonus",
+      "equity": "Aktien / Equity pro Jahr",
+      "match": "Arbeitgeberzuschuss (% Basis)",
+      "benefits": "Jährliche Zuschüsse / Perks",
+      "pto": "Bezahlte freie Tage / Jahr",
+      "hours": "Arbeitsstunden / Woche",
+      "office": "Bürotage / Woche",
+      "commuteMin": "Pendelzeit (Min. hin & zurück)",
+      "commuteCost": "Monatliche Pendelkosten"
+    },
+    "barsHeading": "Visueller Seitenvergleich",
+    "barGross": "Gesamtvergütung brutto (jährlich)",
+    "barNet": "Vergütung abzügl. Pendelkosten",
+    "barHourly": "Realer effektiver Stundenlohn",
+    "barHours": "Gesamte gebundene Stunden / Jahr (weniger = besser)",
+    "disclaimer": "Hinweis: Unverbindliche Brutto-Schätzung ohne Steuerklassen, Lebenshaltungskosten-Index, Vesting-Risiko oder Krankenversicherungstarife. Keine Finanz- oder Steuerberatung.",
+    "tiedHeadline": "Beide Angebote liegen bei Gehalt und Stundenwert praktisch gleichauf.",
+    "tiedSub": "Entscheide anhand von Entwicklungschancen, Führung, Stabilität und Flexibilität.",
+    "clearWinnerHeadline": "{winner} gewinnt beim Gesamtwert (+{netDiff}/Jahr) und beim realen Stundenlohn (+{hrDiff}/Std.).",
+    "clearWinnerSub": "Enthält Bonus, Aktien, Zuschuss, Benefits, Urlaub und volle Pendelbelastung.",
+    "tradeoffHeadline": "Abwägung: {netWinner} zahlt +{netDiff}/Jahr mehr, aber {hrWinner} zahlt +{hrDiff}/Std. mehr.",
+    "tradeoffSub": "{hrWinner} erzielt pro investierter Stunde mehr Einkommen inklusive Urlaub und Arbeitsweg.",
+    "summaryHeaderTemplate": "Jobangebots-Vergleich ({currency})",
+    "summaryLineTemplate": "{label}: Netto {net}/Jahr | {hr}/Std. | {comHrs} Pendelstd./Jahr"
+  },
+  "guide": {
+    "howHeading": "So berechnen wir den realen Stundenlohn",
+    "howBody": "Gesamtvergütung ist mehr als das Grundgehalt. Wir addieren Basis + Bonus + Aktien + Altersvorsorge-Zuschuss + Benefits und ziehen jährliche Pendelkosten ab. Auf der Zeitseite werden Urlaubstage von 52 Wochen abgezogen und Hin- sowie Rückfahrten hinzugerechnet.",
+    "factorsHeading": "Versteckte Faktoren vor der Zusage",
+    "factors": [
+      {
+        "lead": "Bonus- und Aktiensicherheit:",
+        "body": "Bewerte unverfallbare Anteile und variable Zielboni vorsichtiger als garantiertes Fixgehalt."
+      },
+      {
+        "lead": "Gesundheits- & Versicherungskosten:",
+        "body": "Hohe Selbstbehalte können vermeintlich günstige Tarife im Krankheitsfall schnell verteuern."
+      },
+      {
+        "lead": "Karriereentwicklung:",
+        "body": "Ein leicht geringerer Stundenlohn mit starkem Lernzuwachs zahlt sich oft innerhalb von 24-36 Monaten aus."
+      }
+    ],
+    "faqHeading": "Häufige Fragen",
+    "faqs": [
+      {
+        "q": "Warum Pendelzeit in den Stundenlohn einrechnen?",
+        "a": "90 Minuten täglicher Arbeitsweg an 4 Tagen bei 47 Arbeitswochen summieren sich auf 282 unbezahlte Stunden im Jahr — mehr als 7 volle Arbeitswochen."
+      },
+      {
+        "q": "Gehören Feiertage und Urlaub zusammen in freie Tage?",
+        "a": "Ja — trage beide Posten für Angebot A und B einheitlich ein, damit der Vergleich exakt bleibt."
+      }
+    ]
+  }
+}

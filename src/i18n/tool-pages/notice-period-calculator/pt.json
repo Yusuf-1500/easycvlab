@@ -1,0 +1,67 @@
+{
+  "code": "pt",
+  "slug": "notice-period-calculator",
+  "meta": {
+    "title": "Calculadora de Aviso Prévio - Descubra seu Último Dia",
+    "description": "Informe a data do pedido e o prazo do aviso prévio (2 semanas, 30 dias, 1 a 3 meses ou personalizado) para calcular o último dia de trabalho e dias úteis.",
+    "heading": "Calculadora de Aviso Prévio",
+    "summary": "Planeje sua transição antes de entregar a carta de demissão. Escolha a data de aviso e o prazo contratual para ver seu último dia útil e dias restantes.",
+    "breadcrumbLabel": "Calculadora de Aviso Prévio",
+    "privacyNote": "Cálculo de datas 100% local - nenhum dado sai do navegador",
+    "nextStepHeading": "Próximo passo sugerido",
+    "schemaName": "Calculadora de Aviso Prévio",
+    "schemaDescription": "Calcula o último dia de trabalho, dias úteis restantes e dias corridos para avisos de 2 semanas, 30 dias, 1-3 meses ou prazo personalizado."
+  },
+  "nextSteps": [
+    {
+      "key": "resignation-letter-generator",
+      "title": "Gerador de carta de demissão",
+      "desc": "Monte uma carta profissional com sua data exata de encerramento."
+    },
+    {
+      "key": "salary-to-hourly-converter",
+      "title": "Conversor de salário para hora",
+      "desc": "Converta sua nova proposta anual em pagamento mensal, diário e por hora."
+    },
+    {
+      "key": "job-offer-comparator",
+      "title": "Comparador de propostas",
+      "desc": "Compare proposta A vs. B com bônus, férias, economia remota e deslocamento."
+    }
+  ],
+  "workspace": {
+    "startDateLabel": "Data do aviso de demissão",
+    "presetLabel": "Duração do aviso prévio",
+    "presets": {
+      "d14": "2 semanas (14 dias corridos)",
+      "d30": "30 dias corridos",
+      "m1": "1 mês corrido",
+      "d42": "6 semanas (42 dias corridos)",
+      "m2": "2 meses corridos",
+      "m3": "3 meses corridos",
+      "custom": "Dias corridos personalizados"
+    },
+    "customDaysLabel": "Dias personalizados",
+    "adjustWeekendLabel": "Se cair no sáb/dom, antecipar para sexta-feira",
+    "finalDayHeading": "Último dia de trabalho estimado",
+    "endNoteShiftedTemplate": "A data corrida ({rawDate}) caiu no fim de semana; ajustada para sexta-feira.",
+    "endNoteDefault": "Fins de semana excluídos da contagem útil; feriados não incluídos.",
+    "calDaysLabel": "Dias corridos",
+    "workDaysLabel": "Dias úteis (seg-sex)",
+    "nextStartLabel": "Início sugerido",
+    "disclaimerTemplate": "Nota: Algumas leis contam o prazo a partir do fim do mês ou excluem feriados. Confirme os termos exatos do seu contrato antes de avisar o novo empregador e escreva sua carta no {tool}.",
+    "resignationToolText": "Gerador de carta de demissão"
+  },
+  "guide": {
+    "sections": [
+      {
+        "heading": "Meses corridos vs. dias fixos",
+        "body": "Um aviso de 1 mês entregue em 10 de março costuma terminar em 10 de abril, enquanto 30 dias contam sempre 30 dias literais de calendário. Confira se o contrato especifica semanas, dias ou meses."
+      },
+      {
+        "heading": "Fins de semana, feriados e início",
+        "body": "Se o término cair no fim de semana, antecipar para sexta-feira facilita a passagem de tarefas. Desconte feriados locais manualmente antes de fechar sua nova data de entrada."
+      }
+    ]
+  }
+}

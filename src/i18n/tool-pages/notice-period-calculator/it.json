@@ -1,0 +1,67 @@
+{
+  "code": "it",
+  "slug": "notice-period-calculator",
+  "meta": {
+    "title": "Calcolatore Periodo di Preavviso - Trova l'Ultimo Giorno Lavorativo",
+    "description": "Inserisci data di dimissioni e durata del preavviso (2 settimane, 30 giorni, 1-3 mesi o personalizzato) per calcolare l'ultimo giorno esatto e i giorni feriali residui.",
+    "heading": "Calcolatore Fine Periodo di Preavviso",
+    "summary": "Pianifica la transizione con precisione prima di consegnare la lettera di dimissioni. Seleziona data e durata contrattuale per vedere l'ultimo giorno lavorativo e i feriali rimanenti.",
+    "breadcrumbLabel": "Calcolatore Preavviso",
+    "privacyNote": "Calcolo date 100% locale - nessun dato lascia il browser",
+    "nextStepHeading": "Prossimo passo consigliato",
+    "schemaName": "Calcolatore Fine Periodo di Preavviso",
+    "schemaDescription": "Calcola l'ultimo giorno lavorativo esatto, i giorni feriali residui e i giorni di calendario per preavvisi di 2 settimane, 30 giorni, 1-3 mesi o personalizzati."
+  },
+  "nextSteps": [
+    {
+      "key": "resignation-letter-generator",
+      "title": "Generatore lettera di dimissioni",
+      "desc": "Scrivi una lettera professionale inserendo l'ultimo giorno lavorativo esatto."
+    },
+    {
+      "key": "salary-to-hourly-converter",
+      "title": "Convertitore stipendio-paga oraria",
+      "desc": "Converti la nuova offerta annua in paga mensile, giornaliera e oraria."
+    },
+    {
+      "key": "job-offer-comparator",
+      "title": "Comparatore offerte di lavoro",
+      "desc": "Confronta offerta A e B tra bonus, ferie, risparmio remoto e ore di tragitto."
+    }
+  ],
+  "workspace": {
+    "startDateLabel": "Data di comunicazione dimissioni",
+    "presetLabel": "Durata del preavviso",
+    "presets": {
+      "d14": "2 settimane (14 giorni di calendario)",
+      "d30": "30 giorni di calendario",
+      "m1": "1 mese di calendario",
+      "d42": "6 settimane (42 giorni di calendario)",
+      "m2": "2 mesi di calendario",
+      "m3": "3 mesi di calendario",
+      "custom": "Giorni di calendario personalizzati"
+    },
+    "customDaysLabel": "Giorni personalizzati",
+    "adjustWeekendLabel": "Se l'ultimo giorno cade di sab/dom, anticipa a venerdì",
+    "finalDayHeading": "Ultimo giorno lavorativo stimato",
+    "endNoteShiftedTemplate": "La data di calendario grezza ({rawDate}) cadeva nel fine settimana; anticipata a venerdì.",
+    "endNoteDefault": "Fine settimana esclusi dal conteggio feriale; festività non incluse.",
+    "calDaysLabel": "Giorni di calendario",
+    "workDaysLabel": "Giorni feriali (lun-ven)",
+    "nextStartLabel": "Data di inizio consigliata",
+    "disclaimerTemplate": "Nota: Alcuni contratti o CCNL fanno decorrere il preavviso da fine mese o escludono le festività. Verifica sempre il contratto prima di avvisare il nuovo datore e prepara la lettera con {tool}.",
+    "resignationToolText": "Generatore lettera di dimissioni"
+  },
+  "guide": {
+    "sections": [
+      {
+        "heading": "Mesi di calendario vs. conteggio fisso in giorni",
+        "body": "Un preavviso di 1 mese consegnato il 10 marzo termina di norma il 10 aprile, mentre 30 giorni contano esattamente 30 giorni di calendario. Controlla sempre se il contratto indica settimane, giorni o mesi interi."
+      },
+      {
+        "heading": "Fine settimana, festività e data di ingresso",
+        "body": "Se la scadenza cade nel weekend, anticiparla a venerdì evita passaggi di consegne scoperti. Sottrai manualmente le festività locali prima di concordare la data di ingresso nella nuova azienda."
+      }
+    ]
+  }
+}

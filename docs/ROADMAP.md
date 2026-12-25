@@ -89,4 +89,5 @@
 - [x] Phase 9G: Localize global-gpa-converter interactive tool (6 grading scales, live Modified Bavarian Formula, RTL-safe table/cards) across 11 languages (281 pages, 176 reciprocal hreflang pages)
 - [x] Phase 9H: Localize ats-keyword-matcher interactive tool (Unicode tokenizer, ja Intl.Segmenter, localized stopWords/sections/metrics, ToolLayout) across 11 languages (291 pages, 187 reciprocal hreflang pages)
 - [x] Phase 9I: Localize pdf-ats-simulator interactive tool (pdf.js worker, dual-language sections, ja Intl.Segmenter, dir="auto" extraction box, WinAnsi-safe sample PDF, ToolLayout) across 11 languages (301 pages, 198 reciprocal hreflang pages)
-- [ ] Phase 9J: Localize next interactive tool (notice-period-calculator, job-offer-comparator, or freelance-rate-calculator) or add 12th language (uz)
+- [x] Phase 9J: Localize notice-period-calculator & job-offer-comparator interactive tools (ToolLayout, RTL-safe dates/currencies, visual comparison bars) across 11 languages (321 pages, 220 reciprocal hreflang pages)
+- [ ] Phase 9K: Localize next interactive tools (e.g. cv-readability-checker & pdf-dossier-merger, or freelance-rate-calculator) or add 12th language (uz)

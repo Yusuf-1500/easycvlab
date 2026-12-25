@@ -1,0 +1,67 @@
+{
+  "code": "en",
+  "slug": "notice-period-calculator",
+  "meta": {
+    "title": "Notice Period Calculator - Find Your Exact Last Working Day",
+    "description": "Enter your resignation date and contract notice period (2 weeks, 30 days, 1 to 3 months, or custom days) to calculate your exact final working day and business days left.",
+    "heading": "Notice Period End-Date Calculator",
+    "summary": "Plan your transition cleanly before handing in your resignation letter. Select your notice date and contractual length to see your final working day and remaining weekdays.",
+    "breadcrumbLabel": "Notice Period Calculator",
+    "privacyNote": "100% local date calculation - no data leaves your browser",
+    "nextStepHeading": "Suggested Next Step",
+    "schemaName": "Notice Period End-Date Calculator",
+    "schemaDescription": "Calculate your exact final working day, remaining weekdays, and total calendar days for 2 weeks, 30 days, 1 month, 2 months, 3 months, or custom notice periods."
+  },
+  "nextSteps": [
+    {
+      "key": "resignation-letter-generator",
+      "title": "Resignation Letter Generator",
+      "desc": "Draft a clean, professional resignation letter using your exact final working day."
+    },
+    {
+      "key": "salary-to-hourly-converter",
+      "title": "Salary to Hourly Converter",
+      "desc": "Convert your new annual offer into monthly, daily, and hourly compensation."
+    },
+    {
+      "key": "job-offer-comparator",
+      "title": "Job Offer Comparator",
+      "desc": "Compare Offer A vs. B including bonus, PTO, remote savings, and commute time."
+    }
+  ],
+  "workspace": {
+    "startDateLabel": "Resignation Notice Date",
+    "presetLabel": "Notice Period Length",
+    "presets": {
+      "d14": "2 Weeks (14 calendar days - US/Canada norm)",
+      "d30": "30 Calendar Days",
+      "m1": "1 Calendar Month",
+      "d42": "6 Weeks (42 calendar days)",
+      "m2": "2 Calendar Months",
+      "m3": "3 Calendar Months",
+      "custom": "Custom Calendar Days"
+    },
+    "customDaysLabel": "Custom Days",
+    "adjustWeekendLabel": "If final day falls on Sat/Sun, shift back to Friday",
+    "finalDayHeading": "Estimated Final Working Day",
+    "endNoteShiftedTemplate": "Raw calendar end date ({rawDate}) fell on a weekend, shifted back to Friday.",
+    "endNoteDefault": "Weekends excluded from weekday count; public holidays are not modeled.",
+    "calDaysLabel": "Calendar Days",
+    "workDaysLabel": "Weekdays (Mon-Fri)",
+    "nextStartLabel": "Suggested Start Date",
+    "disclaimerTemplate": "Note: Some jurisdictions count notice from the end of the current month or exclude statutory holidays. Always confirm exact wording in your employment contract before notifying a new employer, then draft your letter in our {tool}.",
+    "resignationToolText": "Resignation Letter Generator"
+  },
+  "guide": {
+    "sections": [
+      {
+        "heading": "Calendar Months vs. Fixed Day Counts",
+        "body": "A 1-month notice period submitted on March 10 typically finishes on April 10, while a 30-day notice period always counts 30 literal calendar days. Always check whether your contract specifies weeks, calendar days, or full calendar months."
+      },
+      {
+        "heading": "Weekends, Holidays & Start Dates",
+        "body": "If your contractual end date lands on a weekend, shifting back to Friday prevents unpaid weekend handovers. Remember to subtract local public holidays manually before agreeing on your start date with a new employer."
+      }
+    ]
+  }
+}

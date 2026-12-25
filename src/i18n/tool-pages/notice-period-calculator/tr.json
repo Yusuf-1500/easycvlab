@@ -1,0 +1,67 @@
+{
+  "code": "tr",
+  "slug": "notice-period-calculator",
+  "meta": {
+    "title": "İhbar Süresi Hesaplayıcı - Son İş Gününüzü Net Olarak Bulun",
+    "description": "İstifa tarihini ve sözleşme ihbar sürenizi (2 hafta, 30 gün, 1-3 ay veya özel gün) girerek son iş gününüzü ve kalan iş günlerini hesaplayın.",
+    "heading": "İhbar Süresi Bitiş Tarihi Hesaplayıcı",
+    "summary": "İstifa dilekçenizi teslim etmeden önce geçiş sürecinizi net planlayın. Bildirim tarihini ve sözleşme süresini seçerek son çalışma gününüzü ve kalan hafta içi günlerini görün.",
+    "breadcrumbLabel": "İhbar Süresi Hesaplayıcı",
+    "privacyNote": "%100 yerel tarih hesabı - hiçbir veri tarayıcınızdan çıkmaz",
+    "nextStepHeading": "Önerilen Sonraki Adım",
+    "schemaName": "İhbar Süresi Bitiş Tarihi Hesaplayıcı",
+    "schemaDescription": "2 hafta, 30 gün, 1-3 ay veya özel ihbar süreleri için son iş gününü, kalan hafta içi günlerini ve toplam takvim günlerini hesaplar."
+  },
+  "nextSteps": [
+    {
+      "key": "resignation-letter-generator",
+      "title": "İstifa Mektubu Oluşturucu",
+      "desc": "Hesapladığınız son iş günüyle temiz ve profesyonel bir istifa dilekçesi hazırlayın."
+    },
+    {
+      "key": "salary-to-hourly-converter",
+      "title": "Maaş - Saatlik Dönüştürücü",
+      "desc": "Yeni yıllık teklifinizi aylık, günlük ve saatlik tutara dönüştürün."
+    },
+    {
+      "key": "job-offer-comparator",
+      "title": "İş Teklifi Karşılaştırıcı",
+      "desc": "A ve B tekliflerini prim, izin, uzaktan tasarruf ve yol süresiyle kıyaslayın."
+    }
+  ],
+  "workspace": {
+    "startDateLabel": "İstifa Bildirim Tarihi",
+    "presetLabel": "İhbar Süresi Uzunluğu",
+    "presets": {
+      "d14": "2 Hafta (14 takvim günü)",
+      "d30": "30 Takvim Günü",
+      "m1": "1 Takvim Ayı",
+      "d42": "6 Hafta (42 takvim günü)",
+      "m2": "2 Takvim Ayı",
+      "m3": "3 Takvim Ayı",
+      "custom": "Özel Takvim Günü"
+    },
+    "customDaysLabel": "Özel Gün Sayısı",
+    "adjustWeekendLabel": "Son gün Cmt/Pazar'a denk gelirse Cuma'ya çek",
+    "finalDayHeading": "Tahmini Son Çalışma Günü",
+    "endNoteShiftedTemplate": "Ham takvim bitiş tarihi ({rawDate}) hafta sonuna denk geldiği için Cuma'ya çekildi.",
+    "endNoteDefault": "Hafta sonları iş günü hesabından hariçtir; resmi tatiller dahil edilmez.",
+    "calDaysLabel": "Takvim Günü",
+    "workDaysLabel": "İş Günü (Pzt-Cum)",
+    "nextStartLabel": "Önerilen Başlangıç Tarihi",
+    "disclaimerTemplate": "Not: Bazı ülkelerde ihbar süresi ay sonundan başlar veya resmi tatilleri hariç tutar. Yeni işvereninize tarih vermeden önce sözleşmenizi kontrol edin; ardından mektubunuzu {tool} ile hazırlayın.",
+    "resignationToolText": "İstifa Mektubu Oluşturucu"
+  },
+  "guide": {
+    "sections": [
+      {
+        "heading": "Takvim Ayı vs. Sabit Gün Hesabı",
+        "body": "10 Mart tarihinde verilen 1 aylık bildirim genellikle 10 Nisan'da biter; 30 günlük ihbar süresi ise tam 30 takvim günü sayar. Sözleşmenizde hafta mı, takvim günü mü yoksa tam ay mı yazdığını mutlaka kontrol edin."
+      },
+      {
+        "heading": "Hafta Sonları, Tatiller ve Yeni Başlangıç",
+        "body": "Sözleşme bitiş tarihi hafta sonuna geliyorsa Cuma'ya çekmek devir teslim sürecini netleştirir. Yeni işverene başlangıç tarihi önermeden önce araya giren resmi tatilleri manuel olarak düşün."
+      }
+    ]
+  }
+}

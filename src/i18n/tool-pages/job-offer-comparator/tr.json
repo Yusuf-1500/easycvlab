@@ -1,0 +1,109 @@
+{
+  "code": "tr",
+  "slug": "job-offer-comparator",
+  "meta": {
+    "title": "İş Teklifi Karşılaştırıcı - A ve B Tekliflerinin Gerçek Değerini Ölçün",
+    "description": "İki iş teklifini baz maaşın ötesinde karşılaştırın: yıllık prim, hisse, işveren katkısı, yan haklar, izin günleri, uzaktan tasarruf ve yol süresi dahil.",
+    "heading": "İş Teklifi Karşılaştırıcı (Teklif A vs. B)",
+    "summary": "Daha yüksek brüt maaş her zaman saat başına daha yüksek kazancı göstermez. Toplam paketi, ulaşım maliyetini ve gerçek saatlik değeri görmek için iki teklifi yan yana girin.",
+    "breadcrumbLabel": "İş Teklifi Karşılaştırıcı",
+    "privacyNote": "%100 yerel hesaplama - maaş verileriniz tarayıcınızdan çıkmaz",
+    "nextStepHeading": "Önerilen Sonraki Adım",
+    "schemaName": "İş Teklifi Karşılaştırıcı",
+    "schemaDescription": "Baz maaş, prim, hisse, işveren katkısı, yan haklar, izin günü, yol maliyeti ve gerçek saatlik değer üzerinden A ve B tekliflerini yan yana kıyaslar."
+  },
+  "nextSteps": [
+    {
+      "key": "salary-to-hourly-converter",
+      "title": "Maaş - Saatlik Dönüştürücü",
+      "desc": "Kazanan yıllık teklifi aylık, iki haftalık, günlük ve saatlik tutara bölün."
+    },
+    {
+      "key": "notice-period-calculator",
+      "title": "İhbar Süresi Hesaplayıcı",
+      "desc": "Yeni başlangıç tarihini konuşmadan önce son çalışma gününüzü kontrol edin."
+    },
+    {
+      "key": "freelance-rate-calculator",
+      "title": "Freelance Ücret Hesaplayıcı",
+      "desc": "Tam zamanlı teklifi bağımsız çalışma durumunda gereken saatlik ücretle kıyaslayın."
+    }
+  ],
+  "workspace": {
+    "currencyLabel": "Para Birimi",
+    "sampleBtn": "Örnek Senaryo Yükle",
+    "copyBtn": "Özeti Kopyala",
+    "copiedBtn": "Kopyalandı!",
+    "winnerHeading": "Karşılaştırma Özeti",
+    "kpiNetLabel": "Yıllık Net (A vs B)",
+    "kpiHourlyLabel": "Gerçek Saatlik (Yol Dahil)",
+    "kpiCommuteHrsLabel": "Yıllık Yol Süresi",
+    "kpiCommuteCostLabel": "Yıllık Yol Maliyeti",
+    "hourlyUnit": "/sa",
+    "hoursUnit": "saat",
+    "shortHourUnit": "/s",
+    "defaultAName": "Teklif A (Hibrit)",
+    "defaultBName": "Teklif B (Uzaktan)",
+    "sampleAName": "Teklif A (Ofis / Hibrit)",
+    "sampleBName": "Teklif B (Uzaktan)",
+    "fallbackOfferTemplate": "Teklif {letter}",
+    "ariaALabel": "Teklif A adı",
+    "ariaBLabel": "Teklif B adı",
+    "fields": {
+      "base": "Yıllık Baz Maaş",
+      "bonus": "Yıllık Nakit Prim",
+      "equity": "Yıllık Hisse / Opsiyon",
+      "match": "İşveren Katkısı (% Baz)",
+      "benefits": "Yıllık Yan Hak / Destekler",
+      "pto": "Ücretli İzin / Yıl (Gün)",
+      "hours": "Çalışma Saati / Hafta",
+      "office": "Ofis Günü / Hafta",
+      "commuteMin": "Yol (Dk Gidiş-Dönüş)",
+      "commuteCost": "Aylık Yol Masrafı"
+    },
+    "barsHeading": "Görsel Yan Yana Dağılım",
+    "barGross": "Brüt Toplam Paket (Yıllık)",
+    "barNet": "Yol Masrafı Sonrası Net Paket",
+    "barHourly": "Gerçek Saatlik Değer",
+    "barHours": "Yıllık Toplam Bağlı Saat (Düşük = İyi)",
+    "disclaimer": "Uyarı: Yalnızca vergi öncesi bilgi amaçlı tahmindir. Artan oranlı vergi dilimlerini, yaşam maliyeti farklarını, hak ediş riskini veya sağlık sigortası kesintilerini modellemez.",
+    "tiedHeadline": "İki teklif nakit ve saatlik değerde neredeyse eşit.",
+    "tiedSub": "Karar vermek için gelişim fırsatı, yönetici kalitesi, istikrar ve esnekliği kıyaslayın.",
+    "clearWinnerHeadline": "{winner} hem toplam değerde (+{netDiff}/yıl) hem gerçek saatlikte (+{hrDiff}/sa) önde.",
+    "clearWinnerSub": "Prim, hisse, işveren katkısı, yan haklar, izin ve gidiş-dönüş yol yükü dahildir.",
+    "tradeoffHeadline": "Denge: {netWinner} yılda +{netDiff} fazla öder, ama {hrWinner} saatte +{hrDiff} fazla kazandırır.",
+    "tradeoffSub": "İzin ve yol süresi eklendiğinde {hrWinner} harcanan saat başına daha yüksek getiri sağlar.",
+    "summaryHeaderTemplate": "İş Teklifi Karşılaştırması ({currency})",
+    "summaryLineTemplate": "{label}: Net {net}/yıl | {hr}/sa | Yılda {comHrs} saat yol"
+  },
+  "guide": {
+    "howHeading": "Gerçek Saatlik Değer Nasıl Hesaplanır?",
+    "howBody": "Toplam paket baz maaştan fazlasıdır. Hesaplayıcı; Baz + Nakit Prim + Hisse + İşveren Emeklilik Katkısı + Yıllık Yan Haklar toplamından yıllık yol giderlerini (ulaşım, yakıt, otopark) düşer. Zaman tarafında 52 haftadan ücretli izinleri çıkarıp gerçek çalışma haftalarına gidiş-dönüş yol saatlerini ekler.",
+    "factorsHeading": "Kabul Etmeden Önce Kontrol Edilecek Gizli Faktörler",
+    "factors": [
+      {
+        "lead": "Prim ve hisse kesinliği:",
+        "body": "Hak edişi (vesting) kesinleşmemiş startup opsiyonlarını ve performans primlerini garanti baz maaşa göre daha temkinli değerlendirin."
+      },
+      {
+        "lead": "Sağlık sigortası kesintileri:",
+        "body": "Kapsam ve muafiyet limitleri düşük olan planlar tek bir sağlık harcamasında yüksek ek maliyet doğurabilir."
+      },
+      {
+        "lead": "Kariyer büyüme ivmesi:",
+        "body": "Yüksek talep gören beceriler kazanacağınız bir ekip, 24-36 ay içinde biraz daha düşük başlangıç saatlik ücretini fazlasıyla telafi edebilir."
+      }
+    ],
+    "faqHeading": "Sıkça Sorulan Sorular",
+    "faqs": [
+      {
+        "q": "Yol süresi neden saatlik ücrete eklenir?",
+        "a": "Haftada 4 gün günde 90 dakikalık gidiş-dönüş yolu 47 çalışma haftasında yılda 282 saat ücretsiz zaman demektir — bu 7 tam çalışma haftasından fazladır."
+      },
+      {
+        "q": "Hem yıllık izni hem resmi tatilleri yazmalı mıyım?",
+        "a": "Evet — karşılaştırmanın adil olması için her iki teklifte de yıllık izin ve ücretli resmi tatil günlerini aynı şekilde toplayıp girin."
+      }
+    ]
+  }
+}

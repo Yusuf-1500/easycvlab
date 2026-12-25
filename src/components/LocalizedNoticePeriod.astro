@@ -1,0 +1,280 @@
+---
+import ToolLayout from '../layouts/ToolLayout.astro';
+import { SITE } from '../data/site';
+import { getToolPageHref, getToolPageMessages } from '../i18n/toolPages';
+import type { Locale } from '../i18n/config';
+import type { NoticePeriodMessages } from '../i18n/toolPagesTypes';
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const m = getToolPageMessages<NoticePeriodMessages>('notice-period-calculator', locale);
+const isDefault = locale === 'en';
+const pageUrl = isDefault
+  ? `${SITE.url}/tools/notice-period-calculator/`
+  : `${SITE.url}/${locale}/tools/notice-period-calculator/`;
+
+const schema = {
+  '@context': 'https://schema.org',
+  '@type': 'SoftwareApplication',
+  name: m.meta.schemaName,
+  applicationCategory: 'BusinessApplication',
+  operatingSystem: 'Any (Web Browser)',
+  inLanguage: locale,
+  offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
+  url: pageUrl,
+  description: m.meta.schemaDescription,
+};
+
+const nextSteps = m.nextSteps.map((s) => ({
+  title: s.title,
+  desc: s.desc,
+  href: getToolPageHref(s.key, locale),
+}));
+
+const resignHref = getToolPageHref('resignation-letter-generator', locale);
+const discIdx = m.workspace.disclaimerTemplate.indexOf('{tool}');
+const discParts: [string, string] | null =
+  discIdx === -1
+    ? null
+    : [
+        m.workspace.disclaimerTemplate.slice(0, discIdx),
+        m.workspace.disclaimerTemplate.slice(discIdx + 6),
+      ];
+
+const clientI18n = {
+  locale,
+  endNoteShiftedTemplate: m.workspace.endNoteShiftedTemplate,
+  endNoteDefault: m.workspace.endNoteDefault,
+};
+---
+
+<ToolLayout
+  lang={locale}
+  title={m.meta.title}
+  description={m.meta.description}
+  heading={m.meta.heading}
+  summary={m.meta.summary}
+  breadcrumbLabel={m.meta.breadcrumbLabel}
+  privacyNote={m.meta.privacyNote}
+  nextStepHeading={m.meta.nextStepHeading}
+  nextSteps={nextSteps}
+  schema={schema}
+>
+  <div slot="workspace" class="grid gap-8 lg:grid-cols-12">
+    <form class="space-y-4 rounded-xl border border-slate-200 bg-white p-6 shadow-xs lg:col-span-5">
+      <div>
+        <label for="np-start" class="block text-xs font-bold uppercase tracking-wider text-slate-700">{m.workspace.startDateLabel}</label>
+        <input id="np-start" type="date" dir="ltr" class="mt-1.5 w-full rounded-lg border border-slate-300 px-3 py-2 text-sm focus:border-blue-500 focus:outline-none" />
+      </div>
+
+      <div>
+        <label for="np-preset" class="block text-xs font-bold uppercase tracking-wider text-slate-700">{m.workspace.presetLabel}</label>
+        <select id="np-preset" class="mt-1.5 w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm focus:border-blue-500 focus:outline-none">
+          <option value="d:14">{m.workspace.presets.d14}</option>
+          <option value="d:30">{m.workspace.presets.d30}</option>
+          <option value="m:1" selected>{m.workspace.presets.m1}</option>
+          <option value="d:42">{m.workspace.presets.d42}</option>
+          <option value="m:2">{m.workspace.presets.m2}</option>
+          <option value="m:3">{m.workspace.presets.m3}</option>
+          <option value="custom">{m.workspace.presets.custom}</option>
+        </select>
+      </div>
+
+      <div id="np-custom-wrap" class="hidden">
+        <label for="np-custom-days" class="block text-xs font-bold text-slate-700">{m.workspace.customDaysLabel}</label>
+        <input id="np-custom-days" type="number" dir="ltr" min="1" max="365" value="28" class="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2 text-sm focus:border-blue-500 focus:outline-none" />
+      </div>
+
+      <label class="flex items-center gap-2 text-sm text-slate-700">
+        <input id="np-adjust" type="checkbox" checked class="h-4 w-4 rounded border-slate-300 text-blue-600" />
+        <span>{m.workspace.adjustWeekendLabel}</span>
+      </label>
+    </form>
+
+    <div class="space-y-4 lg:col-span-7">
+      <div class="rounded-xl border border-blue-200 bg-blue-50/50 p-6 shadow-xs">
+        <p class="text-xs font-bold uppercase tracking-wider text-blue-700">{m.workspace.finalDayHeading}</p>
+        <p id="np-end-date" class="mt-2 text-3xl font-extrabold text-slate-900">-</p>
+        <p id="np-end-note" class="mt-2 text-xs text-slate-600"></p>
+      </div>
+
+      <div class="grid gap-4 sm:grid-cols-3">
+        <div class="rounded-xl border border-slate-200 bg-white p-5 shadow-xs">
+          <p class="text-xs font-bold uppercase tracking-wider text-slate-500">{m.workspace.calDaysLabel}</p>
+          <p id="np-cal-days" dir="ltr" class="mt-2 inline-block text-2xl font-extrabold text-slate-900">0</p>
+        </div>
+        <div class="rounded-xl border border-slate-200 bg-white p-5 shadow-xs">
+          <p class="text-xs font-bold uppercase tracking-wider text-slate-500">{m.workspace.workDaysLabel}</p>
+          <p id="np-work-days" dir="ltr" class="mt-2 inline-block text-2xl font-extrabold text-emerald-700">0</p>
+        </div>
+        <div class="rounded-xl border border-slate-200 bg-white p-5 shadow-xs">
+          <p class="text-xs font-bold uppercase tracking-wider text-slate-500">{m.workspace.nextStartLabel}</p>
+          <p id="np-next-start" class="mt-2 text-base font-extrabold text-slate-900">-</p>
+        </div>
+      </div>
+
+      <p class="rounded-xl border border-slate-200 bg-white p-4 text-xs leading-relaxed text-slate-600">
+        {discParts ? (
+          <>
+            {discParts[0]}
+            <a href={resignHref} class="font-semibold text-blue-600 underline">{m.workspace.resignationToolText}</a>
+            {discParts[1]}
+          </>
+        ) : (
+          m.workspace.disclaimerTemplate
+        )}
+      </p>
+    </div>
+  </div>
+
+  <div slot="guide" class="space-y-6">
+    {m.guide.sections.map((sec) => (
+      <section>
+        <h2 class="text-2xl font-bold text-slate-900">{sec.heading}</h2>
+        <p class="mt-2">{sec.body}</p>
+      </section>
+    ))}
+  </div>
+
+  <script type="application/json" id="np-i18n" set:html={JSON.stringify(clientI18n).replaceAll('<', '\\u003c')} />
+
+  <script>
+    interface NoticeI18n {
+      locale: string;
+      endNoteShiftedTemplate: string;
+      endNoteDefault: string;
+    }
+
+    const i18nEl = document.getElementById('np-i18n');
+    const i18n = JSON.parse(i18nEl?.textContent || '{}') as NoticeI18n;
+    const rawLocale = i18n.locale || 'en';
+    const dateLocale = rawLocale === 'ar' ? 'ar-u-nu-latn' : rawLocale;
+
+    const startEl = document.getElementById('np-start') as HTMLInputElement;
+    const presetEl = document.getElementById('np-preset') as HTMLSelectElement;
+    const customWrap = document.getElementById('np-custom-wrap') as HTMLDivElement;
+    const customDaysEl = document.getElementById('np-custom-days') as HTMLInputElement;
+    const adjustEl = document.getElementById('np-adjust') as HTMLInputElement;
+    const endDateEl = document.getElementById('np-end-date') as HTMLParagraphElement;
+    const endNoteEl = document.getElementById('np-end-note') as HTMLParagraphElement;
+    const calDaysEl = document.getElementById('np-cal-days') as HTMLParagraphElement;
+    const workDaysEl = document.getElementById('np-work-days') as HTMLParagraphElement;
+    const nextStartEl = document.getElementById('np-next-start') as HTMLParagraphElement;
+
+    const pad = (n: number) => String(n).padStart(2, '0');
+    const now = new Date();
+    startEl.value = `${now.getFullYear()}-${pad(now.getMonth() + 1)}-${pad(now.getDate())}`;
+
+    const parseLocal = (iso: string): Date => {
+      const [y, m, d] = iso.split('-').map(Number);
+      return new Date(y, (m || 1) - 1, d || 1);
+    };
+
+    const addMonthsSafe = (date: Date, months: number): Date => {
+      const res = new Date(date.getFullYear(), date.getMonth() + months, date.getDate());
+      const expected = ((date.getMonth() + months) % 12 + 12) % 12;
+      if (res.getMonth() !== expected) {
+        res.setDate(0);
+      }
+      return res;
+    };
+
+    const fmtDate = (d: Date) => {
+      try {
+        return d.toLocaleDateString(dateLocale, {
+          weekday: 'short',
+          year: 'numeric',
+          month: 'long',
+          day: 'numeric',
+          numberingSystem: 'latn',
+        });
+      } catch {
+        return d.toLocaleDateString('en-US', {
+          weekday: 'short',
+          year: 'numeric',
+          month: 'long',
+          day: 'numeric',
+        });
+      }
+    };
+
+    const fmtShort = (d: Date) => {
+      try {
+        return d.toLocaleDateString(dateLocale, {
+          weekday: 'short',
+          month: 'short',
+          day: 'numeric',
+          numberingSystem: 'latn',
+        });
+      } catch {
+        return d.toLocaleDateString('en-US', {
+          weekday: 'short',
+          month: 'short',
+          day: 'numeric',
+        });
+      }
+    };
+
+    const calc = () => {
+      if (!startEl.value) return;
+      const start = parseLocal(startEl.value);
+      const val = presetEl.value;
+      customWrap.classList.toggle('hidden', val !== 'custom');
+
+      let rawEnd = new Date(start.getTime());
+      if (val === 'custom') {
+        const days = Math.max(1, Math.min(365, Number(customDaysEl.value) || 14));
+        rawEnd.setDate(rawEnd.getDate() + days);
+      } else if (val.startsWith('d:')) {
+        rawEnd.setDate(rawEnd.getDate() + Number(val.slice(2)));
+      } else if (val.startsWith('m:')) {
+        rawEnd = addMonthsSafe(start, Number(val.slice(2)));
+      }
+
+      let shifted = false;
+      const finalDay = new Date(rawEnd.getTime());
+      if (adjustEl.checked) {
+        if (finalDay.getDay() === 6) {
+          finalDay.setDate(finalDay.getDate() - 1);
+          shifted = true;
+        } else if (finalDay.getDay() === 0) {
+          finalDay.setDate(finalDay.getDate() - 2);
+          shifted = true;
+        }
+      }
+
+      const calDiff = Math.round((finalDay.getTime() - start.getTime()) / (1000 * 60 * 60 * 24));
+      let weekdays = 0;
+      const cursor = new Date(start.getTime());
+      while (cursor < finalDay) {
+        cursor.setDate(cursor.getDate() + 1);
+        const dow = cursor.getDay();
+        if (dow !== 0 && dow !== 6) weekdays++;
+      }
+
+      const nextStart = new Date(finalDay.getTime());
+      nextStart.setDate(nextStart.getDate() + 1);
+      while (nextStart.getDay() === 0 || nextStart.getDay() === 6) {
+        nextStart.setDate(nextStart.getDate() + 1);
+      }
+
+      endDateEl.textContent = fmtDate(finalDay);
+      endNoteEl.textContent = shifted
+        ? i18n.endNoteShiftedTemplate.replaceAll('{rawDate}', fmtDate(rawEnd))
+        : i18n.endNoteDefault;
+      calDaysEl.textContent = String(Math.max(0, calDiff));
+      workDaysEl.textContent = String(Math.max(0, weekdays));
+      nextStartEl.textContent = fmtShort(nextStart);
+    };
+
+    [startEl, presetEl, customDaysEl, adjustEl].forEach((el) => {
+      el.addEventListener('input', calc);
+      el.addEventListener('change', calc);
+    });
+
+    calc();
+  </script>
+</ToolLayout>

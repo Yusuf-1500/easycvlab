@@ -7,6 +7,8 @@ export const LOCALIZED_TOOL_SLUGS: LocalizedToolSlug[] = [
   'global-gpa-converter',
   'ats-keyword-matcher',
   'pdf-ats-simulator',
+  'notice-period-calculator',
+  'job-offer-comparator',
 ];
 
 const toolPageModules = import.meta.glob<{ default?: unknown }>(

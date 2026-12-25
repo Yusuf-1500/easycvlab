@@ -1,0 +1,109 @@
+{
+  "code": "fr",
+  "slug": "job-offer-comparator",
+  "meta": {
+    "title": "Comparateur d'Offres d'Emploi - Valeur Réelle A vs. B",
+    "description": "Comparez deux offres au-delà du salaire de base : prime, actions, abondement, avantages, congés, télétravail et heures de trajet.",
+    "heading": "Comparateur d'Offres d'Emploi (A vs. B)",
+    "summary": "Un salaire affiché plus élevé ne signifie pas toujours un meilleur taux horaire réel. Comparez rémunération globale, coûts de trajet et taux horaire effectif.",
+    "breadcrumbLabel": "Comparateur d'Offres",
+    "privacyNote": "Calcul 100% local - vos données salariales restent dans ce navigateur",
+    "nextStepHeading": "Étape suivante recommandée",
+    "schemaName": "Comparateur d'Offres d'Emploi",
+    "schemaDescription": "Comparateur côte à côte Offre A vs. B intégrant fixe, prime, actions, abondement, avantages, congés, transport et taux horaire réel."
+  },
+  "nextSteps": [
+    {
+      "key": "salary-to-hourly-converter",
+      "title": "Convertisseur salaire en taux horaire",
+      "desc": "Décomposez l'offre gagnante en paie mensuelle, bimensuelle, journalière et horaire."
+    },
+    {
+      "key": "notice-period-calculator",
+      "title": "Calculateur de préavis",
+      "desc": "Vérifiez votre dernier jour travaillé avant de négocier votre prise de poste."
+    },
+    {
+      "key": "freelance-rate-calculator",
+      "title": "Calculateur de tarif freelance",
+      "desc": "Comparez le CDI au tarif journalier nécessaire en indépendant."
+    }
+  ],
+  "workspace": {
+    "currencyLabel": "Devise",
+    "sampleBtn": "Charger un exemple",
+    "copyBtn": "Copier le résumé",
+    "copiedBtn": "Copié !",
+    "winnerHeading": "Résultat comparatif",
+    "kpiNetLabel": "Net annuel (A vs B)",
+    "kpiHourlyLabel": "Taux horaire réel (trajet incl.)",
+    "kpiCommuteHrsLabel": "Heures de trajet / an",
+    "kpiCommuteCostLabel": "Coût de trajet / an",
+    "hourlyUnit": "/h",
+    "hoursUnit": "h",
+    "shortHourUnit": "/h",
+    "defaultAName": "Offre A (Hybride)",
+    "defaultBName": "Offre B (Télétravail)",
+    "sampleAName": "Offre A (Présentiel / Hybride)",
+    "sampleBName": "Offre B (Télétravail)",
+    "fallbackOfferTemplate": "Offre {letter}",
+    "ariaALabel": "Libellé Offre A",
+    "ariaBLabel": "Libellé Offre B",
+    "fields": {
+      "base": "Salaire fixe annuel",
+      "bonus": "Prime annuelle brute",
+      "equity": "Actions / Equity annuel",
+      "match": "Abondement retraite (% fixe)",
+      "benefits": "Avantages / primes annuels",
+      "pto": "Jours de congés payés / an",
+      "hours": "Heures travaillées / sem.",
+      "office": "Jours sur site / sem.",
+      "commuteMin": "Trajet (min aller-retour)",
+      "commuteCost": "Coût mensuel de transport"
+    },
+    "barsHeading": "Comparaison visuelle détaillée",
+    "barGross": "Rémunération brute totale (annuelle)",
+    "barNet": "Rémunération après frais de trajet",
+    "barHourly": "Taux horaire effectif réel",
+    "barHours": "Heures engagées / an (moins = mieux)",
+    "disclaimer": "Avertissement : Estimation avant impôts à titre indicatif. Ne modélise ni tranches fiscales, ni coût de la vie, ni risque d'acquisition d'actions.",
+    "tiedHeadline": "Les deux offres sont quasiment à égalité sur le net et le taux horaire.",
+    "tiedSub": "Départagez-les selon la progression, le management, la stabilité et la flexibilité.",
+    "clearWinnerHeadline": "{winner} l'emporte en valeur totale (+{netDiff}/an) et en taux horaire réel (+{hrDiff}/h).",
+    "clearWinnerSub": "Inclut prime, actions, abondement, avantages, congés et charge du trajet aller-retour.",
+    "tradeoffHeadline": "Compromis : {netWinner} verse +{netDiff}/an de plus, mais {hrWinner} paie +{hrDiff}/h de plus.",
+    "tradeoffSub": "{hrWinner} offre une meilleure rémunération par heure engagée après congés et trajets.",
+    "summaryHeaderTemplate": "Comparaison d'offres ({currency})",
+    "summaryLineTemplate": "{label} : Net {net}/an | {hr}/h | {comHrs} h trajet/an"
+  },
+  "guide": {
+    "howHeading": "Comment nous calculons le taux horaire réel",
+    "howBody": "La rémunération globale dépasse le salaire fixe. Nous additionnons Fixe + Prime + Actions + Abondement + Avantages puis déduisons le coût annuel des trajets. Côté temps, les congés payés sont soustraits des 52 semaines avant d'ajouter les trajets aller-retour.",
+    "factorsHeading": "Facteurs cachés à vérifier avant d'accepter",
+    "factors": [
+      {
+        "lead": "Certitude des primes et actions :",
+        "body": "Privilégiez une approche prudente sur les actions non acquises et primes variables par rapport au salaire garanti."
+      },
+      {
+        "lead": "Frais de santé :",
+        "body": "Une mutuelle ou couverture à faibles cotisations mais fortes franchises peut coûter cher en cas de soins."
+      },
+      {
+        "lead": "Trajectoire de carrière :",
+        "body": "Un taux horaire légèrement inférieur avec un fort apprentissage paie souvent plus vite sur 24 à 36 mois."
+      }
+    ],
+    "faqHeading": "Questions fréquentes",
+    "faqs": [
+      {
+        "q": "Pourquoi inclure le temps de transport ?",
+        "a": "90 minutes quotidiennes 4 jours/semaine sur 47 semaines représentent 282 heures non payées par an — soit plus de 7 semaines complètes."
+      },
+      {
+        "q": "Faut-il inclure congés et jours fériés ?",
+        "a": "Oui — additionnez-les de la même manière pour l'Offre A et l'Offre B afin de comparer des bases identiques."
+      }
+    ]
+  }
+}

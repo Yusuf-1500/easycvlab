@@ -3,7 +3,9 @@ export type LocalizedToolSlug =
   | 'salary-to-hourly-converter'
   | 'global-gpa-converter'
   | 'ats-keyword-matcher'
-  | 'pdf-ats-simulator';
+  | 'pdf-ats-simulator'
+  | 'notice-period-calculator'
+  | 'job-offer-comparator';
 
 export interface PhotoCropperPresetText {
   optionLabel: string;
@@ -408,6 +410,129 @@ export interface PdfAtsSimulatorMessages {
     fixHeading: string;
     fixItems: string[];
     matcherToolText: string;
+    faqHeading: string;
+    faqs: { q: string; a: string }[];
+  };
+}
+
+export interface NoticePeriodMessages {
+  code: string;
+  slug: 'notice-period-calculator';
+  meta: {
+    title: string;
+    description: string;
+    heading: string;
+    summary: string;
+    breadcrumbLabel: string;
+    privacyNote: string;
+    nextStepHeading: string;
+    schemaName: string;
+    schemaDescription: string;
+  };
+  nextSteps: {
+    key: 'resignation-letter-generator' | 'salary-to-hourly-converter' | 'job-offer-comparator';
+    title: string;
+    desc: string;
+  }[];
+  workspace: {
+    startDateLabel: string;
+    presetLabel: string;
+    presets: {
+      d14: string;
+      d30: string;
+      m1: string;
+      d42: string;
+      m2: string;
+      m3: string;
+      custom: string;
+    };
+    customDaysLabel: string;
+    adjustWeekendLabel: string;
+    finalDayHeading: string;
+    endNoteShiftedTemplate: string;
+    endNoteDefault: string;
+    calDaysLabel: string;
+    workDaysLabel: string;
+    nextStartLabel: string;
+    disclaimerTemplate: string;
+    resignationToolText: string;
+  };
+  guide: {
+    sections: { heading: string; body: string }[];
+  };
+}
+
+export interface JobOfferComparatorMessages {
+  code: string;
+  slug: 'job-offer-comparator';
+  meta: {
+    title: string;
+    description: string;
+    heading: string;
+    summary: string;
+    breadcrumbLabel: string;
+    privacyNote: string;
+    nextStepHeading: string;
+    schemaName: string;
+    schemaDescription: string;
+  };
+  nextSteps: {
+    key: 'salary-to-hourly-converter' | 'notice-period-calculator' | 'freelance-rate-calculator';
+    title: string;
+    desc: string;
+  }[];
+  workspace: {
+    currencyLabel: string;
+    sampleBtn: string;
+    copyBtn: string;
+    copiedBtn: string;
+    winnerHeading: string;
+    kpiNetLabel: string;
+    kpiHourlyLabel: string;
+    kpiCommuteHrsLabel: string;
+    kpiCommuteCostLabel: string;
+    hourlyUnit: string;
+    hoursUnit: string;
+    shortHourUnit: string;
+    defaultAName: string;
+    defaultBName: string;
+    sampleAName: string;
+    sampleBName: string;
+    fallbackOfferTemplate: string;
+    ariaALabel: string;
+    ariaBLabel: string;
+    fields: {
+      base: string;
+      bonus: string;
+      equity: string;
+      match: string;
+      benefits: string;
+      pto: string;
+      hours: string;
+      office: string;
+      commuteMin: string;
+      commuteCost: string;
+    };
+    barsHeading: string;
+    barGross: string;
+    barNet: string;
+    barHourly: string;
+    barHours: string;
+    disclaimer: string;
+    tiedHeadline: string;
+    tiedSub: string;
+    clearWinnerHeadline: string;
+    clearWinnerSub: string;
+    tradeoffHeadline: string;
+    tradeoffSub: string;
+    summaryHeaderTemplate: string;
+    summaryLineTemplate: string;
+  };
+  guide: {
+    howHeading: string;
+    howBody: string;
+    factorsHeading: string;
+    factors: { lead: string; body: string }[];
     faqHeading: string;
     faqs: { q: string; a: string }[];
   };

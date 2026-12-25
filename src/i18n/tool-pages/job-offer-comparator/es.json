@@ -1,0 +1,109 @@
+{
+  "code": "es",
+  "slug": "job-offer-comparator",
+  "meta": {
+    "title": "Comparador de Ofertas Laborales - Valor Real Oferta A vs. B",
+    "description": "Compara dos ofertas de trabajo más allá del salario base: bono anual, acciones, aportación patronal, beneficios, vacaciones y horas de desplazamiento.",
+    "heading": "Comparador de Ofertas Laborales (A vs. B)",
+    "summary": "Un sueldo bruto más alto no siempre implica más dinero por hora trabajada. Introduce dos ofertas para comparar compensación total, gastos de transporte y valor real por hora.",
+    "breadcrumbLabel": "Comparador de Ofertas",
+    "privacyNote": "Cálculo 100% local - tus cifras nunca salen de este navegador",
+    "nextStepHeading": "Siguiente paso sugerido",
+    "schemaName": "Comparador de Ofertas Laborales",
+    "schemaDescription": "Calculadora comparativa Oferta A vs. B con salario base, bono, equity, aportaciones, beneficios, vacaciones, transporte y tarifa real por hora."
+  },
+  "nextSteps": [
+    {
+      "key": "salary-to-hourly-converter",
+      "title": "Conversor de salario a hora",
+      "desc": "Desglosa la oferta ganadora en pago mensual, bisemanal, diario y por hora."
+    },
+    {
+      "key": "notice-period-calculator",
+      "title": "Calculadora de preaviso",
+      "desc": "Confirma tu último día laboral antes de negociar tu nueva fecha de inicio."
+    },
+    {
+      "key": "freelance-rate-calculator",
+      "title": "Calculadora de tarifa freelance",
+      "desc": "Compara el contrato fijo con lo que necesitarías cobrar como autónomo."
+    }
+  ],
+  "workspace": {
+    "currencyLabel": "Divisa",
+    "sampleBtn": "Cargar ejemplo",
+    "copyBtn": "Copiar resumen",
+    "copiedBtn": "¡Copiado!",
+    "winnerHeading": "Resumen de comparación",
+    "kpiNetLabel": "Anual neto (A vs B)",
+    "kpiHourlyLabel": "Hora real (con viaje)",
+    "kpiCommuteHrsLabel": "Horas de viaje / año",
+    "kpiCommuteCostLabel": "Gasto de viaje / año",
+    "hourlyUnit": "/h",
+    "hoursUnit": "h",
+    "shortHourUnit": "/h",
+    "defaultAName": "Oferta A (Híbrida)",
+    "defaultBName": "Oferta B (Remota)",
+    "sampleAName": "Oferta A (Híbrida)",
+    "sampleBName": "Oferta B (Remota)",
+    "fallbackOfferTemplate": "Oferta {letter}",
+    "ariaALabel": "Etiqueta Oferta A",
+    "ariaBLabel": "Etiqueta Oferta B",
+    "fields": {
+      "base": "Salario base anual",
+      "bonus": "Bono anual en efectivo",
+      "equity": "Acciones / Equity anual",
+      "match": "Aportación jubilación (% base)",
+      "benefits": "Beneficios / ayudas anuales",
+      "pto": "Días pagados libres / año",
+      "hours": "Horas de trabajo / semana",
+      "office": "Días en oficina / semana",
+      "commuteMin": "Viaje (min ida y vuelta)",
+      "commuteCost": "Coste mensual de viaje"
+    },
+    "barsHeading": "Desglose visual lado a lado",
+    "barGross": "Compensación total bruta (anual)",
+    "barNet": "Compensación tras gasto de viaje",
+    "barHourly": "Valor efectivo real por hora",
+    "barHours": "Horas totales comprometidas / año (menos = mejor)",
+    "disclaimer": "Aviso: Estimación informativa antes de impuestos. No modela tramos fiscales progresivos, coste de vida, riesgo de consolidación ni seguros médicos.",
+    "tiedHeadline": "Ambas ofertas están prácticamente empatadas en dinero y valor por hora.",
+    "tiedSub": "Compara crecimiento, liderazgo, estabilidad y flexibilidad para decidir.",
+    "clearWinnerHeadline": "{winner} gana en valor total (+{netDiff}/año) y en pago real por hora (+{hrDiff}/h).",
+    "clearWinnerSub": "Incluye bono, acciones, aportaciones, beneficios, vacaciones y carga del desplazamiento.",
+    "tradeoffHeadline": "Compromiso: {netWinner} paga +{netDiff}/año más, pero {hrWinner} paga +{hrDiff}/h más.",
+    "tradeoffSub": "{hrWinner} ofrece mayor ingreso por hora comprometida al contar vacaciones y traslados.",
+    "summaryHeaderTemplate": "Comparación de ofertas ({currency})",
+    "summaryLineTemplate": "{label}: Neto {net}/año | {hr}/h | {comHrs} h viaje/año"
+  },
+  "guide": {
+    "howHeading": "Cómo calculamos el valor real por hora",
+    "howBody": "La compensación total supera al salario base. Sumamos Base + Bono + Acciones + Aportación de jubilación + Beneficios y restamos el coste anual de transporte. En tiempo, restamos vacaciones de 52 semanas y sumamos horas de ida y vuelta.",
+    "factorsHeading": "Factores ocultos antes de aceptar",
+    "factors": [
+      {
+        "lead": "Seguridad de bonos y acciones:",
+        "body": "Valora opciones de startup sin consolidar o bonos variables de forma más conservadora que el sueldo fijo."
+      },
+      {
+        "lead": "Deducibles de salud:",
+        "body": "Un seguro médico con cuotas bajas pero copagos altos puede encarecer mucho un año con imprevistos."
+      },
+      {
+        "lead": "Crecimiento profesional:",
+        "body": "Una tarifa por hora algo menor en un equipo donde aprendes habilidades demandadas suele compensar en 24-36 meses."
+      }
+    ],
+    "faqHeading": "Preguntas frecuentes",
+    "faqs": [
+      {
+        "q": "¿Por qué incluir el tiempo de viaje?",
+        "a": "90 minutos diarios de traslado 4 días por semana durante 47 semanas equivalen a 282 horas no pagadas al año — más de 7 semanas laborales completas."
+      },
+      {
+        "q": "¿Sumo vacaciones y festivos en días pagados libres?",
+        "a": "Sí — suma ambos de manera coherente en Oferta A y Oferta B para que la comparación sea justa."
+      }
+    ]
+  }
+}

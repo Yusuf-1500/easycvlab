@@ -1,0 +1,67 @@
+{
+  "code": "de",
+  "slug": "notice-period-calculator",
+  "meta": {
+    "title": "Kündigungsfrist-Rechner - Exakten letzten Arbeitstag berechnen",
+    "description": "Gib Kündigungsdatum und vertragliche Frist (2 Wochen, 30 Tage, 1-3 Monate oder frei wählbar) ein, um den letzten Arbeitstag und verbleibende Werktage zu berechnen.",
+    "heading": "Kündigungsfrist-Rechner (Letzter Arbeitstag)",
+    "summary": "Plane deinen Wechsel sauber, bevor du die Kündigung abgibst. Wähle Datum und Vertragsfrist, um letzten Arbeitstag und verbleibende Werktage sofort zu sehen.",
+    "breadcrumbLabel": "Kündigungsfrist-Rechner",
+    "privacyNote": "100% lokale Datumsberechnung - keine Daten verlassen den Browser",
+    "nextStepHeading": "Empfohlener nächster Schritt",
+    "schemaName": "Kündigungsfrist-Rechner",
+    "schemaDescription": "Berechnet den letzten Arbeitstag, verbleibende Werktage und Kalendertage für 2 Wochen, 30 Tage, 1-3 Monate oder individuelle Kündigungsfristen."
+  },
+  "nextSteps": [
+    {
+      "key": "resignation-letter-generator",
+      "title": "Kündigungsschreiben-Generator",
+      "desc": "Erstelle ein professionelles Kündigungsschreiben mit deinem exakten Enddatum."
+    },
+    {
+      "key": "salary-to-hourly-converter",
+      "title": "Gehalt-in-Stundenlohn-Rechner",
+      "desc": "Rechne dein neues Jahresgehalt in Monats-, Tages- und Stundenlohn um."
+    },
+    {
+      "key": "job-offer-comparator",
+      "title": "Jobangebots-Vergleich",
+      "desc": "Vergleiche Angebot A vs. B inklusive Bonus, Urlaub, Remote-Vorteil und Pendelzeit."
+    }
+  ],
+  "workspace": {
+    "startDateLabel": "Datum der Kündigung",
+    "presetLabel": "Dauer der Kündigungsfrist",
+    "presets": {
+      "d14": "2 Wochen (14 Kalendertage)",
+      "d30": "30 Kalendertage",
+      "m1": "1 Kalendermonat",
+      "d42": "6 Wochen (42 Kalendertage)",
+      "m2": "2 Kalendermonate",
+      "m3": "3 Kalendermonate",
+      "custom": "Eigene Kalendertage"
+    },
+    "customDaysLabel": "Eigene Tage",
+    "adjustWeekendLabel": "Fällt das Ende auf Sa/So, auf Freitag vorziehen",
+    "finalDayHeading": "Voraussichtlicher letzter Arbeitstag",
+    "endNoteShiftedTemplate": "Das reine Kalenderende ({rawDate}) fiel auf ein Wochenende und wurde auf Freitag vorgezogen.",
+    "endNoteDefault": "Wochenenden sind aus den Werktagen ausgeschlossen; Feiertage werden nicht modelliert.",
+    "calDaysLabel": "Kalendertage",
+    "workDaysLabel": "Werktage (Mo-Fr)",
+    "nextStartLabel": "Möglicher Starttermin",
+    "disclaimerTemplate": "Hinweis: Manche Verträge zählen erst zum Monatsende (z. B. „zum Ende eines Kalendermonats“). Prüfe stets deinen Arbeitsvertrag und erstelle dein Schreiben mit dem {tool}.",
+    "resignationToolText": "Kündigungsschreiben-Generator"
+  },
+  "guide": {
+    "sections": [
+      {
+        "heading": "Kalendermonate vs. feste Tageszahl",
+        "body": "Ein Kalendermonat ab dem 10. März endet regulär am 10. April, während 30 Tage genau 30 Kalendertage zählen. Achte genau darauf, ob dein Vertrag Wochen, Tage oder volle Monate zum Monatsende nennt."
+      },
+      {
+        "heading": "Wochenenden, Feiertage und Starttermin",
+        "body": "Fällt der letzte Tag auf ein Wochenende, sorgt der Wechsel auf Freitag für eine klare Übergabe. Ziehe gesetzliche Feiertage manuell ab, bevor du deinen neuen Starttermin bestätigst."
+      }
+    ]
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "code": "en",
+  "slug": "job-offer-comparator",
+  "meta": {
+    "title": "Job Offer Comparator - Compare Offer A vs. Offer B Real Value",
+    "description": "Compare two job offers side by side beyond base salary. Factor in annual bonus, equity, employer match, benefits, PTO days, remote savings, and commute hours.",
+    "heading": "Job Offer Comparator (Offer A vs. B)",
+    "summary": "A higher headline salary does not always mean more money per hour worked. Enter two offers side by side to compare total compensation, commute costs, and true effective hourly value.",
+    "breadcrumbLabel": "Job Offer Comparator",
+    "privacyNote": "100% local calculation - your salary figures never leave this browser",
+    "nextStepHeading": "Suggested Next Step",
+    "schemaName": "Job Offer Comparator",
+    "schemaDescription": "Side-by-side Job Offer A vs. Offer B calculator comparing base salary, bonus, equity, retirement match, benefits, PTO days, commute costs, and real effective hourly value."
+  },
+  "nextSteps": [
+    {
+      "key": "salary-to-hourly-converter",
+      "title": "Salary to Hourly Converter",
+      "desc": "Break down the winning annual offer into monthly, bi-weekly, daily, and hourly pay."
+    },
+    {
+      "key": "notice-period-calculator",
+      "title": "Notice Period Calculator",
+      "desc": "Check your exact last working day before negotiating your new start date."
+    },
+    {
+      "key": "freelance-rate-calculator",
+      "title": "Freelance Rate Calculator",
+      "desc": "Compare a full-time salary offer against what you would need to charge as a contractor."
+    }
+  ],
+  "workspace": {
+    "currencyLabel": "Currency",
+    "sampleBtn": "Load Sample Tradeoff",
+    "copyBtn": "Copy Summary",
+    "copiedBtn": "Copied!",
+    "winnerHeading": "Comparison Headline",
+    "kpiNetLabel": "Net Annual (A vs B)",
+    "kpiHourlyLabel": "Real Hourly (incl. Commute)",
+    "kpiCommuteHrsLabel": "Annual Commute Hours",
+    "kpiCommuteCostLabel": "Annual Commute Cost",
+    "hourlyUnit": "/hr",
+    "hoursUnit": "hrs",
+    "shortHourUnit": "/h",
+    "defaultAName": "Offer A (Hybrid)",
+    "defaultBName": "Offer B (Remote)",
+    "sampleAName": "Offer A (Onsite Hybrid)",
+    "sampleBName": "Offer B (Remote)",
+    "fallbackOfferTemplate": "Offer {letter}",
+    "ariaALabel": "Offer A label",
+    "ariaBLabel": "Offer B label",
+    "fields": {
+      "base": "Annual Base Salary",
+      "bonus": "Annual Cash Bonus",
+      "equity": "Annual Equity / Stock",
+      "match": "Employer Match (% Base)",
+      "benefits": "Annual Stipends / Perks",
+      "pto": "Paid Days Off / Year",
+      "hours": "Work Hours / Week",
+      "office": "Office Days / Week",
+      "commuteMin": "Commute (Min Round-Trip)",
+      "commuteCost": "Monthly Commute Cost"
+    },
+    "barsHeading": "Visual Side-by-Side Breakdown",
+    "barGross": "Gross Total Compensation (Annual)",
+    "barNet": "Net Comp After Commute Cost",
+    "barHourly": "Real Effective Hourly Value",
+    "barHours": "Total Committed Hours / Year (Lower = Better)",
+    "disclaimer": "Disclaimer: Pre-tax informational estimate only. Does not model progressive tax brackets, cost-of-living index differences, vesting risk, or healthcare deductible plans. Not financial or tax advice.",
+    "tiedHeadline": "Both offers are virtually tied on cash and hourly value.",
+    "tiedSub": "Compare growth, manager quality, stability, and flexibility to break the tie.",
+    "clearWinnerHeadline": "{winner} wins both total value (+{netDiff}/yr) and real hourly pay (+{hrDiff}/hr).",
+    "clearWinnerSub": "Includes bonus, equity, employer match, benefits, PTO, and round-trip commute burden.",
+    "tradeoffHeadline": "Tradeoff: {netWinner} pays +{netDiff}/yr more, but {hrWinner} pays +{hrDiff}/hr more.",
+    "tradeoffSub": "{hrWinner} delivers stronger pay per committed hour once PTO and commute time are counted.",
+    "summaryHeaderTemplate": "Job Offer Comparison ({currency})",
+    "summaryLineTemplate": "{label}: Net {net}/yr | {hr}/hr | {comHrs} commute hrs/yr"
+  },
+  "guide": {
+    "howHeading": "How We Calculate Real Effective Hourly Value",
+    "howBody": "Total compensation is more than base salary. This calculator sums Base + Cash Bonus + Equity + Employer Retirement Match + Annual Stipends, then subtracts annual commuting costs (transit, fuel, parking). On the time side, it subtracts Paid Days Off (converted at 5 days per work week) from 52 weeks to compute actual working weeks, then adds round-trip commuting hours to produce total committed hours per year.",
+    "factorsHeading": "Hidden Factors to Check Before Accepting",
+    "factors": [
+      {
+        "lead": "Bonus & equity certainty:",
+        "body": "Treat unvested startup stock options or discretionary target bonuses more conservatively than guaranteed base salary."
+      },
+      {
+        "lead": "Health insurance deductibles:",
+        "body": "Especially in the US, lower monthly premiums with high out-of-pocket deductibles can cost thousands more in a single medical year."
+      },
+      {
+        "lead": "Career growth trajectory:",
+        "body": "A slightly lower hourly rate at a team where you gain high-demand skills can compound faster over 24 to 36 months."
+      }
+    ],
+    "faqHeading": "Frequently Asked Questions",
+    "faqs": [
+      {
+        "q": "Why include commute time in hourly pay?",
+        "a": "If an onsite job adds 90 minutes of daily commuting 4 days a week across 47 working weeks, that equals 282 extra unpaid hours per year — equivalent to more than 7 full work weeks."
+      },
+      {
+        "q": "Should I put both vacation and public holidays in Paid Days Off?",
+        "a": "Yes — add both vacation days and paid statutory holidays together consistently for Offer A and Offer B so working weeks are compared apples-to-apples."
+      }
+    ]
+  }
+}

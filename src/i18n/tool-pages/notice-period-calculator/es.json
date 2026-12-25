@@ -1,0 +1,67 @@
+{
+  "code": "es",
+  "slug": "notice-period-calculator",
+  "meta": {
+    "title": "Calculadora de Preaviso - Encuentra tu Último Día Laboral",
+    "description": "Introduce la fecha de renuncia y el periodo de preaviso (2 semanas, 30 días, 1 a 3 meses o personalizado) para calcular tu último día exacto de trabajo.",
+    "heading": "Calculadora de Fecha de Fin de Preaviso",
+    "summary": "Planifica tu transición con claridad antes de entregar tu carta de renuncia. Elige fecha y duración contractual para ver tu último día laboral y días hábiles restantes.",
+    "breadcrumbLabel": "Calculadora de Preaviso",
+    "privacyNote": "Cálculo de fechas 100% local - ningún dato sale del navegador",
+    "nextStepHeading": "Siguiente paso sugerido",
+    "schemaName": "Calculadora de Preaviso",
+    "schemaDescription": "Calcula tu último día laboral, días hábiles restantes y días naturales totales para preavisos de 2 semanas, 30 días, 1-3 meses o personalizados."
+  },
+  "nextSteps": [
+    {
+      "key": "resignation-letter-generator",
+      "title": "Generador de carta de renuncia",
+      "desc": "Redacta una carta profesional usando tu fecha exacta de finalización."
+    },
+    {
+      "key": "salary-to-hourly-converter",
+      "title": "Conversor de salario a hora",
+      "desc": "Convierte tu nueva oferta anual en pago mensual, diario y por hora."
+    },
+    {
+      "key": "job-offer-comparator",
+      "title": "Comparador de ofertas laborales",
+      "desc": "Compara dos ofertas incluyendo bonos, vacaciones, trabajo remoto y traslados."
+    }
+  ],
+  "workspace": {
+    "startDateLabel": "Fecha de aviso de renuncia",
+    "presetLabel": "Duración del preaviso",
+    "presets": {
+      "d14": "2 semanas (14 días naturales)",
+      "d30": "30 días naturales",
+      "m1": "1 mes natural",
+      "d42": "6 semanas (42 días naturales)",
+      "m2": "2 meses naturales",
+      "m3": "3 meses naturales",
+      "custom": "Días naturales personalizados"
+    },
+    "customDaysLabel": "Días personalizados",
+    "adjustWeekendLabel": "Si cae en sáb/dom, mover al viernes anterior",
+    "finalDayHeading": "Último día laboral estimado",
+    "endNoteShiftedTemplate": "La fecha bruta ({rawDate}) caía en fin de semana; ajustada al viernes.",
+    "endNoteDefault": "Fines de semana excluidos del conteo laborable; festivos no incluidos.",
+    "calDaysLabel": "Días naturales",
+    "workDaysLabel": "Días hábiles (lun-vie)",
+    "nextStartLabel": "Inicio sugerido",
+    "disclaimerTemplate": "Nota: Algunas legislaciones cuentan desde fin de mes o excluyen festivos oficiales. Confirma el texto exacto de tu contrato antes de avisar a tu nuevo empleador y redacta tu carta en {tool}.",
+    "resignationToolText": "Generador de carta de renuncia"
+  },
+  "guide": {
+    "sections": [
+      {
+        "heading": "Meses naturales vs. días fijos",
+        "body": "Un preaviso de 1 mes entregado el 10 de marzo suele terminar el 10 de abril, mientras que 30 días cuentan siempre 30 días exactos de calendario. Revisa si tu contrato indica semanas, días naturales o meses completos."
+      },
+      {
+        "heading": "Fines de semana, festivos y fecha de inicio",
+        "body": "Si el final cae en fin de semana, moverlo al viernes evita entregas incompletas. Resta manualmente los festivos locales antes de pactar tu fecha de incorporación."
+      }
+    ]
+  }
+}

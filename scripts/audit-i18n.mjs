@@ -15,6 +15,8 @@ const LOCALIZED_TOOL_SLUGS = [
   'global-gpa-converter',
   'ats-keyword-matcher',
   'pdf-ats-simulator',
+  'notice-period-calculator',
+  'job-offer-comparator',
 ];
 const ORIGIN = 'https://www.easycvlab.com';
 
@@ -242,6 +244,42 @@ for (const slug of LOCALIZED_TOOL_SLUGS) {
       }
       if (!parsed.guide?.fixItems?.[3]?.includes('{tool}')) {
         errors.push(`[PLACEHOLDER] tool-pages/${slug}/${f} guide.fixItems[3] icinde {tool} olmali`);
+      }
+    }
+    if (slug === 'notice-period-calculator') {
+      const w = parsed.workspace ?? {};
+      if (!w.endNoteShiftedTemplate?.includes('{rawDate}')) {
+        errors.push(`[PLACEHOLDER] tool-pages/${slug}/${f} workspace.endNoteShiftedTemplate icinde {rawDate} olmali`);
+      }
+      if (!w.disclaimerTemplate?.includes('{tool}')) {
+        errors.push(`[PLACEHOLDER] tool-pages/${slug}/${f} workspace.disclaimerTemplate icinde {tool} olmali`);
+      }
+    }
+    if (slug === 'job-offer-comparator') {
+      const w = parsed.workspace ?? {};
+      if (!w.fallbackOfferTemplate?.includes('{letter}')) {
+        errors.push(`[PLACEHOLDER] tool-pages/${slug}/${f} workspace.fallbackOfferTemplate icinde {letter} olmali`);
+      }
+      for (const tok of ['{winner}', '{netDiff}', '{hrDiff}']) {
+        if (!w.clearWinnerHeadline?.includes(tok)) {
+          errors.push(`[PLACEHOLDER] tool-pages/${slug}/${f} workspace.clearWinnerHeadline icinde ${tok} olmali`);
+        }
+      }
+      for (const tok of ['{netWinner}', '{netDiff}', '{hrWinner}', '{hrDiff}']) {
+        if (!w.tradeoffHeadline?.includes(tok)) {
+          errors.push(`[PLACEHOLDER] tool-pages/${slug}/${f} workspace.tradeoffHeadline icinde ${tok} olmali`);
+        }
+      }
+      if (!w.tradeoffSub?.includes('{hrWinner}')) {
+        errors.push(`[PLACEHOLDER] tool-pages/${slug}/${f} workspace.tradeoffSub icinde {hrWinner} olmali`);
+      }
+      if (!w.summaryHeaderTemplate?.includes('{currency}')) {
+        errors.push(`[PLACEHOLDER] tool-pages/${slug}/${f} workspace.summaryHeaderTemplate icinde {currency} olmali`);
+      }
+      for (const tok of ['{label}', '{net}', '{hr}', '{comHrs}']) {
+        if (!w.summaryLineTemplate?.includes(tok)) {
+          errors.push(`[PLACEHOLDER] tool-pages/${slug}/${f} workspace.summaryLineTemplate icinde ${tok} olmali`);
+        }
       }
     }
   });

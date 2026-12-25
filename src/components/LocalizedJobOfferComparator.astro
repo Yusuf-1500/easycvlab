@@ -1,0 +1,509 @@
+---
+import ToolLayout from '../layouts/ToolLayout.astro';
+import { SITE } from '../data/site';
+import { getToolPageHref, getToolPageMessages } from '../i18n/toolPages';
+import type { Locale } from '../i18n/config';
+import type { JobOfferComparatorMessages } from '../i18n/toolPagesTypes';
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const m = getToolPageMessages<JobOfferComparatorMessages>('job-offer-comparator', locale);
+const isDefault = locale === 'en';
+const pageUrl = isDefault
+  ? `${SITE.url}/tools/job-offer-comparator/`
+  : `${SITE.url}/${locale}/tools/job-offer-comparator/`;
+
+const schema = {
+  '@context': 'https://schema.org',
+  '@type': 'SoftwareApplication',
+  name: m.meta.schemaName,
+  applicationCategory: 'FinanceApplication',
+  operatingSystem: 'Any (Web Browser)',
+  inLanguage: locale,
+  offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
+  url: pageUrl,
+  description: m.meta.schemaDescription,
+};
+
+const nextSteps = m.nextSteps.map((s) => ({
+  title: s.title,
+  desc: s.desc,
+  href: getToolPageHref(s.key, locale),
+}));
+
+const clientI18n = {
+  locale,
+  copyBtn: m.workspace.copyBtn,
+  copiedBtn: m.workspace.copiedBtn,
+  hourlyUnit: m.workspace.hourlyUnit,
+  hoursUnit: m.workspace.hoursUnit,
+  shortHourUnit: m.workspace.shortHourUnit,
+  sampleAName: m.workspace.sampleAName,
+  sampleBName: m.workspace.sampleBName,
+  fallbackOfferTemplate: m.workspace.fallbackOfferTemplate,
+  barGross: m.workspace.barGross,
+  barNet: m.workspace.barNet,
+  barHourly: m.workspace.barHourly,
+  barHours: m.workspace.barHours,
+  tiedHeadline: m.workspace.tiedHeadline,
+  tiedSub: m.workspace.tiedSub,
+  clearWinnerHeadline: m.workspace.clearWinnerHeadline,
+  clearWinnerSub: m.workspace.clearWinnerSub,
+  tradeoffHeadline: m.workspace.tradeoffHeadline,
+  tradeoffSub: m.workspace.tradeoffSub,
+  summaryHeaderTemplate: m.workspace.summaryHeaderTemplate,
+  summaryLineTemplate: m.workspace.summaryLineTemplate,
+};
+---
+
+<ToolLayout
+  lang={locale}
+  title={m.meta.title}
+  description={m.meta.description}
+  heading={m.meta.heading}
+  summary={m.meta.summary}
+  breadcrumbLabel={m.meta.breadcrumbLabel}
+  privacyNote={m.meta.privacyNote}
+  nextStepHeading={m.meta.nextStepHeading}
+  nextSteps={nextSteps}
+  schema={schema}
+>
+  <div slot="workspace" class="space-y-6">
+    <div class="flex flex-wrap items-center justify-between gap-3 rounded-xl border border-slate-200 bg-white px-5 py-3.5 shadow-xs">
+      <div class="flex items-center gap-3">
+        <label for="oc-currency" class="text-xs font-bold uppercase tracking-wider text-slate-600">{m.workspace.currencyLabel}</label>
+        <select id="oc-currency" dir="ltr" class="rounded-lg border border-slate-300 bg-white px-3 py-1.5 text-sm font-semibold text-slate-900 focus:border-blue-500 focus:outline-none">
+          <option value="USD">USD ($)</option>
+          <option value="EUR">EUR (&euro;)</option>
+          <option value="GBP">GBP (&pound;)</option>
+          <option value="CAD">CAD (CA$)</option>
+          <option value="AUD">AUD (A$)</option>
+          <option value="CHF">CHF</option>
+          <option value="JPY">JPY (&yen;)</option>
+          <option value="TRY">TRY (&#8378;)</option>
+        </select>
+      </div>
+      <div class="flex gap-2">
+        <button id="oc-sample-btn" type="button" class="cursor-pointer rounded-lg border border-slate-300 bg-white px-3.5 py-1.5 text-xs font-semibold text-slate-700 hover:bg-slate-50 transition">
+          {m.workspace.sampleBtn}
+        </button>
+        <button id="oc-copy-btn" type="button" class="cursor-pointer rounded-lg bg-blue-600 px-3.5 py-1.5 text-xs font-semibold text-white hover:bg-blue-700 transition">
+          {m.workspace.copyBtn}
+        </button>
+      </div>
+    </div>
+
+    <div id="oc-winner-banner" class="rounded-2xl border border-blue-200 bg-blue-50/60 p-5 shadow-xs">
+      <p class="text-[11px] font-bold uppercase tracking-wider text-blue-700">{m.workspace.winnerHeading}</p>
+      <p id="oc-winner-text" class="mt-1 text-lg font-extrabold text-slate-900">-</p>
+      <p id="oc-winner-sub" class="mt-1 text-xs leading-relaxed text-slate-600">-</p>
+    </div>
+
+    <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+      <div class="rounded-xl border border-slate-200 bg-white p-4 shadow-xs">
+        <p class="text-[11px] font-bold uppercase tracking-wider text-slate-500">{m.workspace.kpiNetLabel}</p>
+        <p id="oc-kpi-net-a" dir="ltr" class="mt-1.5 text-start text-lg font-extrabold text-blue-700">-</p>
+        <p id="oc-kpi-net-b" dir="ltr" class="text-start text-sm font-bold text-emerald-700">-</p>
+      </div>
+      <div class="rounded-xl border border-slate-200 bg-white p-4 shadow-xs">
+        <p class="text-[11px] font-bold uppercase tracking-wider text-slate-500">{m.workspace.kpiHourlyLabel}</p>
+        <p id="oc-kpi-hr-a" dir="ltr" class="mt-1.5 text-start text-lg font-extrabold text-blue-700">-</p>
+        <p id="oc-kpi-hr-b" dir="ltr" class="text-start text-sm font-bold text-emerald-700">-</p>
+      </div>
+      <div class="rounded-xl border border-slate-200 bg-white p-4 shadow-xs">
+        <p class="text-[11px] font-bold uppercase tracking-wider text-slate-500">{m.workspace.kpiCommuteHrsLabel}</p>
+        <p id="oc-kpi-com-a" dir="ltr" class="mt-1.5 text-start text-lg font-extrabold text-slate-900">-</p>
+        <p id="oc-kpi-com-b" dir="ltr" class="text-start text-sm font-semibold text-slate-600">-</p>
+      </div>
+      <div class="rounded-xl border border-slate-200 bg-white p-4 shadow-xs">
+        <p class="text-[11px] font-bold uppercase tracking-wider text-slate-500">{m.workspace.kpiCommuteCostLabel}</p>
+        <p id="oc-kpi-cost-a" dir="ltr" class="mt-1.5 text-start text-lg font-extrabold text-slate-900">-</p>
+        <p id="oc-kpi-cost-b" dir="ltr" class="text-start text-sm font-semibold text-slate-600">-</p>
+      </div>
+    </div>
+
+    <div class="grid gap-6 lg:grid-cols-2">
+      <div class="space-y-4 rounded-2xl border-2 border-blue-200 bg-white p-6 shadow-xs">
+        <div class="flex items-center justify-between gap-2 border-b border-slate-100 pb-3">
+          <input id="a-name" type="text" value={m.workspace.defaultAName} aria-label={m.workspace.ariaALabel} class="w-full text-base font-extrabold text-blue-700 focus:outline-none" />
+          <span class="shrink-0 rounded-md bg-blue-50 px-2 py-0.5 text-[11px] font-bold text-blue-700">A</span>
+        </div>
+
+        <div class="grid gap-3 sm:grid-cols-2">
+          <div>
+            <label for="a-base" class="block text-xs font-bold text-slate-700">{m.workspace.fields.base}</label>
+            <input id="a-base" type="number" dir="ltr" min="0" step="any" class="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2 text-sm" />
+          </div>
+          <div>
+            <label for="a-bonus" class="block text-xs font-bold text-slate-700">{m.workspace.fields.bonus}</label>
+            <input id="a-bonus" type="number" dir="ltr" min="0" step="any" class="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2 text-sm" />
+          </div>
+          <div>
+            <label for="a-equity" class="block text-xs font-bold text-slate-700">{m.workspace.fields.equity}</label>
+            <input id="a-equity" type="number" dir="ltr" min="0" step="any" class="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2 text-sm" />
+          </div>
+          <div>
+            <label for="a-match" class="block text-xs font-bold text-slate-700">{m.workspace.fields.match}</label>
+            <input id="a-match" type="number" dir="ltr" min="0" max="30" step="0.5" class="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2 text-sm" />
+          </div>
+          <div>
+            <label for="a-benefits" class="block text-xs font-bold text-slate-700">{m.workspace.fields.benefits}</label>
+            <input id="a-benefits" type="number" dir="ltr" min="0" step="any" class="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2 text-sm" />
+          </div>
+          <div>
+            <label for="a-pto" class="block text-xs font-bold text-slate-700">{m.workspace.fields.pto}</label>
+            <input id="a-pto" type="number" dir="ltr" min="0" max="80" step="1" class="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2 text-sm" />
+          </div>
+          <div>
+            <label for="a-hours" class="block text-xs font-bold text-slate-700">{m.workspace.fields.hours}</label>
+            <input id="a-hours" type="number" dir="ltr" min="1" max="90" step="0.5" class="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2 text-sm" />
+          </div>
+          <div>
+            <label for="a-office" class="block text-xs font-bold text-slate-700">{m.workspace.fields.office}</label>
+            <input id="a-office" type="number" dir="ltr" min="0" max="7" step="0.5" class="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2 text-sm" />
+          </div>
+          <div>
+            <label for="a-commute-min" class="block text-xs font-bold text-slate-700">{m.workspace.fields.commuteMin}</label>
+            <input id="a-commute-min" type="number" dir="ltr" min="0" max="300" step="5" class="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2 text-sm" />
+          </div>
+          <div>
+            <label for="a-commute-cost" class="block text-xs font-bold text-slate-700">{m.workspace.fields.commuteCost}</label>
+            <input id="a-commute-cost" type="number" dir="ltr" min="0" step="any" class="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2 text-sm" />
+          </div>
+        </div>
+      </div>
+
+      <div class="space-y-4 rounded-2xl border-2 border-emerald-200 bg-white p-6 shadow-xs">
+        <div class="flex items-center justify-between gap-2 border-b border-slate-100 pb-3">
+          <input id="b-name" type="text" value={m.workspace.defaultBName} aria-label={m.workspace.ariaBLabel} class="w-full text-base font-extrabold text-emerald-700 focus:outline-none" />
+          <span class="shrink-0 rounded-md bg-emerald-50 px-2 py-0.5 text-[11px] font-bold text-emerald-700">B</span>
+        </div>
+
+        <div class="grid gap-3 sm:grid-cols-2">
+          <div>
+            <label for="b-base" class="block text-xs font-bold text-slate-700">{m.workspace.fields.base}</label>
+            <input id="b-base" type="number" dir="ltr" min="0" step="any" class="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2 text-sm" />
+          </div>
+          <div>
+            <label for="b-bonus" class="block text-xs font-bold text-slate-700">{m.workspace.fields.bonus}</label>
+            <input id="b-bonus" type="number" dir="ltr" min="0" step="any" class="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2 text-sm" />
+          </div>
+          <div>
+            <label for="b-equity" class="block text-xs font-bold text-slate-700">{m.workspace.fields.equity}</label>
+            <input id="b-equity" type="number" dir="ltr" min="0" step="any" class="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2 text-sm" />
+          </div>
+          <div>
+            <label for="b-match" class="block text-xs font-bold text-slate-700">{m.workspace.fields.match}</label>
+            <input id="b-match" type="number" dir="ltr" min="0" max="30" step="0.5" class="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2 text-sm" />
+          </div>
+          <div>
+            <label for="b-benefits" class="block text-xs font-bold text-slate-700">{m.workspace.fields.benefits}</label>
+            <input id="b-benefits" type="number" dir="ltr" min="0" step="any" class="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2 text-sm" />
+          </div>
+          <div>
+            <label for="b-pto" class="block text-xs font-bold text-slate-700">{m.workspace.fields.pto}</label>
+            <input id="b-pto" type="number" dir="ltr" min="0" max="80" step="1" class="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2 text-sm" />
+          </div>
+          <div>
+            <label for="b-hours" class="block text-xs font-bold text-slate-700">{m.workspace.fields.hours}</label>
+            <input id="b-hours" type="number" dir="ltr" min="1" max="90" step="0.5" class="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2 text-sm" />
+          </div>
+          <div>
+            <label for="b-office" class="block text-xs font-bold text-slate-700">{m.workspace.fields.office}</label>
+            <input id="b-office" type="number" dir="ltr" min="0" max="7" step="0.5" class="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2 text-sm" />
+          </div>
+          <div>
+            <label for="b-commute-min" class="block text-xs font-bold text-slate-700">{m.workspace.fields.commuteMin}</label>
+            <input id="b-commute-min" type="number" dir="ltr" min="0" max="300" step="5" class="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2 text-sm" />
+          </div>
+          <div>
+            <label for="b-commute-cost" class="block text-xs font-bold text-slate-700">{m.workspace.fields.commuteCost}</label>
+            <input id="b-commute-cost" type="number" dir="ltr" min="0" step="any" class="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2 text-sm" />
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="rounded-2xl border border-slate-200 bg-white p-6 shadow-xs">
+      <h2 class="text-sm font-bold text-slate-900">{m.workspace.barsHeading}</h2>
+      <div id="oc-bars" class="mt-4 space-y-4"></div>
+      <p class="mt-4 text-[11px] text-slate-500">{m.workspace.disclaimer}</p>
+    </div>
+  </div>
+
+  <div slot="guide" class="space-y-8">
+    <section>
+      <h2 class="text-2xl font-bold text-slate-900">{m.guide.howHeading}</h2>
+      <p class="mt-2">{m.guide.howBody}</p>
+    </section>
+
+    <section>
+      <h2 class="text-2xl font-bold text-slate-900">{m.guide.factorsHeading}</h2>
+      <ul class="mt-3 list-disc space-y-2 ps-5">
+        {m.guide.factors.map((f) => (
+          <li><strong>{f.lead}</strong> {f.body}</li>
+        ))}
+      </ul>
+    </section>
+
+    <section>
+      <h2 class="text-2xl font-bold text-slate-900">{m.guide.faqHeading}</h2>
+      <div class="mt-4 space-y-3">
+        {m.guide.faqs.map((faq) => (
+          <details class="rounded-xl border border-slate-200 bg-white p-4">
+            <summary class="cursor-pointer font-bold text-slate-900">{faq.q}</summary>
+            <p class="mt-2 text-sm text-slate-600">{faq.a}</p>
+          </details>
+        ))}
+      </div>
+    </section>
+  </div>
+
+  <script type="application/json" id="oc-i18n" set:html={JSON.stringify(clientI18n).replaceAll('<', '\\u003c')} />
+
+  <script>
+    interface OfferI18n {
+      locale: string;
+      copyBtn: string;
+      copiedBtn: string;
+      hourlyUnit: string;
+      hoursUnit: string;
+      shortHourUnit: string;
+      sampleAName: string;
+      sampleBName: string;
+      fallbackOfferTemplate: string;
+      barGross: string;
+      barNet: string;
+      barHourly: string;
+      barHours: string;
+      tiedHeadline: string;
+      tiedSub: string;
+      clearWinnerHeadline: string;
+      clearWinnerSub: string;
+      tradeoffHeadline: string;
+      tradeoffSub: string;
+      summaryHeaderTemplate: string;
+      summaryLineTemplate: string;
+    }
+
+    const i18nEl = document.getElementById('oc-i18n');
+    const i18n = JSON.parse(i18nEl?.textContent || '{}') as OfferI18n;
+    const rawLocale = i18n.locale || 'en';
+    const numLocale = rawLocale === 'ar' ? 'ar-u-nu-latn' : rawLocale;
+
+    const curEl = document.getElementById('oc-currency') as HTMLSelectElement;
+    const sampleBtn = document.getElementById('oc-sample-btn') as HTMLButtonElement;
+    const copyBtn = document.getElementById('oc-copy-btn') as HTMLButtonElement;
+    const winnerTextEl = document.getElementById('oc-winner-text') as HTMLParagraphElement;
+    const winnerSubEl = document.getElementById('oc-winner-sub') as HTMLParagraphElement;
+    const barsEl = document.getElementById('oc-bars') as HTMLDivElement;
+
+    const kpiNetA = document.getElementById('oc-kpi-net-a') as HTMLParagraphElement;
+    const kpiNetB = document.getElementById('oc-kpi-net-b') as HTMLParagraphElement;
+    const kpiHrA = document.getElementById('oc-kpi-hr-a') as HTMLParagraphElement;
+    const kpiHrB = document.getElementById('oc-kpi-hr-b') as HTMLParagraphElement;
+    const kpiComA = document.getElementById('oc-kpi-com-a') as HTMLParagraphElement;
+    const kpiComB = document.getElementById('oc-kpi-com-b') as HTMLParagraphElement;
+    const kpiCostA = document.getElementById('oc-kpi-cost-a') as HTMLParagraphElement;
+    const kpiCostB = document.getElementById('oc-kpi-cost-b') as HTMLParagraphElement;
+
+    const ids = ['name', 'base', 'bonus', 'equity', 'match', 'benefits', 'pto', 'hours', 'office', 'commute-min', 'commute-cost'];
+    const numVal = (id: string) => Math.max(0, Number((document.getElementById(id) as HTMLInputElement).value) || 0);
+    const setVal = (id: string, v: string | number) => { (document.getElementById(id) as HTMLInputElement).value = String(v); };
+
+    const fmt = (v: number, c: string, dec = 0) => {
+      const d = c === 'JPY' ? 0 : dec;
+      try {
+        return new Intl.NumberFormat(numLocale, {
+          style: 'currency',
+          currency: c,
+          numberingSystem: 'latn',
+          minimumFractionDigits: d,
+          maximumFractionDigits: d,
+        }).format(v);
+      } catch {
+        return new Intl.NumberFormat('en-US', {
+          style: 'currency',
+          currency: c,
+          minimumFractionDigits: d,
+          maximumFractionDigits: d,
+        }).format(v);
+      }
+    };
+
+    const computeOffer = (prefix: 'a' | 'b') => {
+      const fallback = i18n.fallbackOfferTemplate.replaceAll('{letter}', prefix.toUpperCase());
+      const label = (document.getElementById(`${prefix}-name`) as HTMLInputElement).value.trim() || fallback;
+      const base = numVal(`${prefix}-base`);
+      const bonus = numVal(`${prefix}-bonus`);
+      const equity = numVal(`${prefix}-equity`);
+      const matchPct = numVal(`${prefix}-match`);
+      const benefits = numVal(`${prefix}-benefits`);
+      const pto = Math.min(80, numVal(`${prefix}-pto`));
+      const hoursPerWeek = Math.max(1, numVal(`${prefix}-hours`) || 40);
+      const officeDays = Math.min(7, numVal(`${prefix}-office`));
+      const commuteMin = numVal(`${prefix}-commute-min`);
+      const monthlyCommute = numVal(`${prefix}-commute-cost`);
+
+      const matchValue = base * (matchPct / 100);
+      const grossComp = base + bonus + equity + matchValue + benefits;
+      const annualCommuteCost = monthlyCommute * 12;
+      const netComp = grossComp - annualCommuteCost;
+      const workWeeks = Math.max(1, 52 - pto / 5);
+      const workHours = workWeeks * hoursPerWeek;
+      const commuteHours = workWeeks * officeDays * (commuteMin / 60);
+      const totalHours = workHours + commuteHours;
+      const realHourly = netComp / Math.max(1, totalHours);
+
+      return { label, base, grossComp, matchValue, annualCommuteCost, netComp, workWeeks, workHours, commuteHours, totalHours, realHourly };
+    };
+
+    let lastSummary = '';
+
+    const addBarRow = (title: string, labelA: string, valA: number, labelB: string, valB: number, formatFn: (n: number) => string) => {
+      const maxVal = Math.max(1, valA, valB);
+      const row = document.createElement('div');
+      row.className = 'space-y-1.5';
+
+      const head = document.createElement('p');
+      head.className = 'text-xs font-bold text-slate-700';
+      head.textContent = title;
+      row.appendChild(head);
+
+      const makeLine = (lbl: string, val: number, barCls: string) => {
+        const line = document.createElement('div');
+        line.className = 'grid grid-cols-[120px_minmax(0,1fr)_104px] items-center gap-3 text-xs';
+        const l = document.createElement('span');
+        l.className = 'truncate font-medium text-slate-600';
+        l.textContent = lbl;
+        const track = document.createElement('div');
+        track.className = 'h-3 w-full overflow-hidden rounded-full bg-slate-100';
+        const fill = document.createElement('div');
+        fill.className = `h-full rounded-full transition-all duration-300 ${barCls}`;
+        fill.style.width = `${Math.max(2, Math.round((Math.max(0, val) / maxVal) * 100))}%`;
+        track.appendChild(fill);
+        const v = document.createElement('span');
+        v.dir = 'ltr';
+        v.className = 'text-end font-bold text-slate-900';
+        v.textContent = formatFn(val);
+        line.appendChild(l);
+        line.appendChild(track);
+        line.appendChild(v);
+        return line;
+      };
+
+      row.appendChild(makeLine(labelA, valA, 'bg-blue-600'));
+      row.appendChild(makeLine(labelB, valB, 'bg-emerald-500'));
+      barsEl.appendChild(row);
+    };
+
+    const render = () => {
+      const c = curEl.value;
+      const hrDec = c === 'JPY' ? 0 : 2;
+      const a = computeOffer('a');
+      const b = computeOffer('b');
+
+      kpiNetA.textContent = `A: ${fmt(a.netComp, c)}`;
+      kpiNetB.textContent = `B: ${fmt(b.netComp, c)}`;
+      kpiHrA.textContent = `A: ${fmt(a.realHourly, c, hrDec)}${i18n.hourlyUnit}`;
+      kpiHrB.textContent = `B: ${fmt(b.realHourly, c, hrDec)}${i18n.hourlyUnit}`;
+      kpiComA.textContent = `A: ${Math.round(a.commuteHours)} ${i18n.hoursUnit}`;
+      kpiComB.textContent = `B: ${Math.round(b.commuteHours)} ${i18n.hoursUnit}`;
+      kpiCostA.textContent = `A: ${fmt(a.annualCommuteCost, c)}`;
+      kpiCostB.textContent = `B: ${fmt(b.annualCommuteCost, c)}`;
+
+      const netWinner = a.netComp >= b.netComp ? a : b;
+      const netDiff = Math.abs(a.netComp - b.netComp);
+      const hrWinner = a.realHourly >= b.realHourly ? a : b;
+      const hrDiff = Math.abs(a.realHourly - b.realHourly);
+
+      if (netDiff < 1 && hrDiff < 0.05) {
+        winnerTextEl.textContent = i18n.tiedHeadline;
+        winnerSubEl.textContent = i18n.tiedSub;
+      } else if (netWinner.label === hrWinner.label) {
+        winnerTextEl.textContent = i18n.clearWinnerHeadline
+          .replaceAll('{winner}', netWinner.label)
+          .replaceAll('{netDiff}', fmt(netDiff, c))
+          .replaceAll('{hrDiff}', fmt(hrDiff, c, hrDec));
+        winnerSubEl.textContent = i18n.clearWinnerSub;
+      } else {
+        winnerTextEl.textContent = i18n.tradeoffHeadline
+          .replaceAll('{netWinner}', netWinner.label)
+          .replaceAll('{netDiff}', fmt(netDiff, c))
+          .replaceAll('{hrWinner}', hrWinner.label)
+          .replaceAll('{hrDiff}', fmt(hrDiff, c, hrDec));
+        winnerSubEl.textContent = i18n.tradeoffSub.replaceAll('{hrWinner}', hrWinner.label);
+      }
+
+      barsEl.replaceChildren();
+      addBarRow(i18n.barGross, a.label, a.grossComp, b.label, b.grossComp, (n) => fmt(n, c));
+      addBarRow(i18n.barNet, a.label, a.netComp, b.label, b.netComp, (n) => fmt(n, c));
+      addBarRow(i18n.barHourly, a.label, a.realHourly, b.label, b.realHourly, (n) => `${fmt(n, c, hrDec)}${i18n.shortHourUnit}`);
+      addBarRow(i18n.barHours, a.label, a.totalHours, b.label, b.totalHours, (n) => `${Math.round(n)} ${i18n.hoursUnit}`);
+
+      lastSummary = [
+        i18n.summaryHeaderTemplate.replaceAll('{currency}', c),
+        i18n.summaryLineTemplate
+          .replaceAll('{label}', a.label)
+          .replaceAll('{net}', fmt(a.netComp, c))
+          .replaceAll('{hr}', fmt(a.realHourly, c, hrDec))
+          .replaceAll('{comHrs}', String(Math.round(a.commuteHours))),
+        i18n.summaryLineTemplate
+          .replaceAll('{label}', b.label)
+          .replaceAll('{net}', fmt(b.netComp, c))
+          .replaceAll('{hr}', fmt(b.realHourly, c, hrDec))
+          .replaceAll('{comHrs}', String(Math.round(b.commuteHours))),
+        winnerTextEl.textContent,
+      ].join('\n');
+    };
+
+    const loadSample = () => {
+      curEl.value = 'USD';
+      setVal('a-name', i18n.sampleAName);
+      setVal('a-base', 92000);
+      setVal('a-bonus', 6000);
+      setVal('a-equity', 0);
+      setVal('a-match', 4);
+      setVal('a-benefits', 1000);
+      setVal('a-pto', 20);
+      setVal('a-hours', 42);
+      setVal('a-office', 4);
+      setVal('a-commute-min', 80);
+      setVal('a-commute-cost', 260);
+
+      setVal('b-name', i18n.sampleBName);
+      setVal('b-base', 86000);
+      setVal('b-bonus', 4000);
+      setVal('b-equity', 2000);
+      setVal('b-match', 5);
+      setVal('b-benefits', 1500);
+      setVal('b-pto', 25);
+      setVal('b-hours', 40);
+      setVal('b-office', 0);
+      setVal('b-commute-min', 0);
+      setVal('b-commute-cost', 0);
+      render();
+    };
+
+    sampleBtn.addEventListener('click', loadSample);
+    copyBtn.addEventListener('click', () => {
+      navigator.clipboard?.writeText(lastSummary);
+      copyBtn.textContent = i18n.copiedBtn;
+      setTimeout(() => { copyBtn.textContent = i18n.copyBtn; }, 1200);
+    });
+
+    curEl.addEventListener('change', render);
+    (['a', 'b'] as const).forEach((p) => {
+      ids.forEach((f) => {
+        const el = document.getElementById(`${p}-${f}`);
+        el?.addEventListener('input', render);
+        el?.addEventListener('change', render);
+      });
+    });
+
+    loadSample();
+  </script>
+</ToolLayout>

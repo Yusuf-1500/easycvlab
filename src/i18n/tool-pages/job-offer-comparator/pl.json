@@ -1,0 +1,109 @@
+{
+  "code": "pl",
+  "slug": "job-offer-comparator",
+  "meta": {
+    "title": "Porównywarka Ofert Pracy - Rzeczywista Wartość A vs. B",
+    "description": "Porównaj dwie oferty pracy wykraczając poza pensję bazową: premia, akcje, dopłaty pracodawcy, benefity, urlop, praca zdalna i dojazdy.",
+    "heading": "Porównywarka Ofert Pracy (Oferta A vs. B)",
+    "summary": "Wyższe wynagrodzenie brutto nie zawsze oznacza więcej za godzinę. Zestaw dwie oferty obok siebie, aby porównać całkowity pakiet, koszty dojazdu i realną stawkę godzinową.",
+    "breadcrumbLabel": "Porównywarka ofert",
+    "privacyNote": "Obliczenia w 100% lokalne - dane zostają w Twojej przeglądarce",
+    "nextStepHeading": "Sugerowany kolejny krok",
+    "schemaName": "Porównywarka Ofert Pracy",
+    "schemaDescription": "Kalkulator porównujący Ofertę A i B: podstawa, premia, akcje, dopłaty, benefity, urlop, koszty dojazdu oraz efektywna stawka godzinowa."
+  },
+  "nextSteps": [
+    {
+      "key": "salary-to-hourly-converter",
+      "title": "Przelicznik pensji na godzinę",
+      "desc": "Rozbij zwycięską ofertę roczną na wypłatę miesięczną, dzienną i godzinową."
+    },
+    {
+      "key": "notice-period-calculator",
+      "title": "Kalkulator okresu wypowiedzenia",
+      "desc": "Sprawdź ostatni dzień pracy przed negocjacją nowej daty rozpoczęcia."
+    },
+    {
+      "key": "freelance-rate-calculator",
+      "title": "Kalkulator stawki freelance",
+      "desc": "Porównaj etat z minimalną stawką godzinową wymaganą na B2B."
+    }
+  ],
+  "workspace": {
+    "currencyLabel": "Waluta",
+    "sampleBtn": "Załaduj przykład",
+    "copyBtn": "Kopiuj podsumowanie",
+    "copiedBtn": "Skopiowano!",
+    "winnerHeading": "Wynik porównania",
+    "kpiNetLabel": "Po kosztach dojazdu (A vs B)",
+    "kpiHourlyLabel": "Realna stawka/godz. (z dojazdem)",
+    "kpiCommuteHrsLabel": "Godziny dojazdu / rok",
+    "kpiCommuteCostLabel": "Koszt dojazdu / rok",
+    "hourlyUnit": "/godz.",
+    "hoursUnit": "godz.",
+    "shortHourUnit": "/h",
+    "defaultAName": "Oferta A (Hybrydowa)",
+    "defaultBName": "Oferta B (Zdalna)",
+    "sampleAName": "Oferta A (Biuro / Hybryda)",
+    "sampleBName": "Oferta B (Zdalna)",
+    "fallbackOfferTemplate": "Oferta {letter}",
+    "ariaALabel": "Nazwa Oferty A",
+    "ariaBLabel": "Nazwa Oferty B",
+    "fields": {
+      "base": "Roczne wynagrodzenie bazowe",
+      "bonus": "Roczna premia gotówkowa",
+      "equity": "Akcje / Equity rocznie",
+      "match": "Dopłata pracodawcy (% bazy)",
+      "benefits": "Roczne benefity / dodatki",
+      "pto": "Płatne dni wolne / rok",
+      "hours": "Godziny pracy / tydzień",
+      "office": "Dni w biurze / tydzień",
+      "commuteMin": "Dojazd (min w obie strony)",
+      "commuteCost": "Miesięczny koszt dojazdu"
+    },
+    "barsHeading": "Wizualne zestawienie obok siebie",
+    "barGross": "Całkowite wynagrodzenie brutto (rocznie)",
+    "barNet": "Wynagrodzenie po kosztach dojazdu",
+    "barHourly": "Rzeczywista efektywna stawka godzinowa",
+    "barHours": "Całkowite godziny zaangażowania / rok (mniej = lepiej)",
+    "disclaimer": "Uwaga: Szacunek orientacyjny przed opodatkowaniem. Nie uwzględnia progów podatkowych, kosztów życia, ryzyka vestingu ani limitów ubezpieczenia zdrowotnego.",
+    "tiedHeadline": "Obie oferty są niemal równe pod względem gotówki i stawki godzinowej.",
+    "tiedSub": "Porównaj rozwój, przełożonego, stabilność i elastyczność, aby podjąć decyzję.",
+    "clearWinnerHeadline": "{winner} wygrywa zarówno wartością całkowitą (+{netDiff}/rok), jak i stawką godzinową (+{hrDiff}/godz.).",
+    "clearWinnerSub": "Uwzględnia premię, akcje, dopłatę, benefity, urlop i pełny czas dojazdów.",
+    "tradeoffHeadline": "Kompromis: {netWinner} płaci +{netDiff}/rok więcej, ale {hrWinner} daje +{hrDiff}/godz. więcej.",
+    "tradeoffSub": "{hrWinner} zapewnia wyższe wynagrodzenie za każdą poświęconą godzinę po uwzględnieniu urlopu i dojazdów.",
+    "summaryHeaderTemplate": "Porównanie ofert pracy ({currency})",
+    "summaryLineTemplate": "{label}: Netto {net}/rok | {hr}/godz. | {comHrs} godz. dojazdu/rok"
+  },
+  "guide": {
+    "howHeading": "Jak obliczamy rzeczywistą stawkę godzinową",
+    "howBody": "Całkowity pakiet to więcej niż podstawa. Sumujemy Bazę + Premię + Akcje + Dopłatę emerytalną + Benefity i odejmujemy roczny koszt dojazdów. Po stronie czasu odejmujemy urlop od 52 tygodni i dodajemy godziny przejazdów w obie strony.",
+    "factorsHeading": "Ukryte czynniki przed przyjęciem oferty",
+    "factors": [
+      {
+        "lead": "Pewność premii i akcji:",
+        "body": "Traktuj opcje jeszcze nienabyte i premie uznaniowe ostrożniej niż gwarantowaną pensję bazową."
+      },
+      {
+        "lead": "Koszty opieki zdrowotnej:",
+        "body": "Niska składka przy wysokich udziałach własnych może mocno podnieść realny wydatek w ciągu roku."
+      },
+      {
+        "lead": "Tempa rozwoju kariery:",
+        "body": "Nieco niższa stawka w zespole uczącym cenionych umiejętności często zwraca się w 24-36 miesięcy."
+      }
+    ],
+    "faqHeading": "Najczęściej zadawane pytania",
+    "faqs": [
+      {
+        "q": "Dlaczego wliczać czas dojazdu do stawki godzinowej?",
+        "a": "90 minut dziennie przez 4 dni w tygodniu przez 47 tygodni daje 282 niepłatne godziny rocznie — czyli ponad 7 pełnych tygodni pracy."
+      },
+      {
+        "q": "Czy sumować urlop i święta w płatnych dniach wolnych?",
+        "a": "Tak — dodaj obie wartości jednolicie w Ofercie A i Ofercie B, aby porównanie było miarodajne."
+      }
+    ]
+  }
+}

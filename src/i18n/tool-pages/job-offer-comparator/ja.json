@@ -1,0 +1,109 @@
+{
+  "code": "ja",
+  "slug": "job-offer-comparator",
+  "meta": {
+    "title": "オファー条件比較ツール - A社・B社の実質価値を比較",
+    "description": "基本給だけでなく賞与・株式報酬・退職金補助・福利厚生・有給日数・リモート節約・通勤時間を含めて2社の内定オファーを横並び比較します。",
+    "heading": "オファー条件比較ツール（A vs. B）",
+    "summary": "提示年俸が高い方が必ずしも実質時給が高いとは限りません。総報酬・通勤コスト・実質時給を横並びで比べて納得のいく選択をしましょう。",
+    "breadcrumbLabel": "オファー条件比較",
+    "privacyNote": "100%ローカル計算 — 給与データはブラウザから送信されません",
+    "nextStepHeading": "次におすすめのステップ",
+    "schemaName": "オファー条件比較ツール",
+    "schemaDescription": "基本給・賞与・株式・企業拠出・手当・有給日数・通勤費・通勤時間を加味してオファーAとBの実質時給を比較する計算ツール。"
+  },
+  "nextSteps": [
+    {
+      "key": "salary-to-hourly-converter",
+      "title": "年収・時給換算ツール",
+      "desc": "選んだ年俸オファーを月給・隔週給・日給・時給に分解して確認します。"
+    },
+    {
+      "key": "notice-period-calculator",
+      "title": "退職予告期間計算機",
+      "desc": "新しい入社日を交渉する前に正確な最終出社日を確認します。"
+    },
+    {
+      "key": "freelance-rate-calculator",
+      "title": "フリーランス単価計算機",
+      "desc": "正社員オファーと独立した場合に必要な最低単価を比較します。"
+    }
+  ],
+  "workspace": {
+    "currencyLabel": "通貨",
+    "sampleBtn": "サンプル条件を読込",
+    "copyBtn": "比較結果をコピー",
+    "copiedBtn": "コピー完了！",
+    "winnerHeading": "比較の結論",
+    "kpiNetLabel": "通勤費差引後の年額（A vs B）",
+    "kpiHourlyLabel": "実質時給（通勤時間込み）",
+    "kpiCommuteHrsLabel": "年間通勤時間",
+    "kpiCommuteCostLabel": "年間通勤コスト",
+    "hourlyUnit": "/時間",
+    "hoursUnit": "時間",
+    "shortHourUnit": "/h",
+    "defaultAName": "オファーA（ハイブリッド）",
+    "defaultBName": "オファーB（フルリモート）",
+    "sampleAName": "オファーA（出社 / ハイブリッド）",
+    "sampleBName": "オファーB（フルリモート）",
+    "fallbackOfferTemplate": "オファー{letter}",
+    "ariaALabel": "オファーAのラベル",
+    "ariaBLabel": "オファーBのラベル",
+    "fields": {
+      "base": "基本年俸",
+      "bonus": "年間現金賞与",
+      "equity": "年間株式報酬 / Equity",
+      "match": "企業拠出・補助（基本給%）",
+      "benefits": "年間手当・福利厚生",
+      "pto": "年間有給・公休（日数）",
+      "hours": "週あたり労働時間",
+      "office": "週あたり出社日数",
+      "commuteMin": "往復通勤時間（分）",
+      "commuteCost": "月額通勤コスト"
+    },
+    "barsHeading": "視覚的な横並び比較",
+    "barGross": "年間総報酬（通勤費差引前）",
+    "barNet": "通勤費差引後の総報酬",
+    "barHourly": "実質時給",
+    "barHours": "年間総拘束時間（短いほど有利）",
+    "disclaimer": "免責事項：税引前の参考試算です。累進税率・地域別の物価差・株式権利確定リスク・医療保険免責額は含まれません。",
+    "tiedHeadline": "2つのオファーは金額・実質時給ともにほぼ互角です。",
+    "tiedSub": "成長機会・上司との相性・安定性・働き方の柔軟さで最終判断しましょう。",
+    "clearWinnerHeadline": "{winner}が総報酬（+{netDiff}/年）と実質時給（+{hrDiff}/時間）の両方で優勢です。",
+    "clearWinnerSub": "賞与・株式・企業補助・福利厚生・有給・往復通勤負担を反映しています。",
+    "tradeoffHeadline": "比較結果：{netWinner}は年額+{netDiff}多い一方、{hrWinner}は実質時給+{hrDiff}/時間高いです。",
+    "tradeoffSub": "有給と通勤時間を加味すると、{hrWinner}の方が拘束1時間あたりの収入が高くなります。",
+    "summaryHeaderTemplate": "オファー比較結果（{currency}）",
+    "summaryLineTemplate": "{label}: 差引後 {net}/年 | {hr}/時間 | 年間通勤 {comHrs}時間"
+  },
+  "guide": {
+    "howHeading": "実質時給の計算方法",
+    "howBody": "総報酬は基本給だけではありません。基本給＋賞与＋株式報酬＋企業拠出＋手当から年間通勤費を差し引き、時間面では52週から有給を差し引いた稼働週数に往復通勤時間を加えて総拘束時間を算出します。",
+    "factorsHeading": "承諾前に確認したい隠れた要因",
+    "factors": [
+      {
+        "lead": "賞与・株式の確実性：",
+        "body": "未確定のスタートアップ株式や変動賞与は、保証された基本給よりも保守的に見積もりましょう。"
+      },
+      {
+        "lead": "保険・自己負担枠：",
+        "body": "毎月の保険料が安くても自己負担額が大きいプランは、通院時に想定外の出費につながります。"
+      },
+      {
+        "lead": "キャリアの成長曲線：",
+        "body": "市場価値の高いスキルが伸びるチームなら、初期時給が少し低くても24〜36か月で逆転するケースがよくあります。"
+      }
+    ],
+    "faqHeading": "よくある質問",
+    "faqs": [
+      {
+        "q": "なぜ通勤時間を時給に含めるのですか？",
+        "a": "週4日・往復90分の通勤を47稼働週続けると年間282時間の無給拘束時間となり、フルタイム7週間分以上に相当するためです。"
+      },
+      {
+        "q": "有給休暇と祝日は合計して入力すべきですか？",
+        "a": "はい。オファーAとBで同じ基準に揃えて合計すると、実稼働週数を正確に比較できます。"
+      }
+    ]
+  }
+}
