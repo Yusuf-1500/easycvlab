@@ -1,0 +1,119 @@
+{
+  "code": "en",
+  "slug": "pdf-dossier-merger",
+  "meta": {
+    "title": "Application Dossier PDF Merger - Combine CV, Letter & Diplomas",
+    "description": "Merge your CV PDF, cover letter, and JPG/PNG diplomas into one ordered PDF locally in your browser with size caps for DE, CH, and EU portals.",
+    "heading": "Application Dossier PDF Merger",
+    "summary": "Combine your CV, cover letter, diplomas, and reference letters (Anlagen) into one clean, ordered PDF file. Includes built-in portal size limits and optional image downscaling.",
+    "breadcrumbLabel": "Dossier PDF Merger",
+    "privacyNote": "100% client-side pdf-lib - diploma scans & CVs never leave your device",
+    "nextStepHeading": "Suggested Next Step",
+    "schemaName": "Application Dossier PDF Merger",
+    "schemaDescription": "Merge PDF, JPG, and PNG job application documents (CV, cover letter, diplomas, references) into one single portal-ready PDF locally in your browser with image optimization."
+  },
+  "nextSteps": [
+    {
+      "key": "pdf-ats-simulator",
+      "title": "PDF ATS Parser Simulator",
+      "desc": "Verify that your CV PDF stays 100% readable by ATS bots before merging."
+    },
+    {
+      "key": "country-cv-checklist",
+      "title": "Country CV Checklist",
+      "desc": "Confirm whether Germany, Switzerland, or your target country expects combined Anlagen."
+    },
+    {
+      "key": "cover-letter-generator",
+      "title": "Cover Letter Generator",
+      "desc": "Need a clean cover letter first? Draft and download one in seconds."
+    }
+  ],
+  "workspace": {
+    "dropHeading": "Add PDF, JPG, or PNG files to your dossier",
+    "dropHint": "Recommended order: 1. Cover Letter, 2. CV, 3. Degrees & Certificates, 4. Reference Letters.",
+    "selectBtn": "Select Files (Multi-Select)",
+    "queueHeading": "Document Queue",
+    "clearAllBtn": "Clear All",
+    "emptyText": "No files added yet. Select your CV and supporting certificates above.",
+    "settingsHeading": "Output Settings",
+    "filenameLabel": "Output Filename",
+    "limitLabel": "Portal File-Size Limit Check",
+    "limits": {
+      "m2": "Strict Portal (2 MB max)",
+      "m5": "Germany / Switzerland / EU (5 MB max)",
+      "m10": "Standard Portal (10 MB max)",
+      "m0": "No Size Limit"
+    },
+    "pageSizeLabel": "Page Size for JPG/PNG Scans",
+    "pageSizes": {
+      "a4": "A4 Portrait (EU / DE / CH / UK / Asia)",
+      "letter": "US Letter (US / Canada)",
+      "fit": "Fit to Image Dimensions"
+    },
+    "imgQualityLabel": "Image Scan Optimization (JPG/PNG)",
+    "imgQualities": {
+      "balanced": "Balanced (Max 1600px, 78% JPEG)",
+      "compact": "Compact (Max 1200px, 64% JPEG)",
+      "original": "Original Quality (No Resize)"
+    },
+    "imgQualityHint": "Applies to image scans only; PDF text layers stay crisp and selectable.",
+    "totalSizeLabel": "Total Input Size",
+    "totalPagesLabel": "Estimated Total Pages",
+    "limitEmpty": "Add files to check against portal limit.",
+    "limitNone": "No portal cap selected.",
+    "limitUnderTemplate": "Under the {mb} MB portal cap.",
+    "limitOverTemplate": "Input exceeds {mb} MB cap. Try Compact image mode or smaller PDF scans.",
+    "mergeBtn": "Merge & Download PDF",
+    "mergingBtn": "Merging locally...",
+    "itemMetaTemplate": "{kind} - {pages} {pageWord} - {size}",
+    "pageSingular": "page",
+    "pagePlural": "pages",
+    "upBtn": "Up",
+    "downBtn": "Down",
+    "removeBtn": "Remove",
+    "errUnsupportedTemplate": "Skipped unsupported file: {name}",
+    "errLoadTemplate": "Could not load \"{name}\" (it may be encrypted/password-protected or corrupted).",
+    "errMergeTemplate": "Merge failed: {msg}",
+    "resultTemplate": "Downloaded {file} ({pages} pages, {size}).",
+    "resultOverCapTemplate": "Still above {mb} MB cap - switch Image Optimization to Compact."
+  },
+  "guide": {
+    "whyHeading": "Why Employers Ask for One Combined Application Dossier",
+    "whyBody": "Across Germany (Bewerbungsmappe / Anlagen), Switzerland, Austria, and many European universities, recruiters often ask candidates to upload a single PDF file instead of five separate attachments. Bundling your cover letter, CV, diplomas, and employer reference letters in logical order makes printing and panel review effortless — and keeps strict 2 MB to 5 MB portal caps from rejecting your application.",
+    "orderHeading": "Recommended Order Inside a Combined PDF",
+    "orderItems": [
+      {
+        "lead": "Cover Letter",
+        "body": "(Anschreiben / Lettre de motivation) — optional 1-page opener tailored to the role."
+      },
+      {
+        "lead": "CV / Resume",
+        "body": "— clean 1 to 2 pages in reverse-chronological order."
+      },
+      {
+        "lead": "Key Licenses & Degrees",
+        "body": "— most relevant university diploma or professional license first."
+      },
+      {
+        "lead": "Employer Reference Letters & Certificates",
+        "body": "— recent Arbeitszeugnisse or certifications supporting the role."
+      }
+    ],
+    "faqHeading": "Frequently Asked Questions",
+    "faqs": [
+      {
+        "q": "Does merging destroy the selectable text inside my CV PDF?",
+        "a": "No. Existing PDF pages are copied natively using pdf-lib, preserving searchable text, vector fonts, and ATS compatibility. Image downscaling only affects JPG/PNG certificate scans."
+      },
+      {
+        "q": "Are my degree scans or passport copies uploaded anywhere?",
+        "a": "Never. Everything executes locally in browser memory. Once you close the tab, your files are completely cleared."
+      },
+      {
+        "q": "What if my merged PDF of already-compressed PDFs is still over 5 MB?",
+        "a": "Large scanned diploma PDFs can be re-exported at 150 DPI from your scanner or printed to JPG/PNG before dropping them in here with the Compact preset enabled."
+      }
+    ]
+  }
+}

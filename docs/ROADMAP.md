@@ -90,4 +90,5 @@
 - [x] Phase 9H: Localize ats-keyword-matcher interactive tool (Unicode tokenizer, ja Intl.Segmenter, localized stopWords/sections/metrics, ToolLayout) across 11 languages (291 pages, 187 reciprocal hreflang pages)
 - [x] Phase 9I: Localize pdf-ats-simulator interactive tool (pdf.js worker, dual-language sections, ja Intl.Segmenter, dir="auto" extraction box, WinAnsi-safe sample PDF, ToolLayout) across 11 languages (301 pages, 198 reciprocal hreflang pages)
 - [x] Phase 9J: Localize notice-period-calculator & job-offer-comparator interactive tools (ToolLayout, RTL-safe dates/currencies, visual comparison bars) across 11 languages (321 pages, 220 reciprocal hreflang pages)
-- [ ] Phase 9K: Localize next interactive tools (e.g. cv-readability-checker & pdf-dossier-merger, or freelance-rate-calculator) or add 12th language (uz)
+- [x] Phase 9K: Localize cv-readability-checker & pdf-dossier-merger interactive tools (ToolLayout, Unicode/ja Segmenter audit, case-sensitive pronouns, pdf-lib safe filename) across 11 languages (341 pages, 242 reciprocal hreflang pages)
+- [ ] Phase 9L: Localize next interactive tools (e.g. freelance-rate-calculator & resignation-letter-generator) or add 12th language (uz)

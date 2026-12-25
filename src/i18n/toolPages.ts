@@ -9,6 +9,8 @@ export const LOCALIZED_TOOL_SLUGS: LocalizedToolSlug[] = [
   'pdf-ats-simulator',
   'notice-period-calculator',
   'job-offer-comparator',
+  'cv-readability-checker',
+  'pdf-dossier-merger',
 ];
 
 const toolPageModules = import.meta.glob<{ default?: unknown }>(

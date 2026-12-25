@@ -1,0 +1,119 @@
+{
+  "code": "ja",
+  "slug": "pdf-dossier-merger",
+  "meta": {
+    "title": "応募書類PDF結合ツール - CV・カバーレター・証明書を1つに",
+    "description": "CVのPDF、カバーレター、JPG/PNGの卒業証明書や推薦状をブラウザ内で1つの提出用PDFに安全に結合。2/5/10 MBの上限チェック付き。",
+    "heading": "応募書類PDF結合ツール",
+    "summary": "CV・カバーレター・学位記・推薦状（Anlagen）を整理された1つのPDFファイルへ結合します。採用ポータルの容量上限チェックと画像軽量化に対応。",
+    "breadcrumbLabel": "PDF結合ツール",
+    "privacyNote": "100%クライアント側 pdf-lib — 書類やCVは端末外へ送信されません",
+    "nextStepHeading": "次におすすめのステップ",
+    "schemaName": "応募書類PDF結合ツール",
+    "schemaDescription": "PDF・JPG・PNG形式の応募書類をブラウザ内で画像最適化しながら1つの提出用PDFに結合する無料ツール。"
+  },
+  "nextSteps": [
+    {
+      "key": "pdf-ats-simulator",
+      "title": "PDF ATSシミュレーター",
+      "desc": "結合する前にCVのPDFがATSで正常に読み取れるか確認します。"
+    },
+    {
+      "key": "country-cv-checklist",
+      "title": "国別CVチェックリスト",
+      "desc": "ドイツ・スイスなど応募先が単一PDF提出（Anlagen）を求めるか確認します。"
+    },
+    {
+      "key": "cover-letter-generator",
+      "title": "カバーレター作成ツール",
+      "desc": "先にカバーレターが必要ですか？数秒で作成してダウンロードできます。"
+    }
+  ],
+  "workspace": {
+    "dropHeading": "PDF・JPG・PNGファイルを追加",
+    "dropHint": "推奨順：1. カバーレター、2. CV・履歴書、3. 学位・資格証明書、4. 推薦状。",
+    "selectBtn": "ファイルを選択（複数可）",
+    "queueHeading": "結合する書類リスト",
+    "clearAllBtn": "すべてクリア",
+    "emptyText": "ファイルはまだ追加されていません。上からCVと証明書を選択してください。",
+    "settingsHeading": "出力設定",
+    "filenameLabel": "出力ファイル名",
+    "limitLabel": "ポータル容量上限チェック",
+    "limits": {
+      "m2": "厳格なポータル（最大 2 MB）",
+      "m5": "ドイツ / スイス / EU（最大 5 MB）",
+      "m10": "標準ポータル（最大 10 MB）",
+      "m0": "上限なし"
+    },
+    "pageSizeLabel": "JPG/PNGスキャンの用紙サイズ",
+    "pageSizes": {
+      "a4": "A4縦（EU / 日本 / アジア）",
+      "letter": "US Letter（米国 / カナダ）",
+      "fit": "画像サイズに合わせる"
+    },
+    "imgQualityLabel": "画像スキャン最適化（JPG/PNG）",
+    "imgQualities": {
+      "balanced": "バランス（最大1600px、JPEG 78%）",
+      "compact": "コンパクト（最大1200px、JPEG 64%）",
+      "original": "元画質（リサイズなし）"
+    },
+    "imgQualityHint": "画像ファイルのみに適用され、PDF内のテキスト層は鮮明で選択可能なまま維持されます。",
+    "totalSizeLabel": "入力ファイル合計サイズ",
+    "totalPagesLabel": "推定合計ページ数",
+    "limitEmpty": "ファイルを追加して容量上限を確認してください。",
+    "limitNone": "容量上限は未選択です。",
+    "limitUnderTemplate": "{mb} MBの上限内に収まっています。",
+    "limitOverTemplate": "{mb} MBの上限を超えています。コンパクトモードを試してください。",
+    "mergeBtn": "PDFを結合してダウンロード",
+    "mergingBtn": "ローカルで結合中...",
+    "itemMetaTemplate": "{kind} - {pages}{pageWord} - {size}",
+    "pageSingular": "ページ",
+    "pagePlural": "ページ",
+    "upBtn": "上へ",
+    "downBtn": "下へ",
+    "removeBtn": "削除",
+    "errUnsupportedTemplate": "未対応ファイルのためスキップ：{name}",
+    "errLoadTemplate": "\"{name}\" を読み込めませんでした（パスワード保護または破損の可能性があります）。",
+    "errMergeTemplate": "結合に失敗しました：{msg}",
+    "resultTemplate": "{file} をダウンロードしました（{pages}ページ、{size}）。",
+    "resultOverCapTemplate": "まだ{mb} MBを超えています — 画像最適化をコンパクトへ切り替えてください。"
+  },
+  "guide": {
+    "whyHeading": "単一PDFでの提出が求められる理由",
+    "whyBody": "ドイツ（Bewerbungsmappe / Anlagen）、スイス、オーストリアや欧州の多くの大学では、複数の添付ファイルではなく1つのPDFでの提出が求められます。カバーレター・CV・学位記・推薦状を論理的な順にまとめることで選考がスムーズになり、2〜5 MBの容量制限にも収めやすくなります。",
+    "orderHeading": "結合PDF内の推奨ページ順",
+    "orderItems": [
+      {
+        "lead": "カバーレター",
+        "body": "— 応募職種に合わせた任意の1ページ添え状。"
+      },
+      {
+        "lead": "CV / 履歴書",
+        "body": "— 逆時系列の見やすい1〜2ページ構成。"
+      },
+      {
+        "lead": "学位・主要資格",
+        "body": "— 職種に関連性の高い卒業証明書や専門資格を先頭に。"
+      },
+      {
+        "lead": "推薦状・修了証",
+        "body": "— 直近の在職証明や補足認定証を配置。"
+      }
+    ],
+    "faqHeading": "よくある質問",
+    "faqs": [
+      {
+        "q": "PDF結合によってCVのテキスト選択機能は失われますか？",
+        "a": "いいえ。既存PDFページはpdf-libでそのまま複製されるため、検索可能なテキストやATS互換性が維持されます。リサイズはJPG/PNG画像のみに適用されます。"
+      },
+      {
+        "q": "学位記のスキャン画像はサーバーへアップロードされますか？",
+        "a": "いいえ。すべてブラウザのメモリ内だけで処理され、タブを閉じると完全に消去されます。"
+      },
+      {
+        "q": "すでに圧縮されたPDFを結合して5 MBを超える場合は？",
+        "a": "大容量のスキャンPDFを150 DPIで再書き出しするか、JPG/PNGへ変換してからコンパクト設定でここへ追加してください。"
+      }
+    ]
+  }
+}

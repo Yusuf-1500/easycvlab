@@ -5,7 +5,9 @@ export type LocalizedToolSlug =
   | 'ats-keyword-matcher'
   | 'pdf-ats-simulator'
   | 'notice-period-calculator'
-  | 'job-offer-comparator';
+  | 'job-offer-comparator'
+  | 'cv-readability-checker'
+  | 'pdf-dossier-merger';
 
 export interface PhotoCropperPresetText {
   optionLabel: string;
@@ -533,6 +535,152 @@ export interface JobOfferComparatorMessages {
     howBody: string;
     factorsHeading: string;
     factors: { lead: string; body: string }[];
+    faqHeading: string;
+    faqs: { q: string; a: string }[];
+  };
+}
+
+export interface CvReadabilityMessages {
+  code: string;
+  slug: 'cv-readability-checker';
+  meta: {
+    title: string;
+    description: string;
+    heading: string;
+    summary: string;
+    breadcrumbLabel: string;
+    privacyNote: string;
+    nextStepHeading: string;
+    schemaName: string;
+    schemaDescription: string;
+  };
+  nextSteps: {
+    key: 'ats-keyword-matcher' | 'action-verb-finder' | 'pdf-ats-simulator';
+    title: string;
+    desc: string;
+  }[];
+  workspace: {
+    inputLabel: string;
+    inputPlaceholder: string;
+    analyzeBtn: string;
+    sampleBtn: string;
+    clearBtn: string;
+    errShort: string;
+    passTag: string;
+    improveTag: string;
+    wordCountLabel: string;
+    wordCountGood: string;
+    wordCountShort: string;
+    wordCountLong: string;
+    pagesLabel: string;
+    pagesValueTemplate: string;
+    pagesNote: string;
+    readTimeLabel: string;
+    readTimeTemplate: string;
+    readTimeNote: string;
+    metricsLabel: string;
+    metricsGood: string;
+    metricsLow: string;
+    pronounsTitle: string;
+    pronounsPass: string;
+    pronounsFoundTemplate: string;
+    weakTitle: string;
+    weakPass: string;
+    weakFoundTemplate: string;
+    denseTitle: string;
+    densePass: string;
+    denseFoundTemplate: string;
+    buzzTitle: string;
+    buzzPass: string;
+    buzzFound: string;
+    weakOpeners: string[];
+    buzzwords: string[];
+    pronouns: string[];
+    metricUnits: string[];
+    sampleCv: string;
+  };
+  guide: {
+    stageHeading: string;
+    stages: { lead: string; body: string }[];
+    whyHeading: string;
+    whyBody: string;
+    verbToolText: string;
+  };
+}
+
+export interface PdfDossierMergerMessages {
+  code: string;
+  slug: 'pdf-dossier-merger';
+  meta: {
+    title: string;
+    description: string;
+    heading: string;
+    summary: string;
+    breadcrumbLabel: string;
+    privacyNote: string;
+    nextStepHeading: string;
+    schemaName: string;
+    schemaDescription: string;
+  };
+  nextSteps: {
+    key: 'pdf-ats-simulator' | 'country-cv-checklist' | 'cover-letter-generator';
+    title: string;
+    desc: string;
+  }[];
+  workspace: {
+    dropHeading: string;
+    dropHint: string;
+    selectBtn: string;
+    queueHeading: string;
+    clearAllBtn: string;
+    emptyText: string;
+    settingsHeading: string;
+    filenameLabel: string;
+    limitLabel: string;
+    limits: {
+      m2: string;
+      m5: string;
+      m10: string;
+      m0: string;
+    };
+    pageSizeLabel: string;
+    pageSizes: {
+      a4: string;
+      letter: string;
+      fit: string;
+    };
+    imgQualityLabel: string;
+    imgQualities: {
+      balanced: string;
+      compact: string;
+      original: string;
+    };
+    imgQualityHint: string;
+    totalSizeLabel: string;
+    totalPagesLabel: string;
+    limitEmpty: string;
+    limitNone: string;
+    limitUnderTemplate: string;
+    limitOverTemplate: string;
+    mergeBtn: string;
+    mergingBtn: string;
+    itemMetaTemplate: string;
+    pageSingular: string;
+    pagePlural: string;
+    upBtn: string;
+    downBtn: string;
+    removeBtn: string;
+    errUnsupportedTemplate: string;
+    errLoadTemplate: string;
+    errMergeTemplate: string;
+    resultTemplate: string;
+    resultOverCapTemplate: string;
+  };
+  guide: {
+    whyHeading: string;
+    whyBody: string;
+    orderHeading: string;
+    orderItems: { lead: string; body: string }[];
     faqHeading: string;
     faqs: { q: string; a: string }[];
   };

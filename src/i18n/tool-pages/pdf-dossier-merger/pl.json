@@ -1,0 +1,119 @@
+{
+  "code": "pl",
+  "slug": "pdf-dossier-merger",
+  "meta": {
+    "title": "Łączenie Pakietu Aplikacji PDF - CV, List i Dyplomy",
+    "description": "Połącz CV w PDF, list motywacyjny i skany dyplomów JPG/PNG w jeden uporządkowany PDF lokalnie w przeglądarce z kontrolą limitu 2/5/10 MB.",
+    "heading": "Łączenie Pakietu Aplikacji PDF",
+    "summary": "Połącz CV, list motywacyjny, dyplomy i referencje (Anlagen) w jeden czysty, uporządkowany plik PDF z wbudowaną kontrolą rozmiaru i optymalizacją obrazów.",
+    "breadcrumbLabel": "Łączenie PDF",
+    "privacyNote": "pdf-lib w 100% lokalnie - dyplomy i CV nie opuszczają urządzenia",
+    "nextStepHeading": "Sugerowany kolejny krok",
+    "schemaName": "Łączenie Pakietu Aplikacji PDF",
+    "schemaDescription": "Łączy dokumenty aplikacyjne PDF, JPG i PNG w jeden plik PDF gotowy do wysłania na portal rekrutacyjny bezpośrednio w przeglądarce."
+  },
+  "nextSteps": [
+    {
+      "key": "pdf-ats-simulator",
+      "title": "Symulator ATS PDF",
+      "desc": "Sprawdź przed połączeniem, czy Twoje CV pozostaje czytelne dla ATS."
+    },
+    {
+      "key": "country-cv-checklist",
+      "title": "Lista kontrolna CV dla kraju",
+      "desc": "Zweryfikuj, czy kraj docelowy oczekuje jednego pliku z załącznikami."
+    },
+    {
+      "key": "cover-letter-generator",
+      "title": "Generator listu motywacyjnego",
+      "desc": "Potrzebujesz najpierw listu? Przygotuj i pobierz go w kilka sekund."
+    }
+  ],
+  "workspace": {
+    "dropHeading": "Dodaj pliki PDF, JPG lub PNG do pakietu",
+    "dropHint": "Zalecana kolejność: 1. List motywacyjny, 2. CV, 3. Dyplomy i certyfikaty, 4. Listy referencyjne.",
+    "selectBtn": "Wybierz pliki (wiele)",
+    "queueHeading": "Kolejka dokumentów",
+    "clearAllBtn": "Wyczyść wszystko",
+    "emptyText": "Nie dodano jeszcze żadnych plików. Wybierz CV i załączniki powyżej.",
+    "settingsHeading": "Ustawienia wyjściowe",
+    "filenameLabel": "Nazwa pliku wyjściowego",
+    "limitLabel": "Kontrola limitu rozmiaru portalu",
+    "limits": {
+      "m2": "Rygorystyczny portal (maks. 2 MB)",
+      "m5": "Niemcy / Szwajcaria / UE (maks. 5 MB)",
+      "m10": "Standardowy portal (maks. 10 MB)",
+      "m0": "Bez limitu"
+    },
+    "pageSizeLabel": "Format strony dla skanów JPG/PNG",
+    "pageSizes": {
+      "a4": "A4 Pionowo (UE / DE / CH / Azja)",
+      "letter": "US Letter (USA / Kanada)",
+      "fit": "Dopasuj do obrazu"
+    },
+    "imgQualityLabel": "Optymalizacja obrazów (JPG/PNG)",
+    "imgQualities": {
+      "balanced": "Zbalansowana (Maks. 1600px, 78% JPEG)",
+      "compact": "Kompaktowa (Maks. 1200px, 64% JPEG)",
+      "original": "Oryginalna jakość (bez skalowania)"
+    },
+    "imgQualityHint": "Dotyczy wyłącznie skanów obrazów; tekst w PDF pozostaje ostry i zaznaczalny.",
+    "totalSizeLabel": "Łączny rozmiar wejściowy",
+    "totalPagesLabel": "Szacowana liczba stron",
+    "limitEmpty": "Dodaj pliki, aby sprawdzić limit portalu.",
+    "limitNone": "Nie wybrano limitu rozmiaru.",
+    "limitUnderTemplate": "Poniżej limitu {mb} MB.",
+    "limitOverTemplate": "Przekracza {mb} MB. Wypróbuj tryb Kompaktowy.",
+    "mergeBtn": "Połącz i pobierz PDF",
+    "mergingBtn": "Lokalne łączenie...",
+    "itemMetaTemplate": "{kind} - {pages} {pageWord} - {size}",
+    "pageSingular": "strona",
+    "pagePlural": "stron",
+    "upBtn": "W górę",
+    "downBtn": "W dół",
+    "removeBtn": "Usuń",
+    "errUnsupportedTemplate": "Pominięto nieobsługiwany plik: {name}",
+    "errLoadTemplate": "Nie udało się otworzyć \"{name}\" (plik może być zaszyfrowany lub uszkodzony).",
+    "errMergeTemplate": "Błąd łączenia: {msg}",
+    "resultTemplate": "Pobrano {file} ({pages} stron, {size}).",
+    "resultOverCapTemplate": "Nadal powyżej {mb} MB - przełącz optymalizację na Kompaktową."
+  },
+  "guide": {
+    "whyHeading": "Dlaczego pracodawcy proszą o jeden pakiet PDF",
+    "whyBody": "W Niemczech (Bewerbungsmappe / Anlagen), Szwajcarii, Austrii i na wielu uczelniach w Europie wymaga się jednego pliku PDF zamiast pięciu osobnych załączników. Połączenie listu, CV, dyplomów i referencji ułatwia ocenę i pomaga zmieścić się w limitach 2-5 MB.",
+    "orderHeading": "Zalecana kolejność w połączonym pliku PDF",
+    "orderItems": [
+      {
+        "lead": "List motywacyjny",
+        "body": "— opcjonalne wprowadzenie na 1 stronę pod konkretne stanowisko."
+      },
+      {
+        "lead": "CV",
+        "body": "— czytelne 1-2 strony w odwróconej chronologii."
+      },
+      {
+        "lead": "Dyplomy i uprawnienia",
+        "body": "— najważniejsze wykształcenie lub licencja na początku."
+      },
+      {
+        "lead": "Referencje i certyfikaty",
+        "body": "— aktualne zaświadczenia i potwierdzenia kwalifikacji."
+      }
+    ],
+    "faqHeading": "Najczęściej zadawane pytania",
+    "faqs": [
+      {
+        "q": "Czy łączenie psuje zaznaczalny tekst w CV?",
+        "a": "Nie. Istniejące strony PDF są kopiowane natywnie przez pdf-lib, dzięki czemu tekst pozostaje możliwy do wyszukania i zgodny z ATS."
+      },
+      {
+        "q": "Czy moje skany dyplomów trafiają na serwer?",
+        "a": "Nigdy. Wszystko działa w pamięci przeglądarki i znika po zamknięciu karty."
+      },
+      {
+        "q": "Co zrobić, jeśli gotowy PDF nadal przekracza 5 MB?",
+        "a": "Zapisz duże skany PDF ponownie w rozdzielczości 150 DPI albo jako JPG/PNG i dodaj tutaj w trybie Kompaktowym."
+      }
+    ]
+  }
+}

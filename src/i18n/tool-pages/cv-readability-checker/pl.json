@@ -1,0 +1,120 @@
+{
+  "code": "pl",
+  "slug": "cv-readability-checker",
+  "meta": {
+    "title": "Sprawdzanie Długości i Czytelności CV — Darmowy Audyt",
+    "description": "Wklej treść CV, aby sprawdzić liczbę słów, szacowaną liczbę stron, czas czytania, słabe początki punktów, zaimki w pierwszej osobie, liczby i frazesy.",
+    "heading": "Sprawdzanie Długości i Czytelności CV",
+    "summary": "Sprawdź, jak szybko rekruter przeskanuje Twoje CV. Wykryj zbyt długie zdania, bierne otwarcia, zaimki osobowe, brak liczb i puste slogany lokalnie w przeglądarce.",
+    "breadcrumbLabel": "Czytelność CV",
+    "privacyNote": "Audyt w 100% lokalny - treść CV nie opuszcza przeglądarki",
+    "nextStepHeading": "Sugerowany kolejny krok",
+    "schemaName": "Sprawdzanie Długości i Czytelności CV",
+    "schemaDescription": "Darmowe narzędzie analizujące liczbę słów, strony, czas czytania, słabe sformułowania, zaimki, metryki i frazesy w CV."
+  },
+  "nextSteps": [
+    {
+      "key": "ats-keyword-matcher",
+      "title": "Dopasowanie Słów Kluczowych ATS",
+      "desc": "Porównaj poprawione CV z ofertą pracy, aby znaleźć brakujące kompetencje."
+    },
+    {
+      "key": "action-verb-finder",
+      "title": "Wyszukiwarka czasowników akcji",
+      "desc": "Zastąp słabe otwarcia konkretnymi czasownikami efektów."
+    },
+    {
+      "key": "pdf-ats-simulator",
+      "title": "Symulator ATS PDF",
+      "desc": "Sprawdź kolejność czytania i ekstrakcję tekstu w gotowym PDF."
+    }
+  ],
+  "workspace": {
+    "inputLabel": "Wklej zwykły tekst swojego CV",
+    "inputPlaceholder": "Wklej tutaj treść CV, aby szybko sprawdzić czytelność i siłę przekazu...",
+    "analyzeBtn": "Sprawdź CV",
+    "sampleBtn": "Załaduj przykład",
+    "clearBtn": "Wyczyść",
+    "errShort": "Wklej przynajmniej krótki fragment swojego CV.",
+    "passTag": "[OK]",
+    "improveTag": "[POPRAW]",
+    "wordCountLabel": "Liczba słów",
+    "wordCountGood": "Idealnie w zakresie 1-2 stron.",
+    "wordCountShort": "Nieco krótko — dodaj mierzalne efekty.",
+    "wordCountLong": "Długie — rozważ skrócenie starszych ról.",
+    "pagesLabel": "Szac. strony",
+    "pagesValueTemplate": "~{pages} str.",
+    "pagesNote": "Przy założeniu ~450 słów na jedną czystą stronę.",
+    "readTimeLabel": "Czas czytania",
+    "readTimeTemplate": "~{min} min",
+    "readTimeNote": "Rekruterzy skanują pierwsze 10 sekund przed pełną lekturą.",
+    "metricsLabel": "Liczby i metryki",
+    "metricsGood": "Mocne nasycenie konkretami liczbowymi.",
+    "metricsLow": "Celuj w przynajmniej 4 mierzalne dane.",
+    "pronounsTitle": "Pierwsza osoba (ja / mój / moja)",
+    "pronounsPass": "Czysty styl CV — brak zaimków w pierwszej osobie.",
+    "pronounsFoundTemplate": "Znaleziono {count} zaimków w pierwszej osobie. Zaczynaj punkty od czasowników akcji.",
+    "weakTitle": "Słabe początki punktów",
+    "weakPass": "Nie wykryto biernych rozpoczęć.",
+    "weakFoundTemplate": "Wykryto {count} punktów z biernym początkiem. Użyj mocniejszych czasowników.",
+    "denseTitle": "Gęste wiersze / długie punkty (30+ słów)",
+    "densePass": "Wszystkie linie są zwięzłe i łatwe do przeskanowania.",
+    "denseFoundTemplate": "Znaleziono {count} długich wierszy. Podziel lub skróć je do ok. 12-24 słów.",
+    "buzzTitle": "Oklepane slogany i wypełniacze",
+    "buzzPass": "Nie wykryto ogólnikowych frazesów.",
+    "buzzFound": "Zastąp ogólne przymiotniki konkretnym dowodem, narzędziem lub wynikiem.",
+    "weakOpeners": [
+      "odpowiedzialny za",
+      "pracowałem nad",
+      "pomoc w",
+      "zakres obowiązków"
+    ],
+    "buzzwords": [
+      "gracz zespołowy",
+      "dynamiczny",
+      "synergia",
+      "szybko się uczę",
+      "referencje dostępne"
+    ],
+    "pronouns": [
+      "ja",
+      "mój",
+      "moja",
+      "moje",
+      "moich"
+    ],
+    "metricUnits": [
+      "lat",
+      "lata",
+      "miesięcy",
+      "tygodni",
+      "dni",
+      "godzin",
+      "użytkowników",
+      "klientów",
+      "projektów",
+      "magazynów"
+    ],
+    "sampleCv": "Alex Taylor | alex.taylor@example.com\nDynamiczny gracz zespołowy, który szybko się uczy i ma doświadczenie w operacjach.\n\nDoświadczenie\nKoordynator Operacyjny | Brightline Logistics | 2023 - Obecnie\n- Odpowiedzialny za codzienne wysyłki oraz ja pomagałem mój zespół ograniczać opóźnienia.\n- Pracowałem nad tygodniowymi raportami w Excel dla kierowników monitorującymi realizację zamówień w 4 magazynach, obniżając koszty wysyłki o 14% w ciągu 12 miesięcy przy jednoczesnym bezpośrednim kontakcie z przewoźnikami i rozwiązywaniu pilnych zgłoszeń na trasach regionalnych.\n- Pomoc w wdrożeniu 5 nowych pracowników.\n\nReferencje dostępne na życzenie."
+  },
+  "guide": {
+    "stageHeading": "Idealna liczba słów w CV według etapu kariery",
+    "stages": [
+      {
+        "lead": "Student / Junior (1 strona):",
+        "body": "około 300 do 500 słów."
+      },
+      {
+        "lead": "Specjalista Mid (1 do 2 stron):",
+        "body": "około 450 do 850 słów."
+      },
+      {
+        "lead": "Senior / Menedżer (2 strony):",
+        "body": "około 700 do 1 000 słów (CV akademickie mogą być dłuższe)."
+      }
+    ],
+    "whyHeading": "Dlaczego zaimki osobowe i frazesy osłabiają CV",
+    "whyBody": "W CV najlepiej unikać słów ja i mój — zaczynaj punkty bezpośrednio od mocnych czasowników. Zastąp ogólniki typu gracz zespołowy liczbami i narzędziami. Sprawdź nasze narzędzie {tool}, aby znaleźć lepsze zamienniki.",
+    "verbToolText": "Wyszukiwarka czasowników akcji"
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "code": "de",
+  "slug": "cv-readability-checker",
+  "meta": {
+    "title": "CV-Länge & Lesbarkeits-Check — Kostenlose Prüfung",
+    "description": "Lebenslauftext einfügen und Wortzahl, Seitenschätzung, Lesezeit, schwache Satzanfänge, Ich-Pronomen, Zahlen und Floskeln lokal prüfen.",
+    "heading": "CV-Länge & Lesbarkeits-Check",
+    "summary": "Prüfe, wie schnell Recruiter deinen Lebenslauf erfassen können. Entdecke lange Sätze, passive Formulierungen, Ich-Pronomen, fehlende Kennzahlen und Buzzwords direkt im Browser.",
+    "breadcrumbLabel": "CV-Lesbarkeits-Check",
+    "privacyNote": "100% lokale Prüfung - dein Text verlässt deinen Browser nicht",
+    "nextStepHeading": "Empfohlener nächster Schritt",
+    "schemaName": "CV-Länge & Lesbarkeits-Check",
+    "schemaDescription": "Kostenloses Browser-Tool zur Prüfung von Wortanzahl, Seitenschätzung, Lesezeit, schwachen Anfängen, Pronomen, Kennzahlen und Floskeln."
+  },
+  "nextSteps": [
+    {
+      "key": "ats-keyword-matcher",
+      "title": "ATS-Keyword-Abgleich",
+      "desc": "Vergleiche deinen überarbeiteten Text mit einer Stellenanzeige auf fehlende Skills."
+    },
+    {
+      "key": "action-verb-finder",
+      "title": "Aktionsverben-Finder",
+      "desc": "Ersetze schwache Formulierungen durch messbare Erfolgsverben."
+    },
+    {
+      "key": "pdf-ats-simulator",
+      "title": "PDF-ATS-Simulator",
+      "desc": "Prüfe dein fertiges PDF auf saubere Lesereihenfolge und Textextraktion."
+    }
+  ],
+  "workspace": {
+    "inputLabel": "Lebenslauf als Klartext einfügen",
+    "inputPlaceholder": "Füge hier deinen Lebenslauf für einen schnellen Lesbarkeits- und Wirkungs-Check ein...",
+    "analyzeBtn": "Lebenslauf prüfen",
+    "sampleBtn": "Beispiel laden",
+    "clearBtn": "Leeren",
+    "errShort": "Bitte füge mindestens einen kurzen Abschnitt deines Lebenslaufs ein.",
+    "passTag": "[OK]",
+    "improveTag": "[OPTIMIEREN]",
+    "wordCountLabel": "Wortanzahl",
+    "wordCountGood": "Ideal für 1-2 Seiten.",
+    "wordCountShort": "Etwas kurz — ergänze messbare Erfolge.",
+    "wordCountLong": "Lang — kürze ältere Stationen gezielt.",
+    "pagesLabel": "Gesch. Seiten",
+    "pagesValueTemplate": "~{pages} S.",
+    "pagesNote": "Basierend auf ~450 Wörtern pro einspaltiger Seite.",
+    "readTimeLabel": "Vollst. Lesezeit",
+    "readTimeTemplate": "~{min} Min.",
+    "readTimeNote": "Recruiter scannen erst 10 Sekunden, bevor sie gründlich lesen.",
+    "metricsLabel": "Messbare Zahlen",
+    "metricsGood": "Starke Kennzahlen-Dichte.",
+    "metricsLow": "Ziele auf mindestens 4 messbare Werte ab.",
+    "pronounsTitle": "Ich-Pronomen (ich / mein / mir)",
+    "pronounsPass": "Sauberer Lebenslaufstil — keine Ich-Pronomen erkannt.",
+    "pronounsFoundTemplate": "{count} Ich-Pronomen gefunden. Starte Stichpunkte direkt mit Aktionsverben.",
+    "weakTitle": "Schwache Stichpunkt-Anfänge",
+    "weakPass": "Keine passiven Anfänge gefunden.",
+    "weakFoundTemplate": "{count} Stichpunkt(e) mit passiver Einleitung erkannt. Nutze stärkere Verben.",
+    "denseTitle": "Lange Zeilen / Stichpunkte (30+ Wörter)",
+    "densePass": "Alle Zeilen wirken klar und leicht scanbar.",
+    "denseFoundTemplate": "{count} sehr lange Zeile(n) erkannt. Kürze oder teile auf 12-24 Wörter.",
+    "buzzTitle": "Abgenutzte Buzzwords & Floskeln",
+    "buzzPass": "Keine allgemeinen Floskeln gefunden.",
+    "buzzFound": "Ersetze vage Adjektive durch konkrete Belege, Tools oder Zahlen.",
+    "weakOpeners": [
+      "zuständig für",
+      "verantwortlich für",
+      "mitarbeit bei",
+      "unterstützung bei",
+      "aufgaben umfassten"
+    ],
+    "buzzwords": [
+      "teamplayer",
+      "belastbar",
+      "dynamisch",
+      "synergie",
+      "detailorientiert",
+      "schnelle auffassungsgabe",
+      "referenzen auf anfrage"
+    ],
+    "pronouns": [
+      "ich",
+      "mich",
+      "mir",
+      "mein",
+      "meine",
+      "meinen"
+    ],
+    "metricUnits": [
+      "jahre",
+      "jahren",
+      "monate",
+      "wochen",
+      "tage",
+      "stunden",
+      "nutzer",
+      "kunden",
+      "projekte",
+      "mitarbeiter",
+      "umsatz"
+    ],
+    "sampleCv": "Alex Taylor | alex.taylor@example.com\nBelastbarer Teamplayer und dynamischer Macher mit nachgewiesener Erfolgsbilanz.\n\nBerufserfahrung\nOperations Coordinator | Brightline Logistics | 2023 - Heute\n- Verantwortlich für tägliche Lieferungen und ich half mein Team bei Engpässen.\n- Zuständig für wöchentliche Excel-Berichte über 4 Lagerstandorte, wodurch Versandkosten in 12 Monaten um 14% sanken und gleichzeitig sämtliche Speditionsrückfragen sowie eskalierte Lieferprobleme in allen regionalen Routen direkt gelöst wurden.\n- Unterstützung bei der Einarbeitung von 5 neuen Mitarbeitern.\n\nReferenzen auf Anfrage."
+  },
+  "guide": {
+    "stageHeading": "Ideale Wortzahl nach Karrierestufe",
+    "stages": [
+      {
+        "lead": "Studium / Berufseinstieg (1 Seite):",
+        "body": "rund 300 bis 500 Wörter."
+      },
+      {
+        "lead": "Berufserfahren (1 bis 2 Seiten):",
+        "body": "rund 450 bis 850 Wörter."
+      },
+      {
+        "lead": "Senior / Führungskraft (2 Seiten):",
+        "body": "rund 700 bis 1.000 Wörter (akademische CVs dürfen länger sein)."
+      }
+    ],
+    "whyHeading": "Warum Ich-Pronomen und Floskeln schaden",
+    "whyBody": "Lebensläufe verzichten auf ständige Ich-Formulierungen — starte Stichpunkte direkt mit klaren Verben statt ich oder mein. Ersetze Floskeln wie Teamplayer durch konkrete Ergebnisse und Tools. Starke Alternativen findest du im {tool}.",
+    "verbToolText": "Aktionsverben-Finder"
+  }
+}

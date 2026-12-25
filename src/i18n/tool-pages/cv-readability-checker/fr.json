@@ -1,0 +1,123 @@
+{
+  "code": "fr",
+  "slug": "cv-readability-checker",
+  "meta": {
+    "title": "Vérificateur de Longueur et Lisibilité CV — Audit Gratuit",
+    "description": "Collez votre CV pour vérifier le nombre de mots, pages estimées, temps de lecture, formulations passives, pronoms personnels, chiffres et clichés.",
+    "heading": "Vérificateur de Longueur et Lisibilité CV",
+    "summary": "Mesurez la facilité de lecture de votre CV pour un recruteur pressé. Repérez phrases longues, débuts passifs, pronoms, chiffres manquants et mots creux en local.",
+    "breadcrumbLabel": "Lisibilité du CV",
+    "privacyNote": "Audit 100% local - votre texte ne quitte jamais le navigateur",
+    "nextStepHeading": "Étape suivante recommandée",
+    "schemaName": "Vérificateur de Longueur et Lisibilité CV",
+    "schemaDescription": "Outil gratuit d'audit de CV analysant mots, pages, temps de lecture, formules faibles, pronoms, indicateurs et clichés."
+  },
+  "nextSteps": [
+    {
+      "key": "ats-keyword-matcher",
+      "title": "Comparateur de Mots-clés ATS",
+      "desc": "Comparez votre CV optimisé à une fiche de poste pour détecter les manques."
+    },
+    {
+      "key": "action-verb-finder",
+      "title": "Détecteur de verbes d'action",
+      "desc": "Remplacez les formulations faibles par des verbes d'impact mesurables."
+    },
+    {
+      "key": "pdf-ats-simulator",
+      "title": "Simulateur ATS PDF",
+      "desc": "Vérifiez l'extraction du texte et l'ordre de lecture de votre PDF final."
+    }
+  ],
+  "workspace": {
+    "inputLabel": "Collez le texte brut de votre CV",
+    "inputPlaceholder": "Collez ici le contenu de votre CV pour un audit rapide de lisibilité et d'impact...",
+    "analyzeBtn": "Auditer le CV",
+    "sampleBtn": "Charger un exemple",
+    "clearBtn": "Effacer",
+    "errShort": "Veuillez coller au moins un court extrait de votre CV.",
+    "passTag": "[OK]",
+    "improveTag": "[À AMÉLIORER]",
+    "wordCountLabel": "Nombre de mots",
+    "wordCountGood": "Idéal pour un format 1-2 pages.",
+    "wordCountShort": "Un peu court — ajoutez des résultats chiffrés.",
+    "wordCountLong": "Long — réduisez les expériences anciennes.",
+    "pagesLabel": "Pages est.",
+    "pagesValueTemplate": "~{pages} p.",
+    "pagesNote": "Basé sur ~450 mots par page à une colonne.",
+    "readTimeLabel": "Temps de lecture",
+    "readTimeTemplate": "~{min} min",
+    "readTimeNote": "Les recruteurs balaient d'abord 10 secondes avant de lire en détail.",
+    "metricsLabel": "Chiffres & résultats",
+    "metricsGood": "Bonne densité de preuves chiffrées.",
+    "metricsLow": "Visez au moins 4 indicateurs mesurables.",
+    "pronounsTitle": "Pronoms personnels (je / mon / ma)",
+    "pronounsPass": "Style CV neutre et propre — aucun pronom détecté.",
+    "pronounsFoundTemplate": "{count} pronom(s) personnel(s) détecté(s). Débutez directement par des verbes d'action.",
+    "weakTitle": "Débuts de puces faibles",
+    "weakPass": "Aucun début passif détecté.",
+    "weakFoundTemplate": "{count} puce(s) avec formulation passive repérée(s). Utilisez des verbes plus forts.",
+    "denseTitle": "Lignes denses / puces longues (30+ mots)",
+    "densePass": "Toutes les lignes sont concises et faciles à parcourir.",
+    "denseFoundTemplate": "{count} ligne(s) dense(s) trouvée(s). Réduisez à 12-24 mots environ.",
+    "buzzTitle": "Mots-valises et clichés",
+    "buzzPass": "Aucune formule creuse détectée.",
+    "buzzFound": "Remplacez les adjectifs vagues par des preuves, outils ou résultats concrets.",
+    "weakOpeners": [
+      "responsable de",
+      "chargé de",
+      "participé à",
+      "aidé à",
+      "travaillé sur"
+    ],
+    "buzzwords": [
+      "esprit d'équipe",
+      "dynamique",
+      "force de proposition",
+      "synergie",
+      "perfectionniste",
+      "références disponibles"
+    ],
+    "pronouns": [
+      "je",
+      "j'ai",
+      "mon",
+      "ma",
+      "mes",
+      "moi"
+    ],
+    "metricUnits": [
+      "ans",
+      "mois",
+      "semaines",
+      "jours",
+      "heures",
+      "utilisateurs",
+      "clients",
+      "projets",
+      "entrepôts",
+      "ventes"
+    ],
+    "sampleCv": "Alex Taylor | alex.taylor@example.com\nProfil dynamique, esprit d'équipe et force de proposition en opérations.\n\nExpérience\nCoordinateur Opérations | Brightline Logistics | 2023 - Présent\n- Chargé de gérer les expéditions quotidiennes et j'ai aidé mon équipe sur les retards.\n- Travaillé sur des rapports Excel hebdomadaires couvrant 4 entrepôts afin de réduire les frais de transport de 14% sur 12 mois tout en coordonnant les transporteurs et en résolvant les incidents prioritaires sur les lignes régionales.\n- Participé à l'intégration de 5 nouveaux collaborateurs.\n\nRéférences disponibles sur demande."
+  },
+  "guide": {
+    "stageHeading": "Nombre de mots idéal selon l'expérience",
+    "stages": [
+      {
+        "lead": "Étudiant / Débutant (1 page) :",
+        "body": "environ 300 à 500 mots."
+      },
+      {
+        "lead": "Confirmé (1 à 2 pages) :",
+        "body": "environ 450 à 850 mots."
+      },
+      {
+        "lead": "Senior / Direction (2 pages) :",
+        "body": "environ 700 à 1 000 mots (les CV académiques peuvent dépasser)."
+      }
+    ],
+    "whyHeading": "Pourquoi les pronoms et clichés affaiblissent un CV",
+    "whyBody": "Un CV omet généralement le pronom personnel : commencez vos puces par des verbes d'action directs plutôt que je ou mon. Remplacez les clichés génériques par des chiffres et des outils précis. Parcourez notre {tool} pour trouver des verbes plus percutants.",
+    "verbToolText": "Détecteur de verbes d'action"
+  }
+}

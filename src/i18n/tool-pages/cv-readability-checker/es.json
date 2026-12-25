@@ -1,0 +1,125 @@
+{
+  "code": "es",
+  "slug": "cv-readability-checker",
+  "meta": {
+    "title": "Verificador de Longitud y Legibilidad CV — Auditoría Gratis",
+    "description": "Pega tu currículum para revisar palabras, páginas estimadas, tiempo de lectura, aperturas débiles, pronombres en primera persona, cifras y clichés.",
+    "heading": "Verificador de Longitud y Legibilidad CV",
+    "summary": "Comprueba lo rápido que un reclutador puede escanear tu CV. Detecta frases demasiado largas, inicios pasivos, pronombres personales, falta de cifras y clichés en tu navegador.",
+    "breadcrumbLabel": "Legibilidad de CV",
+    "privacyNote": "Auditoría 100% local - tu currículum nunca sale del navegador",
+    "nextStepHeading": "Siguiente paso sugerido",
+    "schemaName": "Verificador de Longitud y Legibilidad CV",
+    "schemaDescription": "Herramienta gratuita que analiza palabras, páginas estimadas, tiempo de lectura, frases débiles, pronombres, métricas y clichés en tu CV."
+  },
+  "nextSteps": [
+    {
+      "key": "ats-keyword-matcher",
+      "title": "Comparador ATS de Palabras Clave",
+      "desc": "Compara tu CV mejorado con una oferta real para detectar habilidades faltantes."
+    },
+    {
+      "key": "action-verb-finder",
+      "title": "Buscador de verbos de acción",
+      "desc": "Cambia inicios pasivos débiles por verbos de impacto claros y medibles."
+    },
+    {
+      "key": "pdf-ats-simulator",
+      "title": "Simulador ATS PDF",
+      "desc": "Sube tu PDF final para comprobar el orden de lectura y la extracción de texto."
+    }
+  ],
+  "workspace": {
+    "inputLabel": "Pega el texto plano de tu currículum / CV",
+    "inputPlaceholder": "Pega aquí tu CV para ejecutar una auditoría rápida de legibilidad e impacto...",
+    "analyzeBtn": "Auditar currículum",
+    "sampleBtn": "Cargar borrador de ejemplo",
+    "clearBtn": "Limpiar",
+    "errShort": "Por favor, pega al menos una sección breve de tu currículum.",
+    "passTag": "[OK]",
+    "improveTag": "[MEJORAR]",
+    "wordCountLabel": "Recuento de palabras",
+    "wordCountGood": "Justo en el rango ideal de 1-2 páginas.",
+    "wordCountShort": "Algo breve — añade logros cuantificados.",
+    "wordCountLong": "Extenso — considera resumir puestos antiguos.",
+    "pagesLabel": "Páginas est.",
+    "pagesValueTemplate": "~{pages} pág.",
+    "pagesNote": "Basado en ~450 palabras por página limpia de una columna.",
+    "readTimeLabel": "Lectura completa",
+    "readTimeTemplate": "~{min} min",
+    "readTimeNote": "Los reclutadores escanean los primeros 10 segundos antes de leer todo.",
+    "metricsLabel": "Cifras cuantificadas",
+    "metricsGood": "Buena densidad de métricas.",
+    "metricsLow": "Intenta incluir al menos 4 cifras medibles.",
+    "pronounsTitle": "Primera persona (yo / mi / mis)",
+    "pronounsPass": "Estilo profesional limpio — cero pronombres en primera persona detectados.",
+    "pronounsFoundTemplate": "Se hallaron {count} pronombre(s) en primera persona. Empieza las viñetas con verbos de acción.",
+    "weakTitle": "Inicios de viñeta débiles",
+    "weakPass": "No se detectaron comienzos pasivos.",
+    "weakFoundTemplate": "Detectadas {count} viñeta(s) con inicio pasivo. Mej?ralas con verbos más fuertes.",
+    "denseTitle": "Líneas densas / viñetas largas (30+ palabras)",
+    "densePass": "Todas las líneas se ven ágiles y fáciles de leer.",
+    "denseFoundTemplate": "Halladas {count} línea(s) densa(s). Recorta o divide viñetas a unas 12-24 palabras.",
+    "buzzTitle": "Clichés y palabras de relleno",
+    "buzzPass": "No se detectaron frases genéricas vacías.",
+    "buzzFound": "Sustituye adjetivos vagos por pruebas concretas, herramientas o resultados.",
+    "weakOpeners": [
+      "responsable de",
+      "encargado de",
+      "ayudé a",
+      "apoyé en",
+      "trabajé en",
+      "mis tareas incluían"
+    ],
+    "buzzwords": [
+      "trabajador en equipo",
+      "dinámico",
+      "proactivo",
+      "sinergia",
+      "orientado al detalle",
+      "rápido aprendizaje",
+      "referencias disponibles"
+    ],
+    "pronouns": [
+      "yo",
+      "mi",
+      "mis",
+      "mío",
+      "mía"
+    ],
+    "metricUnits": [
+      "años",
+      "meses",
+      "semanas",
+      "días",
+      "horas",
+      "usuarios",
+      "clientes",
+      "proyectos",
+      "almacenes",
+      "ventas",
+      "ingresos"
+    ],
+    "sampleCv": "Alex Taylor | alex.taylor@example.com\nDinámico, proactivo y trabajador en equipo con trayectoria demostrada en operaciones.\n\nExperiencia\nCoordinador de Operaciones | Brightline Logistics | 2023 - Presente\n- Responsable de gestionar envíos diarios y yo ayudé a mi equipo a reducir retrasos.\n- Trabajé en informes semanales de Excel para supervisar pedidos en 4 almacenes, reduciendo costes de envío un 14% en 12 meses mientras coordinaba directamente con transportistas externos y resolvía incidencias prioritarias en todas las rutas regionales.\n- Apoyé en la incorporación de 5 nuevos empleados.\n\nReferencias disponibles a petición."
+  },
+  "guide": {
+    "stageHeading": "Longitud ideal del CV según tu etapa profesional",
+    "stages": [
+      {
+        "lead": "Estudiante / Primer empleo (1 página):",
+        "body": "aproximadamente 300 a 500 palabras."
+      },
+      {
+        "lead": "Perfil intermedio (1 a 2 páginas):",
+        "body": "aproximadamente 450 a 850 palabras."
+      },
+      {
+        "lead": "Sénior / Dirección (2 páginas):",
+        "body": "aproximadamente 700 a 1.000 palabras (los CV académicos pueden ser mayores)."
+      }
+    ],
+    "whyHeading": "Por qué restan impacto los pronombres y clichés",
+    "whyBody": "Los currículums usan primera persona implícita: empieza cada viñeta directamente con un verbo de acción en lugar de yo o mi. Cambia clichés imposibles de demostrar por cifras y herramientas reales. Consulta nuestro {tool} para mejores opciones.",
+    "verbToolText": "Buscador de verbos de acción"
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "code": "de",
+  "slug": "pdf-dossier-merger",
+  "meta": {
+    "title": "Bewerbungsmappe PDF zusammenfügen - Lebenslauf & Anlagen",
+    "description": "Verbinde Anschreiben, Lebenslauf und JPG/PNG-Zeugnisse lokal im Browser zu einer geordneten PDF-Bewerbungsmappe mit 2/5/10-MB-Prüfung.",
+    "heading": "Bewerbungsmappe PDF-Merger",
+    "summary": "Führen Sie Anschreiben, Lebenslauf, Zeugnisse und Arbeitszeugnisse (Anlagen) zu einer einzigen geordneten PDF-Datei zusammen — inklusive Portal-Größenlimit und Bildkompression.",
+    "breadcrumbLabel": "PDF-Bewerbungsmappe",
+    "privacyNote": "100% lokales pdf-lib - Zeugnisse & CV bleiben auf Ihrem Gerät",
+    "nextStepHeading": "Empfohlener nächster Schritt",
+    "schemaName": "Bewerbungsmappe PDF-Merger",
+    "schemaDescription": "Führt PDF-, JPG- und PNG-Bewerbungsunterlagen lokal im Browser mit optionaler Bildoptimierung zu einer einzigen PDF-Datei zusammen."
+  },
+  "nextSteps": [
+    {
+      "key": "pdf-ats-simulator",
+      "title": "PDF-ATS-Simulator",
+      "desc": "Prüfe vor dem Zusammenfügen, ob dein Lebenslauf für ATS 100% lesbar bleibt."
+    },
+    {
+      "key": "country-cv-checklist",
+      "title": "Länder-CV-Checkliste",
+      "desc": "Prüfe, ob dein Zielland kombinierte Anlagen erwartet."
+    },
+    {
+      "key": "cover-letter-generator",
+      "title": "Anschreiben-Generator",
+      "desc": "Noch kein Anschreiben? Erstelle und lade es in Sekunden herunter."
+    }
+  ],
+  "workspace": {
+    "dropHeading": "PDF-, JPG- oder PNG-Dateien zur Mappe hinzufügen",
+    "dropHint": "Empfohlene Reihenfolge: 1. Anschreiben, 2. Lebenslauf, 3. Abschlüsse & Zertifikate, 4. Arbeitszeugnisse.",
+    "selectBtn": "Dateien wählen (Mehrfachauswahl)",
+    "queueHeading": "Dokumenten-Reihenfolge",
+    "clearAllBtn": "Alle leeren",
+    "emptyText": "Noch keine Dateien hinzugefügt. Wähle oben Lebenslauf und Anlagen aus.",
+    "settingsHeading": "Ausgabe-Einstellungen",
+    "filenameLabel": "Dateiname der Ausgabe",
+    "limitLabel": "Portal-Dateigrößen-Check",
+    "limits": {
+      "m2": "Strenges Portal (max. 2 MB)",
+      "m5": "Deutschland / Schweiz / EU (max. 5 MB)",
+      "m10": "Standard-Portal (max. 10 MB)",
+      "m0": "Kein Limit"
+    },
+    "pageSizeLabel": "Seitenformat für JPG/PNG-Scans",
+    "pageSizes": {
+      "a4": "A4 Hochformat (EU / DE / CH / Asien)",
+      "letter": "US Letter (USA / Kanada)",
+      "fit": "An Bildgröße anpassen"
+    },
+    "imgQualityLabel": "Bild-Optimierung (JPG/PNG)",
+    "imgQualities": {
+      "balanced": "Ausgewogen (max. 1600px, 78% JPEG)",
+      "compact": "Kompakt (max. 1200px, 64% JPEG)",
+      "original": "Originalqualität (ohne Skalierung)"
+    },
+    "imgQualityHint": "Gilt nur für Bild-Scans; PDF-Textebenen bleiben scharf und durchsuchbar.",
+    "totalSizeLabel": "Gesamtgröße Eingabe",
+    "totalPagesLabel": "Geschätzte Seitenzahl",
+    "limitEmpty": "Dateien hinzufügen, um das Portal-Limit zu prüfen.",
+    "limitNone": "Kein Portal-Limit gewählt.",
+    "limitUnderTemplate": "Unter dem {mb}-MB-Portal-Limit.",
+    "limitOverTemplate": "Über {mb} MB. Nutze den Kompakt-Modus oder kleinere Scans.",
+    "mergeBtn": "Zusammenfügen & PDF laden",
+    "mergingBtn": "Wird lokal erstellt...",
+    "itemMetaTemplate": "{kind} - {pages} {pageWord} - {size}",
+    "pageSingular": "Seite",
+    "pagePlural": "Seiten",
+    "upBtn": "Hoch",
+    "downBtn": "Runter",
+    "removeBtn": "Entfernen",
+    "errUnsupportedTemplate": "Nicht unterstützte Datei übersprungen: {name}",
+    "errLoadTemplate": "\"{name}\" konnte nicht geladen werden (evtl. passwortgeschützt oder beschädigt).",
+    "errMergeTemplate": "Zusammenfügen fehlgeschlagen: {msg}",
+    "resultTemplate": "{file} heruntergeladen ({pages} Seiten, {size}).",
+    "resultOverCapTemplate": "Noch über {mb} MB - bitte Bild-Optimierung auf Kompakt stellen."
+  },
+  "guide": {
+    "whyHeading": "Warum Arbeitgeber eine einzelne Bewerbungsmappe verlangen",
+    "whyBody": "In Deutschland, Österreich und der Schweiz erwarten Recruiter oft genau eine PDF-Datei statt fünf Einzelanhängen. Eine geordnete Mappe aus Anschreiben, Lebenslauf, Zeugnissen und Zertifikaten erleichtert die Prüfung und verhindert Ablehnungen durch 2-5-MB-Portal-Limits.",
+    "orderHeading": "Empfohlene Reihenfolge in der kombinierten PDF",
+    "orderItems": [
+      {
+        "lead": "Anschreiben",
+        "body": "— optionales 1-seitiges Begleitschreiben passend zur Stelle."
+      },
+      {
+        "lead": "Lebenslauf",
+        "body": "— übersichtliche 1 bis 2 Seiten umgekehrt chronologisch."
+      },
+      {
+        "lead": "Zeugnisse & Abschlüsse",
+        "body": "— wichtigstes Hochschulzeugnis oder Berufslizenz zuerst."
+      },
+      {
+        "lead": "Arbeitszeugnisse & Zertifikate",
+        "body": "— aktuelle Nachweise passend zur ausgeschriebenen Rolle."
+      }
+    ],
+    "faqHeading": "Häufige Fragen",
+    "faqs": [
+      {
+        "q": "Bleibt der Text in meinem Lebenslauf-PDF auswählbar?",
+        "a": "Ja. Bestehende PDF-Seiten werden nativ mit pdf-lib übernommen, sodass Textsuche und ATS-Lesbarkeit erhalten bleiben. Nur JPG/PNG-Scans werden skaliert."
+      },
+      {
+        "q": "Werden meine Zeugnisse irgendwo hochgeladen?",
+        "a": "Niemals. Alles läuft ausschließlich im Arbeitsspeicher Ihres Browsers und wird beim Schließen gelöscht."
+      },
+      {
+        "q": "Was tun, wenn meine fertige PDF weiterhin über 5 MB liegt?",
+        "a": "Speichere große gescannte Zeugnis-PDFs mit 150 DPI neu ab oder wandle sie in JPG/PNG um und wähle hier den Kompakt-Modus."
+      }
+    ]
+  }
+}

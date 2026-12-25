@@ -1,0 +1,119 @@
+{
+  "code": "pt",
+  "slug": "pdf-dossier-merger",
+  "meta": {
+    "title": "Unificador de Dossiê PDF - Junte CV, Carta e Diplomas",
+    "description": "Una seu CV em PDF, carta de apresentação e diplomas JPG/PNG em um único PDF ordenado localmente com limites para portais DE, CH e UE.",
+    "heading": "Unificador de Dossiê PDF",
+    "summary": "Combine currículo, carta de apresentação, diplomas e referências (Anlagen) em um único PDF organizado, com verificação de tamanho e otimização de imagens.",
+    "breadcrumbLabel": "Unificador PDF",
+    "privacyNote": "pdf-lib 100% local - seus diplomas e CV nunca saem do aparelho",
+    "nextStepHeading": "Próximo passo sugerido",
+    "schemaName": "Unificador de Dossiê PDF",
+    "schemaDescription": "Une documentos de candidatura PDF, JPG e PNG em um único PDF pronto para portais de seleção diretamente no navegador."
+  },
+  "nextSteps": [
+    {
+      "key": "pdf-ats-simulator",
+      "title": "Simulador ATS PDF",
+      "desc": "Confirme se seu CV continua 100% legível por ATS antes de juntar."
+    },
+    {
+      "key": "country-cv-checklist",
+      "title": "Checklist de CV por país",
+      "desc": "Veja se o país alvo solicita anexos combinados em arquivo único."
+    },
+    {
+      "key": "cover-letter-generator",
+      "title": "Gerador de carta",
+      "desc": "Precisa de uma carta pronta primeiro? Gere e baixe em segundos."
+    }
+  ],
+  "workspace": {
+    "dropHeading": "Adicione arquivos PDF, JPG ou PNG ao dossiê",
+    "dropHint": "Ordem recomendada: 1. Carta de apresentação, 2. CV, 3. Diplomas e certificados, 4. Cartas de referência.",
+    "selectBtn": "Selecionar arquivos",
+    "queueHeading": "Fila de documentos",
+    "clearAllBtn": "Limpar tudo",
+    "emptyText": "Nenhum arquivo adicionado ainda. Selecione seu CV e certificados acima.",
+    "settingsHeading": "Configurações de saída",
+    "filenameLabel": "Nome do arquivo final",
+    "limitLabel": "Verificação de limite do portal",
+    "limits": {
+      "m2": "Portal restrito (2 MB máx.)",
+      "m5": "Alemanha / Suíça / UE (5 MB máx.)",
+      "m10": "Portal padrão (10 MB máx.)",
+      "m0": "Sem limite de tamanho"
+    },
+    "pageSizeLabel": "Tamanho da página para JPG/PNG",
+    "pageSizes": {
+      "a4": "A4 Retrato (UE / DE / CH / Ásia)",
+      "letter": "US Letter (EUA / Canadá)",
+      "fit": "Ajustar à imagem"
+    },
+    "imgQualityLabel": "Otimização de imagens (JPG/PNG)",
+    "imgQualities": {
+      "balanced": "Equilibrada (Máx. 1600px, 78% JPEG)",
+      "compact": "Compacta (Máx. 1200px, 64% JPEG)",
+      "original": "Qualidade original (sem ajuste)"
+    },
+    "imgQualityHint": "Aplica-se apenas a imagens; textos dos PDFs seguem nítidos e selecionáveis.",
+    "totalSizeLabel": "Tamanho total de entrada",
+    "totalPagesLabel": "Total estimado de páginas",
+    "limitEmpty": "Adicione arquivos para conferir o limite do portal.",
+    "limitNone": "Nenhum limite de portal selecionado.",
+    "limitUnderTemplate": "Abaixo do limite de {mb} MB.",
+    "limitOverTemplate": "Excede {mb} MB. Experimente o modo Compacto.",
+    "mergeBtn": "Unir e baixar PDF",
+    "mergingBtn": "Unindo localmente...",
+    "itemMetaTemplate": "{kind} - {pages} {pageWord} - {size}",
+    "pageSingular": "página",
+    "pagePlural": "páginas",
+    "upBtn": "Subir",
+    "downBtn": "Descer",
+    "removeBtn": "Remover",
+    "errUnsupportedTemplate": "Arquivo não suportado ignorado: {name}",
+    "errLoadTemplate": "Não foi possível carregar \"{name}\" (pode estar protegido ou corrompido).",
+    "errMergeTemplate": "Falha ao unir: {msg}",
+    "resultTemplate": "Baixado {file} ({pages} páginas, {size}).",
+    "resultOverCapTemplate": "Ainda acima de {mb} MB - mude a otimização para Compacta."
+  },
+  "guide": {
+    "whyHeading": "Por que recrutadores pedem um único dossiê PDF",
+    "whyBody": "Na Alemanha (Bewerbungsmappe / Anlagen), Suíça, Áustria e várias universidades europeias, costuma-se exigir um único PDF em vez de vários anexos soltos. Reunir carta, CV, diplomas e referências agiliza a análise e evita rejeição nos limites de 2 a 5 MB.",
+    "orderHeading": "Ordem recomendada dentro do PDF combinado",
+    "orderItems": [
+      {
+        "lead": "Carta de apresentação",
+        "body": "— página opcional focada na vaga."
+      },
+      {
+        "lead": "CV / Currículo",
+        "body": "— 1 a 2 páginas em ordem cronológica inversa."
+      },
+      {
+        "lead": "Diplomas e licenças",
+        "body": "— formação mais relevante primeiro."
+      },
+      {
+        "lead": "Referências e certificados",
+        "body": "— cartas recentes e certificações de apoio."
+      }
+    ],
+    "faqHeading": "Perguntas frequentes",
+    "faqs": [
+      {
+        "q": "Unir arquivos prejudica o texto selecionável do CV?",
+        "a": "Não. As páginas PDF são copiadas nativamente com pdf-lib, preservando busca de texto e compatibilidade ATS."
+      },
+      {
+        "q": "Meus diplomas são enviados para algum servidor?",
+        "a": "Nunca. Tudo roda na memória do navegador e é apagado ao fechar a aba."
+      },
+      {
+        "q": "E se o PDF final ainda passar de 5 MB?",
+        "a": "Reexporte PDFs digitalizados grandes em 150 DPI ou JPG/PNG e adicione aqui no modo Compacto."
+      }
+    ]
+  }
+}

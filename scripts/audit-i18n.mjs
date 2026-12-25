@@ -17,6 +17,8 @@ const LOCALIZED_TOOL_SLUGS = [
   'pdf-ats-simulator',
   'notice-period-calculator',
   'job-offer-comparator',
+  'cv-readability-checker',
+  'pdf-dossier-merger',
 ];
 const ORIGIN = 'https://www.easycvlab.com';
 
@@ -27,6 +29,9 @@ const VARIABLE_STRING_ARRAY_PATHS = new Set([
   'root.workspace.sectionKeywords.education',
   'root.workspace.sectionKeywords.skills',
   'root.workspace.sectionKeywords.summary',
+  'root.workspace.weakOpeners',
+  'root.workspace.buzzwords',
+  'root.workspace.pronouns',
 ]);
 
 const errors = [];
@@ -279,6 +284,50 @@ for (const slug of LOCALIZED_TOOL_SLUGS) {
       for (const tok of ['{label}', '{net}', '{hr}', '{comHrs}']) {
         if (!w.summaryLineTemplate?.includes(tok)) {
           errors.push(`[PLACEHOLDER] tool-pages/${slug}/${f} workspace.summaryLineTemplate icinde ${tok} olmali`);
+        }
+      }
+    }
+    if (slug === 'cv-readability-checker') {
+      const w = parsed.workspace ?? {};
+      const checks = [
+        ['pagesValueTemplate', '{pages}'],
+        ['readTimeTemplate', '{min}'],
+        ['pronounsFoundTemplate', '{count}'],
+        ['weakFoundTemplate', '{count}'],
+        ['denseFoundTemplate', '{count}'],
+      ];
+      for (const [key, tok] of checks) {
+        if (!w[key]?.includes(tok)) {
+          errors.push(`[PLACEHOLDER] tool-pages/${slug}/${f} workspace.${key} icinde ${tok} olmali`);
+        }
+      }
+      if (!parsed.guide?.whyBody?.includes('{tool}')) {
+        errors.push(`[PLACEHOLDER] tool-pages/${slug}/${f} guide.whyBody icinde {tool} olmali`);
+      }
+    }
+    if (slug === 'pdf-dossier-merger') {
+      const w = parsed.workspace ?? {};
+      const checks = [
+        ['limitUnderTemplate', '{mb}'],
+        ['limitOverTemplate', '{mb}'],
+        ['errUnsupportedTemplate', '{name}'],
+        ['errLoadTemplate', '{name}'],
+        ['errMergeTemplate', '{msg}'],
+        ['resultOverCapTemplate', '{mb}'],
+      ];
+      for (const [key, tok] of checks) {
+        if (!w[key]?.includes(tok)) {
+          errors.push(`[PLACEHOLDER] tool-pages/${slug}/${f} workspace.${key} icinde ${tok} olmali`);
+        }
+      }
+      for (const tok of ['{kind}', '{pages}', '{pageWord}', '{size}']) {
+        if (!w.itemMetaTemplate?.includes(tok)) {
+          errors.push(`[PLACEHOLDER] tool-pages/${slug}/${f} workspace.itemMetaTemplate icinde ${tok} olmali`);
+        }
+      }
+      for (const tok of ['{file}', '{pages}', '{size}']) {
+        if (!w.resultTemplate?.includes(tok)) {
+          errors.push(`[PLACEHOLDER] tool-pages/${slug}/${f} workspace.resultTemplate icinde ${tok} olmali`);
         }
       }
     }

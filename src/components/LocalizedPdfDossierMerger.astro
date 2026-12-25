@@ -1,0 +1,557 @@
+---
+import ToolLayout from '../layouts/ToolLayout.astro';
+import { SITE } from '../data/site';
+import { getToolPageHref, getToolPageMessages } from '../i18n/toolPages';
+import type { Locale } from '../i18n/config';
+import type { PdfDossierMergerMessages } from '../i18n/toolPagesTypes';
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const m = getToolPageMessages<PdfDossierMergerMessages>('pdf-dossier-merger', locale);
+const isDefault = locale === 'en';
+const pageUrl = isDefault
+  ? `${SITE.url}/tools/pdf-dossier-merger/`
+  : `${SITE.url}/${locale}/tools/pdf-dossier-merger/`;
+
+const schema = {
+  '@context': 'https://schema.org',
+  '@type': 'SoftwareApplication',
+  name: m.meta.schemaName,
+  applicationCategory: 'BusinessApplication',
+  operatingSystem: 'Any (Web Browser)',
+  inLanguage: locale,
+  offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
+  url: pageUrl,
+  description: m.meta.schemaDescription,
+};
+
+const nextSteps = m.nextSteps.map((s) => ({
+  title: s.title,
+  desc: s.desc,
+  href: getToolPageHref(s.key, locale),
+}));
+
+const clientI18n = {
+  limitEmpty: m.workspace.limitEmpty,
+  limitNone: m.workspace.limitNone,
+  limitUnderTemplate: m.workspace.limitUnderTemplate,
+  limitOverTemplate: m.workspace.limitOverTemplate,
+  mergeBtn: m.workspace.mergeBtn,
+  mergingBtn: m.workspace.mergingBtn,
+  itemMetaTemplate: m.workspace.itemMetaTemplate,
+  pageSingular: m.workspace.pageSingular,
+  pagePlural: m.workspace.pagePlural,
+  upBtn: m.workspace.upBtn,
+  downBtn: m.workspace.downBtn,
+  removeBtn: m.workspace.removeBtn,
+  errUnsupportedTemplate: m.workspace.errUnsupportedTemplate,
+  errLoadTemplate: m.workspace.errLoadTemplate,
+  errMergeTemplate: m.workspace.errMergeTemplate,
+  resultTemplate: m.workspace.resultTemplate,
+  resultOverCapTemplate: m.workspace.resultOverCapTemplate,
+};
+---
+
+<ToolLayout
+  lang={locale}
+  title={m.meta.title}
+  description={m.meta.description}
+  heading={m.meta.heading}
+  summary={m.meta.summary}
+  breadcrumbLabel={m.meta.breadcrumbLabel}
+  privacyNote={m.meta.privacyNote}
+  nextStepHeading={m.meta.nextStepHeading}
+  nextSteps={nextSteps}
+  schema={schema}
+>
+  <div slot="workspace" class="space-y-6">
+    <div class="grid gap-6 lg:grid-cols-12">
+      <div class="space-y-5 lg:col-span-8">
+        <div
+          id="dm-dropzone"
+          class="flex flex-col items-center justify-center rounded-2xl border-2 border-dashed border-slate-300 bg-white px-6 py-9 text-center transition hover:border-blue-400 hover:bg-blue-50/20"
+        >
+          <p class="text-base font-bold text-slate-900">{m.workspace.dropHeading}</p>
+          <p class="mt-1 text-xs text-slate-500">{m.workspace.dropHint}</p>
+          <label for="dm-input" class="mt-4 cursor-pointer rounded-lg bg-blue-600 px-5 py-2.5 text-sm font-semibold text-white hover:bg-blue-700 transition">
+            {m.workspace.selectBtn}
+          </label>
+          <input id="dm-input" type="file" multiple accept="application/pdf,.pdf,image/jpeg,image/png,.jpg,.jpeg,.png" class="sr-only" />
+        </div>
+
+        <p id="dm-error" class="hidden rounded-lg bg-rose-50 px-4 py-2.5 text-xs font-semibold text-rose-700 ring-1 ring-rose-200"></p>
+
+        <div class="rounded-xl border border-slate-200 bg-white p-5 shadow-xs">
+          <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-100 pb-3">
+            <h2 class="text-sm font-bold text-slate-900">{m.workspace.queueHeading} (<span id="dm-count" dir="ltr">0</span>)</h2>
+            <button id="dm-clear-btn" type="button" class="cursor-pointer rounded-md border border-slate-200 px-2.5 py-1 text-xs font-semibold text-slate-600 hover:bg-slate-50">
+              {m.workspace.clearAllBtn}
+            </button>
+          </div>
+          <div id="dm-empty" class="py-8 text-center text-sm text-slate-500">
+            {m.workspace.emptyText}
+          </div>
+          <ul id="dm-list" class="mt-3 hidden space-y-2.5"></ul>
+        </div>
+      </div>
+
+      <aside class="space-y-4 lg:col-span-4">
+        <div class="space-y-4 rounded-xl border border-slate-200 bg-white p-5 shadow-xs">
+          <h2 class="text-sm font-bold text-slate-900">{m.workspace.settingsHeading}</h2>
+
+          <div>
+            <label for="dm-filename" class="block text-xs font-bold text-slate-700">{m.workspace.filenameLabel}</label>
+            <input id="dm-filename" type="text" dir="ltr" value="application-dossier.pdf" class="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2 text-sm focus:border-blue-500 focus:outline-none" />
+          </div>
+
+          <div>
+            <label for="dm-limit" class="block text-xs font-bold text-slate-700">{m.workspace.limitLabel}</label>
+            <select id="dm-limit" class="mt-1 w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm focus:border-blue-500 focus:outline-none">
+              <option value="2">{m.workspace.limits.m2}</option>
+              <option value="5" selected>{m.workspace.limits.m5}</option>
+              <option value="10">{m.workspace.limits.m10}</option>
+              <option value="0">{m.workspace.limits.m0}</option>
+            </select>
+          </div>
+
+          <div>
+            <label for="dm-pagesize" class="block text-xs font-bold text-slate-700">{m.workspace.pageSizeLabel}</label>
+            <select id="dm-pagesize" class="mt-1 w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm focus:border-blue-500 focus:outline-none">
+              <option value="a4" selected>{m.workspace.pageSizes.a4}</option>
+              <option value="letter">{m.workspace.pageSizes.letter}</option>
+              <option value="fit">{m.workspace.pageSizes.fit}</option>
+            </select>
+          </div>
+
+          <div>
+            <label for="dm-imgquality" class="block text-xs font-bold text-slate-700">{m.workspace.imgQualityLabel}</label>
+            <select id="dm-imgquality" class="mt-1 w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm focus:border-blue-500 focus:outline-none">
+              <option value="balanced" selected>{m.workspace.imgQualities.balanced}</option>
+              <option value="compact">{m.workspace.imgQualities.compact}</option>
+              <option value="original">{m.workspace.imgQualities.original}</option>
+            </select>
+            <p class="mt-1 text-[11px] text-slate-500">{m.workspace.imgQualityHint}</p>
+          </div>
+
+          <div class="rounded-lg border border-slate-200 bg-slate-50 p-3.5 text-xs">
+            <div class="flex items-center justify-between font-semibold text-slate-700">
+              <span>{m.workspace.totalSizeLabel}</span>
+              <span id="dm-total-size" dir="ltr">0 KB</span>
+            </div>
+            <div class="mt-1 flex items-center justify-between font-semibold text-slate-700">
+              <span>{m.workspace.totalPagesLabel}</span>
+              <span id="dm-total-pages" dir="ltr">0</span>
+            </div>
+            <p id="dm-limit-status" class="mt-2 text-[11px] font-semibold text-slate-500">{m.workspace.limitEmpty}</p>
+          </div>
+
+          <button id="dm-merge-btn" type="button" disabled class="w-full cursor-pointer rounded-lg bg-blue-600 px-4 py-3 text-sm font-bold text-white shadow-xs hover:bg-blue-700 disabled:cursor-not-allowed disabled:bg-slate-300 transition">
+            {m.workspace.mergeBtn}
+          </button>
+
+          <p id="dm-result-msg" class="hidden rounded-lg bg-emerald-50 px-3 py-2.5 text-xs font-semibold text-emerald-800 ring-1 ring-emerald-200"></p>
+        </div>
+      </aside>
+    </div>
+  </div>
+
+  <div slot="guide" class="space-y-8">
+    <section>
+      <h2 class="text-2xl font-bold text-slate-900">{m.guide.whyHeading}</h2>
+      <p class="mt-2">{m.guide.whyBody}</p>
+    </section>
+
+    <section>
+      <h2 class="text-2xl font-bold text-slate-900">{m.guide.orderHeading}</h2>
+      <ol class="mt-3 list-decimal space-y-1.5 ps-5">
+        {m.guide.orderItems.map((it) => (
+          <li><strong>{it.lead}</strong> {it.body}</li>
+        ))}
+      </ol>
+    </section>
+
+    <section>
+      <h2 class="text-2xl font-bold text-slate-900">{m.guide.faqHeading}</h2>
+      <div class="mt-4 space-y-3">
+        {m.guide.faqs.map((faq) => (
+          <details class="rounded-xl border border-slate-200 bg-white p-4">
+            <summary class="cursor-pointer font-bold text-slate-900">{faq.q}</summary>
+            <p class="mt-2 text-sm text-slate-600">{faq.a}</p>
+          </details>
+        ))}
+      </div>
+    </section>
+  </div>
+
+  <script type="application/json" id="dm-i18n" set:html={JSON.stringify(clientI18n).replaceAll('<', '\\u003c')} />
+
+  <script>
+    import { PDFDocument } from 'pdf-lib';
+
+    interface MergerI18n {
+      limitEmpty: string;
+      limitNone: string;
+      limitUnderTemplate: string;
+      limitOverTemplate: string;
+      mergeBtn: string;
+      mergingBtn: string;
+      itemMetaTemplate: string;
+      pageSingular: string;
+      pagePlural: string;
+      upBtn: string;
+      downBtn: string;
+      removeBtn: string;
+      errUnsupportedTemplate: string;
+      errLoadTemplate: string;
+      errMergeTemplate: string;
+      resultTemplate: string;
+      resultOverCapTemplate: string;
+    }
+
+    const i18nEl = document.getElementById('dm-i18n');
+    const i18n = JSON.parse(i18nEl?.textContent || '{}') as MergerI18n;
+
+    interface QueueItem {
+      id: string;
+      file: File;
+      kind: 'pdf' | 'image';
+      bytes: ArrayBuffer;
+      pages: number;
+    }
+
+    const dropzone = document.getElementById('dm-dropzone') as HTMLDivElement;
+    const inputEl = document.getElementById('dm-input') as HTMLInputElement;
+    const errEl = document.getElementById('dm-error') as HTMLParagraphElement;
+    const countEl = document.getElementById('dm-count') as HTMLSpanElement;
+    const clearBtn = document.getElementById('dm-clear-btn') as HTMLButtonElement;
+    const emptyEl = document.getElementById('dm-empty') as HTMLDivElement;
+    const listEl = document.getElementById('dm-list') as HTMLUListElement;
+
+    const filenameEl = document.getElementById('dm-filename') as HTMLInputElement;
+    const limitEl = document.getElementById('dm-limit') as HTMLSelectElement;
+    const pageSizeEl = document.getElementById('dm-pagesize') as HTMLSelectElement;
+    const imgQualityEl = document.getElementById('dm-imgquality') as HTMLSelectElement;
+    const totalSizeEl = document.getElementById('dm-total-size') as HTMLSpanElement;
+    const totalPagesEl = document.getElementById('dm-total-pages') as HTMLSpanElement;
+    const limitStatusEl = document.getElementById('dm-limit-status') as HTMLParagraphElement;
+    const mergeBtn = document.getElementById('dm-merge-btn') as HTMLButtonElement;
+    const resultMsg = document.getElementById('dm-result-msg') as HTMLParagraphElement;
+
+    let queue: QueueItem[] = [];
+
+    const fmtSize = (b: number) => {
+      if (b < 1024) return `${b} B`;
+      if (b < 1024 * 1024) return `${(b / 1024).toFixed(1)} KB`;
+      return `${(b / (1024 * 1024)).toFixed(2)} MB`;
+    };
+
+    const showErr = (msg: string) => {
+      errEl.textContent = msg;
+      errEl.classList.remove('hidden');
+    };
+
+    const updateSummary = () => {
+      const totalBytes = queue.reduce((s, it) => s + it.file.size, 0);
+      const totalPages = queue.reduce((s, it) => s + it.pages, 0);
+      const limitMb = Number(limitEl.value) || 0;
+
+      countEl.textContent = String(queue.length);
+      totalSizeEl.textContent = fmtSize(totalBytes);
+      totalPagesEl.textContent = String(totalPages);
+      mergeBtn.disabled = queue.length === 0;
+
+      if (queue.length === 0) {
+        limitStatusEl.textContent = i18n.limitEmpty;
+        limitStatusEl.className = 'mt-2 text-[11px] font-semibold text-slate-500';
+      } else if (limitMb === 0) {
+        limitStatusEl.textContent = i18n.limitNone;
+        limitStatusEl.className = 'mt-2 text-[11px] font-semibold text-slate-600';
+      } else if (totalBytes <= limitMb * 1024 * 1024) {
+        limitStatusEl.textContent = i18n.limitUnderTemplate.replaceAll('{mb}', String(limitMb));
+        limitStatusEl.className = 'mt-2 text-[11px] font-semibold text-emerald-700';
+      } else {
+        limitStatusEl.textContent = i18n.limitOverTemplate.replaceAll('{mb}', String(limitMb));
+        limitStatusEl.className = 'mt-2 text-[11px] font-semibold text-amber-700';
+      }
+    };
+
+    const renderList = () => {
+      emptyEl.classList.toggle('hidden', queue.length > 0);
+      listEl.classList.toggle('hidden', queue.length === 0);
+      listEl.replaceChildren();
+
+      queue.forEach((item, idx) => {
+        const li = document.createElement('li');
+        li.className = 'flex flex-wrap items-center justify-between gap-3 rounded-lg border border-slate-200 bg-slate-50/70 p-3';
+
+        const left = document.createElement('div');
+        left.className = 'flex min-w-0 flex-1 items-center gap-3';
+
+        const num = document.createElement('span');
+        num.className = 'flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-blue-600 text-[11px] font-bold text-white';
+        num.textContent = String(idx + 1);
+
+        const info = document.createElement('div');
+        info.className = 'min-w-0';
+        const name = document.createElement('p');
+        name.dir = 'ltr';
+        name.className = 'truncate text-start text-sm font-bold text-slate-900';
+        name.textContent = item.file.name;
+        const meta = document.createElement('p');
+        meta.className = 'text-[11px] text-slate-500';
+        const pageWord = item.pages === 1 ? i18n.pageSingular : i18n.pagePlural;
+        meta.textContent = i18n.itemMetaTemplate
+          .replaceAll('{kind}', item.kind.toUpperCase())
+          .replaceAll('{pages}', String(item.pages))
+          .replaceAll('{pageWord}', pageWord)
+          .replaceAll('{size}', fmtSize(item.file.size));
+        info.appendChild(name);
+        info.appendChild(meta);
+
+        left.appendChild(num);
+        left.appendChild(info);
+
+        const actions = document.createElement('div');
+        actions.className = 'flex shrink-0 items-center gap-1.5';
+
+        const up = document.createElement('button');
+        up.type = 'button';
+        up.textContent = i18n.upBtn;
+        up.disabled = idx === 0;
+        up.className = 'cursor-pointer rounded border border-slate-300 bg-white px-2.5 py-1 text-[11px] font-semibold text-slate-700 hover:bg-slate-100 disabled:opacity-35';
+        up.addEventListener('click', () => {
+          [queue[idx - 1], queue[idx]] = [queue[idx], queue[idx - 1]];
+          renderList();
+        });
+
+        const down = document.createElement('button');
+        down.type = 'button';
+        down.textContent = i18n.downBtn;
+        down.disabled = idx === queue.length - 1;
+        down.className = 'cursor-pointer rounded border border-slate-300 bg-white px-2.5 py-1 text-[11px] font-semibold text-slate-700 hover:bg-slate-100 disabled:opacity-35';
+        down.addEventListener('click', () => {
+          [queue[idx + 1], queue[idx]] = [queue[idx], queue[idx + 1]];
+          renderList();
+        });
+
+        const rem = document.createElement('button');
+        rem.type = 'button';
+        rem.textContent = i18n.removeBtn;
+        rem.className = 'cursor-pointer rounded border border-rose-200 bg-white px-2.5 py-1 text-[11px] font-semibold text-rose-700 hover:bg-rose-50';
+        rem.addEventListener('click', () => {
+          queue = queue.filter((q) => q.id !== item.id);
+          renderList();
+        });
+
+        actions.appendChild(up);
+        actions.appendChild(down);
+        actions.appendChild(rem);
+
+        li.appendChild(left);
+        li.appendChild(actions);
+        listEl.appendChild(li);
+      });
+
+      updateSummary();
+    };
+
+    const addFiles = async (fileList: FileList | null) => {
+      if (!fileList || fileList.length === 0) return;
+      errEl.classList.add('hidden');
+      resultMsg.classList.add('hidden');
+
+      const errors: string[] = [];
+      for (const file of Array.from(fileList)) {
+        const lower = file.name.toLowerCase();
+        const isPdf = lower.endsWith('.pdf') || file.type === 'application/pdf';
+        const isImg = /\.(jpe?g|png)$/.test(lower) || file.type === 'image/jpeg' || file.type === 'image/png';
+
+        if (!isPdf && !isImg) {
+          errors.push(i18n.errUnsupportedTemplate.replaceAll('{name}', file.name));
+          continue;
+        }
+
+        const bytes = await file.arrayBuffer();
+        if (isPdf) {
+          try {
+            const doc = await PDFDocument.load(bytes);
+            queue.push({
+              id: `${Date.now()}-${Math.random().toString(36).slice(2)}`,
+              file,
+              kind: 'pdf',
+              bytes,
+              pages: doc.getPageCount(),
+            });
+          } catch {
+            errors.push(i18n.errLoadTemplate.replaceAll('{name}', file.name));
+          }
+        } else {
+          queue.push({
+            id: `${Date.now()}-${Math.random().toString(36).slice(2)}`,
+            file,
+            kind: 'image',
+            bytes,
+            pages: 1,
+          });
+        }
+      }
+
+      if (errors.length > 0) showErr(errors.join(' '));
+      renderList();
+    };
+
+    const optimizeImageToJpeg = async (file: File, maxDim: number, quality: number): Promise<Uint8Array> => {
+      const objUrl = URL.createObjectURL(file);
+      try {
+        const img = await new Promise<HTMLImageElement>((resolve, reject) => {
+          const el = new Image();
+          el.onload = () => resolve(el);
+          el.onerror = () => reject(new Error('Image decode failed'));
+          el.src = objUrl;
+        });
+
+        const ratio = Math.min(1, maxDim / Math.max(img.naturalWidth, img.naturalHeight));
+        const w = Math.max(1, Math.round(img.naturalWidth * ratio));
+        const h = Math.max(1, Math.round(img.naturalHeight * ratio));
+
+        const canvas = document.createElement('canvas');
+        canvas.width = w;
+        canvas.height = h;
+        const ctx = canvas.getContext('2d');
+        if (!ctx) throw new Error('Canvas unavailable');
+
+        ctx.fillStyle = '#ffffff';
+        ctx.fillRect(0, 0, w, h);
+        ctx.drawImage(img, 0, 0, w, h);
+
+        const blob = await new Promise<Blob>((resolve, reject) => {
+          canvas.toBlob((b) => (b ? resolve(b) : reject(new Error('JPEG encode failed'))), 'image/jpeg', quality);
+        });
+        return new Uint8Array(await blob.arrayBuffer());
+      } finally {
+        URL.revokeObjectURL(objUrl);
+      }
+    };
+
+    mergeBtn.addEventListener('click', async () => {
+      if (queue.length === 0) return;
+      errEl.classList.add('hidden');
+      resultMsg.classList.add('hidden');
+      mergeBtn.disabled = true;
+      mergeBtn.textContent = i18n.mergingBtn;
+
+      try {
+        const merged = await PDFDocument.create();
+        const pageMode = pageSizeEl.value;
+        const qualityMode = imgQualityEl.value;
+
+        for (const item of queue) {
+          if (item.kind === 'pdf') {
+            const src = await PDFDocument.load(item.bytes);
+            const copied = await merged.copyPages(src, src.getPageIndices());
+            copied.forEach((p) => merged.addPage(p));
+          } else {
+            let embedded;
+            if (qualityMode === 'balanced') {
+              const jpgBytes = await optimizeImageToJpeg(item.file, 1600, 0.78);
+              embedded = await merged.embedJpg(jpgBytes);
+            } else if (qualityMode === 'compact') {
+              const jpgBytes = await optimizeImageToJpeg(item.file, 1200, 0.64);
+              embedded = await merged.embedJpg(jpgBytes);
+            } else {
+              const isPng = item.file.type === 'image/png' || item.file.name.toLowerCase().endsWith('.png');
+              embedded = isPng ? await merged.embedPng(item.bytes) : await merged.embedJpg(item.bytes);
+            }
+
+            if (pageMode === 'fit') {
+              const p = merged.addPage([embedded.width, embedded.height]);
+              p.drawImage(embedded, { x: 0, y: 0, width: embedded.width, height: embedded.height });
+            } else {
+              const pw = pageMode === 'letter' ? 612 : 595.28;
+              const ph = pageMode === 'letter' ? 792 : 841.89;
+              const margin = 28;
+              const maxW = pw - margin * 2;
+              const maxH = ph - margin * 2;
+              const scale = Math.min(maxW / embedded.width, maxH / embedded.height);
+              const dw = embedded.width * scale;
+              const dh = embedded.height * scale;
+              const p = merged.addPage([pw, ph]);
+              p.drawImage(embedded, {
+                x: (pw - dw) / 2,
+                y: (ph - dh) / 2,
+                width: dw,
+                height: dh,
+              });
+            }
+          }
+        }
+
+        const outBytes = await merged.save();
+        const outBuf = outBytes.slice().buffer as ArrayBuffer;
+        const blob = new Blob([outBuf], { type: 'application/pdf' });
+        const cleaned = (filenameEl.value.trim() || 'application-dossier.pdf')
+          .replace(/[^a-zA-Z0-9._-]/g, '-')
+          .replace(/^-+|-+$/g, '');
+        const baseName = cleaned && cleaned !== '.pdf' ? cleaned : 'application-dossier.pdf';
+        const safeName = baseName.toLowerCase().endsWith('.pdf') ? baseName : `${baseName}.pdf`;
+
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = safeName;
+        a.click();
+        setTimeout(() => URL.revokeObjectURL(url), 3000);
+
+        const limitMb = Number(limitEl.value) || 0;
+        const overCap = limitMb > 0 && outBytes.byteLength > limitMb * 1024 * 1024;
+        const baseMsg = i18n.resultTemplate
+          .replaceAll('{file}', safeName)
+          .replaceAll('{pages}', String(merged.getPageCount()))
+          .replaceAll('{size}', fmtSize(outBytes.byteLength));
+        resultMsg.textContent = overCap
+          ? `${baseMsg} ${i18n.resultOverCapTemplate.replaceAll('{mb}', String(limitMb))}`
+          : baseMsg;
+        resultMsg.className = `rounded-lg px-3 py-2.5 text-xs font-semibold ring-1 ${
+          overCap ? 'bg-amber-50 text-amber-800 ring-amber-200' : 'bg-emerald-50 text-emerald-800 ring-emerald-200'
+        }`;
+      } catch (err) {
+        const msg = err instanceof Error ? err.message : String(err);
+        showErr(i18n.errMergeTemplate.replaceAll('{msg}', msg));
+      } finally {
+        mergeBtn.disabled = queue.length === 0;
+        mergeBtn.textContent = i18n.mergeBtn;
+      }
+    });
+
+    inputEl.addEventListener('change', async () => {
+      await addFiles(inputEl.files);
+      inputEl.value = '';
+    });
+    limitEl.addEventListener('change', updateSummary);
+
+    dropzone.addEventListener('dragover', (e) => {
+      e.preventDefault();
+      dropzone.classList.add('border-blue-500', 'bg-blue-50/40');
+    });
+    dropzone.addEventListener('dragleave', () => {
+      dropzone.classList.remove('border-blue-500', 'bg-blue-50/40');
+    });
+    dropzone.addEventListener('drop', async (e) => {
+      e.preventDefault();
+      dropzone.classList.remove('border-blue-500', 'bg-blue-50/40');
+      await addFiles(e.dataTransfer?.files ?? null);
+    });
+
+    clearBtn.addEventListener('click', () => {
+      queue = [];
+      errEl.classList.add('hidden');
+      resultMsg.classList.add('hidden');
+      renderList();
+    });
+
+    renderList();
+  </script>
+</ToolLayout>

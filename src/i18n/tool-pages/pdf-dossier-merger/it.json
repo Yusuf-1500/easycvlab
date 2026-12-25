@@ -1,0 +1,119 @@
+{
+  "code": "it",
+  "slug": "pdf-dossier-merger",
+  "meta": {
+    "title": "Unione Dossier PDF - Combina CV, Lettera e Diplomi",
+    "description": "Unisci CV PDF, lettera motivazionale e diplomi JPG/PNG in un unico PDF ordinato localmente nel browser con limiti di peso per portali DE, CH e UE.",
+    "heading": "Unione Dossier di Candidatura PDF",
+    "summary": "Combina CV, lettera motivazionale, diplomi e referenze (Anlagen) in un unico PDF pulito e ordinato, con verifica delle dimensioni per portale e ottimizzazione immagini.",
+    "breadcrumbLabel": "Unione PDF Dossier",
+    "privacyNote": "pdf-lib 100% lato client - diplomi e CV restano sul tuo dispositivo",
+    "nextStepHeading": "Prossimo passo consigliato",
+    "schemaName": "Unione Dossier di Candidatura PDF",
+    "schemaDescription": "Unisci documenti di candidatura PDF, JPG e PNG in un solo PDF pronto per portali di selezione direttamente nel browser."
+  },
+  "nextSteps": [
+    {
+      "key": "pdf-ats-simulator",
+      "title": "Simulatore ATS PDF",
+      "desc": "Verifica che il CV PDF resti leggibile al 100% dagli ATS prima dell'unione."
+    },
+    {
+      "key": "country-cv-checklist",
+      "title": "Checklist CV per paese",
+      "desc": "Controlla se il paese target richiede un dossier unico combinato."
+    },
+    {
+      "key": "cover-letter-generator",
+      "title": "Generatore lettera di presentazione",
+      "desc": "Ti serve prima una lettera pulita? Preparala e scaricala in pochi secondi."
+    }
+  ],
+  "workspace": {
+    "dropHeading": "Aggiungi file PDF, JPG o PNG al tuo dossier",
+    "dropHint": "Ordine consigliato: 1. Lettera motivazionale, 2. CV, 3. Diplomi e certificati, 4. Lettere di referenza.",
+    "selectBtn": "Seleziona file (multipli)",
+    "queueHeading": "Coda documenti",
+    "clearAllBtn": "Svuota tutto",
+    "emptyText": "Nessun file aggiunto. Seleziona sopra il CV e i certificati di supporto.",
+    "settingsHeading": "Impostazioni di output",
+    "filenameLabel": "Nome file di uscita",
+    "limitLabel": "Controllo limite peso portale",
+    "limits": {
+      "m2": "Portale rigido (max 2 MB)",
+      "m5": "Germania / Svizzera / UE (max 5 MB)",
+      "m10": "Portale standard (max 10 MB)",
+      "m0": "Nessun limite"
+    },
+    "pageSizeLabel": "Formato pagina per scansioni JPG/PNG",
+    "pageSizes": {
+      "a4": "A4 Verticale (UE / DE / CH / Asia)",
+      "letter": "US Letter (USA / Canada)",
+      "fit": "Adatta alle dimensioni immagine"
+    },
+    "imgQualityLabel": "Ottimizzazione immagini (JPG/PNG)",
+    "imgQualities": {
+      "balanced": "Bilanciata (Max 1600px, 78% JPEG)",
+      "compact": "Compatta (Max 1200px, 64% JPEG)",
+      "original": "Qualità originale (nessun ridimensionamento)"
+    },
+    "imgQualityHint": "Si applica solo alle scansioni immagine; il testo dei PDF resta nitido e selezionabile.",
+    "totalSizeLabel": "Peso totale in ingresso",
+    "totalPagesLabel": "Pagine totali stimate",
+    "limitEmpty": "Aggiungi file per verificare il limite del portale.",
+    "limitNone": "Nessun limite di peso selezionato.",
+    "limitUnderTemplate": "Sotto il limite portale di {mb} MB.",
+    "limitOverTemplate": "Supera {mb} MB. Prova la modalità Compatta.",
+    "mergeBtn": "Unisci e scarica PDF",
+    "mergingBtn": "Unione locale in corso...",
+    "itemMetaTemplate": "{kind} - {pages} {pageWord} - {size}",
+    "pageSingular": "pagina",
+    "pagePlural": "pagine",
+    "upBtn": "Su",
+    "downBtn": "Giù",
+    "removeBtn": "Rimuovi",
+    "errUnsupportedTemplate": "File non supportato saltato: {name}",
+    "errLoadTemplate": "Impossibile caricare \"{name}\" (potrebbe essere protetto da password o danneggiato).",
+    "errMergeTemplate": "Unione non riuscita: {msg}",
+    "resultTemplate": "Scaricato {file} ({pages} pagine, {size}).",
+    "resultOverCapTemplate": "Ancora sopra {mb} MB - imposta l'ottimizzazione su Compatta."
+  },
+  "guide": {
+    "whyHeading": "Perché le aziende chiedono un unico dossier PDF",
+    "whyBody": "In Germania (Bewerbungsmappe / Anlagen), Svizzera, Austria e molte università europee viene richiesto un solo file PDF invece di cinque allegati separati. Unire lettera, CV, diplomi e referenze rende la revisione immediata e aiuta a rispettare i limiti di 2-5 MB.",
+    "orderHeading": "Ordine consigliato nel PDF combinato",
+    "orderItems": [
+      {
+        "lead": "Lettera motivazionale",
+        "body": "— pagina introduttiva opzionale mirata al ruolo."
+      },
+      {
+        "lead": "CV / Curriculum",
+        "body": "— 1 o 2 pagine chiare in ordine cronologico inverso."
+      },
+      {
+        "lead": "Diplomi e abilitazioni",
+        "body": "— titolo di studio o licenza più rilevante in alto."
+      },
+      {
+        "lead": "Referenze e certificati",
+        "body": "— lettere aziendali recenti o attestati utili."
+      }
+    ],
+    "faqHeading": "Domande frequenti",
+    "faqs": [
+      {
+        "q": "L'unione distrugge il testo selezionabile nel mio CV PDF?",
+        "a": "No. Le pagine PDF esistenti vengono copiate nativamente con pdf-lib preservando testo ricercabile e compatibilità ATS. Il ridimensionamento riguarda solo le immagini JPG/PNG."
+      },
+      {
+        "q": "Le mie scansioni di diplomi vengono caricate online?",
+        "a": "Mai. Tutto viene elaborato nella memoria del browser e cancellato alla chiusura della scheda."
+      },
+      {
+        "q": "Cosa fare se il PDF finale supera ancora 5 MB?",
+        "a": "Riesporta le scansioni pesanti a 150 DPI o in JPG/PNG e aggiungile qui attivando il profilo Compatta."
+      }
+    ]
+  }
+}

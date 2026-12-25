@@ -1,0 +1,119 @@
+{
+  "code": "tr",
+  "slug": "pdf-dossier-merger",
+  "meta": {
+    "title": "Başvuru Dosyası PDF Birleştirici - CV, Ön Yazı ve Diploma",
+    "description": "CV PDF dosyanızı, ön yazınızı ve JPG/PNG sertifikalarınızı Almanya, İsviçre ve AB portallarına uygun tek PDF'te tarayıcıda yerel olarak birleştirin.",
+    "heading": "Başvuru Dosyası PDF Birleştirici",
+    "summary": "CV, ön yazı, diploma ve referans mektuplarınızı (Anlagen) sıralı tek bir PDF dosyasında toplayın. Portal boyut sınırı kontrolü ve isteğe bağlı görsel küçültme içerir.",
+    "breadcrumbLabel": "PDF Dosya Birleştirici",
+    "privacyNote": "%100 istemci tarafı pdf-lib - belgeleriniz cihazınızdan çıkmaz",
+    "nextStepHeading": "Önerilen Sonraki Adım",
+    "schemaName": "Başvuru Dosyası PDF Birleştirici",
+    "schemaDescription": "PDF, JPG ve PNG iş başvuru belgelerini tarayıcıda yerel olarak görsel optimizasyonuyla tek PDF dosyasına birleştirir."
+  },
+  "nextSteps": [
+    {
+      "key": "pdf-ats-simulator",
+      "title": "PDF ATS Simülatörü",
+      "desc": "Birleştirmeden önce CV PDF'inizin ATS tarafından tam okunduğunu doğrulayın."
+    },
+    {
+      "key": "country-cv-checklist",
+      "title": "Ülke CV Kontrol Listesi",
+      "desc": "Hedef ülkenizin birleşik Anlagen dosyasi isteyip istemediğini kontrol edin."
+    },
+    {
+      "key": "cover-letter-generator",
+      "title": "Ön Yazı Oluşturucu",
+      "desc": "Önce temiz bir ön yazı mı gerekiyor? Saniyeler içinde hazırlayıp indirin."
+    }
+  ],
+  "workspace": {
+    "dropHeading": "Dosyanıza PDF, JPG veya PNG belgeler ekleyin",
+    "dropHint": "Önerilen sıra: 1. Ön Yazı, 2. CV, 3. Diploma ve Sertifikalar, 4. Referans Mektupları.",
+    "selectBtn": "Dosya Seç (Çoklu Seçim)",
+    "queueHeading": "Belge Sırası",
+    "clearAllBtn": "Tümünü Temizle",
+    "emptyText": "Henüz dosya eklenmedi. Yukarıdan CV ve destekleyici belgelerinizi seçin.",
+    "settingsHeading": "Çıktı Ayarları",
+    "filenameLabel": "Çıktı Dosya Adı",
+    "limitLabel": "Portal Boyut Limiti Kontrolü",
+    "limits": {
+      "m2": "Katı Portal (maks. 2 MB)",
+      "m5": "Almanya / İsviçre / AB (maks. 5 MB)",
+      "m10": "Standart Portal (maks. 10 MB)",
+      "m0": "Boyut Limiti Yok"
+    },
+    "pageSizeLabel": "JPG/PNG Taramaları İçin Sayfa Boyutu",
+    "pageSizes": {
+      "a4": "A4 Dikey (AB / DE / CH / TR / Asya)",
+      "letter": "US Letter (ABD / Kanada)",
+      "fit": "Görsel Boyutuna Uydur"
+    },
+    "imgQualityLabel": "Görsel Tarama Optimizasyonu (JPG/PNG)",
+    "imgQualities": {
+      "balanced": "Dengeli (Maks. 1600px, %78 JPEG)",
+      "compact": "Kompakt (Maks. 1200px, %64 JPEG)",
+      "original": "Orijinal Kalite (Boyutlandırma Yok)"
+    },
+    "imgQualityHint": "Yalnızca görsellere uygulanır; PDF metin katmanları keskin ve seçilebilir kalır.",
+    "totalSizeLabel": "Toplam Giriş Boyutu",
+    "totalPagesLabel": "Tahmini Toplam Sayfa",
+    "limitEmpty": "Portal limiti kontrolü için dosya ekleyin.",
+    "limitNone": "Portal sınırı seçilmedi.",
+    "limitUnderTemplate": "{mb} MB portal limitinin altında.",
+    "limitOverTemplate": "Giriş boyutu {mb} MB sınırını aşıyor. Kompakt görsel modunu deneyin.",
+    "mergeBtn": "Birleştir ve PDF İndir",
+    "mergingBtn": "Yerel olarak birleştiriliyor...",
+    "itemMetaTemplate": "{kind} - {pages} {pageWord} - {size}",
+    "pageSingular": "sayfa",
+    "pagePlural": "sayfa",
+    "upBtn": "Yukarı",
+    "downBtn": "Aşağı",
+    "removeBtn": "Kaldır",
+    "errUnsupportedTemplate": "Desteklenmeyen dosya atlandı: {name}",
+    "errLoadTemplate": "\"{name}\" yüklenemedi (şifreli/parola korumalı veya bozuk olabilir).",
+    "errMergeTemplate": "Birleştirme başarısız: {msg}",
+    "resultTemplate": "{file} indirildi ({pages} sayfa, {size}).",
+    "resultOverCapTemplate": "Hâlâ {mb} MB sınırının üzerinde - Görsel Optimizasyonunu Kompakt yapın."
+  },
+  "guide": {
+    "whyHeading": "İşverenler Neden Tek Birleşik Başvuru Dosyası İster?",
+    "whyBody": "Almanya (Bewerbungsmappe / Anlagen), İsviçre, Avusturya ve birçok Avrupa üniversitesinde 5 ayrı ek yerine tek PDF yüklenmesi istenir. Ön yazı, CV, diploma ve referans mektuplarını doğru sırayla tek dosyada toplamak hem incelemeyi kolaylaştırır hem de 2-5 MB portal limitlerine takılmayı önler.",
+    "orderHeading": "Birleşik PDF İçinde Önerilen Sıralama",
+    "orderItems": [
+      {
+        "lead": "Ön Yazı",
+        "body": "(Anschreiben / Niyet mektubu) — pozisyona özel isteğe bağlı 1 sayfa."
+      },
+      {
+        "lead": "CV / Özgeçmiş",
+        "body": "— ters kronolojik sırada temiz 1-2 sayfa."
+      },
+      {
+        "lead": "Diploma ve Lisanslar",
+        "body": "— pozisyona en uygun mezuniyet veya mesleki belge üstte."
+      },
+      {
+        "lead": "Referanslar ve Sertifikalar",
+        "body": "— güncel Arbeitszeugnisse veya destekleyici sertifikalar."
+      }
+    ],
+    "faqHeading": "Sıkça Sorulan Sorular",
+    "faqs": [
+      {
+        "q": "Birleştirme işlemi CV PDF'imdeki seçilebilir metni bozar mı?",
+        "a": "Hayır. Mevcut PDF sayfaları pdf-lib ile doğrudan kopyalanır; aranabilir metin ve ATS uyumu korunur. Küçültme yalnızca JPG/PNG görsellerine uygulanır."
+      },
+      {
+        "q": "Diploma taramalarım bir sunucuya yükleniyor mu?",
+        "a": "Asla. Tüm işlemler tarayıcı belleğinde yerel olarak çalışır. Sekmeyi kapattığınızda dosyalarınız tamamen temizlenir."
+      },
+      {
+        "q": "Birleştirilen PDF hâlâ 5 MB üzerindeyse ne yapmalıyım?",
+        "a": "Büyük taranmış diploma PDF'lerini tarayıcıdan 150 DPI olarak yeniden dışa aktarın veya JPG/PNG'ye çevirip Kompakt modla buraya ekleyin."
+      }
+    ]
+  }
+}

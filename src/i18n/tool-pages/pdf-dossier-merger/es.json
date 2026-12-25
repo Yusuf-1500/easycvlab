@@ -1,0 +1,119 @@
+{
+  "code": "es",
+  "slug": "pdf-dossier-merger",
+  "meta": {
+    "title": "Unificador de Dossier PDF - Combina CV, Carta y Diplomas",
+    "description": "Une tu CV en PDF, carta de presentación y diplomas JPG/PNG en un solo archivo ordenado localmente con límites para portales de DE, CH y la UE.",
+    "heading": "Unificador de Dossier de Candidatura PDF",
+    "summary": "Combina tu CV, carta de presentación, diplomas y cartas de recomendación (Anlagen) en un único PDF limpio y ordenado, con control de tamaño y compresión de imágenes.",
+    "breadcrumbLabel": "Unificador PDF",
+    "privacyNote": "pdf-lib 100% en cliente - tus diplomas y CV nunca salen del equipo",
+    "nextStepHeading": "Siguiente paso sugerido",
+    "schemaName": "Unificador de Dossier de Candidatura PDF",
+    "schemaDescription": "Une documentos de empleo en PDF, JPG y PNG en un único PDF listo para portales de selección directamente en el navegador."
+  },
+  "nextSteps": [
+    {
+      "key": "pdf-ats-simulator",
+      "title": "Simulador ATS PDF",
+      "desc": "Comprueba que tu CV siga siendo 100% legible por ATS antes de unirlo."
+    },
+    {
+      "key": "country-cv-checklist",
+      "title": "Lista de control por país",
+      "desc": "Confirma si Alemania, Suiza o tu mercado destino exige anexos combinados."
+    },
+    {
+      "key": "cover-letter-generator",
+      "title": "Generador de carta de presentación",
+      "desc": "¿Necesitas primero una carta? Redáctala y descárgala en segundos."
+    }
+  ],
+  "workspace": {
+    "dropHeading": "Añade archivos PDF, JPG o PNG a tu dossier",
+    "dropHint": "Orden recomendado: 1. Carta de presentación, 2. CV, 3. Títulos y certificados, 4. Cartas de referencia.",
+    "selectBtn": "Seleccionar archivos",
+    "queueHeading": "Cola de documentos",
+    "clearAllBtn": "Limpiar todo",
+    "emptyText": "Aún no hay archivos. Selecciona tu CV y certificados arriba.",
+    "settingsHeading": "Ajustes de salida",
+    "filenameLabel": "Nombre del archivo final",
+    "limitLabel": "Comprobación de límite del portal",
+    "limits": {
+      "m2": "Portal estricto (2 MB máx.)",
+      "m5": "Alemania / Suiza / UE (5 MB máx.)",
+      "m10": "Portal estándar (10 MB máx.)",
+      "m0": "Sin límite de tamaño"
+    },
+    "pageSizeLabel": "Tamaño de página para JPG/PNG",
+    "pageSizes": {
+      "a4": "A4 Vertical (UE / DE / CH / Asia)",
+      "letter": "US Letter (EE. UU. / Canadá)",
+      "fit": "Ajustar al tamaño de imagen"
+    },
+    "imgQualityLabel": "Optimización de imágenes (JPG/PNG)",
+    "imgQualities": {
+      "balanced": "Equilibrada (Máx. 1600px, 78% JPEG)",
+      "compact": "Compacta (Máx. 1200px, 64% JPEG)",
+      "original": "Calidad original (sin redimensionar)"
+    },
+    "imgQualityHint": "Solo afecta a imágenes; el texto de los PDF se mantiene nítido y seleccionable.",
+    "totalSizeLabel": "Tamaño total de entrada",
+    "totalPagesLabel": "Páginas totales estimadas",
+    "limitEmpty": "Añade archivos para comprobar el límite del portal.",
+    "limitNone": "Sin límite de portal seleccionado.",
+    "limitUnderTemplate": "Por debajo del límite de {mb} MB.",
+    "limitOverTemplate": "Supera el límite de {mb} MB. Prueba el modo Compacto.",
+    "mergeBtn": "Unir y descargar PDF",
+    "mergingBtn": "Uniendo localmente...",
+    "itemMetaTemplate": "{kind} - {pages} {pageWord} - {size}",
+    "pageSingular": "página",
+    "pagePlural": "páginas",
+    "upBtn": "Subir",
+    "downBtn": "Bajar",
+    "removeBtn": "Quitar",
+    "errUnsupportedTemplate": "Archivo no compatible omitido: {name}",
+    "errLoadTemplate": "No se pudo cargar \"{name}\" (puede estar protegido con contraseña o dañado).",
+    "errMergeTemplate": "Error al unir: {msg}",
+    "resultTemplate": "Descargado {file} ({pages} páginas, {size}).",
+    "resultOverCapTemplate": "Sigue superando {mb} MB - cambia la optimización a Compacta."
+  },
+  "guide": {
+    "whyHeading": "Por qué las empresas piden un único dossier PDF",
+    "whyBody": "En Alemania (Bewerbungsmappe / Anlagen), Suiza, Austria y muchas universidades europeas se solicita un solo archivo PDF en lugar de cinco adjuntos. Reunir carta, CV, diplomas y referencias facilita la revisión y evita rechazos por límites estrictos de 2 MB a 5 MB.",
+    "orderHeading": "Orden recomendado dentro del PDF combinado",
+    "orderItems": [
+      {
+        "lead": "Carta de presentación",
+        "body": "— portada opcional de 1 página adaptada al puesto."
+      },
+      {
+        "lead": "CV / Currículum",
+        "body": "— 1 a 2 páginas claras en orden cronológico inverso."
+      },
+      {
+        "lead": "Títulos y licencias",
+        "body": "— diploma universitario o acreditación más relevante primero."
+      },
+      {
+        "lead": "Cartas de referencia y certificados",
+        "body": "— certificados laborales recientes o cursos clave."
+      }
+    ],
+    "faqHeading": "Preguntas frecuentes",
+    "faqs": [
+      {
+        "q": "¿Unir los archivos destruye el texto seleccionable del CV?",
+        "a": "No. Las páginas PDF se copian de forma nativa con pdf-lib manteniendo texto buscable y compatibilidad ATS. La compresión solo afecta a JPG/PNG."
+      },
+      {
+        "q": "¿Se suben mis diplomas o documentos a algún servidor?",
+        "a": "Nunca. Todo ocurre en la memoria de tu navegador; al cerrar la pestaña se borra por completo."
+      },
+      {
+        "q": "¿Qué hago si mis PDF ya escaneados superan 5 MB?",
+        "a": "Reexporta los escaneos grandes a 150 DPI o conviértelos a JPG/PNG antes de añadirlos aquí con el perfil Compacto."
+      }
+    ]
+  }
+}

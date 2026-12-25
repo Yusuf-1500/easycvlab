@@ -1,0 +1,128 @@
+{
+  "code": "tr",
+  "slug": "cv-readability-checker",
+  "meta": {
+    "title": "CV Uzunluk ve Okunabilirlik Denetleyicisi — Ücretsiz Analiz",
+    "description": "Özgeçmiş metninizi yapıştırarak kelime sayısını, tahmini sayfa sayısını, okuma süresini, zayıf girişleri, birinci tekil zamirleri ve klişe ifadeleri kontrol edin.",
+    "heading": "CV Uzunluk ve Okunabilirlik Denetleyicisi",
+    "summary": "Yoğun bir işe alım uzmanının CV'nizi ne kadar hızlı tarayabildiğini ölçün. Uzun satırları, pasif girişleri, zamirleri, eksik sayısal verileri ve boş klişeleri tarayıcınızda gizlice tespit edin.",
+    "breadcrumbLabel": "CV Okunabilirlik Denetleyicisi",
+    "privacyNote": "%100 yerel analiz - CV metniniz tarayıcınızdan hiç çıkmaz",
+    "nextStepHeading": "Önerilen Sonraki Adım",
+    "schemaName": "CV Uzunluk ve Okunabilirlik Denetleyicisi",
+    "schemaDescription": "Kelime sayısı, tahmini sayfa, okuma süresi, zayıf fiil girişleri, zamirler, metrikler ve klişeleri kontrol eden ücretsiz CV denetim aracı."
+  },
+  "nextSteps": [
+    {
+      "key": "ats-keyword-matcher",
+      "title": "ATS Anahtar Kelime Eşleştirici",
+      "desc": "Düzenlediğiniz CV metnini hedef iş ilanıyla karşılaştırıp eksik becerileri bulun."
+    },
+    {
+      "key": "action-verb-finder",
+      "title": "Güçlü Fiil Bulucu",
+      "desc": "Zayıf ve pasif başlangıçları ölçülebilir etki fiilleriyle değiştirin."
+    },
+    {
+      "key": "pdf-ats-simulator",
+      "title": "PDF ATS Simülatörü",
+      "desc": "Son PDF çıktınızı yükleyip okuma sırasını ve metin katmanını doğrulayın."
+    }
+  ],
+  "workspace": {
+    "inputLabel": "Özgeçmiş / CV Düz Metninizi Yapıştırın",
+    "inputPlaceholder": "Hızlı bir okunabilirlik ve etki denetimi için CV metninizi buraya yapıştırın...",
+    "analyzeBtn": "CV'yi Denetle",
+    "sampleBtn": "Örnek Taslak Yükle",
+    "clearBtn": "Temizle",
+    "errShort": "Lütfen özgeçmişinizin en az kısa bir bölümünü yapıştırın.",
+    "passTag": "[GEÇTİ]",
+    "improveTag": "[GELİŞTİR]",
+    "wordCountLabel": "Kelime Sayısı",
+    "wordCountGood": "1-2 sayfalık ideal aralıkta.",
+    "wordCountShort": "Biraz kısa — sayısal sonuçlar ekleyin.",
+    "wordCountLong": "Uzun — eski rolleri kısaltmayı düşünün.",
+    "pagesLabel": "Tahmini Sayfa",
+    "pagesValueTemplate": "~{pages} syf",
+    "pagesNote": "Tek sütunlu temiz sayfada ~450 kelime esas alınır.",
+    "readTimeLabel": "Tam Okuma Süresi",
+    "readTimeTemplate": "~{min} dk",
+    "readTimeNote": "İK uzmanları detaylı okumadan önce ilk 10 saniyede tarar.",
+    "metricsLabel": "Sayısal Veriler",
+    "metricsGood": "Güçlü metrik yoğunluğu.",
+    "metricsLow": "En az 4 ölçülebilir sayısal sonuç hedefleyin.",
+    "pronounsTitle": "Birinci Tekil Zamirler (ben / benim)",
+    "pronounsPass": "Temiz özgeçmiş dili — birinci tekil zamir bulunmadı.",
+    "pronounsFoundTemplate": "{count} adet birinci tekil zamir bulundu. Maddeleri doğrudan güçlü fiille başlatın.",
+    "weakTitle": "Zayıf Madde Başlangıçları",
+    "weakPass": "Pasif madde başlangıcı tespit edilmedi.",
+    "weakFoundTemplate": "Pasif ifadeyle başlayan {count} madde görüldü. Daha güçlü eylem fiilleri kullanın.",
+    "denseTitle": "Yoğun Satırlar / Uzun Maddeler (30+ kelime)",
+    "densePass": "Tüm satırlar kısa ve kolay taranabilir görünüyor.",
+    "denseFoundTemplate": "{count} uzun satır bulundu. Maddeleri yaklaşık 12-24 kelimeye bölün veya sadeleştirin.",
+    "buzzTitle": "Aşırı Kullanılan Klişeler ve Dolgu Sözler",
+    "buzzPass": "Genel geçer dolgu ifadesi bulunmadı.",
+    "buzzFound": "Belirsiz sıfatlar yerine somut kanıt, araç veya sonuç yazın.",
+    "weakOpeners": [
+      "görevlerim arasında",
+      "sorumluydum",
+      "sorumluluklarım",
+      "yardımcı oldum",
+      "destek oldum",
+      "destek verdim"
+    ],
+    "buzzwords": [
+      "takım oyuncusu",
+      "dinamik",
+      "sonuç odaklı",
+      "çalışkan",
+      "özverili",
+      "sinerji",
+      "hızlı öğrenen",
+      "referanslar istenildiğinde"
+    ],
+    "pronouns": [
+      "ben",
+      "benim",
+      "bana",
+      "kendim"
+    ],
+    "metricUnits": [
+      "yıl",
+      "ay",
+      "hafta",
+      "gün",
+      "saat",
+      "kullanıcı",
+      "müşteri",
+      "proje",
+      "ekip",
+      "kişi",
+      "depo",
+      "sipariş",
+      "satış",
+      "gelir"
+    ],
+    "sampleCv": "Deniz Kaya | deniz.kaya@example.com\nOperasyon alanında çalışkan, dinamik ve takım oyuncusu profesyonel.\n\nDeneyim\nOperasyon Koordinatörü | Brightline Lojistik | 2023 - Günümüz\n- Günlük sevkiyat yönetiminde ben ekibime yardımcı oldum ve tedarik gecikmelerini azalttık.\n- Destek verdim: 4 depodaki sipariş süreçlerini izlemek üzere haftalık Excel raporları hazırlayarak 12 ay içinde kargo maliyetlerini %14 düşürdük ve taşıyıcı firmalarla iletişim yürütüp bölgesel hatlardaki tüm yükseltilmiş teslimat taleplerini zamanında çözdük.\n- Sorumluydum: 5 yeni çalışanın oryantasyon süreci.\n\nReferanslar istenildiğinde paylaşılacaktır."
+  },
+  "guide": {
+    "stageHeading": "Kariyer Aşamasına Göre İdeal CV Kelime Sayısı",
+    "stages": [
+      {
+        "lead": "Öğrenci / Yeni Mezun (1 sayfa):",
+        "body": "yaklaşık 300 - 500 kelime."
+      },
+      {
+        "lead": "Orta Düzey Profesyonel (1-2 sayfa):",
+        "body": "yaklaşık 450 - 850 kelime."
+      },
+      {
+        "lead": "Kıdemli / Yönetici (2 sayfa):",
+        "body": "yaklaşık 700 - 1.000 kelime (akademik CV'ler daha uzun olabilir)."
+      }
+    ],
+    "whyHeading": "Birinci Tekil Zamirler ve Klişeler Neden Zarar Verir?",
+    "whyBody": "Özgeçmişlerde gizli özne kullanılır; maddeleri 'ben' veya 'benim' yerine doğrudan güçlü geçmiş zaman fiilleriyle başlatın. 'Takım oyuncusu' gibi kanıtsız klişeleri somut rakamlar ve araçlarla değiştirin. Daha keskin fiil alternatifleri için {tool} aracımıza göz atın.",
+    "verbToolText": "Güçlü Fiil Bulucu"
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "code": "en",
+  "slug": "cv-readability-checker",
+  "meta": {
+    "title": "CV Length & Readability Checker — Free Resume Audit Tool",
+    "description": "Paste your resume text to audit word count, estimated page count, skim time, weak bullet openers, first-person pronouns, numbers, and overused cliches.",
+    "heading": "CV Length & Readability Checker",
+    "summary": "Audit how fast a busy recruiter can scan your resume. Spot overly long sentences, passive openers, first-person pronouns, missing metrics, and filler buzzwords — all privately inside your browser.",
+    "breadcrumbLabel": "CV Readability Checker",
+    "privacyNote": "100% local audit - your resume text never leaves your browser",
+    "nextStepHeading": "Suggested Next Step",
+    "schemaName": "CV Length & Readability Checker",
+    "schemaDescription": "Free browser-based resume readability audit checking word count, page estimate, skim time, weak phrases, first-person pronouns, metrics, and buzzwords."
+  },
+  "nextSteps": [
+    {
+      "key": "ats-keyword-matcher",
+      "title": "ATS Keyword Matcher",
+      "desc": "Compare your edited CV text against a target job description for missing hard skills."
+    },
+    {
+      "key": "action-verb-finder",
+      "title": "Action Verb Finder",
+      "desc": "Swap weak passive openers for crisp, measurable achievement verbs."
+    },
+    {
+      "key": "pdf-ats-simulator",
+      "title": "PDF ATS Parser Simulator",
+      "desc": "Inspect your final exported PDF to verify clean reading order and text extraction."
+    }
+  ],
+  "workspace": {
+    "inputLabel": "Paste Your Resume / CV Plain Text",
+    "inputPlaceholder": "Paste your resume text here to run a quick readability & impact audit...",
+    "analyzeBtn": "Audit Resume",
+    "sampleBtn": "Load Sample Draft",
+    "clearBtn": "Clear",
+    "errShort": "Please paste at least a short section of your resume.",
+    "passTag": "[PASS]",
+    "improveTag": "[IMPROVE]",
+    "wordCountLabel": "Word Count",
+    "wordCountGood": "Right inside the 1-2 page sweet spot.",
+    "wordCountShort": "A bit brief — add quantified impact.",
+    "wordCountLong": "Long — consider trimming older roles.",
+    "pagesLabel": "Est. Pages",
+    "pagesValueTemplate": "~{pages} pg",
+    "pagesNote": "Based on ~450 words per clean single-column page.",
+    "readTimeLabel": "Full Read Time",
+    "readTimeTemplate": "~{min} min",
+    "readTimeNote": "Recruiters skim the first 10 seconds before reading in full.",
+    "metricsLabel": "Quantified Numbers",
+    "metricsGood": "Strong metric density.",
+    "metricsLow": "Aim for at least 4 measurable figures.",
+    "pronounsTitle": "First-Person Pronouns (I / me / my)",
+    "pronounsPass": "Clean third-person implied resume style — zero first-person pronouns detected.",
+    "pronounsFoundTemplate": "Found {count} first-person pronoun(s). Start bullets directly with action verbs instead.",
+    "weakTitle": "Weak Bullet Openers",
+    "weakPass": "No passive bullet openings detected.",
+    "weakFoundTemplate": "Spotted {count} bullet(s) beginning with passive phrasing. Upgrade them with stronger verbs.",
+    "denseTitle": "Dense Lines / Long Bullets (30+ words)",
+    "densePass": "All lines look crisp and easy to skim quickly.",
+    "denseFoundTemplate": "Found {count} dense line(s). Split or tighten bullets to roughly 12 to 24 words each.",
+    "buzzTitle": "Overused Buzzwords & Filler",
+    "buzzPass": "No generic filler phrases detected.",
+    "buzzFound": "Replace vague adjectives with concrete evidence, tools, or outcomes.",
+    "weakOpeners": [
+      "responsible for",
+      "duties included",
+      "worked on",
+      "helped with",
+      "assisted with"
+    ],
+    "buzzwords": [
+      "hardworking",
+      "team player",
+      "self-starter",
+      "synergy",
+      "dynamic"
+    ],
+    "pronouns": [
+      "myself",
+      "mine"
+    ],
+    "metricUnits": [
+      "years",
+      "months",
+      "weeks",
+      "days",
+      "hours",
+      "users",
+      "clients",
+      "projects"
+    ],
+    "sampleCv": "Alex Taylor | alex.taylor@example.com\nHardworking team player and self-starter with a proven track record in operations.\n\nExperience\nOperations Coordinator | Brightline Logistics | 2023 - Present\n- Responsible for managing daily shipments and I helped my team fix supplier delays.\n- Worked on weekly Excel reports for managers to track order fulfillment across 4 warehouses, helping save time and lower shipping costs by 14% over 12 months while also communicating directly with freight brokers and resolving escalated carrier tickets across regional routes.\n- Assisted with onboarding 5 new staff members.\n\nReferences available upon request."
+  },
+  "guide": {
+    "stageHeading": "Ideal CV Word Count by Career Stage",
+    "stages": [
+      {
+        "lead": "Student / Entry-Level (1 page):",
+        "body": "roughly 300 to 500 words."
+      },
+      {
+        "lead": "Mid-Level Professional (1 to 2 pages):",
+        "body": "roughly 450 to 850 words."
+      },
+      {
+        "lead": "Senior / Executive (2 pages):",
+        "body": "roughly 700 to 1,000 words (academic CVs may be longer)."
+      }
+    ],
+    "whyHeading": "Why First-Person Pronouns & Buzzwords Hurt",
+    "whyBody": "Resumes use implied first person — start bullets directly with strong past-tense verbs instead of I or my. Replace unprovable buzzwords like hardworking team player with concrete numbers and software tools. Check our {tool} for sharper alternatives.",
+    "verbToolText": "Action Verb Finder"
+  }
+}

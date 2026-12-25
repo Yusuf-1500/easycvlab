@@ -1,0 +1,119 @@
+{
+  "code": "fr",
+  "slug": "pdf-dossier-merger",
+  "meta": {
+    "title": "Fusion de Dossier PDF - Combiner CV, Lettre et Diplômes",
+    "description": "Fusionnez CV PDF, lettre de motivation et diplômes JPG/PNG en un seul PDF ordonné localement avec contrôle de taille pour portails DE, CH et UE.",
+    "heading": "Fusion de Dossier de Candidature PDF",
+    "summary": "Assemblez CV, lettre de motivation, diplômes et attestations (Anlagen) en un seul PDF propre et ordonné, avec contrôle des limites portail et réduction d'images.",
+    "breadcrumbLabel": "Fusion PDF Dossier",
+    "privacyNote": "pdf-lib 100% client - vos diplômes et CV restent sur votre appareil",
+    "nextStepHeading": "Étape suivante recommandée",
+    "schemaName": "Fusion de Dossier de Candidature PDF",
+    "schemaDescription": "Fusionne localement PDF, JPG et PNG de candidature en un seul fichier PDF prêt pour les portails de recrutement."
+  },
+  "nextSteps": [
+    {
+      "key": "pdf-ats-simulator",
+      "title": "Simulateur ATS PDF",
+      "desc": "Vérifiez que votre CV PDF reste 100% lisible par ATS avant fusion."
+    },
+    {
+      "key": "country-cv-checklist",
+      "title": "Checklist CV par pays",
+      "desc": "Vérifiez si le pays ciblé attend un dossier unique combiné."
+    },
+    {
+      "key": "cover-letter-generator",
+      "title": "Générateur de lettre",
+      "desc": "Besoin d'une lettre propre d'abord ? Rédigez-la en quelques secondes."
+    }
+  ],
+  "workspace": {
+    "dropHeading": "Ajoutez des fichiers PDF, JPG ou PNG à votre dossier",
+    "dropHint": "Ordre conseillé : 1. Lettre de motivation, 2. CV, 3. Diplômes et certificats, 4. Lettres de recommandation.",
+    "selectBtn": "Sélectionner des fichiers",
+    "queueHeading": "File des documents",
+    "clearAllBtn": "Tout effacer",
+    "emptyText": "Aucun fichier ajouté. Sélectionnez votre CV et vos justificatifs ci-dessus.",
+    "settingsHeading": "Paramètres de sortie",
+    "filenameLabel": "Nom du fichier PDF",
+    "limitLabel": "Vérification limite portail",
+    "limits": {
+      "m2": "Portail strict (2 Mo max)",
+      "m5": "Allemagne / Suisse / UE (5 Mo max)",
+      "m10": "Portail standard (10 Mo max)",
+      "m0": "Sans limite"
+    },
+    "pageSizeLabel": "Format de page pour JPG/PNG",
+    "pageSizes": {
+      "a4": "A4 Portrait (UE / DE / CH / Asie)",
+      "letter": "US Letter (US / Canada)",
+      "fit": "Adapter à l'image"
+    },
+    "imgQualityLabel": "Optimisation des scans (JPG/PNG)",
+    "imgQualities": {
+      "balanced": "Équilibrée (Max 1600px, 78% JPEG)",
+      "compact": "Compacte (Max 1200px, 64% JPEG)",
+      "original": "Qualité d'origine"
+    },
+    "imgQualityHint": "Concerne uniquement les images ; le texte des PDF reste net et sélectionnable.",
+    "totalSizeLabel": "Taille totale en entrée",
+    "totalPagesLabel": "Pages totales estimées",
+    "limitEmpty": "Ajoutez des fichiers pour vérifier la limite.",
+    "limitNone": "Aucune limite sélectionnée.",
+    "limitUnderTemplate": "Sous la limite de {mb} Mo.",
+    "limitOverTemplate": "Dépasse {mb} Mo. Essayez le mode Compact.",
+    "mergeBtn": "Fusionner et télécharger",
+    "mergingBtn": "Fusion locale en cours...",
+    "itemMetaTemplate": "{kind} - {pages} {pageWord} - {size}",
+    "pageSingular": "page",
+    "pagePlural": "pages",
+    "upBtn": "Haut",
+    "downBtn": "Bas",
+    "removeBtn": "Retirer",
+    "errUnsupportedTemplate": "Fichier non pris en charge ignoré : {name}",
+    "errLoadTemplate": "Impossible de charger \"{name}\" (protégé par mot de passe ou endommagé).",
+    "errMergeTemplate": "Échec de la fusion : {msg}",
+    "resultTemplate": "Téléchargé : {file} ({pages} pages, {size}).",
+    "resultOverCapTemplate": "Encore au-dessus de {mb} Mo - passez en optimisation Compacte."
+  },
+  "guide": {
+    "whyHeading": "Pourquoi les recruteurs demandent un seul dossier PDF",
+    "whyBody": "En Allemagne (Bewerbungsmappe / Anlagen), Suisse, Autriche et dans plusieurs universités européennes, un seul PDF ordonné est exigé au lieu de cinq pièces séparées. Regrouper lettre, CV, diplômes et attestations simplifie la lecture et respecte les plafonds de 2 à 5 Mo.",
+    "orderHeading": "Ordre conseillé dans le PDF combiné",
+    "orderItems": [
+      {
+        "lead": "Lettre de motivation",
+        "body": "— page optionnelle ciblée sur le poste."
+      },
+      {
+        "lead": "CV",
+        "body": "— 1 à 2 pages claires en ordre antéchronologique."
+      },
+      {
+        "lead": "Diplômes et licences",
+        "body": "— titre le plus pertinent en premier."
+      },
+      {
+        "lead": "Attestations et certificats",
+        "body": "— recommandations récentes et certifications utiles."
+      }
+    ],
+    "faqHeading": "Questions fréquentes",
+    "faqs": [
+      {
+        "q": "La fusion casse-t-elle le texte sélectionnable du CV ?",
+        "a": "Non. Les pages PDF existantes sont copiées nativement via pdf-lib en conservant le texte cherchable et la compatibilité ATS."
+      },
+      {
+        "q": "Mes scans de diplômes sont-ils envoyés en ligne ?",
+        "a": "Jamais. Tout s'exécute localement dans la mémoire de votre navigateur."
+      },
+      {
+        "q": "Que faire si mon PDF dépasse encore 5 Mo ?",
+        "a": "Réexportez les scans volumineux en 150 DPI ou en JPG/PNG puis activez le préréglage Compact ici."
+      }
+    ]
+  }
+}

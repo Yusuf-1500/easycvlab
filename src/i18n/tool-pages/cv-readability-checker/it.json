@@ -1,0 +1,122 @@
+{
+  "code": "it",
+  "slug": "cv-readability-checker",
+  "meta": {
+    "title": "Controllo Lunghezza e Leggibilità CV — Audit Gratuito",
+    "description": "Incolla il testo del tuo curriculum per verificare numero di parole, pagine stimate, tempo di lettura, aperture deboli, pronomi in prima persona, numeri e cliché.",
+    "heading": "Controllo Lunghezza e Leggibilità CV",
+    "summary": "Misura quanto velocemente un selezionatore riesce a scansionare il tuo CV. Individua frasi troppo lunghe, aperture passive, pronomi, numeri mancanti e cliché localmente nel browser.",
+    "breadcrumbLabel": "Leggibilità CV",
+    "privacyNote": "Analisi 100% locale - il testo del tuo CV non lascia il browser",
+    "nextStepHeading": "Prossimo passo consigliato",
+    "schemaName": "Controllo Lunghezza e Leggibilità CV",
+    "schemaDescription": "Strumento gratuito nel browser che analizza parole, pagine stimate, tempo di lettura, frasi deboli, pronomi, metriche e cliché nel curriculum."
+  },
+  "nextSteps": [
+    {
+      "key": "ats-keyword-matcher",
+      "title": "Confronto Parole Chiave ATS",
+      "desc": "Confronta il CV aggiornato con un annuncio reale per trovare competenze mancanti."
+    },
+    {
+      "key": "action-verb-finder",
+      "title": "Cercatore di verbi d'azione",
+      "desc": "Sostituisci gli inizi passivi deboli con verbi di impatto chiari e misurabili."
+    },
+    {
+      "key": "pdf-ats-simulator",
+      "title": "Simulatore ATS PDF",
+      "desc": "Verifica ordine di lettura ed estrazione del testo sul PDF esportato."
+    }
+  ],
+  "workspace": {
+    "inputLabel": "Incolla il testo semplice del tuo CV / curriculum",
+    "inputPlaceholder": "Incolla qui il testo del tuo CV per un controllo rapido di leggibilità e impatto...",
+    "analyzeBtn": "Analizza CV",
+    "sampleBtn": "Carica bozza di esempio",
+    "clearBtn": "Pulisci",
+    "errShort": "Incolla almeno una breve sezione del tuo curriculum.",
+    "passTag": "[OK]",
+    "improveTag": "[MIGLIORA]",
+    "wordCountLabel": "Conteggio parole",
+    "wordCountGood": "Nella fascia ideale di 1-2 pagine.",
+    "wordCountShort": "Un po' breve — aggiungi risultati misurabili.",
+    "wordCountLong": "Lungo — valuta di ridurre le esperienze più datate.",
+    "pagesLabel": "Pagine stimate",
+    "pagesValueTemplate": "~{pages} pag.",
+    "pagesNote": "Basato su ~450 parole per pagina pulita a colonna singola.",
+    "readTimeLabel": "Tempo di lettura",
+    "readTimeTemplate": "~{min} min",
+    "readTimeNote": "I selezionatori scorrono i primi 10 secondi prima di leggere tutto.",
+    "metricsLabel": "Numeri e metriche",
+    "metricsGood": "Buona densità di dati concreti.",
+    "metricsLow": "Punta ad almeno 4 risultati misurabili.",
+    "pronounsTitle": "Prima persona (io / mio / mia)",
+    "pronounsPass": "Stile CV pulito — nessun pronome in prima persona rilevato.",
+    "pronounsFoundTemplate": "Trovati {count} pronomi in prima persona. Inizia i punti direttamente con verbi d'azione.",
+    "weakTitle": "Aperture di punto deboli",
+    "weakPass": "Nessun inizio passivo rilevato.",
+    "weakFoundTemplate": "Individuati {count} punti con formulazione passiva. Usa verbi più incisivi.",
+    "denseTitle": "Righe dense / punti lunghi (30+ parole)",
+    "densePass": "Tutte le righe sembrano snelle e facili da leggere.",
+    "denseFoundTemplate": "Trovate {count} righe lunghe. Accorcia o dividi i punti a circa 12-24 parole.",
+    "buzzTitle": "Cliché e parole di riempimento",
+    "buzzPass": "Nessuna frase generica rilevata.",
+    "buzzFound": "Sostituisci aggettivi vaghi con prove concrete, strumenti o risultati.",
+    "weakOpeners": [
+      "responsabile di",
+      "lavorato su",
+      "ho aiutato",
+      "supporto per",
+      "incaricato di"
+    ],
+    "buzzwords": [
+      "lavoro di squadra",
+      "dinamico",
+      "proattivo",
+      "sinergia",
+      "orientato ai dettagli",
+      "referenze disponibili"
+    ],
+    "pronouns": [
+      "io",
+      "mio",
+      "mia",
+      "miei",
+      "mie"
+    ],
+    "metricUnits": [
+      "anni",
+      "mesi",
+      "settimane",
+      "giorni",
+      "ore",
+      "utenti",
+      "clienti",
+      "progetti",
+      "magazzini",
+      "vendite"
+    ],
+    "sampleCv": "Alex Taylor | alex.taylor@example.com\nProfessionista dinamico, proattivo e orientato al lavoro di squadra nelle operazioni.\n\nEsperienza\nCoordinatore Operazioni | Brightline Logistics | 2023 - Presente\n- Responsabile di gestire spedizioni giornaliere e io ho aiutato il mio team a ridurre i ritardi.\n- Lavorato su report settimanali in Excel per monitorare gli ordini in 4 magazzini, riducendo i costi di spedizione del 14% in 12 mesi mentre gestivo direttamente i contatti con i vettori e risolvevo le criticità regionali più urgenti.\n- Supporto per l'inserimento di 5 nuovi colleghi.\n\nReferenze disponibili su richiesta."
+  },
+  "guide": {
+    "stageHeading": "Lunghezza ideale del CV per fase di carriera",
+    "stages": [
+      {
+        "lead": "Studente / Entry-Level (1 pagina):",
+        "body": "circa 300 - 500 parole."
+      },
+      {
+        "lead": "Profilo intermedio (1-2 pagine):",
+        "body": "circa 450 - 850 parole."
+      },
+      {
+        "lead": "Senior / Manager (2 pagine):",
+        "body": "circa 700 - 1.000 parole (i CV accademici possono essere più lunghi)."
+      }
+    ],
+    "whyHeading": "Perché pronomi e cliché indeboliscono il CV",
+    "whyBody": "Nei curriculum si preferisce la forma impersonale: apri ogni punto direttamente con un verbo forte invece di io o mio. Sostituisci cliché generici con numeri concreti e strumenti. Scopri alternative efficaci nel nostro {tool}.",
+    "verbToolText": "Cercatore di verbi d'azione"
+  }
+}
