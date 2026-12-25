@@ -1,0 +1,85 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { getCollection } from 'astro:content';
+
+const countries = (await getCollection('countries')).sort((a, b) =>
+  a.data.country.localeCompare(b.data.country)
+);
+
+const schema = {
+  '@context': 'https://schema.org',
+  '@type': 'CollectionPage',
+  name: 'International CV & Resume Format Guides by Country',
+  url: 'https://easycvlab.com/countries',
+  description: 'Compare CV vs resume naming, photo rules, page length, personal details, and hiring norms across global job markets.',
+};
+---
+
+<BaseLayout
+  title="Country CV & Resume Format Guides — Global Hiring Standards"
+  description="Free country-by-country CV guides explaining photo rules, standard length, paper size, personal details, and ATS etiquette for international applicants."
+  schema={schema}
+>
+  <section class="border-b border-slate-200 bg-white">
+    <div class="mx-auto max-w-6xl px-4 py-12 sm:px-6 lg:py-16">
+      <nav class="text-xs font-medium text-slate-500">
+        <a href="/" class="hover:text-blue-600">Home</a>
+        <span class="mx-2">/</span>
+        <span class="text-slate-800">Country CV Standards</span>
+      </nav>
+      <h1 class="mt-3 text-3xl font-extrabold tracking-tight text-slate-900 sm:text-4xl">
+        CV &amp; Resume Format Guides by Country
+      </h1>
+      <p class="mt-3 max-w-3xl text-base leading-relaxed text-slate-600 sm:text-lg">
+        Hiring expectations vary sharply across borders. A photo or birth date that is standard in one country can trigger automatic rejection in another. Choose your target market below to align with local norms.
+      </p>
+    </div>
+  </section>
+
+  <section class="mx-auto max-w-6xl px-4 py-12 sm:px-6">
+    <div class="overflow-x-auto rounded-xl border border-slate-200 bg-white shadow-xs">
+      <table class="w-full min-w-[640px] text-left text-sm">
+        <thead class="border-b border-slate-200 bg-slate-50 text-xs uppercase tracking-wider text-slate-600">
+          <tr>
+            <th class="px-5 py-3.5 font-bold">Country</th>
+            <th class="px-5 py-3.5 font-bold">Preferred Term</th>
+            <th class="px-5 py-3.5 font-bold">Length</th>
+            <th class="px-5 py-3.5 font-bold">Photo Rule</th>
+            <th class="px-5 py-3.5 font-bold">Guide</th>
+          </tr>
+        </thead>
+        <tbody class="divide-y divide-slate-100">
+          {countries.map(({ id, data }) => (
+            <tr class="hover:bg-slate-50/70 transition">
+              <td class="px-5 py-4 font-bold text-slate-900">{data.country}</td>
+              <td class="px-5 py-4 text-slate-700">{data.preferredTerm}</td>
+              <td class="px-5 py-4 text-slate-700">{data.standardLength}</td>
+              <td class="px-5 py-4 text-slate-700">{data.photoRule}</td>
+              <td class="px-5 py-4">
+                <a href={`/countries/${id}`} class="font-semibold text-blue-600 hover:underline">
+                  Read Guide &rarr;
+                </a>
+              </td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+
+    <div class="mt-10 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+      {countries.map(({ id, data }) => (
+        <article class="flex flex-col rounded-xl border border-slate-200 bg-white p-6 shadow-xs hover:border-blue-300 hover:shadow-md transition">
+          <div class="flex items-center justify-between gap-2">
+            <span class="rounded-md bg-blue-50 px-2.5 py-1 text-xs font-semibold text-blue-700">{data.region}</span>
+            <span class="text-xs font-medium text-slate-500">{data.paperSize}</span>
+          </div>
+          <h2 class="mt-4 text-xl font-bold text-slate-900">{data.country} CV Guide</h2>
+          <p class="mt-2 flex-1 text-sm leading-relaxed text-slate-600">{data.description}</p>
+          <a href={`/countries/${id}`} class="mt-5 inline-flex items-center text-sm font-semibold text-blue-600 hover:text-blue-700">
+            Open Full Standard &rarr;
+          </a>
+        </article>
+      ))}
+    </div>
+  </section>
+</BaseLayout>

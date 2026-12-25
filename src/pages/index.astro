@@ -1,5 +1,9 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+import { getCollection } from 'astro:content';
+
+const countryCount = (await getCollection('countries')).length;
+const resumeCount = (await getCollection('resumes')).length;
 
 const hubs = [
   {
@@ -10,27 +14,31 @@ const hubs = [
     cta: 'Open Free Tools',
   },
   {
-    badge: 'Global Standards',
+    badge: `${countryCount} Guides Live`,
     title: 'Country CV Formats',
-    desc: 'Photo rules, page length, personal details, and hiring norms across the US, UK, Germany, Canada, Japan, UAE, and 35+ countries.',
+    desc: 'Photo rules, page length, personal details, paper sizes, and hiring etiquette for international job markets.',
+    href: '/countries',
+    cta: 'Browse Country Guides',
   },
   {
-    badge: '120+ Roles',
+    badge: `${resumeCount} Examples Live`,
     title: 'Resume Examples by Profession',
-    desc: 'Role-specific bullet formulas, ATS keyword dictionaries, and before/after rewrites tailored to each industry.',
+    desc: 'Copy-ready plain-text resumes, ATS keyword lists, certifications, and before/after bullet rewrites tailored to each role.',
+    href: '/resume-examples',
+    cta: 'View Resume Examples',
   },
   {
-    badge: 'Templates & Scripts',
+    badge: 'Coming Soon',
     title: 'Cover Letter & Email Lab',
-    desc: 'Copy-ready outreach scripts, career-change letters, follow-up emails, and professional resignation templates.',
+    desc: 'Copy-ready outreach scripts, career-change letters, follow-up emails, and professional negotiation templates.',
   },
   {
-    badge: 'STAR Method',
+    badge: 'Coming Soon',
     title: 'Interview Preparation Lab',
-    desc: 'Technical and behavioral interview questions with structured answer frameworks and salary negotiation scripts.',
+    desc: 'Technical and behavioral interview questions with STAR answer frameworks and salary negotiation scripts.',
   },
   {
-    badge: 'Deep Dives',
+    badge: 'Coming Soon',
     title: 'ATS & Career Strategy Guides',
     desc: 'Evidence-based playbooks on applicant tracking systems, employment gaps, remote applications, and career pivots.',
   },
@@ -50,14 +58,17 @@ const hubs = [
         Practical CV standards, resume guides, and free job-search tools for every country.
       </h1>
       <p class="mt-5 max-w-2xl text-lg leading-relaxed text-slate-600">
-        EasyCVLab helps job seekers navigate international hiring norms without paywalls or sign-up traps. Start right now with our privacy-first browser tools or explore our upcoming career research hubs.
+        EasyCVLab helps job seekers navigate international hiring norms without paywalls or sign-up traps. Explore country-specific CV rules, role-based examples, and client-side career utilities.
       </p>
       <div class="mt-8 flex flex-wrap gap-3">
-        <a href="/tools" class="rounded-lg bg-blue-600 px-5 py-3 text-sm font-semibold text-white shadow-sm hover:bg-blue-700 transition">
-          Try Free Career Tools
+        <a href="/countries" class="rounded-lg bg-blue-600 px-5 py-3 text-sm font-semibold text-white shadow-sm hover:bg-blue-700 transition">
+          Explore Country Standards
         </a>
-        <a href="#hubs" class="rounded-lg border border-slate-300 bg-white px-5 py-3 text-sm font-semibold text-slate-700 hover:bg-slate-50 transition">
-          Explore Research Hubs
+        <a href="/resume-examples" class="rounded-lg border border-slate-300 bg-white px-5 py-3 text-sm font-semibold text-slate-700 hover:bg-slate-50 transition">
+          Resume Examples
+        </a>
+        <a href="/tools" class="rounded-lg border border-blue-200 bg-blue-50 px-5 py-3 text-sm font-semibold text-blue-700 hover:bg-blue-100 transition">
+          Free Career Tools
         </a>
       </div>
     </div>

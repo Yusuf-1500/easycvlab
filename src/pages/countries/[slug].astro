@@ -1,0 +1,211 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { getCollection, type CollectionEntry } from 'astro:content';
+
+export async function getStaticPaths() {
+  const entries = await getCollection('countries');
+  return entries.map((entry) => ({
+    params: { slug: entry.id },
+    props: { entry },
+  }));
+}
+
+interface Props {
+  entry: CollectionEntry<'countries'>;
+}
+
+const { entry } = Astro.props;
+const { data, id } = entry;
+const otherCountries = (await getCollection('countries')).filter((c) => c.id !== id).slice(0, 4);
+
+const badgeColor = (status: string) => {
+  if (status === 'Required') return 'bg-blue-50 text-blue-700 ring-blue-200';
+  if (status === 'Avoid') return 'bg-rose-50 text-rose-700 ring-rose-200';
+  return 'bg-slate-100 text-slate-700 ring-slate-200';
+};
+
+const schema = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'Article',
+      headline: data.title,
+      description: data.description,
+      dateModified: data.lastUpdated,
+      mainEntityOfPage: `https://easycvlab.com/countries/${id}`,
+      publisher: { '@type': 'Organization', name: 'EasyCVLab', url: 'https://easycvlab.com' },
+    },
+    {
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://easycvlab.com/' },
+        { '@type': 'ListItem', position: 2, name: 'Country Guides', item: 'https://easycvlab.com/countries' },
+        { '@type': 'ListItem', position: 3, name: `${data.country} CV Format`, item: `https://easycvlab.com/countries/${id}` },
+      ],
+    },
+    {
+      '@type': 'FAQPage',
+      mainEntity: data.faqs.map((f) => ({
+        '@type': 'Question',
+        name: f.q,
+        acceptedAnswer: { '@type': 'Answer', text: f.a },
+      })),
+    },
+  ],
+};
+---
+
+<BaseLayout title={data.title} description={data.description} schema={schema}>
+  <section class="border-b border-slate-200 bg-white">
+    <div class="mx-auto max-w-4xl px-4 py-12 sm:px-6">
+      <nav class="text-xs font-medium text-slate-500">
+        <a href="/" class="hover:text-blue-600">Home</a>
+        <span class="mx-2">/</span>
+        <a href="/countries" class="hover:text-blue-600">Country Guides</a>
+        <span class="mx-2">/</span>
+        <span class="text-slate-800">{data.country}</span>
+      </nav>
+      <div class="mt-4 flex flex-wrap items-center gap-2">
+        <span class="rounded-full bg-blue-50 px-3 py-1 text-xs font-semibold text-blue-700">{data.region}</span>
+        <span class="text-xs text-slate-500">Updated: {data.lastUpdated}</span>
+      </div>
+      <h1 class="mt-3 text-3xl font-extrabold tracking-tight text-slate-900 sm:text-4xl">{data.title}</h1>
+      <p class="mt-4 text-base leading-relaxed text-slate-600 sm:text-lg">{data.overview}</p>
+
+      <div class="mt-8 grid gap-4 rounded-xl border border-slate-200 bg-slate-50 p-5 sm:grid-cols-2 lg:grid-cols-4">
+        <div>
+          <p class="text-[11px] font-bold uppercase tracking-wider text-slate-500">Document Name</p>
+          <p class="mt-1 text-sm font-bold text-slate-900">{data.preferredTerm}</p>
+        </div>
+        <div>
+          <p class="text-[11px] font-bold uppercase tracking-wider text-slate-500">Standard Length</p>
+          <p class="mt-1 text-sm font-bold text-slate-900">{data.standardLength}</p>
+        </div>
+        <div>
+          <p class="text-[11px] font-bold uppercase tracking-wider text-slate-500">Photo Norm</p>
+          <p class="mt-1 text-sm font-bold text-slate-900">{data.photoRule}</p>
+        </div>
+        <div>
+          <p class="text-[11px] font-bold uppercase tracking-wider text-slate-500">Paper &amp; Dates</p>
+          <p class="mt-1 text-sm font-bold text-slate-900">{data.paperSize} &middot; {data.dateFormat}</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <article class="mx-auto max-w-4xl space-y-12 px-4 py-12 sm:px-6 text-slate-700 leading-relaxed">
+    <section>
+      <h2 class="text-2xl font-bold text-slate-900">Quick Compliance Checklist ({data.country})</h2>
+      <p class="mt-2 text-sm text-slate-600">Personal details expectation: <strong>{data.personalDetails}</strong></p>
+      <div class="mt-5 overflow-x-auto rounded-xl border border-slate-200 bg-white">
+        <table class="w-full text-left text-sm">
+          <thead class="border-b border-slate-200 bg-slate-50 text-xs uppercase tracking-wider text-slate-600">
+            <tr>
+              <th class="px-4 py-3 font-bold">Element</th>
+              <th class="px-4 py-3 font-bold">Expectation</th>
+              <th class="px-4 py-3 font-bold">Guidance</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-slate-100">
+            {data.quickRules.map((rule) => (
+              <tr>
+                <td class="px-4 py-3.5 font-semibold text-slate-900">{rule.label}</td>
+                <td class="px-4 py-3.5">
+                  <span class={`inline-flex rounded-md px-2 py-0.5 text-xs font-semibold ring-1 ${badgeColor(rule.status)}`}>
+                    {rule.status}
+                  </span>
+                </td>
+                <td class="px-4 py-3.5 text-slate-600">{rule.note}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="text-2xl font-bold text-slate-900">Recommended Section Order</h2>
+      <ol class="mt-5 space-y-3">
+        {data.sectionOrder.map((item, idx) => (
+          <li class="flex gap-4 rounded-xl border border-slate-200 bg-white p-4">
+            <span class="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-blue-600 text-xs font-bold text-white">
+              {idx + 1}
+            </span>
+            <div>
+              <h3 class="font-bold text-slate-900">{item.step}</h3>
+              <p class="mt-1 text-sm text-slate-600">{item.detail}</p>
+            </div>
+          </li>
+        ))}
+      </ol>
+    </section>
+
+    <section class="grid gap-6 md:grid-cols-2">
+      <div class="rounded-xl border border-emerald-200 bg-emerald-50/40 p-6">
+        <h2 class="text-lg font-bold text-emerald-950">Hiring Culture Tips</h2>
+        <ul class="mt-3 list-disc space-y-2 pl-5 text-sm text-slate-700">
+          {data.culturalTips.map((tip) => <li>{tip}</li>)}
+        </ul>
+      </div>
+      <div class="rounded-xl border border-rose-200 bg-rose-50/40 p-6">
+        <h2 class="text-lg font-bold text-rose-950">Mistakes to Avoid</h2>
+        <ul class="mt-3 list-disc space-y-2 pl-5 text-sm text-slate-700">
+          {data.commonMistakes.map((m) => <li>{m}</li>)}
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="text-2xl font-bold text-slate-900">Major Job Boards in {data.country}</h2>
+      <div class="mt-4 grid gap-3 sm:grid-cols-2">
+        {data.jobBoards.map((board) => (
+          <div class="rounded-xl border border-slate-200 bg-white p-4">
+            <p class="font-bold text-slate-900">{board.name}</p>
+            <p class="mt-1 text-sm text-slate-600">{board.focus}</p>
+          </div>
+        ))}
+      </div>
+    </section>
+
+    <section class="rounded-xl border border-blue-200 bg-blue-50/60 p-6">
+      <h2 class="text-lg font-bold text-slate-900">Test Your {data.country} Application Before Sending</h2>
+      <p class="mt-1 text-sm text-slate-600">
+        Run your draft through our browser-based tools—your text stays 100% on your device.
+      </p>
+      <div class="mt-4 flex flex-wrap gap-3">
+        <a href="/tools/ats-keyword-matcher" class="rounded-lg bg-blue-600 px-4 py-2 text-sm font-semibold text-white hover:bg-blue-700 transition">
+          Check ATS Keywords
+        </a>
+        <a href="/tools/action-verb-finder" class="rounded-lg border border-slate-300 bg-white px-4 py-2 text-sm font-semibold text-slate-700 hover:bg-slate-50 transition">
+          Upgrade Action Verbs
+        </a>
+        <a href="/resume-examples" class="rounded-lg border border-slate-300 bg-white px-4 py-2 text-sm font-semibold text-slate-700 hover:bg-slate-50 transition">
+          Browse Resume Examples
+        </a>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="text-2xl font-bold text-slate-900">Frequently Asked Questions</h2>
+      <div class="mt-4 space-y-4">
+        {data.faqs.map((faq) => (
+          <div class="rounded-xl border border-slate-200 bg-white p-5">
+            <h3 class="font-bold text-slate-900">{faq.q}</h3>
+            <p class="mt-2 text-sm text-slate-600">{faq.a}</p>
+          </div>
+        ))}
+      </div>
+    </section>
+
+    <section class="border-t border-slate-200 pt-8">
+      <h2 class="text-lg font-bold text-slate-900">Compare Other Country Standards</h2>
+      <div class="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+        {otherCountries.map((c) => (
+          <a href={`/countries/${c.id}`} class="rounded-lg border border-slate-200 bg-white p-3.5 text-sm font-semibold text-slate-800 hover:border-blue-300 hover:text-blue-600 transition">
+            {c.data.country} &rarr;
+          </a>
+        ))}
+      </div>
+    </section>
+  </article>
+</BaseLayout>

@@ -1,0 +1,51 @@
+{
+  "role": "Project Manager",
+  "industry": "Operations & Management",
+  "experienceLevel": "Mid to Senior (4-8 Years)",
+  "title": "Project Manager Resume Example, PMP Keywords & Bullet Guide",
+  "description": "ATS-friendly Project Manager resume sample featuring Agile/Waterfall keywords, budget & delivery metrics, PMP/CSM certifications, and copyable plain-text resume.",
+  "lastUpdated": "December 2026",
+  "overview": "Effective Project Manager resumes prove control over scope, schedule, budget, and stakeholder alignment. Hiring managers look past generic coordinator duties to see exact project values managed, cross-functional team sizes, delivery methodologies (Agile, Scrum, Waterfall), and measurable on-time/under-budget outcomes.",
+  "recommendedFormat": "Reverse-Chronological (Delivery Metrics)",
+  "idealLength": "1-2 pages",
+  "topKeywords": ["Project Management", "Agile", "Scrum", "Waterfall", "Stakeholder Management", "Risk Mitigation", "Budget Management", "Scope Control", "Jira", "Asana", "MS Project", "Cross-Functional Leadership", "Resource Allocation", "Vendor Management", "Change Management", "KPI Tracking", "Sprint Planning", "Executive Reporting"],
+  "certifications": [
+    "Project Management Professional (PMP) — PMI",
+    "Certified ScrumMaster (CSM) — Scrum Alliance",
+    "PRINCE2 Practitioner (Widely valued in UK & Europe)",
+    "Certified Associate in Project Management (CAPM)"
+  ],
+  "bulletComparisons": [
+    {
+      "weak": "Led meetings and tracked project timelines with different teams.",
+      "strong": "Delivered a $1.4M ERP migration across 5 departments 2 weeks ahead of schedule and 6% under budget, coordinating 18 internal staff and 2 external vendors.",
+      "why": "Shows budget ownership, stakeholder breadth, timeline control, and concrete variance."
+    },
+    {
+      "weak": "Fixed project issues and talked to management about delays.",
+      "strong": "Instituted bi-weekly risk registers and escalation gates in Jira, reducing critical scope-creep delays by 38% across 12 concurrent software launches.",
+      "why": "Details the exact governance tool/process and quantifiable reduction in schedule slippage."
+    },
+    {
+      "weak": "Managed Sprint planning and team boards.",
+      "strong": "Facilitated Agile Scrum ceremonies for 2 product squads (14 engineers/designers), improving sprint predictability from 68% to 91% in 6 months.",
+      "why": "Replaces ceremonial duties with measurable delivery consistency."
+    }
+  ],
+  "sampleResume": "CLAIRE BENNETT, PMP\nLondon, UK | +44 20 7946 0812 | claire.bennett@example.com | linkedin.com/in/clairebennett-pm\n\nPERSONAL PROFILE\nPMP-certified Project Manager with 6 years of experience leading complex digital transformation, IT infrastructure, and SaaS rollout initiatives valued up to $1.8M. Skilled in Agile, Scrum, and Waterfall delivery, stakeholder alignment, risk mitigation, and keeping cross-functional teams on schedule and within budget.\n\nCORE COMPETENCIES & TOOLS\nMethodologies: Agile, Scrum, Kanban, Waterfall, PRINCE2 Governance\nDelivery Skills: Scope & Budget Control, Risk Mitigation, Vendor Management, Change Management, Executive Reporting\nSoftware: Jira, Confluence, MS Project, Asana, Smartsheet, Slack, Excel\n\nEMPLOYMENT HISTORY\nSenior Project Manager | Meridian FinTech | London, UK | 02/2024 - Present\n- Led a £1.1M core billing platform migration spanning 5 departments, completing rollout 2 weeks early and 6% under budget.\n- Managed cross-functional delivery for 18 internal specialists and 2 external technology vendors against strict FCA compliance timelines.\n- Introduced standardized RAID logs and executive RAG dashboards in Jira/Confluence, cutting escalation delays by 38%.\n- Facilitated Agile sprint rituals across 2 product squads, improving planned-to-delivered story completion from 68% to 91%.\n\nProject Manager | Albion Logistics Ltd | Manchester, UK | 09/2020 - 01/2024\n- Delivered 14 concurrent regional warehouse automation projects totalling £2.4M with a 94% on-time milestone rate.\n- Negotiated vendor SOW change requests to preserve margin, saving £85K across hardware installation phases.\n- Trained 25 site supervisors on new workflow handoffs, achieving 96% adoption within 30 days of go-live.\n\nEDUCATION\nBSc (Hons) Business Management | University of Manchester | 06/2019\n\nCERTIFICATIONS\nProject Management Professional (PMP) | PRINCE2 Foundation | Certified ScrumMaster (CSM)",
+  "sectionTips": [
+    { "heading": "Put PMP / PRINCE2 Near Your Name", "tip": "Recruiters in the US, Canada, UK, and EU actively filter candidate pools by exact acronym (PMP, CSM, PRINCE2)." },
+    { "heading": "Highlight Project Dollar/Pound Value", "tip": "State budget scope and team headcount so employers immediately differentiate small task coordination from full programme delivery." },
+    { "heading": "Match Regional Language", "tip": "Use PRINCE2 and Personal Profile for UK applications; emphasize PMP and Scrum velocity for North American tech roles." }
+  ],
+  "relatedCountries": [
+    { "label": "UK CV Format", "slug": "united-kingdom-cv-format" },
+    { "label": "US Resume Format", "slug": "united-states-cv-format" },
+    { "label": "Canada Resume Format", "slug": "canada-cv-format" },
+    { "label": "Germany Lebenslauf", "slug": "germany-cv-format" }
+  ],
+  "faqs": [
+    { "q": "How do I show Project Management impact without direct budget authority?", "a": "Quantify timeline adherence, number of stakeholders aligned, task volume tracked, hours saved via process templates, or launch quality metrics (e.g., zero post-launch defects)." },
+    { "q": "Should a Project Manager include both Agile and Waterfall?", "a": "Include every methodology you have genuinely led projects under. Hybrid delivery environments value PMs comfortable bridging executive Waterfall milestones with engineering Scrum sprints." }
+  ]
+}

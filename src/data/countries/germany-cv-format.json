@@ -1,0 +1,52 @@
+{
+  "country": "Germany",
+  "region": "Europe",
+  "title": "German CV (Lebenslauf) Format Guide: Photo, Order & Standards",
+  "description": "How to structure a German tabellarischer Lebenslauf: photo etiquette, reverse-chronological dates, language proficiency levels (CEFR), and signature conventions.",
+  "preferredTerm": "Lebenslauf (CV)",
+  "standardLength": "1-2 pages (3 max senior)",
+  "photoRule": "Optional (Traditional Norm)",
+  "personalDetails": "Name, City, Phone, Email, LinkedIn; photo & DOB optional",
+  "paperSize": "A4 (210 x 297 mm)",
+  "dateFormat": "MM/YYYY",
+  "lastUpdated": "December 2026",
+  "overview": "German employers expect a highly structured, factual, table-style CV called a tabellarischer Lebenslauf. Historically, applications included a professional portrait photo, date of birth, and handwritten signature. While Germany's anti-discrimination law (AGG) makes photos and birth dates strictly optional, clean traditional conventions remain common at German Mittelstand firms, whereas international tech startups increasingly follow photo-free US/UK norms.",
+  "quickRules": [
+    { "label": "Professional Photo (Bewerbungsfoto)", "status": "Optional", "note": "No longer legally required under AGG. Still common in traditional German firms; optional or omitted at international startups. If used, invest in a neutral business portrait." },
+    { "label": "Complete Chronology (No Unexplained Gaps)", "status": "Required", "note": "German HR scrutinizes timelines closely. Account for months between jobs via study, parental leave, language courses, or travel." },
+    { "label": "Language Proficiency (CEFR)", "status": "Required", "note": "List German and English levels clearly using CEFR labels (A1-C2) or Muttersprache / Verhandlungssicher." },
+    { "label": "Date of Birth & Nationality", "status": "Optional", "note": "Optional under AGG; many applicants still list birth year or city, and international applicants may briefly note work permit status." },
+    { "label": "City/Date & Signature Footer", "status": "Optional", "note": "Adding city, current date, and a clean digital signature at the bottom remains a respected traditional touch in Germany." },
+    { "label": "Supporting Certificates (Zeugnisse)", "status": "Optional", "note": "German firms often request employer reference letters (Arbeitszeugnisse) and degree scans merged into a single Anlagen PDF when requested." }
+  ],
+  "sectionOrder": [
+    { "step": "Personal Details & Optional Portrait", "detail": "Full name, city (or address), phone with +49 format, email, LinkedIn/GitHub, and optional professional Bewerbungsfoto." },
+    { "step": "Work Experience (Berufserfahrung)", "detail": "Two-column reverse-chronological layout: MM/YYYY - MM/YYYY on the left, role, company, city, and concrete bullet tasks/metrics on the right." },
+    { "step": "Education (Ausbildung / Studium)", "detail": "Degrees with university name, field of study, graduation month/year, and thesis title or final grade (Note) if recent." },
+    { "step": "Skills & Languages (Kenntnisse & Sprachen)", "detail": "Group IT/software skills, certifications, and exact CEFR language levels (e.g., German B2, English C1)." },
+    { "step": "Optional Date & Signature", "detail": "Simple footer line (e.g., Berlin, December 2026) followed by your typed name or signature image for formal applications." }
+  ],
+  "culturalTips": [
+    "Stick to strict alignment: German HR prizes precision, consistent MM/YYYY date spans, and spotless typography.",
+    "Always apply in the language of the job ad—if the listing is in German, send a German Lebenslauf; if in English, an English CV is fine.",
+    "Keep tone factual and understated; exaggerated sales slogans can feel unnatural to German hiring managers.",
+    "Export clean, compact PDFs (ideally under 2-5 MB if combining certificates)."
+  ],
+  "commonMistakes": [
+    "Leaving unexplained 6-12 month timeline gaps—always label them neutrally (e.g., Intensive German Language Course B1-B2).",
+    "Writing fluent in German without a CEFR level (recruiters want exact expectations).",
+    "Using a casual selfie, wedding crop, or vacation photo instead of a proper studio Bewerbungsfoto.",
+    "Sending an overly decorative Canva layout that splits dates awkwardly across columns."
+  ],
+  "jobBoards": [
+    { "name": "StepStone", "focus": "Leading German corporate, engineering, finance, and management board." },
+    { "name": "Indeed Germany", "focus": "Broad coverage from skilled trades and logistics to mid-level office roles." },
+    { "name": "LinkedIn & XING", "focus": "LinkedIn dominates English/tech roles; XING remains relevant in traditional German industries." },
+    { "name": "Arbeitsagentur.de", "focus": "Official Federal Employment Agency job exchange." }
+  ],
+  "faqs": [
+    { "q": "Is a photo mandatory on a German Lebenslauf?", "a": "No. Under the General Equal Treatment Act (AGG), employers cannot require a photo. Traditional German companies still appreciate a crisp professional portrait, while global tech firms in Berlin and Munich routinely accept photo-free CVs." },
+    { "q": "Should I include my high school diploma (Abitur)?", "a": "Include it if you are a student, graduate, or have under 5 years of experience. Experienced professionals can focus on university degrees and vocational training." },
+    { "q": "Do I need a cover letter (Anschreiben) in Germany?", "a": "Often yes for traditional companies and formal roles; write a focused one-page Anschreiben explaining why this company and role fit. Tech startups increasingly mark cover letters optional." }
+  ]
+}

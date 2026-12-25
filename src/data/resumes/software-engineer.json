@@ -1,0 +1,51 @@
+{
+  "role": "Software Engineer",
+  "industry": "Technology",
+  "experienceLevel": "Mid-Level (3-5 Years)",
+  "title": "Software Engineer Resume Example, ATS Keywords & Guide",
+  "description": "Free ATS-ready Software Engineer resume example featuring copyable plain-text template, 18 engineering keywords, AWS/Kubernetes certs, and strong vs weak bullet rewrites.",
+  "lastUpdated": "December 2026",
+  "overview": "Engineering hiring managers spend less than 15 seconds scanning a resume before deciding whether to advance to a technical screen. Strong Software Engineer resumes lead with architecture impact, latency or reliability metrics, and cleanly grouped tech stacks—without decorative skill percentage bars.",
+  "recommendedFormat": "Reverse-Chronological (Single Column)",
+  "idealLength": "1 page (2 for staff/principal)",
+  "topKeywords": ["TypeScript", "Python", "Node.js", "React", "PostgreSQL", "REST APIs", "GraphQL", "Docker", "Kubernetes", "AWS", "CI/CD", "Git", "System Design", "Microservices", "Unit Testing", "Observability", "Redis", "Agile / Scrum"],
+  "certifications": [
+    "AWS Certified Solutions Architect – Associate",
+    "Certified Kubernetes Application Developer (CKAD)",
+    "Google Cloud Professional Cloud Developer",
+    "Microsoft Certified: Azure Developer Associate"
+  ],
+  "bulletComparisons": [
+    {
+      "weak": "Worked on backend APIs and helped fix database bugs for the main app.",
+      "strong": "Refactored 6 high-traffic Node.js REST endpoints and indexed PostgreSQL queries, cutting p95 latency from 840ms to 190ms for 120K daily active users.",
+      "why": "Specifies stack, exact action, latency metric, and user scale instead of vague teamwork verbs."
+    },
+    {
+      "weak": "Responsible for deploying code and setting up pipelines.",
+      "strong": "Automated GitHub Actions CI/CD pipelines with Docker and automated smoke tests, reducing release deployment time from 45 minutes to 7 minutes.",
+      "why": "Turns routine DevOps work into a measurable engineering velocity gain."
+    },
+    {
+      "weak": "Helped junior developers and reviewed pull requests.",
+      "strong": "Mentored 3 junior engineers through weekly code reviews and design docs, lowering post-release rollback incidents by 40% over 2 quarters.",
+      "why": "Demonstrates leadership impact backed by reliability outcomes."
+    }
+  ],
+  "sampleResume": "DANIEL PARK\nSeattle, WA | (555) 234-8910 | daniel.park@example.com | linkedin.com/in/danielpark | github.com/dpark-dev\n\nPROFESSIONAL SUMMARY\nSoftware Engineer with 4+ years of experience building scalable web applications and distributed APIs using TypeScript, Node.js, React, and PostgreSQL. Proven track record reducing API latency, automating CI/CD pipelines, and delivering reliable production systems on AWS.\n\nTECHNICAL SKILLS\nLanguages: TypeScript, JavaScript, Python, SQL, Go\nFrontend: React, Next.js, Tailwind CSS, HTML5, CSS3\nBackend & Data: Node.js, Express, PostgreSQL, Redis, REST APIs, GraphQL\nCloud & DevOps: AWS (ECS, RDS, S3), Docker, GitHub Actions CI/CD, Terraform, Datadog\nTesting: Jest, Playwright, Integration Testing\n\nWORK EXPERIENCE\nSoftware Engineer | Northbridge SaaS | Seattle, WA | 04/2024 - Present\n- Architected an event-driven billing webhook processor in Node.js and PostgreSQL handling 1.8M monthly transactions at 99.98% uptime.\n- Reduced p95 API latency from 840ms to 190ms by optimizing SQL joins and introducing Redis caching for top customer endpoints.\n- Built automated GitHub Actions CI/CD pipelines with Docker and Playwright checks, cutting release cycle time by 62%.\n- Mentored 3 junior engineers through code reviews and architecture specs, reducing production regressions by 40%.\n\nJunior Software Engineer | Harbortech Systems | Portland, OR | 07/2022 - 03/2024\n- Developed responsive React and TypeScript dashboard views adopted by 4,200+ B2B enterprise accounts.\n- Migrated legacy REST endpoints to typed schemas with automated Jest coverage, raising test coverage from 48% to 86%.\n- Collaborated with product designers and QA engineers in 2-week Agile sprints to ship 14 customer-requested workflow features.\n\nEDUCATION\nB.S. in Computer Science | University of Washington | 06/2022\n\nCERTIFICATIONS\nAWS Certified Solutions Architect - Associate (2025)",
+  "sectionTips": [
+    { "heading": "GitHub & Portfolio", "tip": "Link directly to clean repositories with README documentation, live demos, and active commits." },
+    { "heading": "Skills Grouping", "tip": "Group tools into Languages, Backend, Frontend, and Cloud so recruiters scan your exact stack in 2 seconds." },
+    { "heading": "Avoid Skill Bars", "tip": "Never rate Python at 4/5 stars; ATS parsers ignore graphics and reviewers prefer proof in bullets." }
+  ],
+  "relatedCountries": [
+    { "label": "US Resume Format", "slug": "united-states-cv-format" },
+    { "label": "Germany Lebenslauf", "slug": "germany-cv-format" },
+    { "label": "UK CV Format", "slug": "united-kingdom-cv-format" },
+    { "label": "Japan Tech CV Guide", "slug": "japan-cv-format" }
+  ],
+  "faqs": [
+    { "q": "Should a Software Engineer resume be one page?", "a": "Yes for candidates with under 8 years of experience. Staff engineers, architects, or engineering managers with extensive system ownership may comfortably use two pages." },
+    { "q": "Should I list personal side projects?", "a": "Include 1-2 meaningful side projects if you are early-career or transitioning stacks. Once you have 3+ years of strong production roles, prioritize work experience unless a project has real users or open-source traction." }
+  ]
+}

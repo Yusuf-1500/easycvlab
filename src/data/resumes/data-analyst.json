@@ -1,0 +1,51 @@
+{
+  "role": "Data Analyst",
+  "industry": "Data & Analytics",
+  "experienceLevel": "Entry to Mid-Level (1-4 Years)",
+  "title": "Data Analyst Resume Example, SQL/BI Keywords & Sample",
+  "description": "ATS-optimized Data Analyst resume example with SQL, Python, Tableau/Power BI keywords, portfolio project tips, strong bullet rewrites, and copyable template.",
+  "lastUpdated": "December 2026",
+  "overview": "Recruiters evaluating Data Analyst resumes look for two distinct signals: technical querying ability (SQL, spreadsheets, BI tools, Python/R) and business storytelling—showing how your analysis actually changed a pricing, operations, or retention decision.",
+  "recommendedFormat": "Reverse-Chronological (Projects Optional for Entry-Level)",
+  "idealLength": "1 page",
+  "topKeywords": ["SQL", "PostgreSQL", "Python", "Pandas", "Excel", "Pivot Tables", "Power BI", "Tableau", "Looker Studio", "Data Cleaning", "ETL", "Data Visualization", "Statistical Analysis", "A/B Testing", "KPI Dashboards", "Stakeholder Reporting", "Forecasting", "Cohort Analysis"],
+  "certifications": [
+    "Microsoft Certified: Power BI Data Analyst Associate (PL-300)",
+    "Google Data Analytics Professional Certificate",
+    "Tableau Desktop Specialist",
+    "SQL & dbt Analytics Engineering Fundamentals"
+  ],
+  "bulletComparisons": [
+    {
+      "weak": "Made Excel reports and Tableau dashboards for managers.",
+      "strong": "Built automated Power BI and SQL executive KPI dashboards tracking churn and ARR across 8 regions, eliminating 12 hours of manual Excel reporting weekly.",
+      "why": "Combines technical tools, stakeholder audience, and quantified hours saved."
+    },
+    {
+      "weak": "Analyzed customer data to find why people left.",
+      "strong": "Conducted cohort retention analysis in SQL and Python (Pandas) on 150K user accounts, identifying 2 onboarding friction points linked to 19% early churn.",
+      "why": "Demonstrates analytical depth, data volume, and actionable business discovery."
+    },
+    {
+      "weak": "Cleaned messy data files before loading into the database.",
+      "strong": "Standardized automated SQL validation and Python ETL cleaning scripts for 40+ supplier CSV feeds, reducing data mismatch errors by 92%.",
+      "why": "Turns invisible prep work into reliability and accuracy impact."
+    }
+  ],
+  "sampleResume": "OMAR HASSAN\nToronto, ON | (555) 619-3044 | omar.hassan@example.com | linkedin.com/in/omarhassan-data | github.com/ohassan-analytics\n\nPROFESSIONAL SUMMARY\nDetail-oriented Data Analyst with 3+ years of experience transforming operational and customer datasets into decision-ready insights using SQL, Python, Power BI, and Excel. Experienced partnering with finance, product, and ops leaders to automate reporting and uncover revenue opportunities.\n\nTECHNICAL SKILLS\nQuerying & Code: SQL (PostgreSQL, BigQuery), Python (Pandas, NumPy), VBA\nBI & Visualization: Power BI (DAX, Power Query), Tableau, Looker Studio, Advanced Excel\nMethods: Cohort Analysis, A/B Testing, Demand Forecasting, Data Cleaning, ETL Pipelines, KPI Design\n\nEXPERIENCE\nData Analyst | Maple Logistics Group | Toronto, ON | 05/2024 - Present\n- Engineered automated SQL + Power BI dashboards monitoring on-time delivery and freight margins across 8 regions, saving managers 12 hours/week.\n- Analyzed 18 months of carrier delay logs (450K rows) to pinpoint 3 bottleneck hubs, guiding route changes that lowered late shipments by 17%.\n- Created standardized ETL data validation checks across 40+ supplier feeds, shrinking monthly reconciliation errors by 92%.\n\nJunior Business Data Analyst | Clearwave Retail | Mississauga, ON | 07/2022 - 04/2024\n- Performed Python cohort and basket analysis on 150K customer records, supporting promo bundles that raised average order value by 9%.\n- Maintained weekly Excel Pivot Table and Tableau scorecards tracking SKU sell-through and seasonal inventory variance.\n\nPROJECTS\nSaaS Churn Diagnostic Dashboard (SQL, BigQuery, Tableau) - Modeled synthetic subscription events to pinpoint 30-day drop-off triggers; public dashboard linked on GitHub.\n\nEDUCATION\nB.Sc. in Statistics & Economics | University of Toronto | 06/2022\n\nCERTIFICATIONS\nMicrosoft Certified: Power BI Data Analyst Associate (PL-300)",
+  "sectionTips": [
+    { "heading": "Name Exact SQL Dialects", "tip": "List PostgreSQL, BigQuery, Snowflake, or SQL Server explicitly alongside SQL to match recruiter filters." },
+    { "heading": "Include Business Action", "tip": "Never end a bullet at built dashboard—add what decision or time savings resulted from it." },
+    { "heading": "Portfolio Proof", "tip": "Pin 1-2 clean Tableau Public or GitHub notebooks demonstrating real data cleaning and clear visual storytelling." }
+  ],
+  "relatedCountries": [
+    { "label": "Canada Resume Format", "slug": "canada-cv-format" },
+    { "label": "US Resume Format", "slug": "united-states-cv-format" },
+    { "label": "UK CV Format", "slug": "united-kingdom-cv-format" },
+    { "label": "Germany Lebenslauf", "slug": "germany-cv-format" }
+  ],
+  "faqs": [
+    { "q": "Do I need Python on a Data Analyst resume?", "a": "Not always. Many business-analyst and BI roles prioritize SQL, Excel, and Power BI/Tableau first, though foundational Python (Pandas) expands your eligibility for product-analytics roles." },
+    { "q": "How many projects should an entry-level analyst include?", "a": "Include 2 focused, realistic business case projects (e.g., churn analysis, pricing elasticity, or supply-chain optimization) rather than generic tutorial datasets." }
+  ]
+}

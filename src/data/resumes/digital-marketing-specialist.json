@@ -1,0 +1,51 @@
+{
+  "role": "Digital Marketing Specialist",
+  "industry": "Marketing & Growth",
+  "experienceLevel": "Mid-Level (2-5 Years)",
+  "title": "Digital Marketing Specialist Resume Example & SEO/PPC Keywords",
+  "description": "Free Digital Marketing Specialist resume example packed with GA4, SEO, paid search, and CRO keywords, measurable campaign bullets, and copyable plain-text resume.",
+  "lastUpdated": "December 2026",
+  "overview": "Marketing resumes rise or fall on commercial proof. Instead of claiming you managed social media or ran ads, quantify traffic growth, return on ad spend (ROAS), customer acquisition cost (CAC), email click-through rates, and conversion lifts.",
+  "recommendedFormat": "Reverse-Chronological (Metrics Forward)",
+  "idealLength": "1 page",
+  "topKeywords": ["SEO", "Google Analytics (GA4)", "Google Ads", "Paid Search (PPC)", "Content Strategy", "Meta Ads", "Email Marketing", "HubSpot", "A/B Testing", "Conversion Rate Optimization (CRO)", "Keyword Research", "Looker Studio", "ROAS", "Lead Generation", "Google Search Console", "SQL", "Copywriting", "Marketing Automation"],
+  "certifications": [
+    "Google Analytics Certification (GA4)",
+    "Google Ads Search & Measurement Certification",
+    "HubSpot Inbound & Email Marketing Certification",
+    "Meta Certified Digital Marketing Associate"
+  ],
+  "bulletComparisons": [
+    {
+      "weak": "Managed company blog, SEO, and Google Analytics reporting.",
+      "strong": "Scaled organic non-branded traffic by 64% (from 28K to 46K monthly sessions) in 10 months through technical SEO audits, topic clusters, and GA4 funnel tracking.",
+      "why": "Replaces generic task wording with channel scope, exact traffic lift, and timeframe."
+    },
+    {
+      "weak": "Ran paid search ads on Google and Facebook with monthly budget.",
+      "strong": "Optimized $35K/month Google Ads and Meta paid campaigns, cutting cost per qualified lead by 27% while achieving 4.1x ROAS.",
+      "why": "Signals budget ownership and efficiency metrics hiring directors care about."
+    },
+    {
+      "weak": "Created weekly email newsletters for customers.",
+      "strong": "Built segmented HubSpot lifecycle email flows reaching 22K subscribers, raising open rates from 21% to 34% and driving $95K in assisted pipeline.",
+      "why": "Ties creative email operations directly to retention and revenue."
+    }
+  ],
+  "sampleResume": "MAYA PATEL\nAustin, TX | (555) 480-2219 | maya.patel@example.com | linkedin.com/in/mayapatel-mkt\n\nPROFESSIONAL SUMMARY\nResults-driven Digital Marketing Specialist with 4 years of experience scaling B2B SaaS and e-commerce demand through SEO, Google Ads, HubSpot automation, and CRO. Skilled in translating GA4 and Looker Studio analytics into measurable pipeline and revenue growth.\n\nCORE SKILLS & TOOLS\nAcquisition: SEO, Technical Audits, Google Ads (PPC), Meta Ads, Keyword Research, Content Strategy\nAnalytics & CRO: Google Analytics (GA4), Google Search Console, Looker Studio, Hotjar, A/B Testing, Excel\nRetention & CRM: HubSpot CRM, Mailchimp, Lifecycle Email Automation, Lead Scoring\n\nEXPERIENCE\nDigital Marketing Specialist | Brightpath Software | Austin, TX | 03/2024 - Present\n- Grew organic search sessions by 64% in 10 months via intent-led content clusters, internal linking, and Search Console technical fixes.\n- Managed $35K/month across Google Ads and Meta paid acquisition, lowering cost per SQL by 27% and maintaining a 4.1x ROAS.\n- Executed 18 landing-page A/B tests focusing on form length and social proof, lifting demo conversion rate from 2.4% to 3.7%.\n- Built automated Looker Studio dashboards uniting GA4, Google Ads, and HubSpot pipeline attribution for weekly executive reviews.\n\nMarketing Coordinator | Crestline Commerce | Dallas, TX | 06/2022 - 02/2024\n- Segmented 22,000+ email subscribers into purchase-behavior cohorts, increasing click-through rate by 41% and generating $95K in repeat sales.\n- Coordinated freelance writers and SEO briefs to publish 45 optimized product guides ranking in the top 5 for target buyer queries.\n\nEDUCATION\nB.B.A. in Marketing | University of Texas at Austin | 05/2022\n\nCERTIFICATIONS\nGoogle Analytics (GA4) Certification | Google Ads Search Certification | HubSpot Inbound Marketing",
+  "sectionTips": [
+    { "heading": "Show Budget Scale", "tip": "State monthly ad spend managed (e.g., $15K/mo or $100K/mo) so employers instantly gauge campaign maturity." },
+    { "heading": "Link Case Studies", "tip": "Include a clean Notion or personal site link with 2-3 anonymized campaign breakdowns." },
+    { "heading": "Separate Channels Clearly", "tip": "Split Paid, Organic (SEO), Analytics, and CRM tools so specialists can verify core strengths fast." }
+  ],
+  "relatedCountries": [
+    { "label": "US Resume Format", "slug": "united-states-cv-format" },
+    { "label": "UK CV Format", "slug": "united-kingdom-cv-format" },
+    { "label": "Canada Resume Format", "slug": "canada-cv-format" },
+    { "label": "Germany Lebenslauf", "slug": "germany-cv-format" }
+  ],
+  "faqs": [
+    { "q": "What if I do not have revenue attribution data for past campaigns?", "a": "Use leading metrics you can verify cleanly—such as organic clicks, CTR improvements, form completion rates, MQL volume, bounce rate reductions, or subscriber growth." },
+    { "q": "Do marketing certifications actually help pass ATS screening?", "a": "Yes for early- and mid-career roles. GA4, Google Ads, and HubSpot certifications often act as quick proof of hands-on tool fluency." }
+  ]
+}

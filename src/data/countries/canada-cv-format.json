@@ -1,0 +1,52 @@
+{
+  "country": "Canada",
+  "region": "North America",
+  "title": "Canadian Resume Format Guide: ATS Rules & Provincial Tips",
+  "description": "Learn Canadian resume standards: no-photo anti-discrimination norms, 1-2 page length, bilingual French/English tips for Quebec, and ATS layout best practices.",
+  "preferredTerm": "Resume (CV in Quebec)",
+  "standardLength": "1-2 pages",
+  "photoRule": "Avoid (Strict Norm)",
+  "personalDetails": "Name, City/Province, Phone, Email, LinkedIn",
+  "paperSize": "US Letter (8.5 x 11 in)",
+  "dateFormat": "MM/YYYY",
+  "lastUpdated": "December 2026",
+  "overview": "Canadian resume standards closely resemble United States conventions, favoring clean, reverse-chronological, results-oriented resumes free of photos and personal demographics. Note one regional distinction: in Quebec, the term CV (curriculum vitae) is used in everyday French job postings, though the concise business structure remains the same.",
+  "quickRules": [
+    { "label": "Headshot / Photo", "status": "Avoid", "note": "Canadian human-rights laws strongly discourage screening on appearance; leave photos off corporate resumes." },
+    { "label": "Age, Marital Status & SIN", "status": "Avoid", "note": "Never list your date of birth, family status, religion, or Social Insurance Number (SIN)." },
+    { "label": "City & Province Only", "status": "Required", "note": "Listing e.g. Toronto, ON or Vancouver, BC protects privacy while confirming regional eligibility." },
+    { "label": "Bilingual Proficiency (EN/FR)", "status": "Optional", "note": "A major asset in federal government jobs, Ottawa, Montreal, and customer-facing roles." },
+    { "label": "Work Permit / PR Clarity", "status": "Optional", "note": "If relocating or on an open work permit (e.g., PGWP), briefly clarify eligibility without adding visa document numbers." },
+    { "label": "Quantified Achievements", "status": "Required", "note": "Pair strong action verbs with concrete outcomes, percentages, budgets, or efficiency gains." }
+  ],
+  "sectionOrder": [
+    { "step": "Contact Information", "detail": "Full name, City/Province, Canadian or reachable phone number, professional email, and LinkedIn URL." },
+    { "step": "Professional Summary", "detail": "2 to 3 focused lines highlighting core expertise, industry background, and measurable strengths." },
+    { "step": "Core Competencies / Technical Skills", "detail": "Bullet grid of hard skills, tools, software, and language fluency matching the job description." },
+    { "step": "Professional Experience", "detail": "Reverse-chronological list with clear month/year dates and 3-5 achievement-focused bullets per position." },
+    { "step": "Education & Certifications", "detail": "Degrees, provincial licensing (e.g., P.Eng, CPA, RN), and foreign credential assessments (like WES) if applicable." }
+  ],
+  "culturalTips": [
+    "Use Canadian English spelling (analyse, centre, organisation/organization consistently) or clean French for Quebec postings.",
+    "Include volunteer experience if you are new to Canada—Canadian recruiters often value local community involvement.",
+    "Translate unfamiliar international job titles into clear Canadian equivalents in parentheses when helpful.",
+    "Avoid overly long multi-column templates so ATS software (Workday, Greenhouse, Taleo) parses headings cleanly."
+  ],
+  "commonMistakes": [
+    "Applying with an international CV containing a photo, birth date, nationality, and passport details.",
+    "Using inconsistent spelling mixing US and UK conventions mid-document.",
+    "Listing references directly on the resume instead of preparing a separate sheet for later rounds.",
+    "Writing vague job descriptions instead of quantified outcomes."
+  ],
+  "jobBoards": [
+    { "name": "Job Bank (jobbank.gc.ca)", "focus": "Official Government of Canada national job portal." },
+    { "name": "Indeed Canada", "focus": "Broadest national volume across trades, healthcare, retail, and office jobs." },
+    { "name": "LinkedIn Canada", "focus": "Strongest network for tech, finance, marketing, and corporate roles." },
+    { "name": "Workopolis", "focus": "Long-standing Canadian platform covering regional employers." }
+  ],
+  "faqs": [
+    { "q": "Do Canadian employers expect Canadian experience on a resume?", "a": "Many value local context, though hiring managers increasingly recognize global achievements. Highlight transferable tools, international clients, measurable KPIs, and any Canadian certifications or volunteering." },
+    { "q": "Is 2 pages acceptable in Canada?", "a": "Yes. One page suits new graduates and early-career candidates; two full pages is completely normal once you have 5+ years of relevant work history." },
+    { "q": "Should I apply in French in Quebec?", "a": "Match the language of the job posting. Positions posted in French across Montreal and Quebec City generally expect a French CV." }
+  ]
+}

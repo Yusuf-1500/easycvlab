@@ -1,0 +1,52 @@
+{
+  "country": "Japan",
+  "region": "Asia-Pacific",
+  "title": "Japan CV Guide: Rirekisho vs Shokumu Keirekisho Explained",
+  "description": "Understand Japan's two-document hiring standard: the standardized Rirekisho personal profile and the detailed Shokumu Keirekisho career history, plus photo and format rules.",
+  "preferredTerm": "Rirekisho + Shokumu Keirekisho",
+  "standardLength": "2 docs (1-2 pages each)",
+  "photoRule": "Required (Traditional Firms)",
+  "personalDetails": "Formal portrait, DOB, contact, education timeline, and visa status",
+  "paperSize": "A4 or JIS B5",
+  "dateFormat": "YYYY/MM (Western or Japanese era)",
+  "lastUpdated": "December 2026",
+  "overview": "Applying to traditional Japanese companies is unique worldwide because employers typically request two separate documents: the Rirekisho (a standardized personal profile and chronological summary) and the Shokumu Keirekisho (a detailed narrative of your work experience, projects, and achievements). By contrast, global multinational firms and English-speaking tech startups in Tokyo often accept a standard 1-2 page international English CV.",
+  "quickRules": [
+    { "label": "Two Separate Documents", "status": "Required", "note": "Traditional employers expect both a standardized Rirekisho and a detailed Shokumu Keirekisho." },
+    { "label": "Formal ID Portrait Photo", "status": "Required", "note": "Standard on a Rirekisho (3x4 cm portrait in conservative business attire against a plain background). Optional only for foreign/tech firms using English CVs." },
+    { "label": "Chronological Order (Oldest First)", "status": "Required", "note": "Unlike Western resumes, a traditional Rirekisho lists education and career history chronologically from oldest to newest." },
+    { "label": "Date of Birth & Current Address", "status": "Required", "note": "Standard fields on official Rirekisho templates (gender field is now optional on modern JIS templates)." },
+    { "label": "JLPT / Japanese Level", "status": "Required", "note": "Clearly specify Japanese Proficiency Test level (N1-N5) or business fluency alongside English scores such as TOEIC if applicable." },
+    { "label": "Self-PR & Motivation (Shibou Douki)", "status": "Required", "note": "Traditional Rirekisho templates reserve a dedicated box explaining why you want to join that specific company." }
+  ],
+  "sectionOrder": [
+    { "step": "Rirekisho — Personal Profile", "detail": "Date submitted, name (plus furigana reading if in Japanese), DOB, ID photo, address, phone, and email." },
+    { "step": "Rirekisho — Chronological History", "detail": "Education (Gakureki) followed by Work History (Shokureki), each entered oldest-to-newest with exact start/end months." },
+    { "step": "Rirekisho — Licenses, Motivation & Commute", "detail": "Certifications (e.g., JLPT N2, Driver License), motivation statement (Shibou Douki), and desired conditions/visa status." },
+    { "step": "Shokumu Keirekisho — Career Summary", "detail": "Short overview, core skill matrix, and detailed reverse-chronological breakdown of responsibilities and measurable achievements per company." },
+    { "step": "Shokumu Keirekisho — Self-PR", "detail": "Concise closing pitch linking your strengths directly to team value and long-term contribution." }
+  ],
+  "culturalTips": [
+    "Keep date formats 100% consistent—use either Western years (2024) or Japanese era years (Reiwa 6), never mix both in one document.",
+    "Check every kanji, postal code, and date twice; meticulous accuracy is treated as a signal of workplace reliability.",
+    "For English-speaking global companies in Tokyo, a clean ATS-friendly international resume is usually preferred over a formal Rirekisho.",
+    "Use formal, humble tone and highlight teamwork, reliability, and long-term commitment alongside individual results."
+  ],
+  "commonMistakes": [
+    "Sending only a Western 1-page resume to a traditional Japanese company asking for a Rirekisho.",
+    "Listing roles reverse-chronologically inside a traditional Rirekisho form (which expects oldest first).",
+    "Leaving the motivation box blank or copying generic statements unrelated to the employer.",
+    "Using a casual portrait or non-business attire in the Rirekisho headshot."
+  ],
+  "jobBoards": [
+    { "name": "Daijob & GaijinPot Jobs", "focus": "Bilingual and international-friendly roles across Japan." },
+    { "name": "Japan Dev & TokyoDev", "focus": "Curated English-speaking software engineering roles in Japan." },
+    { "name": "LinkedIn Japan & BizReach", "focus": "Mid-career corporate, consulting, and multinational roles." },
+    { "name": "Hello Work", "focus": "Government employment service portal supporting job seekers nationwide." }
+  ],
+  "faqs": [
+    { "q": "Do I always need a Japanese Rirekisho if I apply to Tokyo tech startups?", "a": "No. Many international startups and global engineering teams accept a standard English resume during initial screening. Always check the posting instructions carefully." },
+    { "q": "Is handwriting the Rirekisho still mandatory?", "a": "Rarely today. Typed PDFs are widely accepted across almost all online applications unless a traditional firm specifically requests handwritten submission." },
+    { "q": "What size photo does a Rirekisho require?", "a": "Standard Japanese ID size is 40mm x 30mm (4 x 3 cm), upright head-and-shoulders in formal business attire with a solid light background." }
+  ]
+}

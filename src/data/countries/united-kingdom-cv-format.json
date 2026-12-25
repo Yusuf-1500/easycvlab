@@ -1,0 +1,52 @@
+{
+  "country": "United Kingdom",
+  "region": "Europe",
+  "title": "UK CV Format Guide: Two-Page Rules, Layout & Hiring Etiquette",
+  "description": "Learn the British CV standard: why CV means resume in the UK, strict no-photo norms, A4 layout, personal statement tips, and British English phrasing.",
+  "preferredTerm": "CV",
+  "standardLength": "2 pages (max)",
+  "photoRule": "Avoid (Strict Norm)",
+  "personalDetails": "Name, Town/City, Phone, Email, LinkedIn",
+  "paperSize": "A4 (210 x 297 mm)",
+  "dateFormat": "MM/YYYY (or DD/MM/YYYY)",
+  "lastUpdated": "December 2026",
+  "overview": "In the United Kingdom, CV (Curriculum Vitae) refers to the standard job-application document used across every industry—what North America calls a resume. British recruiters almost universally prefer a structured two-page A4 document written in British English, with zero headshot photo and zero protected personal details.",
+  "quickRules": [
+    { "label": "Headshot / Photo", "status": "Avoid", "note": "Omit photographs to comply with equality and unbiased-hiring norms enforced by UK employers." },
+    { "label": "Date of Birth & Marital Status", "status": "Avoid", "note": "Protected characteristics under UK equality standards; never include age, gender, or family status." },
+    { "label": "Personal Profile / Statement", "status": "Required", "note": "A concise 3-4 line summary at the top explaining who you are, key strengths, and the role you target." },
+    { "label": "British English Spelling", "status": "Required", "note": "Use UK spellings such as analysed, organised, programme, and centre—and UK qualifications context." },
+    { "label": "Right to Work Note", "status": "Optional", "note": "Helpful for international candidates (e.g., Skilled Worker visa sponsorship or Graduate visa status)." },
+    { "label": "References Section", "status": "Avoid", "note": "Skip listing referee contact details on the CV; employers ask later during the offer stage." }
+  ],
+  "sectionOrder": [
+    { "step": "Header", "detail": "Full name, town/city (no full street address needed), UK or international phone with country code, email, and LinkedIn." },
+    { "step": "Personal Profile", "detail": "3 to 4 crisp lines summarizing experience level, sector strengths, and measurable impact." },
+    { "step": "Core Skills / Key Competencies", "detail": "6 to 10 concise bullet points matching the job specification language." },
+    { "step": "Employment History (Reverse-Chronological)", "detail": "Job title, employer, location, and month/year dates. Briefly describe scope followed by quantified achievements." },
+    { "step": "Education & Professional Qualifications", "detail": "University degrees (with honours class if recent, e.g., First-Class or 2:1), A-levels or GCSE counts for early-career roles, and bodies like ACCA or CIPD." }
+  ],
+  "culturalTips": [
+    "Understate hype: UK recruiters value grounded, verifiable achievements over exaggerated self-praise.",
+    "Always format on A4 page size, not US Letter, so printing and PDF viewers align cleanly.",
+    "For international degrees, briefly note UK equivalency in parentheses where helpful (e.g., equivalent to UK BSc Honours).",
+    "Tailor bullet wording directly to the job specification—public-sector NHS and Civil Service applications score strictly against listed criteria."
+  ],
+  "commonMistakes": [
+    "Leaving American spellings (optimized, color, specialize) after using a US resume builder.",
+    "Adding a photo, date of birth, or nationality at the top right corner.",
+    "Stretching a CV onto 3 or 4 pages for non-academic roles.",
+    "Putting referee phone numbers and emails directly on the CV without permission."
+  ],
+  "jobBoards": [
+    { "name": "Reed.co.uk", "focus": "One of the UKs largest multi-sector job boards and agency networks." },
+    { "name": "Totaljobs & CWJobs", "focus": "Strong across corporate, logistics, engineering, and UK tech roles." },
+    { "name": "LinkedIn UK", "focus": "Primary channel for London, Manchester, Edinburgh, and hybrid professional jobs." },
+    { "name": "NHS Jobs / Civil Service Jobs", "focus": "Official portals for healthcare and public-sector hiring." }
+  ],
+  "faqs": [
+    { "q": "Is a 1-page or 2-page CV better in the UK?", "a": "Two full pages is the UK standard for most professionals. New graduates or students with limited work history may submit a clean one-page CV rather than padding with filler." },
+    { "q": "Should I write A-levels and GCSEs on my CV?", "a": "Only if you are a recent graduate or applying to schemes that ask for them. Once you have 3+ years of career experience, summarize briefly or omit school exams." },
+    { "q": "Do UK employers accept US-style resumes?", "a": "Yes—if you switch to A4 size, British English spelling, remove fluff, and keep the no-photo rule." }
+  ]
+}

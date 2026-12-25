@@ -1,0 +1,51 @@
+{
+  "role": "Registered Nurse (RN)",
+  "industry": "Healthcare",
+  "experienceLevel": "Staff Nurse (2-6 Years)",
+  "title": "Registered Nurse (RN) Resume Example, Keywords & License Tips",
+  "description": "ATS-friendly Registered Nurse resume sample with EHR keywords (Epic, Cerner), unit metrics, active license placement, certifications (BLS, ACLS), and bullet rewrites.",
+  "lastUpdated": "December 2026",
+  "overview": "Healthcare hiring teams and hospital ATS filters screen immediately for three non-negotiables: active RN licensure, current clinical certifications (such as BLS or ACLS), and hands-on unit acuity experience. Placing credentials prominently near the top ensures recruiters verify eligibility in seconds.",
+  "recommendedFormat": "Reverse-Chronological (Credentials High)",
+  "idealLength": "1-2 pages",
+  "topKeywords": ["Patient Assessment", "Epic EHR", "Cerner", "Medication Administration", "IV Therapy", "BLS", "ACLS", "Telemetry", "Care Plans", "Discharge Education", "Infection Control", "Triage", "HIPAA Compliance", "Interdisciplinary Collaboration", "Wound Care", "Vital Signs Monitoring", "Telemetry Monitoring", "Patient Safety"],
+  "certifications": [
+    "Basic Life Support (BLS) — American Heart Association",
+    "Advanced Cardiovascular Life Support (ACLS)",
+    "Pediatric Advanced Life Support (PALS)",
+    "Critical Care Registered Nurse (CCRN) or Medical-Surgical (CMSRN)"
+  ],
+  "bulletComparisons": [
+    {
+      "weak": "Took care of patients, gave medications, and updated charts in the computer.",
+      "strong": "Delivered direct acute care for 5-6 medical-surgical telemetry patients per 12-hour shift, maintaining 100% barcode medication administration accuracy in Epic EHR.",
+      "why": "Includes unit type, patient-to-nurse ratio, shift structure, EHR platform, and safety accuracy."
+    },
+    {
+      "weak": "Taught patients and families about discharge instructions.",
+      "strong": "Led structured teach-back discharge education for post-operative cardiac patients, helping lower 30-day unit readmissions by 14%.",
+      "why": "Shows evidence-based nursing method tied directly to a clinical quality metric."
+    },
+    {
+      "weak": "Helped train newly hired nurses on the floor.",
+      "strong": "Precepted 6 newly licensed RNs through a 12-week telemetry orientation focused on rhythm interpretation and rapid-response escalation.",
+      "why": "Highlights leadership, mentoring scope, and specialized clinical competency."
+    }
+  ],
+  "sampleResume": "HANNAH BROOKS, BSN, RN\nChicago, IL | (555) 742-1190 | hannah.brooks@example.com | linkedin.com/in/hannahbrooks-rn\nState RN License: Active, Illinois (Compact Eligible) | BLS & ACLS Certified\n\nPROFESSIONAL SUMMARY\nCompassionate Registered Nurse (BSN, RN) with 4+ years of acute medical-surgical and telemetry experience managing complex adult patient loads. Proficient in Epic EHR documentation, IV therapy, rapid-response triage, and evidence-based discharge planning with a strong record of patient satisfaction.\n\nLICENSES & CERTIFICATIONS\n- Registered Nurse (RN), Illinois Board of Nursing - Active (Exp. 05/2028)\n- Advanced Cardiovascular Life Support (ACLS), AHA - Active\n- Basic Life Support (BLS), AHA - Active\n- NIH Stroke Scale (NIHSS) Certified\n\nCLINICAL SKILLS\nEHR Systems: Epic, Cerner | Acute Care: Telemetry Interpretation, IV Start & Phlebotomy, Medication Administration (BCMA), Wound & Drain Care, Foley Catheterization, Patient Discharge Education, HIPAA Compliance\n\nCLINICAL EXPERIENCE\nRegistered Nurse (Medical-Surgical / Telemetry) | Lakeview Medical Center | Chicago, IL | 06/2023 - Present\n- Provide comprehensive bedside care for 5-6 acute telemetry patients per 12-hour shift across post-surgical and cardiac step-down diagnoses.\n- Chart head-to-toe assessments, I&Os, and multidisciplinary care plans accurately in Epic EHR with zero medication errors during 2025 unit audit.\n- Precepted 6 newly graduated RNs on rhythm strip interpretation, central line care, and rapid-response escalation protocols.\n- Contributed to a unit fall-prevention huddle that decreased patient falls by 28% year over year.\n\nRegistered Nurse (Float Pool) | Oakridge Regional Hospital | Evanston, IL | 08/2021 - 05/2023\n- Floated across orthopedic, oncology, and general medical units, adapting rapidly to shifting acuity ratios and unit workflows.\n- Collaborated daily with physicians, case managers, and physical therapists to streamline safe discharges and cut average length of stay.\n\nEDUCATION\nBachelor of Science in Nursing (BSN) | University of Illinois Chicago | 05/2021",
+  "sectionTips": [
+    { "heading": "Put RN Credentials First", "tip": "Show your license state, compact status, and active expiration dates right beneath your summary (never post SSNs or home addresses)." },
+    { "heading": "Include Patient Ratios", "tip": "Hospital managers immediately want to see your unit type, bed count, and typical nurse-to-patient ratio." },
+    { "heading": "Name Your EHR Software", "tip": "Explicitly list Epic, Cerner, or Meditech so ATS queries filter you into matching hospital systems." }
+  ],
+  "relatedCountries": [
+    { "label": "US Resume Format", "slug": "united-states-cv-format" },
+    { "label": "UK CV Format", "slug": "united-kingdom-cv-format" },
+    { "label": "Canada Resume Format", "slug": "canada-cv-format" },
+    { "label": "Germany Lebenslauf", "slug": "germany-cv-format" }
+  ],
+  "faqs": [
+    { "q": "Should I put my full license number on a public resume?", "a": "List your license type, issuing state, active status, and expiration date. Many hospitals ask for the exact license number on their secure application portal instead of a public job board upload." },
+    { "q": "Should new graduate nurses include clinical rotations?", "a": "Yes. Create a dedicated Clinical Rotations section listing facility name, unit specialty, total hours completed, and key hands-on skills performed." }
+  ]
+}

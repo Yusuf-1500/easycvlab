@@ -1,0 +1,52 @@
+{
+  "country": "United States",
+  "region": "North America",
+  "title": "US Resume Format Guide: Rules, Length & ATS Standards",
+  "description": "Complete guide to United States resume standards including no-photo anti-discrimination norms, 1-page length expectations, US Letter sizing, and ATS formatting.",
+  "preferredTerm": "Resume",
+  "standardLength": "1 page (2 for 10+ yrs)",
+  "photoRule": "Avoid (Strict Norm)",
+  "personalDetails": "Name, City/State, Phone, Email, LinkedIn/Portfolio only",
+  "paperSize": "US Letter (8.5 x 11 in)",
+  "dateFormat": "MM/YYYY",
+  "lastUpdated": "December 2026",
+  "overview": "In the United States, employers expect a concise, achievement-driven document called a resume (CV is reserved almost exclusively for academia, medicine, and scientific research). Because US federal and state anti-discrimination laws discourage bias screening, personal details like photos, birth dates, and marital status are routinely omitted.",
+  "quickRules": [
+    { "label": "Headshot / Photo", "status": "Avoid", "note": "Most corporate recruiters and HR systems discard resumes with photos to avoid unconscious-bias liability (acting and modeling are rare exceptions)." },
+    { "label": "Date of Birth / Age", "status": "Avoid", "note": "Protected information; never list your age, birthday, or graduation year if it is more than 10-15 years old and optional." },
+    { "label": "Full Street Address", "status": "Optional", "note": "City and State (e.g., Austin, TX) are sufficient for privacy and ATS location matching." },
+    { "label": "Marital Status & Nationality", "status": "Avoid", "note": "Never include marital status, children, religion, or Social Security numbers." },
+    { "label": "Work Authorization Status", "status": "Optional", "note": "Useful if applying from abroad (e.g., Authorized to work in the US without sponsorship); otherwise answered on the application form." },
+    { "label": "Quantified Bullet Points", "status": "Required", "note": "US hiring managers scan for numbers—percentages, dollar savings, time saved, and user scale—not lists of passive duties." }
+  ],
+  "sectionOrder": [
+    { "step": "Contact Header", "detail": "Full name, City and State, phone number, professional email, LinkedIn URL, and relevant portfolio or GitHub." },
+    { "step": "Professional Summary (2-3 lines)", "detail": "Brief pitch highlighting job title, years of experience, core specialization, and one standout metric." },
+    { "step": "Skills (Grouped by Category)", "detail": "Hard skills, software tools, languages, and certifications matched directly to the target posting." },
+    { "step": "Work Experience (Reverse-Chronological)", "detail": "Most recent role first; 3 to 5 outcome-based bullets per role starting with strong past-tense action verbs." },
+    { "step": "Education & Certifications", "detail": "Degree, institution, city/state, and optional honors or active credentials. Skip high school if you hold a college degree." }
+  ],
+  "culturalTips": [
+    "Keep formatting single-column and clean; avoid text boxes, icons, and skill rating bars that confuse ATS parsers.",
+    "Export as a text-selectable PDF unless the employer explicitly requests a .docx file.",
+    "Use American English spelling (optimize, analyze, program) consistently throughout the document.",
+    "Lead bullets with strong verbs and avoid first-person pronouns (I, my, me)."
+  ],
+  "commonMistakes": [
+    "Sending a European-style Europass CV with a photo, birth date, and multi-page biographical tables.",
+    "Including a References Available Upon Request line, which wastes valuable space.",
+    "Submitting a 3-page resume for an early- or mid-career corporate role.",
+    "Formatting dates inconsistently or omitting months (e.g., listing only 2022 - 2024 can appear like gap hiding)."
+  ],
+  "jobBoards": [
+    { "name": "LinkedIn Jobs", "focus": "Corporate, tech, finance, and remote white-collar roles nationwide." },
+    { "name": "Indeed", "focus": "Largest broad-market aggregator covering entry-level to executive jobs." },
+    { "name": "Wellfound", "focus": "Startups and venture-backed technology companies." },
+    { "name": "USAJOBS", "focus": "Official federal government employment portal." }
+  ],
+  "faqs": [
+    { "q": "Should international candidates put their photo on a US resume?", "a": "No. Even if photos are mandatory in your home country, remove your photo, age, and nationality when applying to US employers." },
+    { "q": "Is a US resume strictly limited to one page?", "a": "One page is standard for students, new graduates, and professionals with under 8-10 years of experience. Senior leaders and technical specialists may use two full pages when every line adds value." },
+    { "q": "What is the difference between a CV and a resume in the US?", "a": "A resume is a targeted 1-2 page business document. A CV (Curriculum Vitae) is a comprehensive multi-page record of publications, grants, teaching, and lectures used mainly in universities and research labs." }
+  ]
+}
