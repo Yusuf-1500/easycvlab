@@ -1,0 +1,44 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+
+const quickLinks = [
+  { title: 'All 23 Career Tools', desc: 'PDF ATS Simulator, Photo Cropper, GPA Converter & more', href: '/tools' },
+  { title: '30 Country CV Guides', desc: 'Regional photo, length, paper size & ID norms', href: '/countries' },
+  { title: '30 Resume Examples', desc: 'ATS keywords, bullet rewrites & plain-text samples', href: '/resume-examples' },
+  { title: 'Cover Letter Lab', desc: 'Copy-ready templates for tricky application scenarios', href: '/cover-letters' },
+  { title: 'Email Scripts Lab', desc: 'Thank-you, counter-offer, follow-up & reference emails', href: '/email-scripts' },
+  { title: 'Interview Q&A Lab', desc: 'Structured frameworks & sample spoken answers', href: '/interview-questions' },
+];
+---
+
+<BaseLayout
+  title="Page Not Found (404) - EasyCVLab"
+  description="The page you requested could not be found. Browse EasyCVLab's 30 country CV guides, 30 resume examples, and 23 free browser career tools."
+>
+  <section data-pagefind-ignore class="mx-auto max-w-4xl px-4 py-16 sm:px-6 lg:py-24">
+    <div class="rounded-2xl border border-slate-200 bg-white p-8 text-center shadow-xs sm:p-12">
+      <span class="inline-flex rounded-full bg-blue-50 px-3 py-1 text-xs font-bold uppercase tracking-wider text-blue-700">Error 404</span>
+      <h1 class="mt-4 text-3xl font-extrabold tracking-tight text-slate-900 sm:text-4xl">Page not found</h1>
+      <p class="mx-auto mt-3 max-w-xl text-sm leading-relaxed text-slate-600 sm:text-base">
+        This link may have moved or been mistyped. Jump back home, open site search, or pick one of our free libraries below.
+      </p>
+      <div class="mt-6 flex flex-wrap items-center justify-center gap-3">
+        <a href="/" class="rounded-lg bg-blue-600 px-5 py-2.5 text-sm font-semibold text-white hover:bg-blue-700 transition">
+          Back to Home
+        </a>
+        <button type="button" data-open-search class="cursor-pointer rounded-lg border border-slate-300 bg-white px-5 py-2.5 text-sm font-semibold text-slate-700 hover:bg-slate-50 transition">
+          Search EasyCVLab (Ctrl+K)
+        </button>
+      </div>
+    </div>
+
+    <div class="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+      {quickLinks.map((item) => (
+        <a href={item.href} class="rounded-xl border border-slate-200 bg-white p-5 shadow-xs hover:border-blue-300 hover:shadow-md transition">
+          <h2 class="text-sm font-bold text-slate-900">{item.title} &rarr;</h2>
+          <p class="mt-1 text-xs leading-relaxed text-slate-600">{item.desc}</p>
+        </a>
+      ))}
+    </div>
+  </section>
+</BaseLayout>

@@ -61,7 +61,7 @@
 - [x] Launch /cover-letters, /email-scripts, and /interview-questions Content Collections silos (24 guides live)
 - [x] Target milestone: 120+ unique, cross-linked static pages (120 live!)
 
-### Phase 8: Production Launch, Cloudflare & AdSense (NEXT)
+### Phase 8: Production Launch, Cloudflare & AdSense (COMPLETED) (COMPLETED)
 - [ ] Push repository to GitHub and connect Cloudflare Pages to easycvlab.com
 - [ ] Configure Cloudflare Email Routing (hello@easycvlab.com -> personal inbox)
 - [ ] Submit sitemap-index.xml to Google Search Console & Bing Webmaster Tools
@@ -72,3 +72,13 @@
 - [ ] Identify top-performing pages/tools from Search Console data
 - [ ] Add localized subdirectories (/es/, /de/, /tr/, /pt/) with proper hreflang tags
 - [ ] Scale toward 300+ pages
+
+### Phase 8B: Launch Polish (DONE)
+- [x] Custom 404.astro recovery page + Cloudflare not_found_handling
+- [x] SVG favicon added to public/favicon.svg and BaseLayout.astro
+- [x] Yandex Webmaster verification file active in public/
+
+### Phase 9: Multi-Language Expansion (TR, ES, DE) (NEXT)
+- [ ] Configure Astro i18n routing (/tr/, /es/, /de/) with hreflang tags
+- [ ] Localize core UI shell (BaseLayout, navigation, search labels)
+- [ ] Launch high-traffic core tools and top country guides in Turkish first (/tr/)
