@@ -1,0 +1,100 @@
+{
+  "code": "en",
+  "about": {
+    "title": "About EasyCVLab",
+    "description": "Learn about EasyCVLab's mission to provide free, accurate international CV guides, resume examples, and privacy-first career tools.",
+    "heading": "About EasyCVLab",
+    "intro": "EasyCVLab is an independent career resource dedicated to making reliable, country-specific job application guidance accessible to everyone at zero cost.",
+    "sections": [
+      {
+        "heading": "Why We Built EasyCVLab",
+        "body": "Most job seekers discover too late that a resume format accepted in New York can get rejected in Berlin or Tokyo, and many online resume sites hide basic advice behind aggressive paywalls. EasyCVLab removes those barriers by publishing open, practical documentation alongside free browser utilities."
+      },
+      {
+        "heading": "Privacy-First Tools",
+        "body": "Your resume contains sensitive personal data. Every interactive utility on EasyCVLab is engineered to run directly inside your web browser so your CV text stays on your own device and is never stored on a backend database."
+      },
+      {
+        "heading": "How We Stay Free",
+        "body": "EasyCVLab is supported by non-intrusive display advertising. Editorial guides and tool outputs are never influenced by advertisers or third-party recruiters."
+      }
+    ]
+  },
+  "contact": {
+    "title": "Contact EasyCVLab",
+    "description": "Get in touch with the EasyCVLab editorial team for corrections, country guide requests, or general inquiries.",
+    "heading": "Contact Us",
+    "intro": "Have a suggestion for a new country CV guide, spotted an outdated hiring rule, or want to report a bug in one of our free tools? Reach out anytime.",
+    "cardTitle": "Direct Email",
+    "cardDesc": "For editorial feedback, partnership questions, or privacy inquiries:",
+    "note": "We typically respond within 2 business days. Please do not email sensitive personal documents or ID copies."
+  },
+  "editorial-policy": {
+    "title": "Editorial & Review Policy",
+    "description": "How EasyCVLab researches, verifies, and updates international CV rules, ATS guides, and career resources.",
+    "heading": "Editorial & Review Policy",
+    "intro": "Last updated: December 2026",
+    "introMuted": true,
+    "contactLinkText": "Contact page",
+    "sections": [
+      {
+        "heading": "1. Country & Legal Accuracy",
+        "body": "Regional CV standards (including photo usage, age or marital status disclosures, and anti-discrimination norms) are cross-checked against national labor guidance, official public employment portals, and current recruiting practices."
+      },
+      {
+        "heading": "2. Practical, Non-Generic Examples",
+        "body": "Every profession guide is written to reflect real job descriptions, measurable outcomes, and relevant technical or domain certifications rather than generic placeholder text."
+      },
+      {
+        "heading": "3. Corrections & Regular Updates",
+        "body": "Hiring norms and ATS parsing rules evolve. Every article displays its latest review date, and readers can report regional updates or factual corrections via our {contact}."
+      }
+    ]
+  },
+  "privacy-policy": {
+    "title": "Privacy Policy",
+    "description": "Read EasyCVLab's Privacy Policy covering browser-based tools, analytics, cookies, and Google AdSense disclosures.",
+    "heading": "Privacy Policy",
+    "intro": "Effective Date: December 2026",
+    "introMuted": true,
+    "sections": [
+      {
+        "heading": "1. Local Processing of Career Tools",
+        "body": "Text entered into EasyCVLab's interactive utilities (such as keyword matchers or letter generators) is processed locally in your web browser. We do not collect, transmit, or store your resume text on our servers."
+      },
+      {
+        "heading": "2. Log Data & Analytics",
+        "body": "Like most websites, our hosting infrastructure (Cloudflare) and analytics services may collect anonymized technical data such as browser type, referring page, country-level region, and page load times to maintain security and improve site performance."
+      },
+      {
+        "heading": "3. Advertising & Cookies (Google AdSense)",
+        "body": "We may use third-party advertising partners, including Google AdSense, to serve ads when you visit EasyCVLab. Third-party vendors, including Google, use cookies to serve ads based on a user's prior visits to this website or other websites. You may opt out of personalized advertising by visiting Google Ads Settings."
+      },
+      {
+        "heading": "4. Your Rights (GDPR & CCPA)",
+        "body": "Depending on your jurisdiction, you have the right to request access to, correction of, or deletion of personal data you directly provided (such as email correspondence). Contact us at {email} for any privacy request."
+      }
+    ]
+  },
+  "terms": {
+    "title": "Terms of Service",
+    "description": "Terms and conditions governing the use of EasyCVLab.com guides, templates, and free career utilities.",
+    "heading": "Terms of Service",
+    "intro": "Effective Date: December 2026",
+    "introMuted": true,
+    "sections": [
+      {
+        "heading": "1. Educational & Informational Purpose",
+        "body": "All CV guides, resume examples, interview frameworks, and salary calculators on EasyCVLab are provided for general educational and informational purposes only and do not constitute legal, immigration, tax, or employment guarantees."
+      },
+      {
+        "heading": "2. Acceptable Use of Templates",
+        "body": "You are free to adapt our resume phrasing, cover letter structures, and tool outputs for your personal job applications. Automated scraping, bulk republication, or reselling of EasyCVLab content as your own website is prohibited."
+      },
+      {
+        "heading": "3. Limitation of Liability",
+        "body": "EasyCVLab is provided \"as is\" without warranties of any kind. We are not liable for hiring outcomes or decisions made based on the resources published on this site."
+      }
+    ]
+  }
+}

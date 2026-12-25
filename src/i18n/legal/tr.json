@@ -1,0 +1,100 @@
+{
+  "code": "tr",
+  "about": {
+    "title": "EasyCVLab Hakkında",
+    "description": "EasyCVLab'in ücretsiz, doğru uluslararası CV rehberleri, özgeçmiş örnekleri ve gizlilik odaklı kariyer araçları sunma misyonunu tanıyın.",
+    "heading": "EasyCVLab Hakkında",
+    "intro": "EasyCVLab, güvenilir ve ülkeye özel iş başvuru rehberliğini herkes için tamamen ücretsiz erişilebilir kılmaya odaklanan bağımsız bir kariyer kaynağıdır.",
+    "sections": [
+      {
+        "heading": "EasyCVLab'i Neden Kurduk?",
+        "body": "Çoğu iş arayan, New York'ta kabul gören bir özgeçmiş formatının Berlin veya Tokyo'da reddedilebileceğini çok geç fark eder ve pek çok çevrimiçi CV sitesi temel bilgileri ücretli duvarların arkasına saklar. EasyCVLab, açık ve pratik dokümantasyon ile ücretsiz tarayıcı araçlarını bir araya getirerek bu engelleri kaldırır."
+      },
+      {
+        "heading": "Gizlilik Odaklı Araçlar",
+        "body": "Özgeçmişiniz hassas kişisel veriler içerir. EasyCVLab'deki her interaktif araç doğrudan web tarayıcınızda çalışacak şekilde tasarlandığından CV metniniz kendi cihazınızda kalır ve hiçbir sunucu veritabanında saklanmaz."
+      },
+      {
+        "heading": "Nasıl Ücretsiz Kalıyoruz?",
+        "body": "EasyCVLab, rahatsız edici olmayan görüntülü reklamlarla desteklenir. Editoryal rehberler ve araç çıktıları reklamverenlerden veya üçüncü taraf işe alım ajanslarından hiçbir şekilde etkilenmez."
+      }
+    ]
+  },
+  "contact": {
+    "title": "EasyCVLab İletişim",
+    "description": "Düzeltme önerileri, yeni ülke rehberi talepleri veya genel sorular için EasyCVLab editoryal ekibiyle iletişime geçin.",
+    "heading": "İletişim",
+    "intro": "Yeni bir ülke CV rehberi öneriniz mi var, güncelliğini yitirmiş bir işe alım kuralı mı fark ettiniz ya da ücretsiz araçlarımızdan birinde hata mı bildirmek istiyorsunuz? Bize dilediğiniz zaman yazabilirsiniz.",
+    "cardTitle": "Doğrudan E-posta",
+    "cardDesc": "Editoryal geri bildirim, iş birliği soruları veya gizlilik talepleri için:",
+    "note": "Genellikle 2 iş günü içinde yanıt veriyoruz. Lütfen e-posta ile hassas kişisel belgeler veya kimlik fotokopileri göndermeyin."
+  },
+  "editorial-policy": {
+    "title": "Editoryal ve İnceleme Politikası",
+    "description": "EasyCVLab'in uluslararası CV kurallarını, ATS rehberlerini ve kariyer kaynaklarını nasıl araştırdığı, doğruladığı ve güncellediği.",
+    "heading": "Editoryal ve İnceleme Politikası",
+    "intro": "Son güncelleme: Aralık 2026",
+    "introMuted": true,
+    "contactLinkText": "İletişim sayfamız",
+    "sections": [
+      {
+        "heading": "1. Ülke ve Yasal Doğruluk",
+        "body": "Bölgesel CV standartları (fotoğraf kullanımı, yaş veya medeni durum paylaşımı ve ayrımcılık karşıtı kurallar dahil) ulusal çalışma kılavuzları, resmi kamu istihdam portalları ve güncel işe alım uygulamalarıyla karşılaştırmalı olarak kontrol edilir."
+      },
+      {
+        "heading": "2. Pratik ve Özgün Örnekler",
+        "body": "Her meslek rehberi, genel geçer yer tutucu metinler yerine gerçek iş ilanlarını, ölçülebilir sonuçları ve ilgili teknik veya alan sertifikalarını yansıtacak şekilde hazırlanır."
+      },
+      {
+        "heading": "3. Düzeltmeler ve Düzenli Güncellemeler",
+        "body": "İşe alım normları ve ATS ayrıştırma kuralları zamanla değişir. Her içerik son inceleme tarihini gösterir; okurlar bölgesel güncellemeleri veya olgusal düzeltmeleri {contact} üzerinden bildirebilir."
+      }
+    ]
+  },
+  "privacy-policy": {
+    "title": "Gizlilik Politikası",
+    "description": "Tarayıcı tabanlı araçlar, analizler, çerezler ve Google AdSense açıklamalarını kapsayan EasyCVLab Gizlilik Politikası.",
+    "heading": "Gizlilik Politikası",
+    "intro": "Yürürlük Tarihi: Aralık 2026",
+    "introMuted": true,
+    "sections": [
+      {
+        "heading": "1. Kariyer Araçlarının Yerel İşlenmesi",
+        "body": "EasyCVLab'in interaktif araçlarına (örneğin anahtar kelime eşleştiriciler veya mektup oluşturucular) girilen metinler yerel olarak web tarayıcınızda işlenir. Özgeçmiş metninizi toplamaz, iletmez veya sunucularımızda saklamayız."
+      },
+      {
+        "heading": "2. Günlük Verileri ve Analiz",
+        "body": "Çoğu web sitesi gibi barındırma altyapımız (Cloudflare) ve analiz hizmetlerimiz; güvenliği sağlamak ve site performansını iyileştirmek için tarayıcı türü, yönlendiren sayfa, ülke düzeyinde bölge ve sayfa yükleme süreleri gibi anonim teknik verileri toplayabilir."
+      },
+      {
+        "heading": "3. Reklamlar ve Çerezler (Google AdSense)",
+        "body": "EasyCVLab'i ziyaret ettiğinizde reklam göstermek için Google AdSense dahil üçüncü taraf reklam ortaklarından yararlanabiliriz. Google dahil üçüncü taraf sağlayıcılar, bu web sitesine veya diğer web sitelerine yapılan önceki ziyaretlere dayalı reklam sunmak için çerez kullanır. Google Reklam Ayarları'nı ziyaret ederek kişiselleştirilmiş reklamları kapatabilirsiniz."
+      },
+      {
+        "heading": "4. Haklarınız (GDPR ve CCPA)",
+        "body": "Bulunduğunuz yargı bölgesine bağlı olarak doğrudan sağladığınız kişisel verilere (e-posta yazışmaları gibi) erişim, düzeltme veya silme talep etme hakkınız vardır. Her türlü gizlilik talebi için {email} adresinden bize ulaşabilirsiniz."
+      }
+    ]
+  },
+  "terms": {
+    "title": "Kullanım Şartları",
+    "description": "EasyCVLab.com rehberlerinin, şablonlarının ve ücretsiz kariyer araçlarının kullanımını düzenleyen hüküm ve koşullar.",
+    "heading": "Kullanım Şartları",
+    "intro": "Yürürlük Tarihi: Aralık 2026",
+    "introMuted": true,
+    "sections": [
+      {
+        "heading": "1. Eğitim ve Bilgilendirme Amacı",
+        "body": "EasyCVLab'deki tüm CV rehberleri, özgeçmiş örnekleri, mülakat çerçeveleri ve maaş hesaplayıcılar yalnızca genel eğitim ve bilgilendirme amaçlıdır; hukuki, göçmenlik, vergi veya istihdam garantisi teşkil etmez."
+      },
+      {
+        "heading": "2. Şablonların Kabul Edilebilir Kullanımı",
+        "body": "Özgeçmiş ifadelerimizi, ön yazı yapılarını ve araç çıktılarını kişisel iş başvurularınız için serbestçe uyarlayabilirsiniz. EasyCVLab içeriğinin otomatik veri kazıma (scraping), toplu yeniden yayınlama veya kendi web siteniz olarak yeniden satışı yasaktır."
+      },
+      {
+        "heading": "3. Sorumluluk Sınırlaması",
+        "body": "EasyCVLab herhangi bir garanti verilmeksizin \"olduğu gibi\" sunulmaktadır. Bu sitede yayımlanan kaynaklara dayanarak alınan kararlar veya işe alım sonuçlarından sorumlu değiliz."
+      }
+    ]
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "code": "de",
+  "about": {
+    "title": "Über EasyCVLab",
+    "description": "Erfahre mehr über die Mission von EasyCVLab: kostenlose, präzise internationale CV-Leitfäden, Lebenslauf-Beispiele und datenschutzfreundliche Tools.",
+    "heading": "Über EasyCVLab",
+    "intro": "EasyCVLab ist eine unabhängige Karriere-Plattform mit dem Ziel, verlässliche, länderspezifische Bewerbungshilfe für alle kostenlos zugänglich zu machen.",
+    "sections": [
+      {
+        "heading": "Warum wir EasyCVLab gebaut haben",
+        "body": "Viele Jobsuchende merken erst zu spät, dass ein Lebenslauf-Format aus New York in Berlin oder Tokio abgelehnt werden kann, und zahlreiche Portale verstecken Grundwissen hinter teuren Bezahlschranken. EasyCVLab beseitigt diese Hürden durch offene, praxisnahe Leitfäden und kostenlose Browser-Tools."
+      },
+      {
+        "heading": "Datenschutzfreundliche Tools",
+        "body": "Dein Lebenslauf enthält sensible personenbezogene Daten. Jedes interaktive Tool auf EasyCVLab läuft direkt in deinem Webbrowser, sodass deine Bewerbungstexte auf deinem Gerät bleiben und niemals in einer Server-Datenbank gespeichert werden."
+      },
+      {
+        "heading": "Wie wir kostenlos bleiben",
+        "body": "EasyCVLab wird durch unaufdringliche Display-Werbung finanziert. Redaktionelle Leitfäden und Tool-Ergebnisse werden niemals durch Werbetreibende oder externe Personalvermittler beeinflusst."
+      }
+    ]
+  },
+  "contact": {
+    "title": "EasyCVLab Kontakt",
+    "description": "Kontaktiere das Redaktionsteam von EasyCVLab für Korrekturen, Wünsche zu Länder-Leitfäden oder allgemeine Anfragen.",
+    "heading": "Kontakt",
+    "intro": "Hast du einen Vorschlag für einen neuen Länder-Leitfaden, eine veraltete Bewerbungsregel entdeckt oder möchtest einen Fehler in einem unserer kostenlosen Tools melden? Melde dich jederzeit.",
+    "cardTitle": "Direkte E-Mail",
+    "cardDesc": "Für redaktionelles Feedback, Kooperationsanfragen oder Datenschutzanliegen:",
+    "note": "Wir antworten in der Regel innerhalb von 2 Werktagen. Bitte sende keine sensiblen persönlichen Dokumente oder Ausweiskopien per E-Mail."
+  },
+  "editorial-policy": {
+    "title": "Redaktions- und Prüfrichtlinien",
+    "description": "Wie EasyCVLab internationale CV-Regeln, ATS-Leitfäden und Karriereressourcen recherchiert, prüft und aktualisiert.",
+    "heading": "Redaktions- und Prüfrichtlinien",
+    "intro": "Zuletzt aktualisiert: Dezember 2026",
+    "introMuted": true,
+    "contactLinkText": "Kontaktseite",
+    "sections": [
+      {
+        "heading": "1. Länderspezifische und rechtliche Genauigkeit",
+        "body": "Regionale Lebenslauf-Standards (einschließlich Foto-Pflicht, Angaben zu Alter oder Familienstand sowie Antidiskriminierungsregeln) werden mit nationalen Arbeitsmarktinformationen, offiziellen Jobportalen und aktueller Recruiting-Praxis abgeglichen."
+      },
+      {
+        "heading": "2. Praxisnahe, individuelle Beispiele",
+        "body": "Jeder Berufsleitfaden orientiert sich an realen Stellenanzeigen, messbaren Ergebnissen und relevanten Fach- oder Branchenzertifikaten statt an austauschbaren Platzhaltertexten."
+      },
+      {
+        "heading": "3. Korrekturen und regelmäßige Updates",
+        "body": "Bewerbungsnormen und ATS-Parsing-Regeln entwickeln sich weiter. Jeder Beitrag zeigt sein letztes Prüfdatum, und Leser können Aktualisierungen oder sachliche Korrekturen über unsere {contact} melden."
+      }
+    ]
+  },
+  "privacy-policy": {
+    "title": "Datenschutzerklärung",
+    "description": "Lies die Datenschutzerklärung von EasyCVLab zu Browser-Tools, Analyse, Cookies und Google AdSense.",
+    "heading": "Datenschutzerklärung",
+    "intro": "Gültig ab: Dezember 2026",
+    "introMuted": true,
+    "sections": [
+      {
+        "heading": "1. Lokale Verarbeitung in den Karriere-Tools",
+        "body": "Texte, die du in die interaktiven Tools von EasyCVLab eingibst (etwa Keyword-Matcher oder Anschreiben-Generatoren), werden lokal in deinem Webbrowser verarbeitet. Wir erfassen, übertragen oder speichern deinen Lebenslauftext nicht auf unseren Servern."
+      },
+      {
+        "heading": "2. Protokolldaten und Analyse",
+        "body": "Wie die meisten Websites können unsere Hosting-Infrastruktur (Cloudflare) und Analysedienste anonymisierte technische Daten wie Browsertyp, verweisende Seite, Land und Ladezeiten erfassen, um die Sicherheit zu gewährleisten und die Leistung zu verbessern."
+      },
+      {
+        "heading": "3. Werbung und Cookies (Google AdSense)",
+        "body": "Wir können Drittanbieter für Werbung, einschließlich Google AdSense, einsetzen, um Anzeigen auf EasyCVLab auszuliefern. Drittanbieter einschließlich Google verwenden Cookies, um Anzeigen auf Basis früherer Besuche dieser oder anderer Websites auszuspielen. Personalisierte Werbung kannst du in den Google-Anzeigeneinstellungen deaktivieren."
+      },
+      {
+        "heading": "4. Deine Rechte (DSGVO & CCPA)",
+        "body": "Je nach Rechtsraum hast du das Recht auf Auskunft, Berichtigung oder Löschung personenbezogener Daten, die du direkt bereitgestellt hast (etwa E-Mail-Korrespondenz). Kontaktiere uns für Datenschutzanfragen unter {email}."
+      }
+    ]
+  },
+  "terms": {
+    "title": "Nutzungsbedingungen",
+    "description": "Bedingungen für die Nutzung der Leitfäden, Vorlagen und kostenlosen Karriere-Tools auf EasyCVLab.com.",
+    "heading": "Nutzungsbedingungen",
+    "intro": "Gültig ab: Dezember 2026",
+    "introMuted": true,
+    "sections": [
+      {
+        "heading": "1. Bildungs- und Informationszweck",
+        "body": "Alle CV-Leitfäden, Lebenslauf-Beispiele, Interview-Rahmen und Gehaltsrechner auf EasyCVLab dienen ausschließlich allgemeinen Bildungs- und Informationszwecken und stellen keine Rechts-, Einwanderungs-, Steuer- oder Jobgarantien dar."
+      },
+      {
+        "heading": "2. Zulässige Nutzung der Vorlagen",
+        "body": "Du darfst unsere Formulierungen, Anschreiben-Strukturen und Tool-Ergebnisse frei für deine persönlichen Bewerbungen anpassen. Automatisiertes Auslesen (Scraping), massenhaftes Weiterveröffentlichen oder der Weiterverkauf von EasyCVLab-Inhalten als eigene Website ist untersagt."
+      },
+      {
+        "heading": "3. Haftungsbeschränkung",
+        "body": "EasyCVLab wird \"wie besehen\" ohne jegliche Gewährleistung bereitgestellt. Wir haften nicht für Einstellungsergebnisse oder Entscheidungen, die auf Grundlage der hier veröffentlichten Ressourcen getroffen werden."
+      }
+    ]
+  }
+}

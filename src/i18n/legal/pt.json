@@ -1,0 +1,100 @@
+{
+  "code": "pt",
+  "about": {
+    "title": "Sobre o EasyCVLab",
+    "description": "Conheça a missão do EasyCVLab: oferecer guias internacionais de CV gratuitos, exemplos e ferramentas focadas em privacidade.",
+    "heading": "Sobre o EasyCVLab",
+    "intro": "O EasyCVLab é um recurso independente de carreira dedicado a tornar orientações confiáveis e específicas por país acessíveis a todos sem nenhum custo.",
+    "sections": [
+      {
+        "heading": "Por que criamos o EasyCVLab",
+        "body": "A maioria dos candidatos descobre tarde demais que um formato de currículo aceito em Nova York pode ser rejeitado em Berlim ou Tóquio, e muitos sites escondem orientações básicas atrás de assinaturas caras. O EasyCVLab elimina essas barreiras publicando documentação aberta e prática junto com utilitários gratuitos no navegador."
+      },
+      {
+        "heading": "Ferramentas focadas em privacidade",
+        "body": "Seu currículo contém dados pessoais sensíveis. Cada ferramenta interativa do EasyCVLab foi projetada para rodar diretamente no navegador, mantendo o texto do seu CV no seu dispositivo sem armazená-lo em servidores externos."
+      },
+      {
+        "heading": "Como continuamos gratuitos",
+        "body": "O EasyCVLab é mantido por anúncios gráficos não intrusivos. Nossos guias editoriais e os resultados das ferramentas nunca são influenciados por anunciantes ou recrutadores terceiros."
+      }
+    ]
+  },
+  "contact": {
+    "title": "Contato - EasyCVLab",
+    "description": "Entre em contato com a equipe editorial do EasyCVLab para correções, pedidos de guias por país ou dúvidas gerais.",
+    "heading": "Fale conosco",
+    "intro": "Tem sugestão para um novo guia de CV por país, encontrou alguma regra desatualizada ou quer relatar um erro em uma das ferramentas gratuitas? Envie uma mensagem quando quiser.",
+    "cardTitle": "E-mail direto",
+    "cardDesc": "Para feedback editorial, parcerias ou dúvidas sobre privacidade:",
+    "note": "Costumamos responder em até 2 dias úteis. Por favor, não envie documentos pessoais sensíveis ou cópias de identidade por e-mail."
+  },
+  "editorial-policy": {
+    "title": "Política editorial e de revisão",
+    "description": "Como o EasyCVLab pesquisa, verifica e atualiza regras internacionais de CV, guias ATS e recursos de carreira.",
+    "heading": "Política editorial e de revisão",
+    "intro": "Última atualização: dezembro de 2026",
+    "introMuted": true,
+    "contactLinkText": "página de contato",
+    "sections": [
+      {
+        "heading": "1. Precisão regional e legal",
+        "body": "Os padrões regionais de currículo (incluindo uso de foto, informações de idade ou estado civil e normas antidiscriminação) são checados com orientações trabalhistas nacionais, portais públicos oficiais de emprego e práticas atuais de recrutamento."
+      },
+      {
+        "heading": "2. Exemplos práticos e específicos",
+        "body": "Cada guia de profissão é escrito para refletir vagas reais, resultados mensuráveis e certificações técnicas relevantes, em vez de texto genérico."
+      },
+      {
+        "heading": "3. Correções e atualizações regulares",
+        "body": "As regras de contratação e de leitura ATS mudam com o tempo. Cada artigo exibe a data mais recente de revisão e os leitores podem avisar sobre mudanças regionais ou correções pela nossa {contact}."
+      }
+    ]
+  },
+  "privacy-policy": {
+    "title": "Política de privacidade",
+    "description": "Leia a Política de privacidade do EasyCVLab sobre ferramentas no navegador, métricas, cookies e avisos do Google AdSense.",
+    "heading": "Política de privacidade",
+    "intro": "Data de vigência: dezembro de 2026",
+    "introMuted": true,
+    "sections": [
+      {
+        "heading": "1. Processamento local das ferramentas",
+        "body": "O texto inserido nas ferramentas interativas do EasyCVLab (como comparadores de palavras-chave ou geradores de cartas) é processado localmente no navegador. Não coletamos, transmitimos nem armazenamos seu currículo em nossos servidores."
+      },
+      {
+        "heading": "2. Dados de registro e análise",
+        "body": "Como a maioria dos sites, nossa infraestrutura de hospedagem (Cloudflare) e serviços de análise podem coletar dados técnicos anonimizados, como tipo de navegador, página de origem, país e tempo de carregamento, para manter a segurança e melhorar o desempenho."
+      },
+      {
+        "heading": "3. Publicidade e cookies (Google AdSense)",
+        "body": "Podemos utilizar parceiros de publicidade terceiros, incluindo o Google AdSense, para exibir anúncios no EasyCVLab. Fornecedores terceiros, incluindo o Google, usam cookies para veicular anúncios com base em visitas anteriores a este ou a outros sites. Você pode desativar anúncios personalizados nas configurações de anúncios do Google."
+      },
+      {
+        "heading": "4. Seus direitos (GDPR e CCPA)",
+        "body": "Dependendo da sua jurisdição, você tem o direito de solicitar acesso, correção ou exclusão de dados pessoais fornecidos diretamente (como mensagens por e-mail). Escreva para {email} para qualquer solicitação de privacidade."
+      }
+    ]
+  },
+  "terms": {
+    "title": "Termos de uso",
+    "description": "Termos e condições que regem o uso dos guias, modelos e ferramentas gratuitas do EasyCVLab.com.",
+    "heading": "Termos de uso",
+    "intro": "Data de vigência: dezembro de 2026",
+    "introMuted": true,
+    "sections": [
+      {
+        "heading": "1. Finalidade educacional e informativa",
+        "body": "Todos os guias de CV, exemplos de currículo, estruturas de entrevista e calculadoras salariais do EasyCVLab têm fins exclusivamente educacionais e informativos e não constituem aconselhamento jurídico, migratório, fiscal ou garantia de emprego."
+      },
+      {
+        "heading": "2. Uso aceitável dos modelos",
+        "body": "Você pode adaptar livremente nossas frases, estruturas de carta de apresentação e resultados das ferramentas para suas candidaturas pessoais. É proibida a coleta automatizada (scraping), republicação em massa ou revenda do conteúdo do EasyCVLab como site próprio."
+      },
+      {
+        "heading": "3. Limitação de responsabilidade",
+        "body": "O EasyCVLab é fornecido \"como está\", sem garantias de qualquer tipo. Não nos responsabilizamos por resultados de contratação ou decisões tomadas com base nos recursos publicados neste site."
+      }
+    ]
+  }
+}

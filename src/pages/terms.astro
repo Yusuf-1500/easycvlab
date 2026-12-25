@@ -1,36 +1,5 @@
 ---
-import BaseLayout from '../layouts/BaseLayout.astro';
+import LocalizedLegalPage from '../components/LocalizedLegalPage.astro';
 ---
 
-<BaseLayout
-  title="Terms of Service"
-  description="Terms and conditions governing the use of EasyCVLab.com guides, templates, and free career utilities."
->
-  <article class="mx-auto max-w-3xl px-4 py-14 sm:px-6">
-    <h1 class="text-3xl font-extrabold tracking-tight text-slate-900 sm:text-4xl">Terms of Service</h1>
-    <p class="mt-3 text-sm text-slate-500">Effective Date: December 2026</p>
-
-    <div class="mt-8 space-y-6 text-slate-700 leading-relaxed">
-      <section>
-        <h2 class="text-xl font-bold text-slate-900">1. Educational &amp; Informational Purpose</h2>
-        <p class="mt-2">
-          All CV guides, resume examples, interview frameworks, and salary calculators on EasyCVLab are provided for general educational and informational purposes only and do not constitute legal, immigration, tax, or employment guarantees.
-        </p>
-      </section>
-
-      <section>
-        <h2 class="text-xl font-bold text-slate-900">2. Acceptable Use of Templates</h2>
-        <p class="mt-2">
-          You are free to adapt our resume phrasing, cover letter structures, and tool outputs for your personal job applications. Automated scraping, bulk republication, or reselling of EasyCVLab content as your own website is prohibited.
-        </p>
-      </section>
-
-      <section>
-        <h2 class="text-xl font-bold text-slate-900">3. Limitation of Liability</h2>
-        <p class="mt-2">
-          EasyCVLab is provided "as is" without warranties of any kind. We are not liable for hiring outcomes or decisions made based on the resources published on this site.
-        </p>
-      </section>
-    </div>
-  </article>
-</BaseLayout>
+<LocalizedLegalPage locale="en" slug="terms" />

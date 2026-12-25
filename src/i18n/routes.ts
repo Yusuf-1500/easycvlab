@@ -2,6 +2,7 @@ import { SITE } from '../data/site';
 import { DEFAULT_LOCALE, type Locale } from './config';
 import { ACTIVE_LOCALES } from './index';
 import { ACTIVE_TOOL_LOCALES } from './tools';
+import { ACTIVE_LEGAL_LOCALES, LEGAL_SLUGS } from './legal';
 
 export interface AlternateLink {
   hreflang: string;
@@ -44,17 +45,25 @@ const TOOLS_PATHS: Record<Locale, string> = {
 };
 
 export function getTranslatedRouteMap(): Record<string, Partial<Record<Locale, string>>> {
+  const map: Record<string, Partial<Record<Locale, string>>> = {};
+
   const home: Partial<Record<Locale, string>> = {};
-  for (const loc of ACTIVE_LOCALES) {
-    home[loc] = HOME_PATHS[loc];
-  }
+  for (const loc of ACTIVE_LOCALES) home[loc] = HOME_PATHS[loc];
+  map.home = home;
 
   const tools: Partial<Record<Locale, string>> = {};
-  for (const loc of ACTIVE_TOOL_LOCALES) {
-    tools[loc] = TOOLS_PATHS[loc];
+  for (const loc of ACTIVE_TOOL_LOCALES) tools[loc] = TOOLS_PATHS[loc];
+  map.tools = tools;
+
+  for (const slug of LEGAL_SLUGS) {
+    const entry: Partial<Record<Locale, string>> = {};
+    for (const loc of ACTIVE_LEGAL_LOCALES) {
+      entry[loc] = loc === 'en' ? `/${slug}/` : `/${loc}/${slug}/`;
+    }
+    map[`legal:${slug}`] = entry;
   }
 
-  return { home, tools };
+  return map;
 }
 
 export function getLocaleFromPath(pathname: string): Locale {

@@ -1,0 +1,24 @@
+---
+import LocalizedLegalPage from '../../components/LocalizedLegalPage.astro';
+import { ACTIVE_NON_DEFAULT_LEGAL_LOCALES, LEGAL_SLUGS } from '../../i18n/legal';
+import type { Locale } from '../../i18n/config';
+import type { LegalSlug } from '../../i18n/legalTypes';
+
+export function getStaticPaths() {
+  return ACTIVE_NON_DEFAULT_LEGAL_LOCALES.flatMap((lang) =>
+    LEGAL_SLUGS.map((legal) => ({
+      params: { lang, legal },
+      props: { locale: lang, slug: legal },
+    }))
+  );
+}
+
+interface Props {
+  locale: Locale;
+  slug: LegalSlug;
+}
+
+const { locale, slug } = Astro.props;
+---
+
+<LocalizedLegalPage locale={locale} slug={slug} />

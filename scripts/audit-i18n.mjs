@@ -4,6 +4,8 @@ import path from 'node:path';
 const DIST = path.resolve('dist');
 const MSG_DIR = path.resolve('src/i18n/messages');
 const TOOLS_DIR = path.resolve('src/i18n/tools');
+const LEGAL_DIR = path.resolve('src/i18n/legal');
+const LEGAL_SLUGS = ['about', 'contact', 'editorial-policy', 'privacy-policy', 'terms'];
 const ORIGIN = 'https://www.easycvlab.com';
 
 const errors = [];
@@ -94,6 +96,16 @@ const activeToolLocales = validateJsonDir(TOOLS_DIR, 'tools', (parsed, code, f) 
   if (count !== 23) errors.push(`[TOOL SAYI] tools/${f} icinde ${count} arac var (23 olmali)`);
 });
 
+const activeLegalLocales = validateJsonDir(LEGAL_DIR, 'legal', (parsed, code, f) => {
+  if (parsed.code !== code) errors.push(`[LEGAL CODE] legal/${f} code=${parsed.code}`);
+  if (!parsed['editorial-policy']?.sections?.[2]?.body?.includes('{contact}')) {
+    errors.push(`[PLACEHOLDER] legal/${f} editorial-policy.sections[2].body icinde {contact} olmali`);
+  }
+  if (!parsed['privacy-policy']?.sections?.[3]?.body?.includes('{email}')) {
+    errors.push(`[PLACEHOLDER] legal/${f} privacy-policy.sections[3].body icinde {email} olmali`);
+  }
+});
+
 if (!fs.existsSync(DIST)) {
   errors.push('[DIST YOK] Once npm run build calistirin.');
 } else {
@@ -140,11 +152,14 @@ if (!fs.existsSync(DIST)) {
     }
 
     if (html.includes('\uFFFD')) errors.push(`[HTML U+FFFD] ${route}`);
-    if ((route === '/ar/' || route === '/ar/tools/') && dir !== 'rtl') {
+    if (route.startsWith('/ar/') && dir !== 'rtl') {
       errors.push(`[HTML RTL EKSIK] ${route}`);
     }
-    if (route !== '/ar/' && route !== '/ar/tools/' && lang === 'ar') {
+    if (!route.startsWith('/ar/') && lang === 'ar') {
       errors.push(`[YANLIS AR LANG] ${route}`);
+    }
+    if (/\/(contact|privacy-policy)\/$/.test(route) && !html.includes('hello@easycvlab.com')) {
+      errors.push(`[EMAIL EKSIK] ${route}`);
     }
 
     const ldRx = /<script\b[^>]*type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/gi;
@@ -192,7 +207,6 @@ if (!fs.existsSync(DIST)) {
     }
   }
 
-  // Verify exact hreflang counts for home and tools hubs
   for (const loc of activeLocales) {
     const u = `${ORIGIN}${loc === 'en' ? '/' : `/${loc}/`}`;
     const info = pageInfo.get(u);
@@ -207,6 +221,15 @@ if (!fs.existsSync(DIST)) {
       errors.push(`[TOOLS HREFLANG SAYI] ${u} -> ${info?.alternates.length ?? 'YOK'} (beklenen ${activeToolLocales.length + 1})`);
     }
   }
+  for (const slug of LEGAL_SLUGS) {
+    for (const loc of activeLegalLocales) {
+      const u = `${ORIGIN}${loc === 'en' ? `/${slug}/` : `/${loc}/${slug}/`}`;
+      const info = pageInfo.get(u);
+      if (!info || info.alternates.length !== activeLegalLocales.length + 1) {
+        errors.push(`[LEGAL HREFLANG SAYI] ${u} -> ${info?.alternates.length ?? 'YOK'} (beklenen ${activeLegalLocales.length + 1})`);
+      }
+    }
+  }
 
   const smPath = path.join(DIST, 'sitemap-0.xml');
   const smCount = fs.existsSync(smPath)
@@ -216,6 +239,7 @@ if (!fs.existsSync(DIST)) {
   console.log('=== EASYCVLAB I18N & HREFLANG AUDIT ===');
   console.log(`Ana sayfa dilleri      : ${activeLocales.length} (${activeLocales.join(', ')})`);
   console.log(`Tools hub dilleri      : ${activeToolLocales.length} (${activeToolLocales.join(', ')})`);
+  console.log(`Legal/Trust dilleri    : ${activeLegalLocales.length} (${activeLegalLocales.join(', ')})`);
   console.log(`Taranan HTML sayfa     : ${pageInfo.size}`);
   console.log(`Sitemap URL sayisi     : ${smCount}`);
   console.log(`Hreflang iceren sayfa  : ${hreflangPageCount}`);

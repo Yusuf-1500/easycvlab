@@ -82,4 +82,5 @@
 - [x] Configure Astro i18n routing for 11 languages (en, tr, es, de, fr, pt, it, pl, ru, ar RTL, ja) with reciprocal hreflang & x-default
 - [x] Localize core UI shell (BaseLayout, header/footer, LanguageSwitcher, RTL support, scripts/audit-i18n.mjs)
 - [x] Phase 9B: Localize /tools/ hub, 7 categories, 23 tool cards & mega-menu across 11 languages (141 pages, 22 reciprocal hreflang pages)
-- [ ] Phase 9C: Localize legal/trust pages or top interactive tools across 11 languages
+- [x] Phase 9C: Localize legal/trust pages (about, contact, editorial-policy, privacy-policy, terms) across 11 languages (191 pages, 77 reciprocal hreflang pages)
+- [ ] Phase 9D: Localize top individual interactive tools or add 12th language (uz)

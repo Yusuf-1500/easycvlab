@@ -1,36 +1,5 @@
 ---
-import BaseLayout from '../layouts/BaseLayout.astro';
+import LocalizedLegalPage from '../components/LocalizedLegalPage.astro';
 ---
 
-<BaseLayout
-  title="Editorial & Review Policy"
-  description="How EasyCVLab researches, verifies, and updates international CV rules, ATS guides, and career resources."
->
-  <article class="mx-auto max-w-3xl px-4 py-14 sm:px-6">
-    <h1 class="text-3xl font-extrabold tracking-tight text-slate-900 sm:text-4xl">Editorial &amp; Review Policy</h1>
-    <p class="mt-4 text-slate-600">Last updated: December 2026</p>
-
-    <div class="mt-8 space-y-6 text-slate-700 leading-relaxed">
-      <section>
-        <h2 class="text-xl font-bold text-slate-900">1. Country &amp; Legal Accuracy</h2>
-        <p class="mt-2">
-          Regional CV standards (including photo usage, age or marital status disclosures, and anti-discrimination norms) are cross-checked against national labor guidance, official public employment portals, and current recruiting practices.
-        </p>
-      </section>
-
-      <section>
-        <h2 class="text-xl font-bold text-slate-900">2. Practical, Non-Generic Examples</h2>
-        <p class="mt-2">
-          Every profession guide is written to reflect real job descriptions, measurable outcomes, and relevant technical or domain certifications rather than generic placeholder text.
-        </p>
-      </section>
-
-      <section>
-        <h2 class="text-xl font-bold text-slate-900">3. Corrections &amp; Regular Updates</h2>
-        <p class="mt-2">
-          Hiring norms and ATS parsing rules evolve. Every article displays its latest review date, and readers can report regional updates or factual corrections via our <a href="/contact" class="font-medium text-blue-600 underline">Contact page</a>.
-        </p>
-      </section>
-    </div>
-  </article>
-</BaseLayout>
+<LocalizedLegalPage locale="en" slug="editorial-policy" />

@@ -1,0 +1,100 @@
+{
+  "code": "pl",
+  "about": {
+    "title": "O EasyCVLab",
+    "description": "Poznaj misję EasyCVLab: darmowe, rzetelne międzynarodowe poradniki CV, przykłady oraz narzędzia kariery chroniące prywatność.",
+    "heading": "O EasyCVLab",
+    "intro": "EasyCVLab to niezależny serwis kariery, którego celem jest bezpłatne udostępnianie rzetelnych wskazówek rekrutacyjnych dopasowanych do poszczególnych krajów.",
+    "sections": [
+      {
+        "heading": "Dlaczego stworzyliśmy EasyCVLab",
+        "body": "Większość osób szukających pracy przekonuje się za późno, że układ CV akceptowany w Nowym Jorku może zostać odrzucony w Berlinie lub Tokio, a wiele portali ukrywa podstawowe porady za płatnymi subskrypcjami. EasyCVLab znosi te bariery, publikując otwarte poradniki razem z darmowymi narzędziami przeglądarkowymi."
+      },
+      {
+        "heading": "Narzędzia chroniące prywatność",
+        "body": "Twoje CV zawiera wrażliwe dane osobowe. Każde interaktywne narzędzie w EasyCVLab działa bezpośrednio w przeglądarce, dzięki czemu treść dokumentu pozostaje na Twoim urządzeniu i nigdy nie trafia do zewnętrznej bazy danych."
+      },
+      {
+        "heading": "Jak pozostajemy bezpłatni",
+        "body": "EasyCVLab utrzymuje się dzięki nienachalnym reklamom displayowym. Reklamodawcy ani zewnętrzni rekruterzy nie mają wpływu na treść poradników ani wyniki narzędzi."
+      }
+    ]
+  },
+  "contact": {
+    "title": "Kontakt - EasyCVLab",
+    "description": "Skontaktuj się z zespołem redakcyjnym EasyCVLab w sprawie poprawek, propozycji nowych poradników krajowych lub pytań ogólnych.",
+    "heading": "Kontakt",
+    "intro": "Masz propozycję nowego poradnika CV dla kraju, zauważyłeś nieaktualną zasadę rekrutacyjną lub chcesz zgłosić błąd w którymś z naszych darmowych narzędzi? Napisz do nas w dowolnej chwili.",
+    "cardTitle": "Bezpośredni e-mail",
+    "cardDesc": "Uwagi redakcyjne, pytania o współpracę i sprawy prywatności:",
+    "note": "Zazwyczaj odpowiadamy w ciągu 2 dni roboczych. Prosimy nie wysyłać e-mailem wrażliwych dokumentów osobistych ani kopii dokumentów tożsamości."
+  },
+  "editorial-policy": {
+    "title": "Polityka redakcyjna i weryfikacji",
+    "description": "Jak EasyCVLab bada, weryfikuje i aktualizuje międzynarodowe zasady CV, poradniki ATS oraz zasoby kariery.",
+    "heading": "Polityka redakcyjna i weryfikacji",
+    "intro": "Ostatnia aktualizacja: grudzień 2026",
+    "introMuted": true,
+    "contactLinkText": "strony kontaktowej",
+    "sections": [
+      {
+        "heading": "1. Dokładność krajowa i prawna",
+        "body": "Regionalne standardy CV (w tym zasady dotyczące zdjęcia, wieku czy stanu cywilnego oraz przepisy antydyskryminacyjne) są weryfikowane na podstawie krajowych wytycznych rynku pracy, oficjalnych portali zatrudnienia oraz aktualnej praktyki rekrutacyjnej."
+      },
+      {
+        "heading": "2. Praktyczne, konkretne przykłady",
+        "body": "Każdy poradnik zawodowy powstaje na bazie realnych ogłoszeń o pracę, mierzalnych rezultatów oraz istotnych certyfikatów branżowych zamiast ogólnikowych szablonów."
+      },
+      {
+        "heading": "3. Poprawki i regularne aktualizacje",
+        "body": "Normy rekrutacyjne i algorytmy ATS stale się zmieniają. Każdy artykuł pokazuje datę ostatniej weryfikacji, a czytelnicy mogą zgłaszać lokalne zmiany lub poprawki za pośrednictwem naszej {contact}."
+      }
+    ]
+  },
+  "privacy-policy": {
+    "title": "Polityka prywatności",
+    "description": "Zapoznaj się z Polityką prywatności EasyCVLab dotyczącą narzędzi lokalnych, analityki, plików cookie i Google AdSense.",
+    "heading": "Polityka prywatności",
+    "intro": "Data wejścia w życie: grudzień 2026",
+    "introMuted": true,
+    "sections": [
+      {
+        "heading": "1. Lokalne przetwarzanie w narzędziach",
+        "body": "Tekst wpisywany do interaktywnych narzędzi EasyCVLab (takich jak dopasowanie słów kluczowych czy generatory listów) jest przetwarzany lokalnie w przeglądarce. Nie zbieramy, nie przesyłamy ani nie przechowujemy treści Twojego CV na naszych serwerach."
+      },
+      {
+        "heading": "2. Dane techniczne i analityka",
+        "body": "Podobnie jak większość stron internetowych, nasza infrastruktura hostingowa (Cloudflare) oraz narzędzia analityczne mogą zbierać zanonimizowane dane techniczne, takie jak typ przeglądarki, strona odsyłająca, kraj oraz czas ładowania stron, aby dbać o bezpieczeństwo i wydajność."
+      },
+      {
+        "heading": "3. Reklamy i pliki cookie (Google AdSense)",
+        "body": "Możemy korzystać z zewnętrznych partnerów reklamowych, w tym Google AdSense, aby wyświetlać reklamy podczas wizyt w EasyCVLab. Dostawcy zewnętrzni, w tym Google, używają plików cookie do wyświetlania reklam na podstawie wcześniejszych odwiedzin tej lub innych witryn. Spersonalizowane reklamy możesz wyłączyć w ustawieniach reklam Google."
+      },
+      {
+        "heading": "4. Twoje prawa (RODO / GDPR i CCPA)",
+        "body": "W zależności od jurysdykcji masz prawo żądać dostępu do danych osobowych przekazanych bezpośrednio (np. korespondencji e-mail), ich sprostowania lub usunięcia. W sprawach prywatności skontaktuj się z nami pod adresem {email}."
+      }
+    ]
+  },
+  "terms": {
+    "title": "Regulamin serwisu",
+    "description": "Zasady i warunki korzystania z poradników, szablonów oraz bezpłatnych narzędzi kariery w serwisie EasyCVLab.com.",
+    "heading": "Regulamin serwisu",
+    "intro": "Data wejścia w życie: grudzień 2026",
+    "introMuted": true,
+    "sections": [
+      {
+        "heading": "1. Cel edukacyjny i informacyjny",
+        "body": "Wszystkie poradniki CV, przykłady, schematy odpowiedzi na rozmowy i kalkulatory płacowe na EasyCVLab mają wyłącznie charakter edukacyjny oraz informacyjny i nie stanowią porady prawnej, imigracyjnej, podatkowej ani gwarancji zatrudnienia."
+      },
+      {
+        "heading": "2. Dozwolone korzystanie z szablonów",
+        "body": "Możesz swobodnie dostosowywać nasze sformułowania, struktury listów motywacyjnych oraz wyniki narzędzi do własnych aplikacji o pracę. Zautomatyzowane pobieranie (scraping), masowe powielanie lub odsprzedaż treści EasyCVLab jako własnej witryny są zabronione."
+      },
+      {
+        "heading": "3. Ograniczenie odpowiedzialności",
+        "body": "Serwis EasyCVLab jest udostępniany w stanie \"takim, jaki jest\", bez jakichkolwiek gwarancji. Nie ponosimy odpowiedzialności za wyniki rekrutacji ani decyzje podjęte na podstawie materiałów opublikowanych na stronie."
+      }
+    ]
+  }
+}
