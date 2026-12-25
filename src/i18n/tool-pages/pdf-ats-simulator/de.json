@@ -1,0 +1,163 @@
+{
+  "code": "de",
+  "slug": "pdf-ats-simulator",
+  "meta": {
+    "title": "Kostenloser PDF-ATS-Simulator - Sieh, was ATS-Bots lesen",
+    "description": "Lade jeden PDF-Lebenslauf hoch und vergleiche Layout vs. rohen ATS-Text. Erkennt Bild-PDFs, Mehrspalten-Fallen und defekte Icons lokal im Browser.",
+    "heading": "PDF-ATS-Parser-Simulator",
+    "summary": "Lade deinen echten PDF-Lebenslauf hoch, um links die menschliche Ansicht und rechts den reinen Text zu vergleichen, den ein Bewerbermanagementsystem (ATS) ausliest.",
+    "breadcrumbLabel": "PDF-ATS-Simulator",
+    "privacyNote": "100% lokales pdf.js - dein PDF verlässt diesen Browser-Tab niemals",
+    "nextStepHeading": "Empfohlener nächster Schritt",
+    "schemaName": "PDF-ATS-Parser-Simulator",
+    "schemaDescription": "Prüfe jeden PDF-Lebenslauf lokal im Browser im direkten Vergleich von Design und ATS-Rohtext inklusive Mehrspalten-, Scan- und Glyphen-Diagnose."
+  },
+  "nextSteps": [
+    {
+      "key": "ats-keyword-matcher",
+      "title": "ATS-Keyword-Abgleich",
+      "desc": "Vergleiche den extrahierten PDF-Text mit einer echten Stellenanzeige auf fehlende Skills."
+    },
+    {
+      "key": "cv-readability-checker",
+      "title": "CV-Lesbarkeits-Check",
+      "desc": "Prüfe Stichpunktlänge, passive Anfänge, Kennzahlen und Ich-Pronomen."
+    },
+    {
+      "key": "pdf-dossier-merger",
+      "title": "Bewerbungsmappe zusammenfügen",
+      "desc": "Kombiniere deinen geprüften Lebenslauf mit Anschreiben und Zeugnissen in einer Datei."
+    }
+  ],
+  "workspace": {
+    "dropHeading": "PDF-Lebenslauf hier ablegen oder Datei auswählen",
+    "dropHint": "Vollständig im Browser-Speicher mit PDF.js verarbeitet. Empfohlenes Maximum: 20 MB.",
+    "chooseBtn": "PDF-Datei wählen",
+    "sampleBtn": "Mit Beispiel-PDF testen",
+    "resetBtn": "Zurücksetzen",
+    "parsingStatus": "PDF wird lokal im Browser ausgelesen...",
+    "kpiScoreLabel": "Lesbarkeits-Score",
+    "kpiPagesLabel": "Erkannte Seiten",
+    "kpiWordsLabel": "Extrahierte Wörter",
+    "kpiCharsTemplate": "{chars} Zeichen",
+    "kpiLayoutLabel": "Layout-Signal",
+    "kpiLayoutNoteDefault": "Lesereihenfolgen-Prüfung",
+    "layoutScannedTitle": "Nur Bild",
+    "layoutScannedNote": "ATS erkennt fast keinen Text",
+    "layoutMultiColTitle": "Mehrspalten-Risiko",
+    "layoutMultiColNoteTemplate": "{count} geteilte Zeilen erkannt",
+    "layoutCleanTitle": "Sauberer Fluss",
+    "layoutCleanNote": "Überwiegend einspaltiger Text",
+    "checksHeading": "ATS-Diagnose-Checks",
+    "tagPass": "[OK]",
+    "tagWarn": "[PRÜFEN]",
+    "tagFail": "[PROBLEM]",
+    "humanHeading": "1. Was ein Mensch sieht",
+    "humanSubDefault": "Visuelle PDF-Vorschau",
+    "prevBtn": "Zurück",
+    "nextBtn": "Weiter",
+    "botHeading": "2. Was ein ATS-Bot liest",
+    "botSub": "Reiner Text aus allen Seiten",
+    "copyBtn": "Text kopieren",
+    "copiedBtn": "Kopiert!",
+    "dlBtn": ".txt herunterladen",
+    "pageHeaderTemplate": "--- SEITE {page} ---",
+    "noTextFallback": "[Aus diesem PDF konnte kein markierbarer Text extrahiert werden.]",
+    "checkScanTitle": "Textebene vs. Scan",
+    "checkScanFail": "Nur ~{chars} Zeichen/Seite gefunden. Dies wirkt wie ein eingescanntes oder gerastertes Bild-PDF.",
+    "checkScanPass": "Markierbarer Text bestätigt (~{chars} Zeichen/Seite).",
+    "checkColTitle": "Spalten-Lesereihenfolge",
+    "checkColWarn": "{count} Zeilen mit großem Spaltenabstand in der Seitenmitte erkannt. Prüfe die Lesereihenfolge rechts genau.",
+    "checkColPass": "Keine schweren Seitenleisten-Kollisionen erkannt.",
+    "checkEmailTitle": "E-Mail-Adresse erkannt",
+    "checkEmailPass": "E-Mail sauber im Klartext ausgelesen.",
+    "checkEmailFail": "E-Mail fehlt oder ist als Bild/Icon eingebettet.",
+    "checkPhoneTitle": "Telefonnummer erkannt",
+    "checkPhonePass": "Telefonnummer im extrahierten Text erkannt.",
+    "checkPhoneWarn": "Kein Standard-Telefonmuster erkannt.",
+    "checkSectionsTitle": "Wichtige Abschnittsüberschriften",
+    "checkSectionsDetail": "{found}/3 Kernbereiche gefunden (Erfahrung, Ausbildung, Kenntnisse){summaryNote}.",
+    "summaryBonusNote": " + Profil/Kurzvorstellung",
+    "checkGlyphsTitle": "Defekte Glyphen / Icon-Schriften",
+    "checkGlyphsPass": "Keine unlesbaren Unicode- oder Icon-Platzhalter gefunden.",
+    "checkGlyphsWarn": "{count} Icon-/Sonderzeichen ohne Zuordnung gefunden; Icons durch Textlabels ersetzen.",
+    "errNotPdf": "Bitte wähle eine .pdf-Datei aus.",
+    "errPassword": "Dieses PDF ist passwortgeschützt. ATS-Software kann gesperrte Dateien nicht öffnen — bitte unverschlüsselt exportieren.",
+    "errReadTemplate": "PDF-Datei konnte nicht gelesen werden ({msg}). Bitte prüfe, ob es sich um eine intakte .pdf-Datei handelt.",
+    "sectionKeywords": {
+      "experience": [
+        "berufserfahrung",
+        "erfahrung",
+        "praxis"
+      ],
+      "education": [
+        "ausbildung",
+        "studium",
+        "bildung"
+      ],
+      "skills": [
+        "kenntnisse",
+        "fähigkeiten",
+        "kompetenzen",
+        "skills"
+      ],
+      "summary": [
+        "profil",
+        "kurzprofil",
+        "über mich",
+        "zusammenfassung"
+      ]
+    }
+  },
+  "guide": {
+    "whyHeading": "Warum visuelle PDFs manchmal an ATS-Parsern scheitern",
+    "whyP1": "Ein PDF kann optisch gestochen scharf wirken und für automatische Bewerbungssoftware dennoch leer oder durcheinander erscheinen. Werkzeuge, die Text in Rasterbilder umwandeln, dekorative Icon-Schriften einbetten oder komplexe Seitenleisten zeichnen, führen oft zu verschmolzenen Zeilen, fehlenden Telefonnummern oder falsch gelesenen Daten.",
+    "whyP2": "Der direkte Vergleich zwischen gerenderter Seite links und extrahiertem Text rechts zeigt sofort, ob dein Lebenslauf echten markierbaren Text in sauberer Reihenfolge enthält.",
+    "checksHeading": "Was unsere Diagnose prüft",
+    "checkItems": [
+      {
+        "lead": "Markierbarer Text vs. Scan-Bild:",
+        "body": "Warnt bei weniger als 40 lesbaren Zeichen pro Seite (typisch für Grafik-Exporte oder Scans)."
+      },
+      {
+        "lead": "Mehrspalten-Risiko:",
+        "body": "Prüft horizontale X-Abstände in Zeilen, um Seitenleisten mit Vermischungsrisiko zu erkennen."
+      },
+      {
+        "lead": "Kontaktdaten-Extraktion:",
+        "body": "Verifiziert, dass E-Mail und Telefonnummer als Klartext statt als Icon oder Bild erhalten bleiben."
+      },
+      {
+        "lead": "Kernüberschriften:",
+        "body": "Sucht nach gängigen Ankerbegriffen wie Berufserfahrung, Ausbildung, Kenntnisse und Profil."
+      },
+      {
+        "lead": "Icon- & Glyphen-Artefakte:",
+        "body": "Erkennt defekte Unicode-Ersatzzeichen oder Icon-Fonts, die als unlesbare Kästchen erscheinen."
+      }
+    ],
+    "fixHeading": "Typische PDF-Parsing-Probleme beheben",
+    "fixItems": [
+      "Nutze ein einspaltiges Layout direkt aus Google Docs, Microsoft Word, LaTeX oder LibreOffice Writer.",
+      "Ersetze kleine Telefon-/E-Mail-/Ort-Icons durch Klartext-Labels (E-Mail:, Tel.:) oder Trennstriche.",
+      "Verwende Standardschriften (Arial, Calibri, Georgia, Inter, Liberation Sans) und einheitliche Datumsformate (MM/JJJJ).",
+      "Kopiere den sauberen Text direkt in unseren {tool}, um die Abdeckung mit der Stellenanzeige zu messen."
+    ],
+    "matcherToolText": "ATS-Keyword-Abgleich",
+    "faqHeading": "Häufige Fragen",
+    "faqs": [
+      {
+        "q": "Wird mein PDF auf EasyCVLab-Server hochgeladen?",
+        "a": "Nein. Dieses Tool liest PDF-Bytes ausschließlich in deinem Browser-Tab per lokal eingebundenem Mozilla PDF.js Worker. Nichts verlässt deinen Rechner."
+      },
+      {
+        "q": "Kann ich passwortgeschützte PDFs testen?",
+        "a": "Passwortgeschützte PDFs können hier nicht geprüft werden — und sollten auch nicht verschickt werden, da Unternehmens-ATS gesperrte Dateien automatisch ablehnen."
+      },
+      {
+        "q": "Garantiert ein Score von 100/100 ein Vorstellungsgespräch?",
+        "a": "Nein. Ein hoher Score bestätigt nur die technische Lesbarkeit. Für Einladungen brauchst du außerdem passende Keywords und messbare Erfolge."
+      }
+    ]
+  }
+}

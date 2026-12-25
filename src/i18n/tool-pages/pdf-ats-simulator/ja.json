@@ -1,0 +1,145 @@
+{
+  "code": "ja",
+  "slug": "pdf-ats-simulator",
+  "meta": {
+    "title": "無料PDF ATSシミュレーター - ATSボットが読むテキストを確認",
+    "description": "PDFのレジュメ・CVを読み込み、見た目のデザインとATSが抽出する生テキストを左右比較。画像PDF・段組み崩れ・文字化けアイコンをブラウザ内で検出。",
+    "heading": "PDF ATS解析シミュレーター",
+    "summary": "実際のPDFレジュメをアップロードして、採用担当者が目で見るレイアウト（左）とATSシステムが抽出するプレーンテキスト（右）を比較できます。",
+    "breadcrumbLabel": "PDF ATSシミュレーター",
+    "privacyNote": "100%クライアント側 pdf.js — PDFはこのブラウザタブ外へ送信されません",
+    "nextStepHeading": "次におすすめのステップ",
+    "schemaName": "PDF ATS解析シミュレーター",
+    "schemaDescription": "PDF履歴書・CVをブラウザ内で解析し、視覚レイアウトとATS抽出テキストの比較、段組み・スキャン画像・記号破損の診断を行う無料ツール。"
+  },
+  "nextSteps": [
+    {
+      "key": "ats-keyword-matcher",
+      "title": "ATSキーワード照合ツール",
+      "desc": "抽出したPDF本文と求人票を照合し、不足している必須スキルを特定します。"
+    },
+    {
+      "key": "cv-readability-checker",
+      "title": "CV可読性チェッカー",
+      "desc": "箇条書きの長さ・受動態・数値表現・一人称の多さを診断します。"
+    },
+    {
+      "key": "pdf-dossier-merger",
+      "title": "応募書類PDF結合ツール",
+      "desc": "検証済みのCVとカバーレター・卒業証明書を1つの提出用PDFにまとめます。"
+    }
+  ],
+  "workspace": {
+    "dropHeading": "PDFレジュメをここにドロップ、またはファイルを選択",
+    "dropHint": "PDF.jsを使いブラウザのメモリ内だけで処理します。推奨最大サイズ：20 MB。",
+    "chooseBtn": "PDFファイルを選択",
+    "sampleBtn": "サンプルPDFで試す",
+    "resetBtn": "リセット",
+    "parsingStatus": "ブラウザ内でPDFをローカル解析中...",
+    "kpiScoreLabel": "解析スコア",
+    "kpiPagesLabel": "検出ページ数",
+    "kpiWordsLabel": "抽出語数",
+    "kpiCharsTemplate": "{chars}文字",
+    "kpiLayoutLabel": "レイアウト判定",
+    "kpiLayoutNoteDefault": "読み取り順チェック",
+    "layoutScannedTitle": "画像のみ",
+    "layoutScannedNote": "ATSが読める文字がほぼゼロ",
+    "layoutMultiColTitle": "段組みリスク",
+    "layoutMultiColNoteTemplate": "{count}行の分割列を検出",
+    "layoutCleanTitle": "良好な流れ",
+    "layoutCleanNote": "主に1カラムのテキスト構成",
+    "checksHeading": "ATS診断チェック",
+    "tagPass": "[合格]",
+    "tagWarn": "[確認]",
+    "tagFail": "[問題]",
+    "humanHeading": "1. 人間が見る見た目",
+    "humanSubDefault": "PDFビジュアルプレビュー",
+    "prevBtn": "前へ",
+    "nextBtn": "次へ",
+    "botHeading": "2. ATSボットが読む内容",
+    "botSub": "全ページから抽出したプレーンテキスト",
+    "copyBtn": "テキストをコピー",
+    "copiedBtn": "コピー完了！",
+    "dlBtn": ".txt をダウンロード",
+    "pageHeaderTemplate": "--- {page}ページ ---",
+    "noTextFallback": "[このPDFから選択可能なテキストを抽出できませんでした。]",
+    "checkScanTitle": "テキスト層 vs. スキャン画像",
+    "checkScanFail": "1ページあたり約{chars}文字しか見つかりませんでした。スキャン画像または画像化されたPDFの可能性があります。",
+    "checkScanPass": "選択可能なテキストを確認しました（約{chars}文字/ページ）。",
+    "checkColTitle": "段組みの読み取り順",
+    "checkColWarn": "中央に大きな空白を持つ行を{count}件検出しました。右側の読み取り順を必ず確認してください。",
+    "checkColPass": "深刻なサイドバー列の混線リスクは検出されませんでした。",
+    "checkEmailTitle": "メールアドレス抽出",
+    "checkEmailPass": "プレーンテキストのメールアドレスを正常に認識しました。",
+    "checkEmailFail": "メールアドレスが見当たらないか、画像・アイコン化されています。",
+    "checkPhoneTitle": "電話番号抽出",
+    "checkPhonePass": "抽出テキスト内で電話番号形式を検出しました。",
+    "checkPhoneWarn": "標準的な電話番号パターンが検出されませんでした。",
+    "checkSectionsTitle": "必須セクション見出し",
+    "checkSectionsDetail": "主要3項目中 {found}/3 セクションを検出（職務経歴・学歴・スキル）{summaryNote}。",
+    "summaryBonusNote": " ＋ 要約/プロフィール",
+    "checkGlyphsTitle": "文字化け・アイコンフォント",
+    "checkGlyphsPass": "読めないUnicodeやアイコン代替文字は見つかりませんでした。",
+    "checkGlyphsWarn": "未対応のアイコン・記号を{count}件検出しました。ラベル文字へ置き換えてください。",
+    "errNotPdf": ".pdfファイルを選択してください。",
+    "errPassword": "このPDFはパスワード保護されています。ATSソフトはロックされたファイルを開けないため、解除したコピーを書き出してください。",
+    "errReadTemplate": "PDFファイルを読み込めませんでした（{msg}）。破損していない有効な.pdf形式か確認してください。",
+    "sectionKeywords": {
+      "experience": ["職務経歴", "職歴", "経験"],
+      "education": ["学歴", "教育"],
+      "skills": ["スキル", "技術", "資格"],
+      "summary": ["要約", "プロフィール", "自己PR", "概要"]
+    }
+  },
+  "guide": {
+    "whyHeading": "デザイン重視のPDFがATS解析で崩れる理由",
+    "whyP1": "見た目には綺麗なPDFでも、自動採用ソフトからは空白や文字の混在に見えることがあります。テキストを画像化する書き出しや装飾アイコンフォント、複雑な複数カラムのサイドバーは、無関係な列の結合・電話番号の欠落・日付の誤読を招く原因になります。",
+    "whyP2": "左の描画プレビューと右の抽出テキストを見比べるだけで、上から下へ正しい順序の選択可能テキストが含まれているかを即座に確認できます。",
+    "checksHeading": "本ツールの診断項目",
+    "checkItems": [
+      {
+        "lead": "選択可能テキスト vs. スキャン画像：",
+        "body": "1ページあたり40文字未満のPDFを警告します（スキャン書類や画像ソフト書き出しに多い問題）。"
+      },
+      {
+        "lead": "マルチカラム読み取りリスク：",
+        "body": "行内の横方向Xギャップを調べ、自動解析時に別セクションが混ざりやすいサイドバーを検出します。"
+      },
+      {
+        "lead": "連絡先の抽出チェック：",
+        "body": "メールアドレスと電話番号がアイコンや画像ではなく通常の文字として保持されているか確認します。"
+      },
+      {
+        "lead": "主要セクション見出し：",
+        "body": "職務経歴・学歴・スキル・要約/プロフィールといった標準的なアンカー見出しを確認します。"
+      },
+      {
+        "lead": "アイコン・グリフ破損：",
+        "body": "四角に文字化けするUnicode置換文字や私用領域アイコンフォントを検知します。"
+      }
+    ],
+    "fixHeading": "よくあるPDF解析エラーの直し方",
+    "fixItems": [
+      "画像キャンバスからの書き出しではなく、Googleドキュメント・Microsoft Word・LaTeX・LibreOfficeから1カラム構成で直接エクスポートする。",
+      "小さな電話・メール・住所アイコンをテキスト表記（Email:、Tel:）や区切り線（|）に置き換える。",
+      "標準的なフォント（Arial, Calibri, Georgia, Inter, Liberation Sans）を使い、日付形式（MM/YYYY）を統一する。",
+      "抽出したきれいなテキストをそのまま{tool}へ貼り付け、応募先求人票との一致度を確認する。"
+    ],
+    "matcherToolText": "ATSキーワード照合ツール",
+    "faqHeading": "よくある質問",
+    "faqs": [
+      {
+        "q": "PDFファイルはEasyCVLabのサーバーに送信されますか？",
+        "a": "いいえ。ローカルに同梱されたMozilla製オープンソースPDF.jsワーカーを用い、ブラウザのタブ内だけでバイナリ解析を行います。データは外部へ送信されません。"
+      },
+      {
+        "q": "パスワード付きPDFはテストできますか？",
+        "a": "ロックされたPDFは本ツールでは解析できません。企業側ATSもパスワード保護ファイルを自動却下するため、解除した状態で提出してください。"
+      },
+      {
+        "q": "解析スコア100/100なら必ず面接に進めますか？",
+        "a": "いいえ。高スコアはあくまでファイルが技術的に読み取り可能であることを示します。選考通過には求人票に合ったキーワードと定量的な実績が必要です。"
+      }
+    ]
+  }
+}

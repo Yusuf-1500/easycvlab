@@ -2,7 +2,8 @@ export type LocalizedToolSlug =
   | 'cv-photo-cropper'
   | 'salary-to-hourly-converter'
   | 'global-gpa-converter'
-  | 'ats-keyword-matcher';
+  | 'ats-keyword-matcher'
+  | 'pdf-ats-simulator';
 
 export interface PhotoCropperPresetText {
   optionLabel: string;
@@ -312,6 +313,101 @@ export interface AtsMatcherMessages {
     tipsHeading: string;
     tips: { lead: string; body: string }[];
     verbToolText: string;
+    faqHeading: string;
+    faqs: { q: string; a: string }[];
+  };
+}
+
+export interface PdfAtsSimulatorMessages {
+  code: string;
+  slug: 'pdf-ats-simulator';
+  meta: {
+    title: string;
+    description: string;
+    heading: string;
+    summary: string;
+    breadcrumbLabel: string;
+    privacyNote: string;
+    nextStepHeading: string;
+    schemaName: string;
+    schemaDescription: string;
+  };
+  nextSteps: {
+    key: 'ats-keyword-matcher' | 'cv-readability-checker' | 'pdf-dossier-merger';
+    title: string;
+    desc: string;
+  }[];
+  workspace: {
+    dropHeading: string;
+    dropHint: string;
+    chooseBtn: string;
+    sampleBtn: string;
+    resetBtn: string;
+    parsingStatus: string;
+    kpiScoreLabel: string;
+    kpiPagesLabel: string;
+    kpiWordsLabel: string;
+    kpiCharsTemplate: string;
+    kpiLayoutLabel: string;
+    kpiLayoutNoteDefault: string;
+    layoutScannedTitle: string;
+    layoutScannedNote: string;
+    layoutMultiColTitle: string;
+    layoutMultiColNoteTemplate: string;
+    layoutCleanTitle: string;
+    layoutCleanNote: string;
+    checksHeading: string;
+    tagPass: string;
+    tagWarn: string;
+    tagFail: string;
+    humanHeading: string;
+    humanSubDefault: string;
+    prevBtn: string;
+    nextBtn: string;
+    botHeading: string;
+    botSub: string;
+    copyBtn: string;
+    copiedBtn: string;
+    dlBtn: string;
+    pageHeaderTemplate: string;
+    noTextFallback: string;
+    checkScanTitle: string;
+    checkScanFail: string;
+    checkScanPass: string;
+    checkColTitle: string;
+    checkColWarn: string;
+    checkColPass: string;
+    checkEmailTitle: string;
+    checkEmailPass: string;
+    checkEmailFail: string;
+    checkPhoneTitle: string;
+    checkPhonePass: string;
+    checkPhoneWarn: string;
+    checkSectionsTitle: string;
+    checkSectionsDetail: string;
+    summaryBonusNote: string;
+    checkGlyphsTitle: string;
+    checkGlyphsPass: string;
+    checkGlyphsWarn: string;
+    errNotPdf: string;
+    errPassword: string;
+    errReadTemplate: string;
+    sectionKeywords: {
+      experience: string[];
+      education: string[];
+      skills: string[];
+      summary: string[];
+    };
+  };
+  guide: {
+    whyHeading: string;
+    whyP1: string;
+    whyP2: string;
+    checksHeading: string;
+    checkItems: { lead: string; body: string }[];
+    fixHeading: string;
+    fixItems: string[];
+    matcherToolText: string;
     faqHeading: string;
     faqs: { q: string; a: string }[];
   };

@@ -6,6 +6,7 @@ export const LOCALIZED_TOOL_SLUGS: LocalizedToolSlug[] = [
   'salary-to-hourly-converter',
   'global-gpa-converter',
   'ats-keyword-matcher',
+  'pdf-ats-simulator',
 ];
 
 const toolPageModules = import.meta.glob<{ default?: unknown }>(

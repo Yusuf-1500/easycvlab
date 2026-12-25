@@ -1,0 +1,164 @@
+{
+  "code": "tr",
+  "slug": "pdf-ats-simulator",
+  "meta": {
+    "title": "Ücretsiz PDF ATS Simülatörü - ATS Botlarının Ne Okuduğunu Gör",
+    "description": "Herhangi bir PDF CV yükleyerek görsel tasarımı ham ATS metniyle yan yana kıyaslayın. Taranmış PDF, çoklu sütun ve bozuk ikon hatalarını yerel olarak tespit edin.",
+    "heading": "PDF ATS Ayrıştırma Simülatörü",
+    "summary": "Gerçek PDF özgeçmişinizi yükleyerek insan gözünün solda gördüğü tasarımla bir Aday Takip Sisteminin (ATS) sağda okuduğu ham metni karşılaştırın.",
+    "breadcrumbLabel": "PDF ATS Simülatörü",
+    "privacyNote": "%100 yerel pdf.js - PDF dosyanız bu tarayıcı sekmesinden hiç çıkmaz",
+    "nextStepHeading": "Önerilen Sonraki Adım",
+    "schemaName": "PDF ATS Ayrıştırma Simülatörü",
+    "schemaDescription": "PDF özgeçmişinizi tarayıcıda yerel olarak inceleyerek görsel düzeni ATS tarafından çıkarılan ham metinle karşılaştıran; çoklu sütun, tarama ve glif denetimli araç."
+  },
+  "nextSteps": [
+    {
+      "key": "ats-keyword-matcher",
+      "title": "ATS Anahtar Kelime Eşleştirici",
+      "desc": "Çıkarılan PDF metnini gerçek bir iş ilanıyla kıyaslayıp eksik teknik becerileri bulun."
+    },
+    {
+      "key": "cv-readability-checker",
+      "title": "CV Okunabilirlik Denetleyicisi",
+      "desc": "Madde uzunluğu, edilgen girişler, sayısal veriler ve zamir kullanımını denetleyin."
+    },
+    {
+      "key": "pdf-dossier-merger",
+      "title": "Başvuru Dosyası Birleştirici",
+      "desc": "Doğrulanmış CV PDF dosyanızı ön yazı ve diplomalarınızla tek dosyada birleştirin."
+    }
+  ],
+  "workspace": {
+    "dropHeading": "PDF CV dosyanızı buraya bırakın veya seçin",
+    "dropHint": "Tamamen tarayıcı belleğinde PDF.js ile işlenir. Önerilen maks: 20 MB.",
+    "chooseBtn": "PDF Dosyası Seç",
+    "sampleBtn": "Örnek PDF ile Test Et",
+    "resetBtn": "Sıfırla",
+    "parsingStatus": "PDF tarayıcınızda yerel olarak ayrıştırılıyor...",
+    "kpiScoreLabel": "Okunabilirlik Skoru",
+    "kpiPagesLabel": "Algılanan Sayfa",
+    "kpiWordsLabel": "Çıkarılan Kelime",
+    "kpiCharsTemplate": "{chars} karakter",
+    "kpiLayoutLabel": "Düzen Sinyali",
+    "kpiLayoutNoteDefault": "Okuma sırası taraması",
+    "layoutScannedTitle": "Yalnızca Görsel",
+    "layoutScannedNote": "ATS neredeyse hiç metin görmüyor",
+    "layoutMultiColTitle": "Çoklu Sütun Riski",
+    "layoutMultiColNoteTemplate": "{count} bölünmüş satır algılandı",
+    "layoutCleanTitle": "Temiz Akış",
+    "layoutCleanNote": "Çoğunlukla tek sütunlu metin",
+    "checksHeading": "ATS Tanı Kontrolleri",
+    "tagPass": "[GEÇTİ]",
+    "tagWarn": "[KONTROL]",
+    "tagFail": "[SORUN]",
+    "humanHeading": "1. İnsanın Gördüğü",
+    "humanSubDefault": "Görsel PDF önizlemesi",
+    "prevBtn": "Önceki",
+    "nextBtn": "Sonraki",
+    "botHeading": "2. ATS Botunun Okuduğu",
+    "botSub": "Tüm sayfalardan çıkarılan düz metin",
+    "copyBtn": "Metni Kopyala",
+    "copiedBtn": "Kopyalandı!",
+    "dlBtn": ".txt İndir",
+    "pageHeaderTemplate": "--- SAYFA {page} ---",
+    "noTextFallback": "[Bu PDF dosyasından seçilebilir metin çıkarılamadı.]",
+    "checkScanTitle": "Metin Katmanı vs. Tarama",
+    "checkScanFail": "Sayfa başına yalnızca ~{chars} karakter bulundu. Bu dosya taranmış veya düzleştirilmiş görsel PDF gibi görünüyor.",
+    "checkScanPass": "Seçilebilir metin doğrulandı (~{chars} karakter/sayfa).",
+    "checkColTitle": "Sütun Okuma Sırası",
+    "checkColWarn": "Geniş orta sayfa sütun boşluğu olan {count} satır algılandı. Sağdaki okuma sırasını dikkatle inceleyin.",
+    "checkColPass": "Ağır yan yana kenar çubuğu çakışması algılanmadı.",
+    "checkEmailTitle": "Çıkarılan E-posta Adresi",
+    "checkEmailPass": "Düz metin e-posta temiz şekilde algılandı.",
+    "checkEmailFail": "E-posta eksik veya görsel/ikon içine gömülmüş.",
+    "checkPhoneTitle": "Çıkarılan Telefon Numarası",
+    "checkPhonePass": "Çıkarılan metinde telefon dizisi bulundu.",
+    "checkPhoneWarn": "Standart bir telefon numarası kalıbı algılanmadı.",
+    "checkSectionsTitle": "Temel Bölüm Başlıkları",
+    "checkSectionsDetail": "{found}/3 temel bölüm bulundu (Deneyim, Eğitim, Yetkinlikler){summaryNote}.",
+    "summaryBonusNote": " + Özet/Profil",
+    "checkGlyphsTitle": "Bozuk Glifler / İkon Yazı Tipleri",
+    "checkGlyphsPass": "Okunamayan Unicode veya ikon karakteri bulunmadı.",
+    "checkGlyphsWarn": "{count} adet ikon/eşleşmeyen sembol bulundu; ikonları metin etiketleriyle değiştirin.",
+    "errNotPdf": "Lütfen .pdf uzantılı bir dosya seçin.",
+    "errPassword": "Bu PDF parola korumalı. ATS yazılımları kilitli dosyaları açamaz — önce kilitsiz bir kopya dışa aktarın.",
+    "errReadTemplate": "PDF dosyası okunamadı ({msg}). Geçerli ve bozulmamış bir .pdf belgesi olduğundan emin olun.",
+    "sectionKeywords": {
+      "experience": [
+        "deneyim",
+        "iş deneyimi",
+        "tecrübe",
+        "kariyer"
+      ],
+      "education": [
+        "eğitim",
+        "öğrenim",
+        "üniversite"
+      ],
+      "skills": [
+        "yetkinlikler",
+        "beceriler",
+        "yetenekler",
+        "teknolojiler"
+      ],
+      "summary": [
+        "özet",
+        "profil",
+        "hakkımda",
+        "kariyer hedefi"
+      ]
+    }
+  },
+  "guide": {
+    "whyHeading": "Görsel PDF'ler Neden Bazen ATS Sistemlerini Bozar?",
+    "whyP1": "Bir PDF size çok keskin görünürken otomatik işe alım yazılımına boş veya karışık görünebilir. Metni raster görsellere dönüştüren, dekoratif ikon yazı tipleri gömen veya karmaşık çoklu kenar çubuğu kullanan tasarımlar ATS sistemlerinin ilgisiz sütunları tek satırda birleştirmesine, telefon numarasını kaçırmasına veya tarihleri yanlış okumasına yol açar.",
+    "whyP2": "Soldaki görsel sayfayı sağdaki çıkarılan metinle karşılaştırmak, CV'nizin yukarıdan aşağıya temiz sırada seçilebilir metin içerip içermediğini anında gösterir.",
+    "checksHeading": "Tanı Kontrollerimiz Neleri Test Eder?",
+    "checkItems": [
+      {
+        "lead": "Seçilebilir Metin vs. Taranmış Görsel:",
+        "body": "Sayfa başına 40 karakterden az okunabilir metin içeren PDF'leri uyarır (görsel editör çıktıları veya taramalarda yaygındır)."
+      },
+      {
+        "lead": "Çoklu Sütun Okuma Riski:",
+        "body": "Otomatik ayrıştırmada ilgisiz bölümleri karıştırabilecek kenar çubuklarını yakalamak için satırlardaki yatay X boşluklarını tarar."
+      },
+      {
+        "lead": "İletişim Bilgisi Ayrıştırma:",
+        "body": "Geçerli bir e-posta ve telefon numarasının ikon/görsel yerine düz karakter olarak korunduğunu doğrular."
+      },
+      {
+        "lead": "Temel Bölüm Başlıkları:",
+        "body": "Deneyim, Eğitim, Yetkinlikler ve Özet/Profil gibi standart İK çapa başlıklarını kontrol eder."
+      },
+      {
+        "lead": "İkon ve Glif Artıkları:",
+        "body": "Okunamayan kutucuklara dönüşen bozuk Unicode karakterlerini veya özel kullanım alanı ikon fontlarını tespit eder."
+      }
+    ],
+    "fixHeading": "Yaygın PDF Ayrıştırma Sorunları Nasıl Çözülür?",
+    "fixItems": [
+      "Düzleştirilmiş grafik tuvaller yerine doğrudan Google Docs, Microsoft Word, LaTeX veya LibreOffice Writer'dan dışa aktarılmış tek sütunlu düzen kullanın.",
+      "Küçük telefon/e-posta/konum ikonlarını düz etiketlerle (E-posta:, Telefon:) veya temiz dikey çizgilerle değiştirin.",
+      "Standart güvenli yazı tiplerini (Arial, Calibri, Georgia, Inter, Liberation Sans) tercih edin ve tarih biçimini tutarlı tutun (AA/YYYY).",
+      "Temiz metni buradan çıkardıktan sonra hedef iş ilanıyla uyumu ölçmek için doğrudan {tool} içine yapıştırın."
+    ],
+    "matcherToolText": "ATS Anahtar Kelime Eşleştirici",
+    "faqHeading": "Sıkça Sorulan Sorular",
+    "faqs": [
+      {
+        "q": "PDF dosyam EasyCVLab sunucularına yükleniyor mu?",
+        "a": "Hayır. Bu araç PDF baytlarını yalnızca tarayıcı sekmenizde yerel olarak paketlenen Mozilla PDF.js worker ile ayrıştırır. Hiçbir veri bilgisayarınızdan çıkmaz."
+      },
+      {
+        "q": "Parola korumalı PDF'ler test edilebilir mi?",
+        "a": "Parola korumalı PDF'ler burada ayrıştırılamaz — zaten kurumsal ATS portalları kilitli dosyaları otomatik olarak reddettiği için işe alım uzmanlarına da gönderilmemelidir."
+      },
+      {
+        "q": "100/100 okunabilirlik skoru mülakat garantisi verir mi?",
+        "a": "Hayır. Yüksek skor yalnızca PDF dosyanızın teknik olarak okunabilir olduğunu doğrular. Mülakat için ayrıca ilana uyarlanmış anahtar kelimeler ve ölçülebilir başarılar gerekir."
+      }
+    ]
+  }
+}

@@ -1,0 +1,160 @@
+{
+  "code": "en",
+  "slug": "pdf-ats-simulator",
+  "meta": {
+    "title": "Free PDF ATS Parser Simulator - See What ATS Bots Read",
+    "description": "Drop any PDF resume to compare visual layout vs. raw ATS-extracted text. Flags image-only PDFs, multi-column traps, and broken icons locally.",
+    "heading": "PDF ATS Parser Simulator",
+    "summary": "Upload your actual PDF resume to compare what a human recruiter sees on the left against the raw plain text an Applicant Tracking System extracts on the right.",
+    "breadcrumbLabel": "PDF ATS Simulator",
+    "privacyNote": "100% client-side pdf.js - your PDF never leaves this browser tab",
+    "nextStepHeading": "Suggested Next Step",
+    "schemaName": "PDF ATS Parser Simulator",
+    "schemaDescription": "Inspect any PDF resume locally in your browser to compare its visual design side by side against the raw text extracted by ATS bots, including multi-column, scanned-image, and glyph diagnostics."
+  },
+  "nextSteps": [
+    {
+      "key": "ats-keyword-matcher",
+      "title": "ATS Keyword Matcher",
+      "desc": "Paste your extracted PDF text against a real job posting to see missing hard skills."
+    },
+    {
+      "key": "cv-readability-checker",
+      "title": "CV Readability Checker",
+      "desc": "Audit bullet length, passive openers, metrics, and first-person pronouns."
+    },
+    {
+      "key": "pdf-dossier-merger",
+      "title": "Application Dossier Merger",
+      "desc": "Combine your verified CV PDF with your cover letter and diplomas into one file."
+    }
+  ],
+  "workspace": {
+    "dropHeading": "Drop your PDF resume here, or pick a file",
+    "dropHint": "Processed entirely in browser memory using PDF.js. Max recommended: 20 MB.",
+    "chooseBtn": "Choose PDF File",
+    "sampleBtn": "Test with Sample PDF",
+    "resetBtn": "Reset",
+    "parsingStatus": "Parsing PDF locally in your browser...",
+    "kpiScoreLabel": "Parseability Score",
+    "kpiPagesLabel": "Pages Detected",
+    "kpiWordsLabel": "Extracted Words",
+    "kpiCharsTemplate": "{chars} characters",
+    "kpiLayoutLabel": "Layout Signal",
+    "kpiLayoutNoteDefault": "Reading-order scan",
+    "layoutScannedTitle": "Image-Only",
+    "layoutScannedNote": "ATS sees almost zero text",
+    "layoutMultiColTitle": "Multi-Column Risk",
+    "layoutMultiColNoteTemplate": "{count} split lines detected",
+    "layoutCleanTitle": "Clean Flow",
+    "layoutCleanNote": "Mostly single-column text",
+    "checksHeading": "ATS Diagnostic Checks",
+    "tagPass": "[PASS]",
+    "tagWarn": "[CHECK]",
+    "tagFail": "[ISSUE]",
+    "humanHeading": "1. What a Human Sees",
+    "humanSubDefault": "Visual PDF preview",
+    "prevBtn": "Prev",
+    "nextBtn": "Next",
+    "botHeading": "2. What an ATS Bot Reads",
+    "botSub": "Plain text extracted across all pages",
+    "copyBtn": "Copy Text",
+    "copiedBtn": "Copied!",
+    "dlBtn": "Download .txt",
+    "pageHeaderTemplate": "--- PAGE {page} ---",
+    "noTextFallback": "[No selectable text could be extracted from this PDF.]",
+    "checkScanTitle": "Text Layer vs. Scan",
+    "checkScanFail": "Only ~{chars} characters/page found. This looks like a scanned or flattened image PDF.",
+    "checkScanPass": "Selectable text verified (~{chars} chars/page).",
+    "checkColTitle": "Column Reading Order",
+    "checkColWarn": "Detected {count} rows with wide mid-page column gaps. Verify right-hand reading order closely.",
+    "checkColPass": "No heavy side-by-side sidebar collisions detected.",
+    "checkEmailTitle": "Email Address Extracted",
+    "checkEmailPass": "Plain-text email detected cleanly.",
+    "checkEmailFail": "Email missing or embedded as an image/icon.",
+    "checkPhoneTitle": "Phone Number Extracted",
+    "checkPhonePass": "Phone sequence detected in extracted text.",
+    "checkPhoneWarn": "No standard phone pattern detected.",
+    "checkSectionsTitle": "Core Section Headings",
+    "checkSectionsDetail": "Found {found}/3 core sections (Experience, Education, Skills){summaryNote}.",
+    "summaryBonusNote": " + Summary/Profile",
+    "checkGlyphsTitle": "Broken Glyphs / Icon Fonts",
+    "checkGlyphsPass": "Zero unreadable Unicode/icon placeholders found.",
+    "checkGlyphsWarn": "{count} icon/unmapped symbol character(s) found; replace icons with text labels.",
+    "errNotPdf": "Please select a .pdf file.",
+    "errPassword": "This PDF is password-protected. ATS software cannot open locked files — export an unlocked copy first.",
+    "errReadTemplate": "Could not read PDF file ({msg}). Make sure it is a valid, uncorrupted .pdf document.",
+    "sectionKeywords": {
+      "experience": [
+        "experience",
+        "employment",
+        "work history"
+      ],
+      "education": [
+        "education",
+        "academic"
+      ],
+      "skills": [
+        "skills",
+        "competencies",
+        "technologies"
+      ],
+      "summary": [
+        "summary",
+        "profile",
+        "objective"
+      ]
+    }
+  },
+  "guide": {
+    "whyHeading": "Why Visual PDFs Sometimes Break ATS Parsers",
+    "whyP1": "A PDF can look crisp to your eyes while appearing blank or scrambled to automated hiring software. Export tools that flatten text into raster images, embed decorative icon fonts, or draw text inside complex multi-column sidebars often cause applicant tracking systems to merge unrelated columns onto a single line, miss phone numbers, or misread employment dates.",
+    "whyP2": "Comparing the rendered page on the left against the extracted text on the right instantly reveals whether your CV contains true selectable text in clean top-to-bottom reading order.",
+    "checksHeading": "What Our Diagnostic Checks Test",
+    "checkItems": [
+      {
+        "lead": "Selectable Text vs. Scanned Image:",
+        "body": "Flags PDFs containing fewer than 40 readable characters per page (common when exporting from image editors or scanning paper)."
+      },
+      {
+        "lead": "Multi-Column Reading Risk:",
+        "body": "Inspects horizontal X-gaps across lines to catch sidebars that may interleave unrelated sections during automated parsing."
+      },
+      {
+        "lead": "Contact Parsing:",
+        "body": "Verifies that a valid email address and phone-like sequence are preserved as plain characters rather than icons or header images."
+      },
+      {
+        "lead": "Core Section Headings:",
+        "body": "Checks for standard recruiter anchor labels such as Experience, Education, Skills, and Summary / Profile."
+      },
+      {
+        "lead": "Icon & Glyph Artifacts:",
+        "body": "Detects broken Unicode replacement characters or private-use icon fonts that turn into unreadable squares."
+      }
+    ],
+    "fixHeading": "How to Fix Common PDF Parsing Issues",
+    "fixItems": [
+      "Use a single-column layout exported directly from Google Docs, Microsoft Word, LaTeX, or LibreOffice Writer rather than flattened graphic canvases.",
+      "Replace tiny phone/email/location icons with plain labels (Email:, Phone:) or clean pipe dividers.",
+      "Stick to standard web-safe fonts (Arial, Calibri, Georgia, Inter, Liberation Sans) and keep dates consistent (MM/YYYY).",
+      "After extracting clean text here, paste it straight into our {tool} to check overlap against your target job posting."
+    ],
+    "matcherToolText": "ATS Keyword Matcher",
+    "faqHeading": "Frequently Asked Questions",
+    "faqs": [
+      {
+        "q": "Is my PDF uploaded to EasyCVLab servers?",
+        "a": "No. This tool parses PDF binary bytes strictly inside your browser tab via Mozilla's open-source PDF.js worker bundled locally. Nothing leaves your computer."
+      },
+      {
+        "q": "Can it test password-protected PDFs?",
+        "a": "Password-protected PDFs cannot be parsed here — and should never be sent to recruiters either, because enterprise ATS portals automatically reject locked files."
+      },
+      {
+        "q": "Does a 100/100 parseability score guarantee a job interview?",
+        "a": "No. A strong score simply confirms your PDF file is technically readable. You still need tailored keywords, clear role relevance, and measurable achievement bullets to earn interviews."
+      }
+    ]
+  }
+}

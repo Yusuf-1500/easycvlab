@@ -14,6 +14,7 @@ const LOCALIZED_TOOL_SLUGS = [
   'salary-to-hourly-converter',
   'global-gpa-converter',
   'ats-keyword-matcher',
+  'pdf-ats-simulator',
 ];
 const ORIGIN = 'https://www.easycvlab.com';
 
@@ -23,6 +24,7 @@ const VARIABLE_STRING_ARRAY_PATHS = new Set([
   'root.workspace.sectionKeywords.experience',
   'root.workspace.sectionKeywords.education',
   'root.workspace.sectionKeywords.skills',
+  'root.workspace.sectionKeywords.summary',
 ]);
 
 const errors = [];
@@ -216,6 +218,30 @@ for (const slug of LOCALIZED_TOOL_SLUGS) {
       }
       if (!parsed.guide?.tips?.[3]?.body?.includes('{tool}')) {
         errors.push(`[PLACEHOLDER] tool-pages/${slug}/${f} guide.tips[3].body icinde {tool} olmali`);
+      }
+    }
+    if (slug === 'pdf-ats-simulator') {
+      const w = parsed.workspace ?? {};
+      const singleChecks = [
+        ['kpiCharsTemplate', '{chars}'],
+        ['layoutMultiColNoteTemplate', '{count}'],
+        ['pageHeaderTemplate', '{page}'],
+        ['checkScanFail', '{chars}'],
+        ['checkScanPass', '{chars}'],
+        ['checkColWarn', '{count}'],
+        ['checkGlyphsWarn', '{count}'],
+        ['errReadTemplate', '{msg}'],
+      ];
+      for (const [key, tok] of singleChecks) {
+        if (!w[key]?.includes(tok)) {
+          errors.push(`[PLACEHOLDER] tool-pages/${slug}/${f} workspace.${key} icinde ${tok} olmali`);
+        }
+      }
+      if (!w.checkSectionsDetail?.includes('{found}') || !w.checkSectionsDetail?.includes('{summaryNote}')) {
+        errors.push(`[PLACEHOLDER] tool-pages/${slug}/${f} checkSectionsDetail icinde {found}/{summaryNote} olmali`);
+      }
+      if (!parsed.guide?.fixItems?.[3]?.includes('{tool}')) {
+        errors.push(`[PLACEHOLDER] tool-pages/${slug}/${f} guide.fixItems[3] icinde {tool} olmali`);
       }
     }
   });

@@ -1,0 +1,161 @@
+{
+  "code": "pt",
+  "slug": "pdf-ats-simulator",
+  "meta": {
+    "title": "Simulador ATS de PDF Grátis - Veja o que os Bots Leem",
+    "description": "Envie qualquer currículo em PDF para comparar o layout visual com o texto bruto extraído por ATS. Detecta PDFs de imagem, múltiplas colunas e ícones quebrados localmente.",
+    "heading": "Simulador de Leitura ATS para PDF",
+    "summary": "Envie seu currículo em PDF real para comparar à esquerda o que o recrutador vê e à direita o texto simples extraído por um sistema ATS.",
+    "breadcrumbLabel": "Simulador ATS PDF",
+    "privacyNote": "pdf.js 100% local - seu PDF nunca sai desta aba do navegador",
+    "nextStepHeading": "Próximo passo sugerido",
+    "schemaName": "Simulador de Leitura ATS para PDF",
+    "schemaDescription": "Inspecione qualquer currículo PDF localmente no navegador comparando design visual e texto bruto ATS com diagnósticos de colunas, digitalização e glifos."
+  },
+  "nextSteps": [
+    {
+      "key": "ats-keyword-matcher",
+      "title": "Comparador ATS de Palavras-chave",
+      "desc": "Compare o texto extraído do seu PDF com uma vaga real para ver habilidades ausentes."
+    },
+    {
+      "key": "cv-readability-checker",
+      "title": "Verificador de Legibilidade CV",
+      "desc": "Revise tamanho dos tópicos, voz passiva, métricas e pronomes pessoais."
+    },
+    {
+      "key": "pdf-dossier-merger",
+      "title": "Unificador de Dossiê PDF",
+      "desc": "Junte seu currículo verificado com carta de apresentação e diplomas em um único arquivo."
+    }
+  ],
+  "workspace": {
+    "dropHeading": "Solte seu currículo em PDF aqui ou selecione um arquivo",
+    "dropHint": "Processado integralmente na memória do navegador via PDF.js. Máx. recomendado: 20 MB.",
+    "chooseBtn": "Escolher arquivo PDF",
+    "sampleBtn": "Testar com PDF de exemplo",
+    "resetBtn": "Redefinir",
+    "parsingStatus": "Analisando PDF localmente no navegador...",
+    "kpiScoreLabel": "Nota de leitura",
+    "kpiPagesLabel": "Páginas detectadas",
+    "kpiWordsLabel": "Palavras extraídas",
+    "kpiCharsTemplate": "{chars} caracteres",
+    "kpiLayoutLabel": "Sinal de layout",
+    "kpiLayoutNoteDefault": "Varredura da ordem de leitura",
+    "layoutScannedTitle": "Somente imagem",
+    "layoutScannedNote": "O ATS enxerga quase zero texto",
+    "layoutMultiColTitle": "Risco multicolunas",
+    "layoutMultiColNoteTemplate": "{count} linhas divididas detectadas",
+    "layoutCleanTitle": "Fluxo limpo",
+    "layoutCleanNote": "Texto majoritariamente em coluna única",
+    "checksHeading": "Diagnósticos ATS",
+    "tagPass": "[OK]",
+    "tagWarn": "[REVISAR]",
+    "tagFail": "[PROBLEMA]",
+    "humanHeading": "1. O que uma pessoa vê",
+    "humanSubDefault": "Prévia visual do PDF",
+    "prevBtn": "Ant.",
+    "nextBtn": "Próx.",
+    "botHeading": "2. O que um robô ATS lê",
+    "botSub": "Texto simples extraído de todas as páginas",
+    "copyBtn": "Copiar texto",
+    "copiedBtn": "Copiado!",
+    "dlBtn": "Baixar .txt",
+    "pageHeaderTemplate": "--- PÁGINA {page} ---",
+    "noTextFallback": "[Nenhum texto selecionável pôde ser extraído deste PDF.]",
+    "checkScanTitle": "Camada de texto vs. digitalização",
+    "checkScanFail": "Apenas ~{chars} caracteres/página encontrados. Parece um PDF digitalizado ou convertido em imagem.",
+    "checkScanPass": "Texto selecionável confirmado (~{chars} caract./página).",
+    "checkColTitle": "Ordem de leitura das colunas",
+    "checkColWarn": "Detectadas {count} linhas com amplo espaço entre colunas. Revise com atenção a ordem de leitura à direita.",
+    "checkColPass": "Nenhuma colisão grave de barras laterais detectada.",
+    "checkEmailTitle": "E-mail extraído",
+    "checkEmailPass": "E-mail em texto simples identificado corretamente.",
+    "checkEmailFail": "E-mail ausente ou embutido como imagem/ícone.",
+    "checkPhoneTitle": "Telefone extraído",
+    "checkPhonePass": "Sequência de telefone detectada no texto extraído.",
+    "checkPhoneWarn": "Nenhum padrão telefônico comum detectado.",
+    "checkSectionsTitle": "Títulos das seções principais",
+    "checkSectionsDetail": "Encontradas {found}/3 seções principais (Experiência, Formação, Habilidades){summaryNote}.",
+    "summaryBonusNote": " + Resumo/Perfil",
+    "checkGlyphsTitle": "Glifos quebrados / fontes de ícones",
+    "checkGlyphsPass": "Zero caracteres Unicode ilegíveis ou marcadores de ícones.",
+    "checkGlyphsWarn": "{count} caractere(s)/ícone(s) sem mapeamento encontrado(s); troque ícones por texto.",
+    "errNotPdf": "Selecione um arquivo .pdf.",
+    "errPassword": "Este PDF está protegido por senha. Softwares ATS não abrem arquivos bloqueados — exporte uma cópia sem senha.",
+    "errReadTemplate": "Não foi possível ler o arquivo PDF ({msg}). Verifique se é um .pdf válido e não corrompido.",
+    "sectionKeywords": {
+      "experience": [
+        "experiência",
+        "histórico profissional"
+      ],
+      "education": [
+        "formação",
+        "educação",
+        "graduação"
+      ],
+      "skills": [
+        "habilidades",
+        "competências",
+        "conhecimentos",
+        "ferramentas"
+      ],
+      "summary": [
+        "resumo",
+        "perfil",
+        "objetivo"
+      ]
+    }
+  },
+  "guide": {
+    "whyHeading": "Por que PDFs visuais às vezes falham no ATS",
+    "whyP1": "Um PDF pode parecer nítido para você e ficar em branco ou embaralhado para o software de triagem. Ferramentas que transformam texto em imagem, usam fontes de ícones decorativos ou desenham barras laterais complexas costumam fazer o ATS misturar colunas na mesma linha, perder telefones ou ler datas erradas.",
+    "whyP2": "Comparar a página renderizada à esquerda com o texto extraído à direita mostra imediatamente se o currículo possui texto selecionável em ordem limpa de cima para baixo.",
+    "checksHeading": "O que nossos diagnósticos testam",
+    "checkItems": [
+      {
+        "lead": "Texto selecionável vs. imagem digitalizada:",
+        "body": "Sinaliza PDFs com menos de 40 caracteres legíveis por página (comum em editores gráficos ou digitalizações)."
+      },
+      {
+        "lead": "Risco de leitura em colunas:",
+        "body": "Analisa espaços horizontais X nas linhas para detectar barras laterais que possam misturar seções."
+      },
+      {
+        "lead": "Extração de contato:",
+        "body": "Confirma que e-mail e telefone permanecem como caracteres simples e não como ícones ou imagens."
+      },
+      {
+        "lead": "Seções principais:",
+        "body": "Verifica rótulos padrão como Experiência, Formação, Habilidades e Resumo / Perfil."
+      },
+      {
+        "lead": "Artefatos de ícones e glifos:",
+        "body": "Detecta caracteres de substituição Unicode ou fontes de ícones que viram quadrados ilegíveis."
+      }
+    ],
+    "fixHeading": "Como corrigir problemas comuns em PDF",
+    "fixItems": [
+      "Use layout de coluna única exportado diretamente do Google Docs, Microsoft Word, LaTeX ou LibreOffice Writer.",
+      "Substitua pequenos ícones de contato por rótulos em texto (E-mail:, Tel.:) ou barras verticais limpas.",
+      "Prefira fontes padrão (Arial, Calibri, Georgia, Inter, Liberation Sans) e datas consistentes (MM/AAAA).",
+      "Após extrair o texto limpo aqui, cole-o direto no nosso {tool} para medir a aderência à vaga."
+    ],
+    "matcherToolText": "Comparador ATS de Palavras-chave",
+    "faqHeading": "Perguntas frequentes",
+    "faqs": [
+      {
+        "q": "Meu PDF é enviado para servidores do EasyCVLab?",
+        "a": "Não. Os bytes do PDF são lidos estritamente na aba do navegador usando o worker PDF.js da Mozilla empacotado localmente. Nada sai do seu computador."
+      },
+      {
+        "q": "Funciona com PDFs protegidos por senha?",
+        "a": "PDFs bloqueados não podem ser analisados aqui — e também não devem ser enviados a recrutadores, pois portais ATS rejeitam arquivos travados automaticamente."
+      },
+      {
+        "q": "Uma nota 100/100 garante entrevista?",
+        "a": "Não. Uma nota alta confirma apenas que o arquivo é tecnicamente legível; palavras-chave alinhadas e resultados mensuráveis continuam decisivos."
+      }
+    ]
+  }
+}

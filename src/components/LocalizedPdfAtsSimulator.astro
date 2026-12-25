@@ -1,0 +1,753 @@
+---
+import ToolLayout from '../layouts/ToolLayout.astro';
+import { SITE } from '../data/site';
+import { getToolPageHref, getToolPageMessages } from '../i18n/toolPages';
+import type { Locale } from '../i18n/config';
+import type { PdfAtsSimulatorMessages } from '../i18n/toolPagesTypes';
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const m = getToolPageMessages<PdfAtsSimulatorMessages>('pdf-ats-simulator', locale);
+const isDefault = locale === 'en';
+const pageUrl = isDefault
+  ? `${SITE.url}/tools/pdf-ats-simulator/`
+  : `${SITE.url}/${locale}/tools/pdf-ats-simulator/`;
+
+const schema = {
+  '@context': 'https://schema.org',
+  '@type': 'SoftwareApplication',
+  name: m.meta.schemaName,
+  applicationCategory: 'BusinessApplication',
+  operatingSystem: 'Any (Web Browser)',
+  inLanguage: locale,
+  offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
+  url: pageUrl,
+  description: m.meta.schemaDescription,
+};
+
+const nextSteps = m.nextSteps.map((s) => ({
+  title: s.title,
+  desc: s.desc,
+  href: getToolPageHref(s.key, locale),
+}));
+
+const matcherHref = getToolPageHref('ats-keyword-matcher', locale);
+
+const splitOne = (text: string, token: string): [string, string] | null => {
+  const idx = text.indexOf(token);
+  if (idx === -1) return null;
+  return [text.slice(0, idx), text.slice(idx + token.length)];
+};
+
+const clientI18n = {
+  locale,
+  parsingStatus: m.workspace.parsingStatus,
+  kpiCharsTemplate: m.workspace.kpiCharsTemplate,
+  layoutScannedTitle: m.workspace.layoutScannedTitle,
+  layoutScannedNote: m.workspace.layoutScannedNote,
+  layoutMultiColTitle: m.workspace.layoutMultiColTitle,
+  layoutMultiColNoteTemplate: m.workspace.layoutMultiColNoteTemplate,
+  layoutCleanTitle: m.workspace.layoutCleanTitle,
+  layoutCleanNote: m.workspace.layoutCleanNote,
+  tagPass: m.workspace.tagPass,
+  tagWarn: m.workspace.tagWarn,
+  tagFail: m.workspace.tagFail,
+  copyBtn: m.workspace.copyBtn,
+  copiedBtn: m.workspace.copiedBtn,
+  pageHeaderTemplate: m.workspace.pageHeaderTemplate,
+  noTextFallback: m.workspace.noTextFallback,
+  checkScanTitle: m.workspace.checkScanTitle,
+  checkScanFail: m.workspace.checkScanFail,
+  checkScanPass: m.workspace.checkScanPass,
+  checkColTitle: m.workspace.checkColTitle,
+  checkColWarn: m.workspace.checkColWarn,
+  checkColPass: m.workspace.checkColPass,
+  checkEmailTitle: m.workspace.checkEmailTitle,
+  checkEmailPass: m.workspace.checkEmailPass,
+  checkEmailFail: m.workspace.checkEmailFail,
+  checkPhoneTitle: m.workspace.checkPhoneTitle,
+  checkPhonePass: m.workspace.checkPhonePass,
+  checkPhoneWarn: m.workspace.checkPhoneWarn,
+  checkSectionsTitle: m.workspace.checkSectionsTitle,
+  checkSectionsDetail: m.workspace.checkSectionsDetail,
+  summaryBonusNote: m.workspace.summaryBonusNote,
+  checkGlyphsTitle: m.workspace.checkGlyphsTitle,
+  checkGlyphsPass: m.workspace.checkGlyphsPass,
+  checkGlyphsWarn: m.workspace.checkGlyphsWarn,
+  errNotPdf: m.workspace.errNotPdf,
+  errPassword: m.workspace.errPassword,
+  errReadTemplate: m.workspace.errReadTemplate,
+  sectionKeywords: m.workspace.sectionKeywords,
+};
+---
+
+<ToolLayout
+  lang={locale}
+  title={m.meta.title}
+  description={m.meta.description}
+  heading={m.meta.heading}
+  summary={m.meta.summary}
+  breadcrumbLabel={m.meta.breadcrumbLabel}
+  privacyNote={m.meta.privacyNote}
+  nextStepHeading={m.meta.nextStepHeading}
+  nextSteps={nextSteps}
+  schema={schema}
+>
+  <div slot="workspace" class="space-y-6">
+    <div
+      id="pdf-dropzone"
+      class="flex flex-col items-center justify-center rounded-2xl border-2 border-dashed border-slate-300 bg-white px-6 py-10 text-center transition hover:border-blue-400 hover:bg-blue-50/20"
+    >
+      <svg class="h-10 w-10 text-blue-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+        <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+        <path d="M14 2v6h6"></path>
+        <path d="M12 18v-6"></path>
+        <path d="m9 15 3-3 3 3"></path>
+      </svg>
+      <p class="mt-3 text-base font-bold text-slate-900">{m.workspace.dropHeading}</p>
+      <p class="mt-1 text-xs text-slate-500">{m.workspace.dropHint}</p>
+      <div class="mt-5 flex flex-wrap justify-center gap-3">
+        <label for="pdf-file-input" class="cursor-pointer rounded-lg bg-blue-600 px-5 py-2.5 text-sm font-semibold text-white shadow-xs hover:bg-blue-700 transition">
+          {m.workspace.chooseBtn}
+        </label>
+        <input id="pdf-file-input" type="file" accept="application/pdf,.pdf" class="sr-only" />
+        <button id="pdf-sample-btn" type="button" class="cursor-pointer rounded-lg border border-slate-300 bg-white px-4 py-2.5 text-sm font-semibold text-slate-700 hover:bg-slate-50 transition">
+          {m.workspace.sampleBtn}
+        </button>
+        <button id="pdf-reset-btn" type="button" class="hidden cursor-pointer rounded-lg border border-slate-200 bg-white px-4 py-2.5 text-sm font-medium text-slate-500 hover:text-slate-800 transition">
+          {m.workspace.resetBtn}
+        </button>
+      </div>
+      <p id="pdf-status" class="mt-3 hidden text-xs font-semibold text-slate-600"></p>
+      <p id="pdf-error" class="mt-3 hidden rounded-lg bg-rose-50 px-3 py-2 text-xs font-semibold text-rose-700 ring-1 ring-rose-200"></p>
+    </div>
+
+    <div id="pdf-results" class="hidden space-y-6">
+      <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+        <div class="rounded-xl border border-slate-200 bg-white p-5 shadow-xs">
+          <p class="text-[11px] font-bold uppercase tracking-wider text-slate-500">{m.workspace.kpiScoreLabel}</p>
+          <p id="kpi-score" dir="ltr" class="mt-1.5 inline-block text-3xl font-extrabold text-slate-900">0/100</p>
+          <div class="mt-2 h-2 w-full overflow-hidden rounded-full bg-slate-100">
+            <div id="kpi-score-bar" class="h-full rounded-full bg-blue-600 transition-all duration-300" style="width: 0%"></div>
+          </div>
+        </div>
+        <div class="rounded-xl border border-slate-200 bg-white p-5 shadow-xs">
+          <p class="text-[11px] font-bold uppercase tracking-wider text-slate-500">{m.workspace.kpiPagesLabel}</p>
+          <p id="kpi-pages" dir="ltr" class="mt-1.5 inline-block text-3xl font-extrabold text-slate-900">0</p>
+          <p id="kpi-size" dir="ltr" class="mt-1 text-xs text-slate-500">0 KB</p>
+        </div>
+        <div class="rounded-xl border border-slate-200 bg-white p-5 shadow-xs">
+          <p class="text-[11px] font-bold uppercase tracking-wider text-slate-500">{m.workspace.kpiWordsLabel}</p>
+          <p id="kpi-words" dir="ltr" class="mt-1.5 inline-block text-3xl font-extrabold text-slate-900">0</p>
+          <p id="kpi-chars" class="mt-1 text-xs text-slate-500">0</p>
+        </div>
+        <div class="rounded-xl border border-slate-200 bg-white p-5 shadow-xs">
+          <p class="text-[11px] font-bold uppercase tracking-wider text-slate-500">{m.workspace.kpiLayoutLabel}</p>
+          <p id="kpi-layout" class="mt-1.5 text-lg font-extrabold text-slate-900">-</p>
+          <p id="kpi-layout-note" class="mt-1 text-xs text-slate-500">{m.workspace.kpiLayoutNoteDefault}</p>
+        </div>
+      </div>
+
+      <div class="rounded-xl border border-slate-200 bg-white p-5 shadow-xs">
+        <p class="text-xs font-bold uppercase tracking-wider text-slate-500">{m.workspace.checksHeading}</p>
+        <div id="pdf-checks" class="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-3"></div>
+      </div>
+
+      <div class="grid gap-6 lg:grid-cols-2">
+        <div class="flex flex-col rounded-xl border border-slate-200 bg-white p-5 shadow-xs">
+          <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-100 pb-3">
+            <div>
+              <h2 class="text-sm font-bold text-slate-900">{m.workspace.humanHeading}</h2>
+              <p id="pdf-filename" dir="ltr" class="text-[11px] text-slate-500">{m.workspace.humanSubDefault}</p>
+            </div>
+            <div class="flex items-center gap-2">
+              <button id="pdf-prev-page" type="button" class="cursor-pointer rounded-md border border-slate-200 px-2.5 py-1 text-xs font-semibold text-slate-700 hover:bg-slate-50 disabled:opacity-40">
+                {m.workspace.prevBtn}
+              </button>
+              <span id="pdf-page-indicator" dir="ltr" class="text-xs font-semibold text-slate-600">1 / 1</span>
+              <button id="pdf-next-page" type="button" class="cursor-pointer rounded-md border border-slate-200 px-2.5 py-1 text-xs font-semibold text-slate-700 hover:bg-slate-50 disabled:opacity-40">
+                {m.workspace.nextBtn}
+              </button>
+            </div>
+          </div>
+          <div class="mt-4 flex flex-1 items-start justify-center overflow-auto rounded-lg border border-slate-200 bg-slate-100 p-3">
+            <canvas id="pdf-canvas" class="max-w-full rounded bg-white shadow-sm"></canvas>
+          </div>
+        </div>
+
+        <div class="flex flex-col rounded-xl border border-slate-200 bg-white p-5 shadow-xs">
+          <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-100 pb-3">
+            <div>
+              <h2 class="text-sm font-bold text-slate-900">{m.workspace.botHeading}</h2>
+              <p class="text-[11px] text-slate-500">{m.workspace.botSub}</p>
+            </div>
+            <div class="flex gap-2">
+              <button id="pdf-copy-btn" type="button" class="cursor-pointer rounded-md bg-blue-600 px-3 py-1.5 text-xs font-semibold text-white hover:bg-blue-700 transition">
+                {m.workspace.copyBtn}
+              </button>
+              <button id="pdf-dl-btn" type="button" class="cursor-pointer rounded-md border border-slate-300 bg-white px-3 py-1.5 text-xs font-semibold text-slate-700 hover:bg-slate-50 transition">
+                {m.workspace.dlBtn}
+              </button>
+            </div>
+          </div>
+          <pre id="pdf-extracted" dir="auto" class="mt-4 max-h-[620px] flex-1 overflow-auto whitespace-pre-wrap rounded-lg border border-slate-200 bg-slate-50 p-4 font-mono text-xs leading-relaxed text-slate-800"></pre>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div slot="guide" class="space-y-8">
+    <section>
+      <h2 class="text-2xl font-bold text-slate-900">{m.guide.whyHeading}</h2>
+      <p class="mt-2">{m.guide.whyP1}</p>
+      <p class="mt-2">{m.guide.whyP2}</p>
+    </section>
+
+    <section>
+      <h2 class="text-2xl font-bold text-slate-900">{m.guide.checksHeading}</h2>
+      <ul class="mt-3 list-disc space-y-2 ps-5">
+        {m.guide.checkItems.map((item) => (
+          <li><strong>{item.lead}</strong> {item.body}</li>
+        ))}
+      </ul>
+    </section>
+
+    <section>
+      <h2 class="text-2xl font-bold text-slate-900">{m.guide.fixHeading}</h2>
+      <ul class="mt-3 list-disc space-y-2 ps-5">
+        {m.guide.fixItems.map((item) => {
+          const parts = splitOne(item, '{tool}');
+          return (
+            <li>
+              {parts ? (
+                <>
+                  {parts[0]}
+                  <a href={matcherHref} class="font-semibold text-blue-600 underline">{m.guide.matcherToolText}</a>
+                  {parts[1]}
+                </>
+              ) : (
+                item
+              )}
+            </li>
+          );
+        })}
+      </ul>
+    </section>
+
+    <section>
+      <h2 class="text-2xl font-bold text-slate-900">{m.guide.faqHeading}</h2>
+      <div class="mt-4 space-y-3">
+        {m.guide.faqs.map((faq) => (
+          <details class="rounded-xl border border-slate-200 bg-white p-4">
+            <summary class="cursor-pointer font-bold text-slate-900">{faq.q}</summary>
+            <p class="mt-2 text-sm text-slate-600">{faq.a}</p>
+          </details>
+        ))}
+      </div>
+    </section>
+  </div>
+
+  <script type="application/json" id="pdf-i18n" set:html={JSON.stringify(clientI18n).replaceAll('<', '\\u003c')} />
+
+  <script>
+    import * as pdfjsLib from 'pdfjs-dist';
+    import workerUrl from 'pdfjs-dist/build/pdf.worker.min.mjs?url';
+    import { PDFDocument, StandardFonts, rgb } from 'pdf-lib';
+
+    pdfjsLib.GlobalWorkerOptions.workerSrc = workerUrl;
+
+    interface PdfI18n {
+      locale: string;
+      parsingStatus: string;
+      kpiCharsTemplate: string;
+      layoutScannedTitle: string;
+      layoutScannedNote: string;
+      layoutMultiColTitle: string;
+      layoutMultiColNoteTemplate: string;
+      layoutCleanTitle: string;
+      layoutCleanNote: string;
+      tagPass: string;
+      tagWarn: string;
+      tagFail: string;
+      copyBtn: string;
+      copiedBtn: string;
+      pageHeaderTemplate: string;
+      noTextFallback: string;
+      checkScanTitle: string;
+      checkScanFail: string;
+      checkScanPass: string;
+      checkColTitle: string;
+      checkColWarn: string;
+      checkColPass: string;
+      checkEmailTitle: string;
+      checkEmailPass: string;
+      checkEmailFail: string;
+      checkPhoneTitle: string;
+      checkPhonePass: string;
+      checkPhoneWarn: string;
+      checkSectionsTitle: string;
+      checkSectionsDetail: string;
+      summaryBonusNote: string;
+      checkGlyphsTitle: string;
+      checkGlyphsPass: string;
+      checkGlyphsWarn: string;
+      errNotPdf: string;
+      errPassword: string;
+      errReadTemplate: string;
+      sectionKeywords: {
+        experience: string[];
+        education: string[];
+        skills: string[];
+        summary: string[];
+      };
+    }
+
+    const i18nEl = document.getElementById('pdf-i18n');
+    const i18n = JSON.parse(i18nEl?.textContent || '{}') as PdfI18n;
+    const rawLocale = i18n.locale || 'en';
+    const numLocale = rawLocale === 'ar' ? 'ar-u-nu-latn' : rawLocale;
+
+    const fmtNum = (val: number) => {
+      try {
+        return new Intl.NumberFormat(numLocale, { numberingSystem: 'latn' }).format(val);
+      } catch {
+        return val.toLocaleString('en-US');
+      }
+    };
+
+    const CJK_RX = /[\u3040-\u30FF\u4E00-\u9FFF]/;
+    const hasJaSegmenter =
+      rawLocale === 'ja' && typeof Intl !== 'undefined' && 'Segmenter' in Intl;
+    const jaSegmenter = hasJaSegmenter
+      ? new (Intl as unknown as { Segmenter: new (loc: string, opts: { granularity: string }) => { segment: (s: string) => Iterable<{ segment: string; isWordLike?: boolean }> } }).Segmenter('ja', { granularity: 'word' })
+      : null;
+
+    const countWords = (text: string): number => {
+      if (jaSegmenter && CJK_RX.test(text)) {
+        let count = 0;
+        for (const seg of jaSegmenter.segment(text)) {
+          if (seg.isWordLike) count++;
+        }
+        return count;
+      }
+      return text.split(/\s+/).filter(Boolean).length;
+    };
+
+    type PdfDocHandle = Awaited<ReturnType<typeof pdfjsLib.getDocument>['promise']>;
+
+    const dropzone = document.getElementById('pdf-dropzone') as HTMLDivElement;
+    const fileInput = document.getElementById('pdf-file-input') as HTMLInputElement;
+    const sampleBtn = document.getElementById('pdf-sample-btn') as HTMLButtonElement;
+    const resetBtn = document.getElementById('pdf-reset-btn') as HTMLButtonElement;
+    const statusEl = document.getElementById('pdf-status') as HTMLParagraphElement;
+    const errorEl = document.getElementById('pdf-error') as HTMLParagraphElement;
+    const resultsEl = document.getElementById('pdf-results') as HTMLDivElement;
+
+    const kpiScore = document.getElementById('kpi-score') as HTMLParagraphElement;
+    const kpiScoreBar = document.getElementById('kpi-score-bar') as HTMLDivElement;
+    const kpiPages = document.getElementById('kpi-pages') as HTMLParagraphElement;
+    const kpiSize = document.getElementById('kpi-size') as HTMLParagraphElement;
+    const kpiWords = document.getElementById('kpi-words') as HTMLParagraphElement;
+    const kpiChars = document.getElementById('kpi-chars') as HTMLParagraphElement;
+    const kpiLayout = document.getElementById('kpi-layout') as HTMLParagraphElement;
+    const kpiLayoutNote = document.getElementById('kpi-layout-note') as HTMLParagraphElement;
+    const checksEl = document.getElementById('pdf-checks') as HTMLDivElement;
+
+    const filenameEl = document.getElementById('pdf-filename') as HTMLParagraphElement;
+    const canvasEl = document.getElementById('pdf-canvas') as HTMLCanvasElement;
+    const prevBtn = document.getElementById('pdf-prev-page') as HTMLButtonElement;
+    const nextBtn = document.getElementById('pdf-next-page') as HTMLButtonElement;
+    const pageIndicator = document.getElementById('pdf-page-indicator') as HTMLSpanElement;
+
+    const extractedEl = document.getElementById('pdf-extracted') as HTMLPreElement;
+    const copyBtn = document.getElementById('pdf-copy-btn') as HTMLButtonElement;
+    const dlBtn = document.getElementById('pdf-dl-btn') as HTMLButtonElement;
+
+    let currentPdf: PdfDocHandle | null = null;
+    let currentPage = 1;
+    let lastExtractedText = '';
+
+    const formatBytes = (bytes: number) => {
+      if (bytes < 1024) return `${bytes} B`;
+      if (bytes < 1024 * 1024) return `${(bytes / 1024).toFixed(1)} KB`;
+      return `${(bytes / (1024 * 1024)).toFixed(2)} MB`;
+    };
+
+    const showError = (msg: string) => {
+      errorEl.textContent = msg;
+      errorEl.classList.remove('hidden');
+      statusEl.classList.add('hidden');
+    };
+
+    const addCheck = (label: string, state: 'pass' | 'warn' | 'fail', detail: string) => {
+      const box = document.createElement('div');
+      const cls =
+        state === 'pass'
+          ? 'border-emerald-200 bg-emerald-50/50'
+          : state === 'warn'
+          ? 'border-amber-200 bg-amber-50/50'
+          : 'border-rose-200 bg-rose-50/50';
+      const txtCls =
+        state === 'pass' ? 'text-emerald-800' : state === 'warn' ? 'text-amber-800' : 'text-rose-800';
+      const tag = state === 'pass' ? i18n.tagPass : state === 'warn' ? i18n.tagWarn : i18n.tagFail;
+
+      box.className = `rounded-lg border p-3.5 ${cls}`;
+      const title = document.createElement('p');
+      title.className = `text-xs font-bold ${txtCls}`;
+      title.textContent = `${tag} ${label}`;
+      const desc = document.createElement('p');
+      desc.className = 'mt-1 text-xs leading-relaxed text-slate-600';
+      desc.textContent = detail;
+      box.appendChild(title);
+      box.appendChild(desc);
+      checksEl.appendChild(box);
+    };
+
+    const renderPageCanvas = async (pageNum: number) => {
+      if (!currentPdf) return;
+      const page = await currentPdf.getPage(pageNum);
+      const baseVp = page.getViewport({ scale: 1 });
+      const targetWidth = Math.min(720, baseVp.width * 1.4);
+      const scale = targetWidth / baseVp.width;
+      const vp = page.getViewport({ scale });
+
+      canvasEl.width = Math.floor(vp.width);
+      canvasEl.height = Math.floor(vp.height);
+      const ctx = canvasEl.getContext('2d');
+      if (!ctx) return;
+
+      await page.render({ canvasContext: ctx, viewport: vp }).promise;
+      pageIndicator.textContent = `${pageNum} / ${currentPdf.numPages}`;
+      prevBtn.disabled = pageNum <= 1;
+      nextBtn.disabled = pageNum >= currentPdf.numPages;
+    };
+
+    interface TextChunk {
+      str: string;
+      x: number;
+      y: number;
+      w: number;
+    }
+
+    const inspectPdfBytes = async (bytes: ArrayBuffer, fileName: string, fileSize: number) => {
+      errorEl.classList.add('hidden');
+      statusEl.textContent = i18n.parsingStatus;
+      statusEl.classList.remove('hidden');
+
+      try {
+        const loadingTask = pdfjsLib.getDocument({ data: new Uint8Array(bytes) });
+        const pdf = await loadingTask.promise;
+        currentPdf = pdf;
+        currentPage = 1;
+
+        const displayTexts: string[] = [];
+        const plainParts: string[] = [];
+        let multiColumnRows = 0;
+        let analyzedRows = 0;
+
+        for (let p = 1; p <= pdf.numPages; p++) {
+          const page = await pdf.getPage(p);
+          const vp = page.getViewport({ scale: 1 });
+          const pageWidth = vp.width || 600;
+          const tc = await page.getTextContent();
+
+          const chunks: TextChunk[] = [];
+          for (const rawItem of tc.items) {
+            if (!('str' in rawItem)) continue;
+            const text = rawItem.str ?? '';
+            if (!text.trim()) continue;
+            const tr = rawItem.transform ?? [1, 0, 0, 1, 0, 0];
+            chunks.push({
+              str: text,
+              x: Number(tr[4]) || 0,
+              y: Number(tr[5]) || 0,
+              w: Number(rawItem.width) || 0,
+            });
+          }
+
+          chunks.sort((a, b) => b.y - a.y || a.x - b.x);
+
+          const rows: TextChunk[][] = [];
+          for (const ch of chunks) {
+            const lastRow = rows[rows.length - 1];
+            if (lastRow && Math.abs(lastRow[0].y - ch.y) <= 4.5) {
+              lastRow.push(ch);
+            } else {
+              rows.push([ch]);
+            }
+          }
+
+          const lines: string[] = [];
+          for (const row of rows) {
+            row.sort((a, b) => a.x - b.x);
+            if (row.length >= 2) {
+              analyzedRows++;
+              for (let i = 0; i < row.length - 1; i++) {
+                const leftEnd = row[i].x + row[i].w;
+                const gap = row[i + 1].x - leftEnd;
+                const rightRestLen = row
+                  .slice(i + 1)
+                  .map((c) => c.str.trim())
+                  .join(' ').length;
+                if (
+                  gap > pageWidth * 0.11 &&
+                  leftEnd < pageWidth * 0.65 &&
+                  rightRestLen >= 16
+                ) {
+                  multiColumnRows++;
+                  break;
+                }
+              }
+            }
+
+            let line = '';
+            for (let i = 0; i < row.length; i++) {
+              const seg = row[i];
+              if (i > 0) {
+                const prevEnd = row[i - 1].x + row[i - 1].w;
+                const gap = seg.x - prevEnd;
+                line += gap > 2.5 ? ' ' : '';
+              }
+              line += seg.str;
+            }
+            lines.push(line.replace(/\s{2,}/g, ' ').trim());
+          }
+
+          const pagePlain = lines.join('\n').trim();
+          plainParts.push(pagePlain);
+          const header = pdf.numPages > 1 ? `${i18n.pageHeaderTemplate.replaceAll('{page}', String(p))}\n` : '';
+          displayTexts.push(header + lines.join('\n'));
+        }
+
+        const fullDisplay = displayTexts.join('\n\n').trim();
+        const plainOnly = plainParts.join('\n\n').trim();
+        lastExtractedText = fullDisplay;
+
+        const plainChars = plainOnly.length;
+        const words = countWords(plainOnly);
+        const charsPerPage = Math.round(plainChars / Math.max(1, pdf.numPages));
+
+        const hasEmail = /[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}/i.test(plainOnly);
+        const hasPhone = /(\+?\d[\d\s().-]{7,}\d)/.test(plainOnly);
+        const lower = plainOnly.toLowerCase();
+
+        const sk = i18n.sectionKeywords;
+        const sectionGroups = [
+          [...(sk?.experience ?? []), 'experience'],
+          [...(sk?.education ?? []), 'education'],
+          [...(sk?.skills ?? []), 'skills'],
+        ];
+        const foundSections = sectionGroups.filter((alts) =>
+          alts.some((kw) => kw && lower.includes(kw.toLowerCase()))
+        ).length;
+        const summaryAlts = [...(sk?.summary ?? []), 'summary', 'profile', 'objective'];
+        const hasSummary = summaryAlts.some((kw) => kw && lower.includes(kw.toLowerCase()));
+
+        const weirdGlyphMatches = plainOnly.match(/[\uFFFD\uE000-\uF8FF]/g) ?? [];
+        const isScanned = charsPerPage < 40;
+        const isMultiColRisk = multiColumnRows >= 4 && multiColumnRows / Math.max(1, analyzedRows) >= 0.16;
+
+        let score = 100;
+        if (isScanned) score -= 75;
+        else if (words < 150) score -= 18;
+        if (isMultiColRisk) score -= 20;
+        if (!hasEmail) score -= 15;
+        if (!hasPhone) score -= 8;
+        score -= (3 - foundSections) * 8;
+        if (weirdGlyphMatches.length > 0) score -= Math.min(18, weirdGlyphMatches.length * 3);
+        if (pdf.numPages > 3) score -= 10;
+        score = Math.max(0, Math.min(100, score));
+
+        kpiScore.textContent = `${score}/100`;
+        kpiScoreBar.style.width = `${score}%`;
+        kpiScoreBar.className = `h-full rounded-full transition-all duration-300 ${
+          score >= 80 ? 'bg-emerald-500' : score >= 55 ? 'bg-amber-500' : 'bg-rose-500'
+        }`;
+        kpiPages.textContent = String(pdf.numPages);
+        kpiSize.textContent = formatBytes(fileSize);
+        kpiWords.textContent = fmtNum(words);
+        kpiChars.textContent = i18n.kpiCharsTemplate.replaceAll('{chars}', fmtNum(plainChars));
+
+        if (isScanned) {
+          kpiLayout.textContent = i18n.layoutScannedTitle;
+          kpiLayout.className = 'mt-1.5 text-lg font-extrabold text-rose-700';
+          kpiLayoutNote.textContent = i18n.layoutScannedNote;
+        } else if (isMultiColRisk) {
+          kpiLayout.textContent = i18n.layoutMultiColTitle;
+          kpiLayout.className = 'mt-1.5 text-lg font-extrabold text-amber-700';
+          kpiLayoutNote.textContent = i18n.layoutMultiColNoteTemplate.replaceAll('{count}', fmtNum(multiColumnRows));
+        } else {
+          kpiLayout.textContent = i18n.layoutCleanTitle;
+          kpiLayout.className = 'mt-1.5 text-lg font-extrabold text-emerald-700';
+          kpiLayoutNote.textContent = i18n.layoutCleanNote;
+        }
+
+        checksEl.replaceChildren();
+        addCheck(
+          i18n.checkScanTitle,
+          isScanned ? 'fail' : 'pass',
+          isScanned
+            ? i18n.checkScanFail.replaceAll('{chars}', fmtNum(charsPerPage))
+            : i18n.checkScanPass.replaceAll('{chars}', fmtNum(charsPerPage))
+        );
+        addCheck(
+          i18n.checkColTitle,
+          isMultiColRisk ? 'warn' : 'pass',
+          isMultiColRisk
+            ? i18n.checkColWarn.replaceAll('{count}', fmtNum(multiColumnRows))
+            : i18n.checkColPass
+        );
+        addCheck(
+          i18n.checkEmailTitle,
+          hasEmail ? 'pass' : 'fail',
+          hasEmail ? i18n.checkEmailPass : i18n.checkEmailFail
+        );
+        addCheck(
+          i18n.checkPhoneTitle,
+          hasPhone ? 'pass' : 'warn',
+          hasPhone ? i18n.checkPhonePass : i18n.checkPhoneWarn
+        );
+        addCheck(
+          i18n.checkSectionsTitle,
+          foundSections >= 3 ? 'pass' : foundSections >= 1 ? 'warn' : 'fail',
+          i18n.checkSectionsDetail
+            .replaceAll('{found}', String(foundSections))
+            .replaceAll('{summaryNote}', hasSummary ? i18n.summaryBonusNote : '')
+        );
+        addCheck(
+          i18n.checkGlyphsTitle,
+          weirdGlyphMatches.length === 0 ? 'pass' : 'warn',
+          weirdGlyphMatches.length === 0
+            ? i18n.checkGlyphsPass
+            : i18n.checkGlyphsWarn.replaceAll('{count}', fmtNum(weirdGlyphMatches.length))
+        );
+
+        filenameEl.textContent = `${fileName} (${formatBytes(fileSize)})`;
+        extractedEl.textContent = fullDisplay || i18n.noTextFallback;
+
+        resultsEl.classList.remove('hidden');
+        resetBtn.classList.remove('hidden');
+        statusEl.classList.add('hidden');
+
+        await renderPageCanvas(1);
+        resultsEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      } catch (err) {
+        const msg = err instanceof Error ? err.message : String(err);
+        if (/password/i.test(msg)) {
+          showError(i18n.errPassword);
+        } else {
+          showError(i18n.errReadTemplate.replaceAll('{msg}', msg));
+        }
+      }
+    };
+
+    const handleFile = async (file: File | undefined) => {
+      if (!file) return;
+      if (!file.name.toLowerCase().endsWith('.pdf') && file.type !== 'application/pdf') {
+        showError(i18n.errNotPdf);
+        return;
+      }
+      const buf = await file.arrayBuffer();
+      await inspectPdfBytes(buf, file.name, file.size);
+    };
+
+    fileInput.addEventListener('change', () => handleFile(fileInput.files?.[0]));
+
+    dropzone.addEventListener('dragover', (e) => {
+      e.preventDefault();
+      dropzone.classList.add('border-blue-500', 'bg-blue-50/40');
+    });
+    dropzone.addEventListener('dragleave', () => {
+      dropzone.classList.remove('border-blue-500', 'bg-blue-50/40');
+    });
+    dropzone.addEventListener('drop', (e) => {
+      e.preventDefault();
+      dropzone.classList.remove('border-blue-500', 'bg-blue-50/40');
+      handleFile(e.dataTransfer?.files?.[0]);
+    });
+
+    prevBtn.addEventListener('click', async () => {
+      if (currentPdf && currentPage > 1) {
+        currentPage--;
+        await renderPageCanvas(currentPage);
+      }
+    });
+    nextBtn.addEventListener('click', async () => {
+      if (currentPdf && currentPage < currentPdf.numPages) {
+        currentPage++;
+        await renderPageCanvas(currentPage);
+      }
+    });
+
+    copyBtn.addEventListener('click', () => {
+      if (!lastExtractedText) return;
+      navigator.clipboard?.writeText(lastExtractedText);
+      copyBtn.textContent = i18n.copiedBtn;
+      setTimeout(() => { copyBtn.textContent = i18n.copyBtn; }, 1200);
+    });
+
+    dlBtn.addEventListener('click', () => {
+      if (!lastExtractedText) return;
+      const blob = new Blob([lastExtractedText], { type: 'text/plain;charset=utf-8' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = 'extracted-resume-ats.txt';
+      a.click();
+      URL.revokeObjectURL(url);
+    });
+
+    sampleBtn.addEventListener('click', async () => {
+      const doc = await PDFDocument.create();
+      const page = doc.addPage([612, 792]);
+      const regular = await doc.embedFont(StandardFonts.Helvetica);
+      const bold = await doc.embedFont(StandardFonts.HelveticaBold);
+
+      let y = 740;
+      const draw = (text: string, size: number, font = regular, gap = 16, color = rgb(0.08, 0.1, 0.15)) => {
+        page.drawText(text, { x: 48, y, size, font, color });
+        y -= gap;
+      };
+
+      draw('JORDAN TAYLOR', 19, bold, 22);
+      draw('Austin, TX | +1 (555) 234-8910 | jordan.taylor@example.com | linkedin.com/in/jtaylor', 9.5, regular, 24, rgb(0.3, 0.35, 0.42));
+
+      draw('PROFESSIONAL SUMMARY', 10.5, bold, 15, rgb(0.14, 0.38, 0.92));
+      draw('Data Analyst with 4+ years of experience using SQL, Python, Power BI, and Excel to automate', 9.8, regular, 13);
+      draw('KPI reporting and guide product retention strategy across B2B SaaS and logistics teams.', 9.8, regular, 22);
+
+      draw('CORE SKILLS', 10.5, bold, 15, rgb(0.14, 0.38, 0.92));
+      draw('SQL (PostgreSQL, BigQuery), Python (Pandas), Power BI, Tableau, Excel, A/B Testing, ETL', 9.8, regular, 22);
+
+      draw('WORK EXPERIENCE', 10.5, bold, 15, rgb(0.14, 0.38, 0.92));
+      draw('Data Analyst | Northbridge Logistics | 04/2024 - Present', 10, bold, 14);
+      draw('- Automated weekly SQL and Power BI executive dashboards, saving managers 12 hours per week.', 9.5, regular, 13);
+      draw('- Analyzed 450K carrier delay logs to isolate 3 bottleneck hubs, cutting late deliveries by 17%.', 9.5, regular, 13);
+      draw('- Built ETL validation rules across 40+ supplier feeds, reducing data mismatch errors by 92%.', 9.5, regular, 20);
+
+      draw('Junior Analyst | Clearwave Commerce | 07/2022 - 03/2024', 10, bold, 14);
+      draw('- Conducted cohort churn modeling on 150K accounts, guiding fixes that lifted retention by 9%.', 9.5, regular, 13);
+      draw('- Maintained Excel Pivot Table scorecards monitoring SKU sell-through and seasonal demand.', 9.5, regular, 22);
+
+      draw('EDUCATION', 10.5, bold, 15, rgb(0.14, 0.38, 0.92));
+      draw('B.S. in Statistics & Economics | University of Texas at Austin | 05/2022', 9.8, regular, 16);
+
+      const bytes = await doc.save();
+      const buf = bytes.slice().buffer as ArrayBuffer;
+      await inspectPdfBytes(buf, 'sample-ats-resume.pdf', bytes.byteLength);
+    });
+
+    resetBtn.addEventListener('click', () => {
+      currentPdf = null;
+      lastExtractedText = '';
+      fileInput.value = '';
+      resultsEl.classList.add('hidden');
+      resetBtn.classList.add('hidden');
+      errorEl.classList.add('hidden');
+      statusEl.classList.add('hidden');
+    });
+  </script>
+</ToolLayout>

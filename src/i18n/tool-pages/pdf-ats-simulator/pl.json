@@ -1,0 +1,162 @@
+{
+  "code": "pl",
+  "slug": "pdf-ats-simulator",
+  "meta": {
+    "title": "Darmowy Symulator ATS PDF - Zobacz, co czytają boty ATS",
+    "description": "Prześlij dowolne CV w PDF, aby porównać układ wizualny z surowym tekstem odczytanym przez ATS. Lokalnie wykrywa skany, wiele kolumn i błędne ikony.",
+    "heading": "Symulator Analizy ATS dla PDF",
+    "summary": "Prześlij swój plik PDF z CV, aby porównać po lewej widok dla rekrutera z czystym tekstem odczytanym po prawej przez system ATS.",
+    "breadcrumbLabel": "Symulator ATS PDF",
+    "privacyNote": "pdf.js w 100% lokalnie - Twój PDF nigdy nie opuszcza tej karty",
+    "nextStepHeading": "Sugerowany kolejny krok",
+    "schemaName": "Symulator Analizy ATS dla PDF",
+    "schemaDescription": "Sprawdź dowolne CV w formacie PDF lokalnie w przeglądarce, porównując projekt wizualny z tekstem wyodrębnionym przez ATS oraz diagnostyką kolumn, skanów i glifów."
+  },
+  "nextSteps": [
+    {
+      "key": "ats-keyword-matcher",
+      "title": "Dopasowanie Słów Kluczowych ATS",
+      "desc": "Porównaj tekst wyodrębniony z PDF z realną ofertą pracy i wykryj brakujące umiejętności."
+    },
+    {
+      "key": "cv-readability-checker",
+      "title": "Sprawdzanie czytelności CV",
+      "desc": "Zweryfikuj długość punktów, stronę bierną, metryki liczbowe i zaimki osobowe."
+    },
+    {
+      "key": "pdf-dossier-merger",
+      "title": "Łączenie pakietu aplikacji PDF",
+      "desc": "Połącz sprawdzone CV z listem motywacyjnym i dyplomami w jeden plik PDF."
+    }
+  ],
+  "workspace": {
+    "dropHeading": "Upuść tutaj swoje CV w PDF lub wybierz plik",
+    "dropHint": "Przetwarzane w całości w pamięci przeglądarki przez PDF.js. Zalecany maks.: 20 MB.",
+    "chooseBtn": "Wybierz plik PDF",
+    "sampleBtn": "Przetestuj przykładowy PDF",
+    "resetBtn": "Resetuj",
+    "parsingStatus": "Lokalne analizowanie pliku PDF w przeglądarce...",
+    "kpiScoreLabel": "Wynik czytelności",
+    "kpiPagesLabel": "Wykryte strony",
+    "kpiWordsLabel": "Odczytane słowa",
+    "kpiCharsTemplate": "{chars} znaków",
+    "kpiLayoutLabel": "Sygnał układu",
+    "kpiLayoutNoteDefault": "Analiza kolejności czytania",
+    "layoutScannedTitle": "Tylko obraz",
+    "layoutScannedNote": "ATS widzi prawie zero tekstu",
+    "layoutMultiColTitle": "Ryzyko wielu kolumn",
+    "layoutMultiColNoteTemplate": "Wykryto {count} podzielonych linii",
+    "layoutCleanTitle": "Czysty przepływ",
+    "layoutCleanNote": "Głównie tekst jednokolumnowy",
+    "checksHeading": "Kontrole diagnostyczne ATS",
+    "tagPass": "[OK]",
+    "tagWarn": "[SPRAWDŹ]",
+    "tagFail": "[PROBLEM]",
+    "humanHeading": "1. Co widzi człowiek",
+    "humanSubDefault": "Podgląd wizualny PDF",
+    "prevBtn": "Poprz.",
+    "nextBtn": "Nast.",
+    "botHeading": "2. Co czyta bot ATS",
+    "botSub": "Czysty tekst wyodrębniony ze wszystkich stron",
+    "copyBtn": "Kopiuj tekst",
+    "copiedBtn": "Skopiowano!",
+    "dlBtn": "Pobierz .txt",
+    "pageHeaderTemplate": "--- STRONA {page} ---",
+    "noTextFallback": "[Z tego pliku PDF nie udało się wyodrębnić zaznaczalnego tekstu.]",
+    "checkScanTitle": "Warstwa tekstu vs. skan",
+    "checkScanFail": "Znaleziono tylko ~{chars} znaków/stronę. Wygląda to na skan lub spłaszczony obraz PDF.",
+    "checkScanPass": "Zaznaczalny tekst potwierdzony (~{chars} znaków/stronę).",
+    "checkColTitle": "Kolejność czytania kolumn",
+    "checkColWarn": "Wykryto {count} wierszy z szerokimi odstępami między kolumnami. Sprawdź uważnie kolejność po prawej.",
+    "checkColPass": "Nie wykryto poważnych kolizji paneli bocznych.",
+    "checkEmailTitle": "Odczytany adres e-mail",
+    "checkEmailPass": "Poprawnie rozpoznano adres e-mail jako tekst.",
+    "checkEmailFail": "Brak adresu e-mail lub jest zapisany jako obraz/ikona.",
+    "checkPhoneTitle": "Odczytany numer telefonu",
+    "checkPhonePass": "Wykryto numer telefonu w wyodrębnionym tekście.",
+    "checkPhoneWarn": "Nie wykryto standardowego formatu numeru telefonu.",
+    "checkSectionsTitle": "Główne nagłówki sekcji",
+    "checkSectionsDetail": "Znaleziono {found}/3 główne sekcje (Doświadczenie, Wykształcenie, Umiejętności){summaryNote}.",
+    "summaryBonusNote": " + Podsumowanie/Profil",
+    "checkGlyphsTitle": "Uszkodzone glify / fonty ikon",
+    "checkGlyphsPass": "Zero nieczytelnych znaków Unicode ani zastępników ikon.",
+    "checkGlyphsWarn": "Wykryto {count} nierozpoznanych ikon/symboli; zastąp ikony opisami tekstowymi.",
+    "errNotPdf": "Wybierz plik z rozszerzeniem .pdf.",
+    "errPassword": "Ten plik PDF jest chroniony hasłem. Systemy ATS nie otwierają zablokowanych plików — wyeksportuj kopię bez hasła.",
+    "errReadTemplate": "Nie udało się odczytać pliku PDF ({msg}). Upewnij się, że jest to poprawny i nieuszkodzony dokument .pdf.",
+    "sectionKeywords": {
+      "experience": [
+        "doświadczenie",
+        "historia zatrudnienia",
+        "przebieg kariery"
+      ],
+      "education": [
+        "wykształcenie",
+        "edukacja",
+        "studia"
+      ],
+      "skills": [
+        "umiejętności",
+        "kompetencje",
+        "narzędzia"
+      ],
+      "summary": [
+        "podsumowanie",
+        "profil",
+        "o mnie",
+        "cel zawodowy"
+      ]
+    }
+  },
+  "guide": {
+    "whyHeading": "Dlaczego graficzne PDF-y czasem psują parsery ATS",
+    "whyP1": "Plik PDF może wyglądać idealnie dla ludzkiego oka, a dla oprogramowania rekrutacyjnego okazać się pusty lub wymieszany. Narzędzia, które spłaszczają tekst do obrazu, osadzają ozdobne fonty ikon albo rysują złożone panele boczne, często powodują łączenie różnych kolumn w jednej linii, gubienie numerów telefonów i błędny odczyt dat.",
+    "whyP2": "Porównanie podglądu po lewej z wyodrębnionym tekstem po prawej od razu pokazuje, czy CV zawiera prawdziwy tekst w czystej kolejności z góry na dół.",
+    "checksHeading": "Co sprawdzają nasze testy diagnostyczne",
+    "checkItems": [
+      {
+        "lead": "Zaznaczalny tekst vs. skan obrazu:",
+        "body": "Ostrzega przed plikami PDF mającymi mniej niż 40 czytelnych znaków na stronę (częste w skanach i eksportach graficznych)."
+      },
+      {
+        "lead": "Ryzyko odczytu wielu kolumn:",
+        "body": "Bada poziome odstępy X w wierszach, aby wyłapać panele boczne mogące przeplatać niepowiązane sekcje."
+      },
+      {
+        "lead": "Odczyt danych kontaktowych:",
+        "body": "Sprawdza, czy adres e-mail i telefon zachowane są jako zwykły tekst zamiast ikon lub obrazków."
+      },
+      {
+        "lead": "Główne nagłówki sekcji:",
+        "body": "Weryfikuje obecność standardowych sekcji takich jak Doświadczenie, Wykształcenie, Umiejętności i Profil."
+      },
+      {
+        "lead": "Błędy ikon i glifów:",
+        "body": "Wykrywa uszkodzone znaki Unicode oraz fonty ikon zamieniające się w nieczytelne kwadraty."
+      }
+    ],
+    "fixHeading": "Jak naprawić najczęstsze problemy z PDF",
+    "fixItems": [
+      "Używaj układu jednokolumnowego eksportowanego bezpośrednio z Google Docs, Microsoft Word, LaTeX lub LibreOffice Writer.",
+      "Zastąp małe ikony kontaktu prostymi etykietami (E-mail:, Tel.:) lub pionowymi separatorami.",
+      "Stosuj standardowe czcionki (Arial, Calibri, Georgia, Inter, Liberation Sans) i spójny format dat (MM/RRRR).",
+      "Po wyodrębnieniu czystego tekstu wklej go bezpośrednio do naszego narzędzia {tool}, aby sprawdzić dopasowanie do oferty."
+    ],
+    "matcherToolText": "Dopasowanie Słów Kluczowych ATS",
+    "faqHeading": "Najczęściej zadawane pytania",
+    "faqs": [
+      {
+        "q": "Czy mój plik PDF trafia na serwery EasyCVLab?",
+        "a": "Nie. Narzędzie analizuje bajty PDF wyłącznie w karcie przeglądarki przez lokalnie dołączony worker open-source PDF.js firmy Mozilla. Nic nie opuszcza komputera."
+      },
+      {
+        "q": "Czy mogę sprawdzić PDF zabezpieczony hasłem?",
+        "a": "Pliki chronione hasłem nie mogą być tutaj sprawdzane — i nie powinny też być wysyłane do rekruterów, ponieważ firmowe systemy ATS automatycznie je odrzucają."
+      },
+      {
+        "q": "Czy wynik 100/100 gwarantuje zaproszenie na rozmowę?",
+        "a": "Nie. Wysoki wynik potwierdza jedynie techniczną czytelność pliku PDF. Do zdobycia rozmowy nadal potrzebujesz dopasowanych słów kluczowych i konkretnych osiągnięć."
+      }
+    ]
+  }
+}
