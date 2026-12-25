@@ -36,15 +36,15 @@ const schema = {
       headline: data.title,
       description: data.description,
       dateModified: data.lastUpdated,
-      mainEntityOfPage: `https://easycvlab.com/resume-examples/${id}`,
-      publisher: { '@type': 'Organization', name: 'EasyCVLab', url: 'https://easycvlab.com' },
+      mainEntityOfPage: `https://www.easycvlab.com/resume-examples/${id}`,
+      publisher: { '@type': 'Organization', name: 'EasyCVLab', url: 'https://www.easycvlab.com' },
     },
     {
       '@type': 'BreadcrumbList',
       itemListElement: [
-        { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://easycvlab.com/' },
-        { '@type': 'ListItem', position: 2, name: 'Resume Examples', item: 'https://easycvlab.com/resume-examples' },
-        { '@type': 'ListItem', position: 3, name: `${data.role} Resume`, item: `https://easycvlab.com/resume-examples/${id}` },
+        { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.easycvlab.com/' },
+        { '@type': 'ListItem', position: 2, name: 'Resume Examples', item: 'https://www.easycvlab.com/resume-examples' },
+        { '@type': 'ListItem', position: 3, name: `${data.role} Resume`, item: `https://www.easycvlab.com/resume-examples/${id}` },
       ],
     },
     {

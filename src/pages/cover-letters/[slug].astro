@@ -34,15 +34,15 @@ const schema = {
       headline: data.title,
       description: data.description,
       dateModified: data.lastUpdated,
-      mainEntityOfPage: `https://easycvlab.com/cover-letters/${id}`,
-      publisher: { '@type': 'Organization', name: 'EasyCVLab', url: 'https://easycvlab.com' },
+      mainEntityOfPage: `https://www.easycvlab.com/cover-letters/${id}`,
+      publisher: { '@type': 'Organization', name: 'EasyCVLab', url: 'https://www.easycvlab.com' },
     },
     {
       '@type': 'BreadcrumbList',
       itemListElement: [
-        { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://easycvlab.com/' },
-        { '@type': 'ListItem', position: 2, name: 'Cover Letters', item: 'https://easycvlab.com/cover-letters' },
-        { '@type': 'ListItem', position: 3, name: data.scenario, item: `https://easycvlab.com/cover-letters/${id}` },
+        { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.easycvlab.com/' },
+        { '@type': 'ListItem', position: 2, name: 'Cover Letters', item: 'https://www.easycvlab.com/cover-letters' },
+        { '@type': 'ListItem', position: 3, name: data.scenario, item: `https://www.easycvlab.com/cover-letters/${id}` },
       ],
     },
     {

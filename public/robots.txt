@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://easycvlab.com/sitemap-index.xml
+Sitemap: https://www.easycvlab.com/sitemap-index.xml

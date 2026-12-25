@@ -1,6 +1,6 @@
 export const SITE = {
   name: 'EasyCVLab',
-  url: 'https://easycvlab.com',
+  url: 'https://www.easycvlab.com',
   email: 'hello@easycvlab.com',
   adsEnabled: false,
   adsenseClient: '',

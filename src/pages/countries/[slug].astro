@@ -42,15 +42,15 @@ const schema = {
       headline: data.title,
       description: data.description,
       dateModified: data.lastUpdated,
-      mainEntityOfPage: `https://easycvlab.com/countries/${id}`,
-      publisher: { '@type': 'Organization', name: 'EasyCVLab', url: 'https://easycvlab.com' },
+      mainEntityOfPage: `https://www.easycvlab.com/countries/${id}`,
+      publisher: { '@type': 'Organization', name: 'EasyCVLab', url: 'https://www.easycvlab.com' },
     },
     {
       '@type': 'BreadcrumbList',
       itemListElement: [
-        { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://easycvlab.com/' },
-        { '@type': 'ListItem', position: 2, name: 'Country Guides', item: 'https://easycvlab.com/countries' },
-        { '@type': 'ListItem', position: 3, name: `${data.country} CV Format`, item: `https://easycvlab.com/countries/${id}` },
+        { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.easycvlab.com/' },
+        { '@type': 'ListItem', position: 2, name: 'Country Guides', item: 'https://www.easycvlab.com/countries' },
+        { '@type': 'ListItem', position: 3, name: `${data.country} CV Format`, item: `https://www.easycvlab.com/countries/${id}` },
       ],
     },
     {
