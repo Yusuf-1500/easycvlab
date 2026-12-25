@@ -27,13 +27,13 @@
 - [x] 6 foundational tools (ATS Keyword Matcher, Action Verb Finder, Summary Generator, CV Readability Checker, Salary Converter, Resignation Generator)
 - [x] Initial 5 Country CV Guides + 5 Profession Resume Examples (25 pages total)
 
-### Phase 3: UX & Design System Backbone (NEXT)
-- [ ] Install Pagefind static instant search (Ctrl+K modal + hero search bar)
-- [ ] Upgrade header to clean 5-item navigation + categorized Tools menu
-- [ ] Redesign Homepage as an actionable Launchpad (Hero Search + Quick Chips + Tabbed Tool Grid + Country Grid + Trust Strip)
-- [ ] Create shared ToolLayout.astro (standard 5-layer zero-friction tool template + Next-Step workflow bar)
-- [ ] Create CLS-safe AdSlot.astro placeholder component (activated only after AdSense approval)
-- [ ] Add sticky desktop Table of Contents (TOC) to Country and Resume guide templates
+### Phase 3: UX & Design System Backbone (COMPLETED)
+- [x] Install Pagefind static instant search (Ctrl+K modal + hero search bar)
+- [x] Upgrade header to clean 5-item navigation + categorized Tools menu
+- [x] Redesign Homepage as an actionable Launchpad (Hero Search + Quick Chips + Tabbed Tool Grid + Country Grid + Trust Strip)
+- [x] Create shared ToolLayout.astro (standard 5-layer zero-friction tool template + Next-Step workflow bar)
+- [x] Create CLS-safe AdSlot.astro placeholder component (activated only after AdSense approval)
+- [x] Add sticky desktop Table of Contents (TOC) to Country and Resume guide templates
 
 ### Phase 4: File, PDF & Photo Lab (Tracks 1-2)
 - [ ] Real PDF "What ATS Sees" Simulator (pdfjs-dist client-side extraction + layout warning check)

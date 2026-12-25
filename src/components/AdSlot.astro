@@ -1,0 +1,42 @@
+---
+import { SITE } from '../data/site';
+
+interface Props {
+  slot?: string;
+  size?: 'banner' | 'rectangle' | 'sidebar';
+  label?: string;
+}
+
+const { slot = '', size = 'banner', label = 'Advertisement' } = Astro.props;
+
+const heightClass =
+  size === 'rectangle'
+    ? 'min-h-[250px]'
+    : size === 'sidebar'
+    ? 'min-h-[280px]'
+    : 'min-h-[100px]';
+
+const enabled = SITE.adsEnabled && Boolean(SITE.adsenseClient && slot);
+---
+
+{enabled && (
+  <aside
+    aria-label={label}
+    data-pagefind-ignore
+    class={`no-print my-8 flex w-full items-center justify-center rounded-xl border border-slate-200 bg-slate-50/70 px-3 py-2 ${heightClass}`}
+  >
+    <div class="w-full">
+      <p class="mb-1 text-center text-[10px] font-semibold uppercase tracking-wider text-slate-400">
+        {label}
+      </p>
+      <ins
+        class="adsbygoogle block"
+        style="display:block"
+        data-ad-client={SITE.adsenseClient}
+        data-ad-slot={slot}
+        data-ad-format="auto"
+        data-full-width-responsive="true"
+      />
+    </div>
+  </aside>
+)}

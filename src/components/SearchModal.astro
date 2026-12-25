@@ -1,0 +1,280 @@
+---
+---
+
+<div
+  id="search-modal"
+  data-pagefind-ignore
+  class="no-print fixed inset-0 z-50 hidden items-start justify-center bg-slate-900/50 px-4 pt-16 backdrop-blur-xs sm:pt-24"
+  role="dialog"
+  aria-modal="true"
+  aria-labelledby="search-modal-title"
+>
+  <div id="search-dialog-card" class="w-full max-w-2xl overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-2xl">
+    <div class="flex items-center gap-3 border-b border-slate-200 px-4 py-3.5">
+      <svg class="h-5 w-5 shrink-0 text-slate-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <circle cx="11" cy="11" r="8"></circle>
+        <path d="m21 21-4.3-4.3"></path>
+      </svg>
+      <label id="search-modal-title" for="global-search-input" class="sr-only">
+        Search tools, country guides, and resume examples
+      </label>
+      <input
+        id="global-search-input"
+        type="search"
+        autocomplete="off"
+        placeholder="Search tools, countries, professions (e.g. Germany, ATS, Nurse, salary)..."
+        class="w-full bg-transparent text-sm text-slate-900 placeholder-slate-400 focus:outline-none sm:text-base"
+      />
+      <button
+        id="search-close-btn"
+        type="button"
+        class="cursor-pointer rounded-md border border-slate-200 px-2 py-1 text-xs font-semibold text-slate-500 hover:bg-slate-50 hover:text-slate-800"
+      >
+        Esc
+      </button>
+    </div>
+
+    <div id="search-results-area" class="max-h-[60vh] overflow-y-auto p-3">
+      <div id="search-status" class="px-3 py-6 text-center text-sm text-slate-500">
+        Type to search all tools, country standards, resume examples, and career guides.
+      </div>
+      <div id="search-quick-links" class="grid gap-2 px-1 pb-2 sm:grid-cols-2">
+        <a href="/tools/ats-keyword-matcher" class="rounded-lg border border-slate-200 p-3 text-left hover:border-blue-300 hover:bg-blue-50/40 transition">
+          <p class="text-xs font-bold text-slate-900">ATS Keyword Matcher</p>
+          <p class="mt-0.5 text-[11px] text-slate-500">Compare resume vs. job description</p>
+        </a>
+        <a href="/tools/country-cv-checklist" class="rounded-lg border border-slate-200 p-3 text-left hover:border-blue-300 hover:bg-blue-50/40 transition">
+          <p class="text-xs font-bold text-slate-900">Country CV Checklist</p>
+          <p class="mt-0.5 text-[11px] text-slate-500">Check rules across 15 markets</p>
+        </a>
+        <a href="/countries/germany-cv-format" class="rounded-lg border border-slate-200 p-3 text-left hover:border-blue-300 hover:bg-blue-50/40 transition">
+          <p class="text-xs font-bold text-slate-900">Germany Lebenslauf Guide</p>
+          <p class="mt-0.5 text-[11px] text-slate-500">Photo, CEFR, dates &amp; AGG rules</p>
+        </a>
+        <a href="/tools/salary-to-hourly-converter" class="rounded-lg border border-slate-200 p-3 text-left hover:border-blue-300 hover:bg-blue-50/40 transition">
+          <p class="text-xs font-bold text-slate-900">Salary to Hourly Converter</p>
+          <p class="mt-0.5 text-[11px] text-slate-500">8 currencies, 7 pay periods</p>
+        </a>
+      </div>
+      <ul id="search-results-list" class="hidden space-y-1.5"></ul>
+    </div>
+
+    <div class="flex flex-wrap items-center justify-between gap-2 border-t border-slate-100 bg-slate-50 px-4 py-2.5 text-[11px] text-slate-500">
+      <span>100% local static search - zero queries sent to external servers</span>
+      <span class="hidden sm:inline">Shortcut: Ctrl+K or /</span>
+    </div>
+  </div>
+</div>
+
+<script>
+  const modal = document.getElementById('search-modal') as HTMLDivElement | null;
+  const dialogCard = document.getElementById('search-dialog-card') as HTMLDivElement | null;
+  const input = document.getElementById('global-search-input') as HTMLInputElement | null;
+  const closeBtn = document.getElementById('search-close-btn') as HTMLButtonElement | null;
+  const statusEl = document.getElementById('search-status') as HTMLDivElement | null;
+  const quickLinks = document.getElementById('search-quick-links') as HTMLDivElement | null;
+  const resultsList = document.getElementById('search-results-list') as HTMLUListElement | null;
+
+  interface PagefindResultItem {
+    id: string;
+    data: () => Promise<{ url: string; meta?: { title?: string }; excerpt?: string }>;
+  }
+  interface PagefindApi {
+    init: () => Promise<void>;
+    search: (q: string) => Promise<{ results: PagefindResultItem[] }>;
+  }
+
+  let pf: PagefindApi | null = null;
+  let pfFailed = false;
+  let searchTimer: number | undefined;
+  let activeIndex = -1;
+
+  const loadPagefind = async () => {
+    if (pf || pfFailed) return pf;
+    try {
+      const pfUrl: string = '/pagefind/pagefind.js';
+      const mod = await import(/* @vite-ignore */ pfUrl);
+      await mod.init();
+      pf = mod as PagefindApi;
+    } catch {
+      pfFailed = true;
+    }
+    return pf;
+  };
+
+  const appendSafeExcerpt = (container: HTMLElement, htmlSnippet: string) => {
+    const parts = htmlSnippet.split(/(<mark>|<\/mark>)/i);
+    let inMark = false;
+    for (const part of parts) {
+      if (part.toLowerCase() === '<mark>') {
+        inMark = true;
+      } else if (part.toLowerCase() === '</mark>') {
+        inMark = false;
+      } else if (part) {
+        const clean = part
+          .replace(/&amp;/g, '&')
+          .replace(/&lt;/g, '<')
+          .replace(/&gt;/g, '>')
+          .replace(/&quot;/g, '"')
+          .replace(/&#39;/g, "'");
+        if (inMark) {
+          const mark = document.createElement('mark');
+          mark.className = 'rounded bg-blue-100 px-0.5 font-semibold text-blue-900';
+          mark.textContent = clean;
+          container.appendChild(mark);
+        } else {
+          container.appendChild(document.createTextNode(clean));
+        }
+      }
+    }
+  };
+
+  const updateActiveItem = () => {
+    if (!resultsList) return;
+    const links = Array.from(resultsList.querySelectorAll('a'));
+    links.forEach((el, idx) => {
+      el.classList.toggle('bg-blue-50', idx === activeIndex);
+      el.classList.toggle('border-blue-300', idx === activeIndex);
+    });
+    if (activeIndex >= 0 && links[activeIndex]) {
+      links[activeIndex].scrollIntoView({ block: 'nearest' });
+    }
+  };
+
+  const runSearch = async (query: string) => {
+    if (!statusEl || !quickLinks || !resultsList) return;
+    const q = query.trim();
+    activeIndex = -1;
+
+    if (!q) {
+      statusEl.textContent = 'Type to search all tools, country standards, resume examples, and career guides.';
+      statusEl.classList.remove('hidden');
+      quickLinks.classList.remove('hidden');
+      resultsList.classList.add('hidden');
+      resultsList.replaceChildren();
+      return;
+    }
+
+    quickLinks.classList.add('hidden');
+    statusEl.textContent = 'Searching...';
+    statusEl.classList.remove('hidden');
+
+    const api = await loadPagefind();
+    if (!api) {
+      statusEl.textContent = 'Static search index is generated during build. Run npm run build and npm run preview to test instant search locally.';
+      resultsList.classList.add('hidden');
+      return;
+    }
+
+    const res = await api.search(q);
+    const top = await Promise.all(res.results.slice(0, 10).map((r) => r.data()));
+
+    resultsList.replaceChildren();
+    if (top.length === 0) {
+      statusEl.textContent = `No matches found for "${q}". Try a country name, job title, or tool keyword.`;
+      resultsList.classList.add('hidden');
+      return;
+    }
+
+    statusEl.classList.add('hidden');
+    resultsList.classList.remove('hidden');
+
+    for (const item of top) {
+      const li = document.createElement('li');
+      const a = document.createElement('a');
+      a.href = item.url;
+      a.className = 'block rounded-xl border border-transparent px-3.5 py-2.5 hover:border-blue-200 hover:bg-blue-50/60 transition';
+
+      const title = document.createElement('p');
+      title.className = 'text-sm font-bold text-slate-900';
+      title.textContent = (item.meta?.title ?? item.url).replace(/\s*\|\s*EasyCVLab\s*$/i, '');
+
+      const pathLine = document.createElement('p');
+      pathLine.className = 'mt-0.5 text-[11px] font-medium text-blue-600';
+      pathLine.textContent = item.url;
+
+      a.appendChild(title);
+      a.appendChild(pathLine);
+
+      if (item.excerpt) {
+        const snippet = document.createElement('p');
+        snippet.className = 'mt-1 text-xs leading-relaxed text-slate-600 line-clamp-2';
+        appendSafeExcerpt(snippet, item.excerpt);
+        a.appendChild(snippet);
+      }
+
+      li.appendChild(a);
+      resultsList.appendChild(li);
+    }
+  };
+
+  const openModal = (initialQuery = '') => {
+    if (!modal || !input) return;
+    modal.classList.remove('hidden');
+    modal.classList.add('flex');
+    document.body.classList.add('overflow-hidden');
+    if (initialQuery) input.value = initialQuery;
+    input.focus();
+    loadPagefind();
+    runSearch(input.value);
+  };
+
+  const closeModal = () => {
+    if (!modal) return;
+    modal.classList.add('hidden');
+    modal.classList.remove('flex');
+    document.body.classList.remove('overflow-hidden');
+  };
+
+  window.addEventListener('easycvlab:open-search', (e) => {
+    const detail = (e as CustomEvent<{ query?: string }>).detail;
+    openModal(detail?.query ?? '');
+  });
+
+  document.querySelectorAll('[data-open-search]').forEach((btn) => {
+    btn.addEventListener('click', () => openModal());
+  });
+
+  closeBtn?.addEventListener('click', closeModal);
+  modal?.addEventListener('click', (e) => {
+    if (dialogCard && !dialogCard.contains(e.target as Node)) closeModal();
+  });
+
+  input?.addEventListener('input', () => {
+    window.clearTimeout(searchTimer);
+    searchTimer = window.setTimeout(() => runSearch(input.value), 120);
+  });
+
+  input?.addEventListener('keydown', (e) => {
+    if (!resultsList || resultsList.classList.contains('hidden')) return;
+    const links = Array.from(resultsList.querySelectorAll('a'));
+    if (!links.length) return;
+    if (e.key === 'ArrowDown') {
+      e.preventDefault();
+      activeIndex = (activeIndex + 1) % links.length;
+      updateActiveItem();
+    } else if (e.key === 'ArrowUp') {
+      e.preventDefault();
+      activeIndex = (activeIndex - 1 + links.length) % links.length;
+      updateActiveItem();
+    } else if (e.key === 'Enter' && activeIndex >= 0 && links[activeIndex]) {
+      e.preventDefault();
+      window.location.href = links[activeIndex].href;
+    }
+  });
+
+  window.addEventListener('keydown', (e) => {
+    const target = e.target as HTMLElement | null;
+    const inField = target && ['INPUT', 'TEXTAREA', 'SELECT'].includes(target.tagName);
+    if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') {
+      e.preventDefault();
+      if (modal?.classList.contains('hidden')) openModal();
+      else closeModal();
+    } else if (e.key === '/' && !inField && modal?.classList.contains('hidden')) {
+      e.preventDefault();
+      openModal();
+    } else if (e.key === 'Escape' && !modal?.classList.contains('hidden')) {
+      closeModal();
+    }
+  });
+</script>
