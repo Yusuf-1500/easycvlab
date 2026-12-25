@@ -44,13 +44,13 @@ const schema = {
             <label for="sal-currency" class="block text-xs font-bold uppercase tracking-wider text-slate-700">Currency</label>
             <select id="sal-currency" class="mt-1.5 w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm focus:border-blue-500 focus:outline-none">
               <option value="USD">USD ($)</option>
-              <option value="EUR">EUR (€)</option>
-              <option value="GBP">GBP (£)</option>
+              <option value="EUR">EUR (&euro;)</option>
+              <option value="GBP">GBP (&pound;)</option>
               <option value="CAD">CAD (CA$)</option>
               <option value="AUD">AUD (A$)</option>
               <option value="CHF">CHF</option>
-              <option value="JPY">JPY (¥)</option>
-              <option value="TRY">TRY (₺)</option>
+              <option value="JPY">JPY (&yen;)</option>
+              <option value="TRY">TRY (&#8378;)</option>
             </select>
           </div>
           <div>
@@ -205,7 +205,7 @@ const schema = {
         resEl.appendChild(card);
       }
 
-      noteEl.textContent = `Basis: ${hoursPerWeek} hrs/week × ${weeksPerYear} paid weeks = ${hoursPerYear.toLocaleString('en-US')} total hours/year (${daysPerYear} working days/year).`;
+      noteEl.textContent = `Basis: ${hoursPerWeek} hrs/week \u00d7 ${weeksPerYear} paid weeks = ${hoursPerYear.toLocaleString('en-US')} total hours/year (${daysPerYear} working days/year).`;
     };
 
     [curEl, perEl, amtEl, hrsEl, daysEl, wksEl, taxEl].forEach((el) => {

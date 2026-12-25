@@ -185,7 +185,7 @@ const schema = {
       const readMinutes = Math.max(1, Math.ceil(wordCount / 200));
 
       const rawLines = text.split(/\r?\n/).map((l) => l.trim()).filter(Boolean);
-      const bulletLines = rawLines.filter((l) => /^[-*•◦]/.test(l));
+      const bulletLines = rawLines.filter((l) => /^[-*\u2022\u25e6]/.test(l));
       const longLines = rawLines.filter((l) => l.split(/\s+/).filter(Boolean).length >= 30);
 
       const alphaTokens = text.match(/[A-Za-z']+/g) ?? [];
@@ -206,14 +206,14 @@ const schema = {
 
       const weakBullets: string[] = [];
       for (const line of bulletLines.length ? bulletLines : rawLines) {
-        const clean = line.replace(/^[-*•◦]\s*/, '').toLowerCase();
+        const clean = line.replace(/^[-*\u2022\u25e6]\s*/, '').toLowerCase();
         const match = WEAK_OPENERS.find((w) => clean.startsWith(w));
         if (match) weakBullets.push(match.trim());
       }
       const uniqueWeak = Array.from(new Set(weakBullets));
 
       const metricHits =
-        text.match(/(\d+%|\$\s?\d+|£\s?\d+|€\s?\d+|\b\d+\+?\s*(?:years?|yrs?|months?|weeks?|days?|hours?|hrs?|users?|clients?|customers?|projects?|accounts?|teams?|members?|staff|engineers?|nurses?|leads?|sales|revenue|orders?|tickets?))/gi) ?? [];
+        text.match(/(\d+%|\$\s?\d+|\u00a3\s?\d+|\u20ac\s?\d+|\b\d+\+?\s*(?:years?|yrs?|months?|weeks?|days?|hours?|hrs?|users?|clients?|customers?|projects?|accounts?|teams?|members?|staff|engineers?|nurses?|leads?|sales|revenue|orders?|tickets?))/gi) ?? [];
 
       const lengthTone: 'good' | 'warn' | 'bad' =
         wordCount >= 300 && wordCount <= 950 ? 'good' : wordCount < 200 || wordCount > 1300 ? 'bad' : 'warn';
